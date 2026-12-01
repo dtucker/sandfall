@@ -41,3 +41,13 @@ Open / next:
 - Start Q1 (level scoring tools) in a fresh session. Spec: docs/LEVEL-QUALITY.md.
 Needs from Dan:
 - Nothing. Say "Keep going on Sandfall" in a new session.
+
+## 2026-11-30  Q1  Level scoring tools  (In progress)
+Done:
+- Session started; finish.sh clean on fresh clone (`bad []`, 57 s).
+Decisions:
+- 
+Open / next:
+- Build lab/quality/play.js (unified bots), then fun metrics, looks metrics, score.js, reports.
+Needs from Dan:
+- 
