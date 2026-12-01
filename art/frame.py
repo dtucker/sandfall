@@ -55,6 +55,10 @@ THEMES = {
         + '<path d="M150 50 C160 80 140 110 160 140" stroke="#a07a4a" stroke-width="4" stroke-dasharray="7 6" fill="none"/>'
         + '<path d="M152 142 L166 156 M166 142 L152 156" stroke="#c0392b" stroke-width="6"/>'
         + '<rect x="2" y="2" width="188" height="188" fill="none" stroke="#6a4a2a" stroke-width="5" stroke-dasharray="10 4"/>',
+    'poster': lambda r, bg, dark: '<rect width="192" height="192" fill="#8ad0c8"/><circle cx="150" cy="44" r="26" fill="#f4ecd8"/>'
+        + '<path d="M0 120 L40 96 L70 112 L110 88 L150 108 L192 92 V192 H0Z" fill="#5aa8a0"/>'
+        + '<rect y="164" width="192" height="8" fill="#e8a838"/><rect y="176" width="192" height="8" fill="#d8503a"/><rect y="186" width="192" height="6" fill="#26405a"/>'
+        + '<rect x="0" y="0" width="192" height="6" fill="#26405a"/>',
     'plain': lambda r, bg, dark: hills(dark, 172, 4, r) + dots(r, 10, '#ffffff', 4, 60, (2,)),
 }
 

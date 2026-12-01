@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Pet Mice: drawn fresh -->
+<rect width="192" height="192" fill="#f2e8d4"/><rect y="150" width="192" height="42" fill="#b07a4a"/><path d="M0 150 H192" stroke="#8a5a32" stroke-width="4"/><path d="M30 140 C30 100 60 80 96 80 C132 80 162 100 162 140Z" fill="#e8b040"/>
+<path d="M60 140 C60 122 76 112 96 112 C116 112 132 122 132 140Z" fill="#b07a4a"/>
+<g><ellipse cx="60" cy="74" rx="20" ry="14" fill="#f4f6f8"/><circle cx="48" cy="62" r="7" fill="#f0a8b8"/><circle cx="44" cy="72" r="2.5" fill="#2a2a30"/><path d="M78 76 C96 80 100 60 110 56" stroke="#f0a8b8" stroke-width="3" fill="none"/></g>
+<g><ellipse cx="130" cy="140" rx="20" ry="14" fill="#a8a8b4"/><circle cx="144" cy="128" r="7" fill="#f0a8b8"/><circle cx="148" cy="138" r="2.5" fill="#2a2a30"/><path d="M112 144 C96 150 90 164 80 166" stroke="#f0a8b8" stroke-width="3" fill="none"/></g>
+<g fill="#e8d878"><circle cx="160" cy="70" r="6"/><circle cx="170" cy="60" r="5"/></g>
+</svg>

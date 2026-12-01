@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Adopt Me Sign: drawn fresh -->
+<rect width="192" height="192" fill="#f2e8d4"/><rect y="150" width="192" height="42" fill="#b07a4a"/><path d="M0 150 H192" stroke="#8a5a32" stroke-width="4"/><rect x="90" y="100" width="12" height="60" fill="#8a5a32"/>
+<rect x="30" y="30" width="132" height="80" rx="6" fill="#d8503a"/><rect x="38" y="38" width="116" height="64" rx="4" fill="#f4f6f8"/>
+<path d="M96 92 C70 76 66 56 82 52 C90 50 96 58 96 62 C96 58 102 50 110 52 C126 56 122 76 96 92Z" fill="#d8503a"/>
+<path d="M40 160 C40 140 70 136 80 150 Z" fill="#e8a868"/><path d="M152 160 C152 144 128 140 120 152Z" fill="#a8a8b4"/>
+<circle cx="56" cy="146" r="2.5" fill="#2a2a30"/><circle cx="136" cy="148" r="2.5" fill="#2a2a30"/>
+</svg>

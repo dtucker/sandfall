@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Dog Sweater: drawn fresh -->
+<rect width="192" height="192" fill="#f2e8d4"/><rect y="150" width="192" height="42" fill="#b07a4a"/><path d="M0 150 H192" stroke="#8a5a32" stroke-width="4"/><path d="M40 70 C60 56 132 56 152 70 L166 120 L140 126 L136 150 H56 L52 126 L26 120Z" fill="#d8503a"/>
+<path d="M56 96 H136 M56 110 H136" stroke="#f4f6f8" stroke-width="6" stroke-dasharray="8 6"/>
+<path d="M70 66 C80 82 112 82 122 66" stroke="#f4f6f8" stroke-width="6" fill="none"/>
+<rect x="56" y="140" width="80" height="12" fill="#b83a2a"/>
+<path d="M120 124 C120 114 136 112 136 124 C136 132 128 136 128 140 C128 136 120 132 120 124Z" fill="#f4f6f8"/>
+</svg>

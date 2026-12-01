@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Siamese Cat: drawn fresh -->
+<rect width="192" height="192" fill="#f0a8b8"/><circle cx="96" cy="96" r="80" fill="#f4c8d0"/>
+<path d="M50 170 C44 120 64 90 96 90 C128 90 148 120 142 170Z" fill="#f2e8d4"/>
+<circle cx="96" cy="80" r="34" fill="#f2e8d4"/><path d="M66 62 L60 26 L88 50Z M126 62 L132 26 L104 50Z" fill="#5a4038"/>
+<path d="M78 80 C78 100 114 100 114 80 C110 104 82 104 78 80Z M84 90 C86 104 106 104 108 90 L96 110Z" fill="#5a4038"/>
+<ellipse cx="82" cy="76" rx="6" ry="4" fill="#5a9ad0"/><ellipse cx="110" cy="76" rx="6" ry="4" fill="#5a9ad0"/>
+<path d="M142 168 C164 160 172 140 168 124" stroke="#5a4038" stroke-width="8" fill="none"/>
+</svg>

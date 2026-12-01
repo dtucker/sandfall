@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Chew Toy: drawn fresh -->
+<rect width="192" height="192" fill="#f2e8d4"/><rect y="150" width="192" height="42" fill="#b07a4a"/><path d="M0 150 H192" stroke="#8a5a32" stroke-width="4"/><g transform="rotate(-30 96 96)"><rect x="40" y="84" width="112" height="24" fill="#d8503a"/>
+<circle cx="40" cy="80" r="18" fill="#d8503a"/><circle cx="40" cy="112" r="18" fill="#d8503a"/><circle cx="152" cy="80" r="18" fill="#d8503a"/><circle cx="152" cy="112" r="18" fill="#d8503a"/>
+<path d="M60 90 H134 M60 102 H134" stroke="#f4f6f8" stroke-width="4"/></g>
+<ellipse cx="150" cy="160" rx="26" ry="6" fill="#8a5a32"/><circle cx="40" cy="40" r="14" fill="#8ac0e0"/><path d="M28 40 H52" stroke="#f4f6f8" stroke-width="3"/>
+</svg>

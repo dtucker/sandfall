@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Treat Jar: drawn fresh -->
+<rect width="192" height="192" fill="#f2e8d4"/><rect y="150" width="192" height="42" fill="#b07a4a"/><path d="M0 150 H192" stroke="#8a5a32" stroke-width="4"/><path d="M50 56 H142 V150 C142 160 50 160 50 150Z" fill="#c8e4f4"/>
+<rect x="44" y="42" width="104" height="16" rx="4" fill="#d8503a"/><rect x="86" y="30" width="20" height="14" rx="4" fill="#d8503a"/>
+<g fill="#e8b040"><path d="M62 130 h24 a5 5 0 1 1 0 8 h-24 a5 5 0 1 1 0 -8Z"/><path d="M100 110 h28 a5 5 0 1 1 0 8 h-28 a5 5 0 1 1 0 -8Z"/><path d="M66 90 h26 a5 5 0 1 1 0 8 h-26 a5 5 0 1 1 0 -8Z"/><path d="M98 140 h24 a5 5 0 1 1 0 8 h-24 a5 5 0 1 1 0 -8Z"/></g>
+<rect x="66" y="66" width="60" height="18" fill="#f4f6f8"/><path d="M74 75 H118" stroke="#d8503a" stroke-width="4"/>
+</svg>

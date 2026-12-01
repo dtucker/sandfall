@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Runway: original subject kept, poster setting (art/frame.py) -->
+<rect width="192" height="192" fill="#9fcfc0"/><rect width="192" height="192" fill="#8ad0c8"/><circle cx="150" cy="44" r="26" fill="#f4ecd8"/><path d="M0 120 L40 96 L70 112 L110 88 L150 108 L192 92 V192 H0Z" fill="#5aa8a0"/><rect y="164" width="192" height="8" fill="#e8a838"/><rect y="176" width="192" height="8" fill="#d8503a"/><rect y="186" width="192" height="6" fill="#26405a"/><rect x="0" y="0" width="192" height="6" fill="#26405a"/>
+<image href="orig" x="0" y="0" width="192" height="192"/>
+</svg>

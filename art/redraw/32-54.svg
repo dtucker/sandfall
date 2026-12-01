@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Corgi: drawn fresh -->
+<rect width="192" height="192" fill="#f2e8d4"/><rect y="150" width="192" height="42" fill="#b07a4a"/><path d="M0 150 H192" stroke="#8a5a32" stroke-width="4"/><path d="M30 120 C30 96 60 88 110 90 C140 92 150 104 150 120 C150 136 130 142 100 142 H60 C40 142 30 134 30 120Z" fill="#e8943a"/>
+<path d="M50 130 C70 140 110 140 140 128 C126 144 70 146 50 130Z" fill="#f4f6f8"/>
+<rect x="46" y="136" width="14" height="16" fill="#e8943a"/><rect x="124" y="136" width="14" height="16" fill="#e8943a"/>
+<circle cx="150" cy="88" r="24" fill="#e8943a"/><path d="M134 70 L132 42 L150 66Z M164 66 L176 42 L172 72Z" fill="#e8943a"/>
+<path d="M150 88 C146 100 150 110 160 112 C170 110 174 100 170 90Z" fill="#f4f6f8"/>
+<circle cx="146" cy="84" r="3.5" fill="#2a2a30"/><circle cx="164" cy="84" r="3.5" fill="#2a2a30"/><ellipse cx="164" cy="100" rx="5" ry="4" fill="#2a2a30"/>
+<path d="M26 108 C18 104 14 96 18 90 C24 96 28 100 32 104Z" fill="#e8943a"/>
+</svg>
