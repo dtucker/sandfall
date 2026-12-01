@@ -32,7 +32,7 @@ for (let n = 0; n < N; n++) {
 // length: expected search moves at this spot in the world, per mode (least-squares line on the level index)
 const fit = {};
 for (const m of ['belt', 'slide', 'blocks']) {
-  const pts = rows.filter(r => r.mode === m && r.P && r.P.search && r.P.search.won).map(r => [r.i, r.P.search.moves]);
+  const pts = rows.filter(r => r.mode === m && r.P && r.P.search && r.P.search.won).map(r => [r.i, Math.min(r.P.search.moves, r.P.greedy && r.P.greedy.won ? r.P.greedy.moves : 1e9)]);
   const mx = pts.reduce((a, p) => a + p[0], 0) / pts.length, my = pts.reduce((a, p) => a + p[1], 0) / pts.length;
   const b = pts.reduce((a, p) => a + (p[0] - mx) * (p[1] - my), 0) / Math.max(1e-9, pts.reduce((a, p) => a + (p[0] - mx) ** 2, 0));
   fit[m] = i => Math.max(1, my + b * (i - mx));
@@ -53,8 +53,12 @@ for (const r of rows) {
   const { L, P } = r;
   if (r.mode === 'pour' || r.mode === 'tilt') continue;
   if (!P || P.error || !P.search) { r.flags.push(P && P.error ? 'error' : 'unplayed'); continue; }
-  const S = P.search, G = P.greedy, R = P.random, f = P.f;
+  // best play = the better of the search and greedy runs (search is meant to be at least as good as greedy)
+  const G = P.greedy, R = P.random, f = P.f;
+  const S = P.search.won && (!G.won || P.search.totalTicks <= G.totalTicks) ? P.search : G.won ? G : P.search;
+  r.best = S;
   if (!S.won) r.flags.push('hard-fail');
+  if (S.won && S.hold) r.flags.push('needs-hold');
   // real choices: distinct colours worth moving per decision, and how often the level is on rails
   const rail = S.dN ? S.dRail / S.dN : 1;
   r.fun.choices = 0.6 * band(S.dUse, 1, 2, 4, 8) + 0.4 * (1 - rail);
@@ -144,12 +148,17 @@ function percentiles(key, part) {
 Object.keys(FUN_W).forEach(k => percentiles(k, 'fun'));
 ['readability'].forEach(k => percentiles(k, 'fun'));
 Object.keys(LOOKS_W).forEach(k => percentiles(k, 'lk'));
+// Claude's by-eye flags from the contact sheets (quality/claude-flags.csv): cap the looks score
+const eye = {};
+for (const l of fs.readFileSync(path.join(__dirname, 'claude-flags.csv'), 'utf8').split('\n').slice(1).filter(Boolean)) { const [n, kind, ...why] = l.split(','); if (kind === 'looks') eye[+n] = why.join(','); }
 const total = (o, W) => { let s = 0, t = 0; for (const [k, w] of Object.entries(W)) if (o[k] !== undefined) { s += w * o[k]; t += w; } return t ? Math.round(100 * s / t) : 0; };
 for (const r of rows) {
   const bonus = r.mode === 'pour' || r.mode === 'tilt';
   r.funScore = r.flags.includes('hard-fail') || r.flags.includes('error') ? 0 : total(r.fun, bonus ? BONUS_W : FUN_W);
   r.looksScore = total(r.lk, LOOKS_W);
   if (r.flags.includes('same-colour-jars')) r.looksScore = Math.min(r.looksScore, 10);
+  if (r.flags.includes('needs-hold')) r.funScore = Math.min(r.funScore, 20);
+  if (eye[r.n]) { r.flags.push('claude-eye'); r.looksScore = Math.min(r.looksScore, 30); r.eye = eye[r.n]; }
 }
 
 // ---------- write ----------
@@ -158,13 +167,13 @@ const esc = s => /[",]/.test(s) ? '"' + String(s).replace(/"/g, '""') + '"' : s;
 const head = ['n', 'world', 'index', 'mode', 'name', 'fun', 'looks', ...funKeys.map(k => 'f_' + k), ...lkKeys.map(k => 'l_' + k), 'moves', 'idle', 'secPerMove', 'rGap', 'gGap', 'busy', 'lenRatio', 'nearest', 'flags'];
 const lines = [head.join(',')];
 for (const r of rows) {
-  const S = r.P && r.P.search, raw = r.raw || {};
+  const S = r.best, raw = r.raw || {};
   lines.push([r.n, r.w + 1, r.i + 1, r.mode, esc(r.name), r.funScore, r.looksScore,
     ...funKeys.map(k => r.fun[k] === undefined ? '' : r.fun[k].toFixed(2)), ...lkKeys.map(k => r.lk[k].toFixed(2)),
     S ? S.moves : '', raw.idle ?? '', raw.secPerMove ?? '', raw.rGap ?? '', raw.gGap ?? '', raw.busy ?? '', raw.lenRatio ?? '', raw.nearest ?? '', esc(r.flags.join(' '))].join(','));
 }
 fs.writeFileSync(path.join(__dirname, 'scores.csv'), lines.join('\n') + '\n');
-fs.writeFileSync(path.join(OUT, 'scores.json'), JSON.stringify(rows.map(r => ({ n: r.n, w: r.w, i: r.i, mode: r.mode, name: r.name, fun: r.funScore, looks: r.looksScore, f: r.fun, l: r.lk, raw: r.raw, flags: r.flags }))));
+fs.writeFileSync(path.join(OUT, 'scores.json'), JSON.stringify(rows.map(r => ({ n: r.n, w: r.w, i: r.i, mode: r.mode, name: r.name, fun: r.funScore, looks: r.looksScore, f: r.fun, l: r.lk, raw: r.raw, flags: r.flags, eye: r.eye }))));
 const played = rows.filter(r => r.P && r.P.search).length, fails = rows.filter(r => r.flags.includes('hard-fail'));
 console.log('levels', N, 'played', played, 'hard fails', fails.length, fails.slice(0, 20).map(r => r.n).join(' '));
 console.log('flags', Object.entries(rows.flatMap(r => r.flags.map(f => f.split(':')[0])).reduce((a, f) => (a[f] = (a[f] || 0) + 1, a), {})));

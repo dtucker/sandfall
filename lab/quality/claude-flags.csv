@@ -1,0 +1,25 @@
+n,kind,reason
+944,looks,two palette colours share #11737c: two jar colours look identical (bug)
+1952,looks,Dew Drops: tiny scattered subject on a plain field; reads as almost empty
+1922,looks,Puddle Duck: rain streaks read as noise/confetti over the subject
+1949,looks,Downpour: dense streak noise; subject lost
+1927,looks,Rain Gauge: noisy, subject unclear
+1984,looks,Ladybug Raindrop: nearly empty frame; tiny subject
+2275,looks,Paint Tubes: scattered strokes and specks; no readable subject
+2313,looks,Paint Smock: scattered strokes; no readable subject
+2317,looks,Charcoal Sketch: a few strokes on white; unreadable
+2445,looks,Wattle Flower: thin small subject on plain field
+2444,looks,Spinifex: almost all background; subject a thin strip
+978,looks,Torn Sail: abstract lines; subject unclear
+1858,looks,Origami Crane: weak, unclear shape
+1948,looks,Drizzle: noisy streaks over the figure
+1968,looks,Splashing Kids: noisy, figures muddy
+1936,looks,Rain on the Pond: noisy, subject unclear
+2140,looks,Crystal Bat: brown-on-brown shards; hard to read (world 31 pattern)
+2141,looks,Mole: brown-on-brown shards; hard to read (world 31 pattern)
+2143,looks,Glowworm Ceiling: dark, unclear
+2145,looks,Pickaxe: brown shards; subject unclear (world 31 pattern)
+2171,looks,Crystal Pendulum: brown shards; subject unclear (world 31 pattern)
+2138,looks,Stalagmites: muddy brown shards (world 31 pattern)
+2188,looks,Gem Hunter: muddy, figure unclear (world 31 pattern)
+2193,looks,Crystal Crown: muddy (world 31 pattern)

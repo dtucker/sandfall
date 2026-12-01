@@ -22,6 +22,38 @@ strategies: 'search' (best play, bounded search), 'greedy' (one-step look-ahead)
 
 Any level `search` can't win is a hard fail, whatever its scores.
 
+## How Q1 built it (what actually runs)
+
+All in `lab/quality/` (run from `lab/`):
+
+| Step | Command | Output |
+| --- | --- | --- |
+| Harness | `python3 quality/mkq.py` (after finish.sh) | `quality/tq.js`: game + `Q` internals, grain-flash sweep removed (3x faster, no game-state change) |
+| Bots | `node quality/play.js <strategy> <levels...>` | one line per level |
+| All bot runs | CI `quality.yml` (Actions, run by hand), or `node quality/run.js <shard> <shards>` locally (~2 h on 2 cores) | `out/play.<shard>.jsonl` (CI: download the artifacts into `quality/out/`) |
+| Picture metrics | `node quality/looks.js` (2 min) | `out/looks.jsonl` |
+| Scores | `node quality/score.js` | `quality/scores.csv` (committed), `out/scores.json` |
+| Reports | `python3 quality/report.py --list looks` / `--list fun`, then `node quality/dumppics.js <n...>`, `node quality/boards.js <n...>`, then `python3 quality/report.py` | `out/hist.png`, `out/sheet-looks-*.png`, `out/sheet-fun-*.png` |
+| Eye flags | edit `quality/claude-flags.csv` (`n,kind,reason`) | looks capped at 30 for flagged levels |
+
+Changes from the plan below, and why:
+- One run each of search, greedy and random per level (not 20 greedy runs): 20 runs x 2,556 levels was hours of CPU.
+  Random is capped at 2x the best run's time. Runs are seeded (`harness.js` replaces Math.random), so they repeat.
+- "Search" is the better of two policies: a ranked look-ahead with backtracking (25 back-ups max), and greedy.
+- Tray moves are one-cell moves into free cells (a subset of real drags), so a bot win is a real win.
+- "Real choices" is a proxy: distinct colours among the moves that reach at least 25% of the best move's sand
+  (trays), or distinct useful colours at the front of the lines (belt). Not a 2-step outcome comparison.
+- Pace on trays = seconds watching per move (the bot is never short of moves on trays).
+- Each metric's 0-1 value is half an absolute band (below) and half its percentile within the mode.
+- Hard flags: `hard-fail` (no bot wins), `needs-hold` (finishing needs a pot held between two spots, see below),
+  `same-colour-jars`, `near-repeat`, `name-repeat`, `trivial` (random play as fast as best play), `claude-eye`.
+- Bonus levels (pour, tilt): fun = colour use 40, variety 30, readability 30; looks as for any picture
+  (pour: its generated 48x48 scene).
+
+`needs-hold`: slide pots snap to 6 spots, and their openings reach only 14 of every 32 sand columns. Normal sand
+slumps into reach, but packed (speckled) sand can wall sand into the gaps. The game still lets a pot drink while it's
+dragged, so a player can finish by holding a pot between two spots, but nobody would guess that. Fix options for Q3.
+
 ## Fun score (0-100), per level
 
 Fun in a calm puzzle = a few real choices, an "aha" now and then, little waiting, little busywork, and variety.
