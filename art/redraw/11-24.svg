@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Meteor: drawn fresh -->
+<rect width="192" height="192" fill="#e8c890"/><rect width="192" height="70" fill="#f2b880"/>
+<path d="M0 90 L20 50 L44 80 L70 40 L100 84 L130 46 L160 80 L192 54 V110 H0Z" fill="#8a6a8a"/>
+<path d="M0 130 C40 120 90 134 140 124 C164 120 180 122 192 122 V192 H0Z" fill="#7a9a4a"/><path d="M10 0 L40 0 L130 80 L110 100Z" fill="#f2c040"/><path d="M20 0 L34 0 L124 82 L116 90Z" fill="#f2e6c8"/>
+<circle cx="124" cy="92" r="24" fill="#c8503a"/><circle cx="116" cy="86" r="7" fill="#a83a2a"/><circle cx="132" cy="100" r="5" fill="#a83a2a"/>
+<path d="M30 150 L44 120 L58 150Z" fill="#3a5a2a"/><path d="M140 160 C140 150 160 146 170 156 C168 166 146 168 140 160Z" fill="#5a7a3a"/>
+</svg>

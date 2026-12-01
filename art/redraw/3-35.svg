@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Hummingbird: original subject kept, canyon setting (art/frame.py) -->
+<rect width="192" height="192" fill="#8fbcc0"/><rect width="192" height="192" fill="#f2c88a"/><rect width="192" height="50" fill="#e8a868"/><path d="M0 120 V80 H30 V70 H60 V120Z M140 120 V64 H160 V56 H192 V120Z" fill="#c8603a"/><path d="M0 90 H60 M140 76 H192" stroke="#a84a2a" stroke-width="4"/><path d="M0 192 V140 L0 146 L24 139 L48 139 L72 135 L96 142 L120 134 L144 142 L168 139 L192 146 V192Z" fill="#d8783a"/><path d="M0 192 V168 L0 164 L24 172 L48 171 L72 170 L96 172 L120 168 L144 166 L168 169 L192 168 V192Z" fill="#b8582a"/><path d="M6 168 V136 a6 6 0 0 1 12 0 V168Z M-2 150 V140 a4 4 0 0 1 8 0 V150Z" fill="#5a8a4a"/><path d="M176 168 V136 a6 6 0 0 1 12 0 V168Z M168 150 V140 a4 4 0 0 1 8 0 V150Z" fill="#5a8a4a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Compsognathus: drawn fresh -->
+<rect width="192" height="192" fill="#e8c890"/><rect width="192" height="70" fill="#f2b880"/>
+<path d="M0 90 L20 50 L44 80 L70 40 L100 84 L130 46 L160 80 L192 54 V110 H0Z" fill="#8a6a8a"/>
+<path d="M0 130 C40 120 90 134 140 124 C164 120 180 122 192 122 V192 H0Z" fill="#7a9a4a"/><path d="M30 110 C40 96 60 92 80 96 L130 94 C150 92 160 80 162 66 C170 64 178 70 176 80 C172 94 160 104 140 108 L100 116 C80 118 60 120 30 110Z" fill="#5a9a5a"/>
+<path d="M30 110 L4 100 L12 112Z" fill="#5a9a5a"/>
+<path d="M90 114 L84 146 L76 150 M110 112 L116 144 L126 146" stroke="#5a9a5a" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M140 100 L146 116 M132 104 L134 118" stroke="#5a9a5a" stroke-width="4"/>
+<path d="M60 102 C80 108 110 106 130 100" stroke="#e8d070" stroke-width="5" fill="none"/>
+<circle cx="168" cy="70" r="3" fill="#2a2a30"/>
+</svg>

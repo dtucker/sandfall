@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Spurs: drawn fresh -->
+<rect width="192" height="192" fill="#2a5a6a"/>
+<path d="M0 140 C40 132 90 144 140 136 C164 132 180 134 192 134 V192 H0Z" fill="#c8603a"/>
+<path d="M40 60 C40 120 80 140 120 120 L120 108 C88 124 54 112 54 60Z" fill="#a8a8b4"/>
+<path d="M40 60 L32 52 L48 52Z" fill="#a8a8b4"/>
+<path d="M116 114 H140" stroke="#a8a8b4" stroke-width="6"/>
+<g transform="translate(154 114)"><circle r="16" fill="#e8c050"/><g stroke="#e8c050" stroke-width="4"><path d="M0 0 L26.0 0.0"/><path d="M0 0 L22.5 13.0"/><path d="M0 0 L13.0 22.5"/><path d="M0 0 L-0.0 26.0"/><path d="M0 0 L-13.0 22.5"/><path d="M0 0 L-22.5 13.0"/><path d="M0 0 L-26.0 -0.0"/><path d="M0 0 L-22.5 -13.0"/><path d="M0 0 L-13.0 -22.5"/><path d="M0 0 L0.0 -26.0"/><path d="M0 0 L13.0 -22.5"/><path d="M0 0 L22.5 -13.0"/></g><circle r="6" fill="#c8603a"/></g>
+<path d="M60 90 C80 100 100 100 116 96" stroke="#8a5a3a" stroke-width="8" fill="none"/>
+</svg>

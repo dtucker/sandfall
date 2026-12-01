@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Pterodactyl: drawn fresh -->
+<rect width="192" height="192" fill="#e8c890"/><rect width="192" height="70" fill="#f2b880"/>
+<path d="M0 90 L20 50 L44 80 L70 40 L100 84 L130 46 L160 80 L192 54 V110 H0Z" fill="#8a6a8a"/>
+<path d="M0 130 C40 120 90 134 140 124 C164 120 180 122 192 122 V192 H0Z" fill="#7a9a4a"/><path d="M96 80 C70 60 40 50 6 54 C30 66 48 78 60 96 C74 92 86 90 96 96Z" fill="#c8503a"/>
+<path d="M96 80 C122 60 152 50 186 54 C162 66 144 78 132 96 C118 92 106 90 96 96Z" fill="#c8503a"/>
+<ellipse cx="96" cy="94" rx="12" ry="18" fill="#a83a2a"/>
+<path d="M96 76 C104 64 120 62 134 66 L104 82Z" fill="#a83a2a"/><path d="M96 76 L84 62 L94 72Z" fill="#a83a2a"/>
+<circle cx="104" cy="72" r="2.5" fill="#f2e6c8"/>
+</svg>

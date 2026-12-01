@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Scorpion: original subject kept, canyon setting (art/frame.py) -->
+<rect width="192" height="192" fill="#e9c46a"/><rect width="192" height="192" fill="#f2c88a"/><rect width="192" height="50" fill="#e8a868"/><path d="M0 120 V80 H30 V70 H60 V120Z M140 120 V64 H160 V56 H192 V120Z" fill="#c8603a"/><path d="M0 90 H60 M140 76 H192" stroke="#a84a2a" stroke-width="4"/><path d="M0 192 V140 L0 139 L24 134 L48 134 L72 136 L96 134 L120 135 L144 143 L168 139 L192 137 V192Z" fill="#d8783a"/><path d="M0 192 V168 L0 167 L24 167 L48 169 L72 172 L96 168 L120 164 L144 166 L168 168 L192 168 V192Z" fill="#b8582a"/><path d="M12 168 V136 a6 6 0 0 1 12 0 V168Z M4 150 V140 a4 4 0 0 1 8 0 V150Z" fill="#5a8a4a"/><path d="M175 168 V136 a6 6 0 0 1 12 0 V168Z M167 150 V140 a4 4 0 0 1 8 0 V150Z" fill="#5a8a4a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Microraptor: drawn fresh -->
+<rect width="192" height="192" fill="#e8c890"/><rect width="192" height="70" fill="#f2b880"/>
+<path d="M0 90 L20 50 L44 80 L70 40 L100 84 L130 46 L160 80 L192 54 V110 H0Z" fill="#8a6a8a"/>
+<path d="M0 130 C40 120 90 134 140 124 C164 120 180 122 192 122 V192 H0Z" fill="#7a9a4a"/><path d="M96 96 C70 70 40 64 10 70 C30 80 46 92 56 104Z" fill="#3a3a5a"/>
+<path d="M96 96 C122 70 152 64 182 70 C162 80 146 92 136 104Z" fill="#3a3a5a"/>
+<path d="M30 74 L40 84 M50 70 L58 82 M162 74 L152 84 M142 70 L134 82" stroke="#5a7ab8" stroke-width="5"/>
+<ellipse cx="96" cy="104" rx="14" ry="22" fill="#3a3a5a"/>
+<path d="M96 120 L92 170 L100 170Z" fill="#3a3a5a"/><path d="M88 150 L78 170 M104 150 L114 170" stroke="#5a7ab8" stroke-width="5"/>
+<circle cx="96" cy="80" r="11" fill="#3a3a5a"/><path d="M104 80 L116 84 L104 88Z" fill="#e8c050"/><circle cx="99" cy="78" r="2.5" fill="#f2e6c8"/>
+</svg>

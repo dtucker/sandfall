@@ -59,6 +59,11 @@ THEMES = {
         + '<path d="M0 120 L40 96 L70 112 L110 88 L150 108 L192 92 V192 H0Z" fill="#5aa8a0"/>'
         + '<rect y="164" width="192" height="8" fill="#e8a838"/><rect y="176" width="192" height="8" fill="#d8503a"/><rect y="186" width="192" height="6" fill="#26405a"/>'
         + '<rect x="0" y="0" width="192" height="6" fill="#26405a"/>',
+    'canyon': lambda r, bg, dark: '<rect width="192" height="192" fill="#f2c88a"/><rect width="192" height="50" fill="#e8a868"/>'
+        + '<path d="M0 120 V80 H30 V70 H60 V120Z M140 120 V64 H160 V56 H192 V120Z" fill="#c8603a"/>'
+        + '<path d="M0 90 H60 M140 76 H192" stroke="#a84a2a" stroke-width="4"/>'
+        + hills('#d8783a', 140, 6, r) + hills('#b8582a', 168, 4, r)
+        + ''.join(f'<path d="M{x} 168 V{136} a6 6 0 0 1 12 0 V168Z M{x - 8} 150 V140 a4 4 0 0 1 8 0 V150Z" fill="#5a8a4a"/>' for x in (r.randint(6, 20), r.randint(170, 176))),
     'plain': lambda r, bg, dark: hills(dark, 172, 4, r) + dots(r, 10, '#ffffff', 4, 60, (2,)),
 }
 

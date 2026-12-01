@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Sheriff Star: drawn fresh -->
+<rect width="192" height="192" fill="#5a3a2a"/><rect x="0" y="0" width="192" height="192" fill="none" stroke="#3a2a22" stroke-width="16"/>
+<path d="M0 40 H192 M0 90 H192 M0 140 H192" stroke="#6a4a32" stroke-width="6"/>
+<path d="M96 20 L114 70 L168 70 L124 102 L142 156 L96 124 L50 156 L68 102 L24 70 L78 70Z" fill="#e8c050"/>
+<g fill="#e8c050"><circle cx="96" cy="20" r="10"/><circle cx="168" cy="70" r="10"/><circle cx="142" cy="156" r="10"/><circle cx="50" cy="156" r="10"/><circle cx="24" cy="70" r="10"/></g>
+<circle cx="96" cy="94" r="24" fill="#b88a2a"/><circle cx="96" cy="94" r="16" fill="#e8c050"/>
+<path d="M86 92 H106 M90 100 H102" stroke="#b88a2a" stroke-width="3"/>
+</svg>

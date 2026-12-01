@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Dig Brush: drawn fresh -->
+<rect width="192" height="192" fill="#c8a070"/>
+<path d="M0 0 H192 V40 H0Z" fill="#a8805a"/><path d="M0 40 H192" stroke="#8a6040" stroke-width="3"/>
+<path d="M20 160 C40 120 100 110 150 130 C170 140 176 160 170 176 C120 186 60 186 20 176Z" fill="#f2e6c8"/>
+<path d="M50 150 C70 140 100 140 120 150 M70 162 C90 156 110 156 130 162" stroke="#d8c8a8" stroke-width="5" fill="none"/>
+<path d="M120 20 L132 24 L100 120 L88 116Z" fill="#8a5a3a"/>
+<path d="M82 112 L106 120 L100 148 L74 140Z" fill="#e8c050"/>
+<path d="M78 136 L72 156 M84 138 L80 158 M90 140 L88 160 M96 142 L96 162" stroke="#6a4a32" stroke-width="3"/>
+</svg>
