@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Soccer Ball: a ball flying into the net, striped pitch -->
+<rect width="192" height="192" fill="#5aa9dd"/>
+<rect y="120" width="192" height="72" fill="#2f9a57"/>
+<path d="M0 140 H192 V156 H0Z M0 172 H192 V188 H0Z" fill="#3fb06a"/>
+<!-- goal -->
+<path d="M20 40 H172 V124 H164 V48 H28 V124 H20Z" fill="#ffffff"/>
+<g stroke="#b2a7ae" stroke-width="2"><path d="M40 48 V124 M56 48 V124 M72 48 V124 M88 48 V124 M104 48 V124 M120 48 V124 M136 48 V124 M152 48 V124 M28 64 H164 M28 80 H164 M28 96 H164 M28 112 H164"/></g>
+<!-- ball -->
+<circle cx="104" cy="96" r="38" fill="#ffffff"/>
+<path d="M104 78 L120 90 L114 108 H94 L88 90Z" fill="#1d3a73"/>
+<path d="M104 58 L104 78 M120 90 L138 84 M114 108 L124 126 M94 108 L84 126 M88 90 L70 84" stroke="#1d3a73" stroke-width="4"/>
+<path d="M96 60 L112 60 L104 66Z M138 92 L136 76 L142 84Z M128 124 L116 132 L122 120Z M80 124 L92 132 L86 120Z M68 92 L70 76 L66 84Z" fill="#1d3a73"/>
+<circle cx="104" cy="96" r="38" fill="none" stroke="#1d3a73" stroke-width="4"/>
+<path d="M40 150 C60 140 70 130 70 120" stroke="#ffffff" stroke-width="4" fill="none"/>
+</svg>

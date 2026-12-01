@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Golf Tee: a dimpled golf ball on a tee, close up on the grass -->
+<rect width="192" height="192" fill="#5aa9dd"/>
+<path d="M0 130 C40 124 100 136 192 126 V192 H0Z" fill="#2f9a57"/>
+<path d="M0 150 L8 130 L14 150 L22 128 L28 152 L36 132 L42 150 L52 130 L58 152 L66 132 L72 150 L82 128 L88 152 L98 130 L104 150 L114 130 L120 152 L130 128 L136 150 L146 132 L152 152 L162 130 L168 150 L178 128 L184 150 L192 134 V192 H0Z" fill="#3fb06a"/>
+<!-- tee -->
+<path d="M70 132 H122 L102 146 V188 H90 V146Z" fill="#f08a24"/>
+<!-- ball -->
+<circle cx="96" cy="88" r="46" fill="#ffffff"/>
+<g fill="#bfc3c6"><circle cx="76" cy="70" r="4"/><circle cx="92" cy="62" r="4"/><circle cx="108" cy="66" r="4"/><circle cx="120" cy="78" r="4"/><circle cx="70" cy="88" r="4"/><circle cx="86" cy="80" r="4"/><circle cx="102" cy="82" r="4"/><circle cx="118" cy="96" r="4"/><circle cx="80" cy="102" r="4"/><circle cx="96" cy="98" r="4"/><circle cx="108" cy="112" r="4"/><circle cx="90" cy="116" r="4"/><circle cx="74" cy="114" r="3"/><circle cx="124" cy="112" r="3"/></g>
+<g fill="#ffffff"><ellipse cx="40" cy="30" rx="22" ry="8"/><ellipse cx="160" cy="44" rx="20" ry="7"/></g>
+</svg>

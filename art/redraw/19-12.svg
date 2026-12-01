@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Field Hockey: crossed hockey sticks and a ball on the turf -->
+<rect width="192" height="192" fill="#2f9a57"/>
+<path d="M0 0 H192 V40 H0Z" fill="#5aa9dd"/>
+<path d="M0 40 H192 M96 40 V192 M0 120 C40 100 152 100 192 120" stroke="#ffffff" stroke-width="4" fill="none"/>
+<!-- sticks -->
+<path d="M36 20 L132 150 C138 160 150 164 160 158 C168 152 166 140 156 140 C150 142 148 148 142 146 L48 12Z" fill="#1d3a73"/>
+<path d="M156 20 L60 150 C54 160 42 164 32 158 C24 152 26 140 36 140 C42 142 44 148 50 146 L144 12Z" fill="#f08a24"/>
+<path d="M40 22 L52 38 L60 32 L48 16Z" fill="#ffffff"/><path d="M152 22 L140 38 L132 32 L144 16Z" fill="#ffffff"/>
+<!-- ball -->
+<circle cx="96" cy="170" r="14" fill="#f2d43a"/>
+</svg>

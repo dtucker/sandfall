@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Volleyball Spike: a player leaping to spike the ball over the net on the beach -->
+<rect width="192" height="192" fill="#5aa9dd"/>
+<circle cx="160" cy="34" r="18" fill="#f2d43a"/>
+<rect y="150" width="192" height="42" fill="#f2e0a0"/>
+<!-- net -->
+<rect x="0" y="100" width="192" height="6" fill="#ffffff"/>
+<g stroke="#ffffff" stroke-width="2"><path d="M0 116 H192 M0 126 H192 M10 106 V132 M30 106 V132 M50 106 V132 M70 106 V132 M90 106 V132 M110 106 V132 M130 106 V132 M150 106 V132 M170 106 V132"/></g>
+<rect x="6" y="96" width="6" height="60" fill="#1d3a73"/><rect x="180" y="96" width="6" height="60" fill="#1d3a73"/>
+<!-- player mid-air -->
+<path d="M70 96 C66 80 72 66 82 62 L96 60 C104 66 106 80 100 96Z" fill="#f08a24"/>
+<circle cx="86" cy="50" r="11" fill="#c88a4a"/>
+<path d="M96 66 L120 40 L126 44 L102 74Z" fill="#c88a4a"/>
+<path d="M74 68 L56 52 L52 58 L70 76Z" fill="#c88a4a"/>
+<path d="M74 96 L64 120 L72 124 L84 100Z M94 96 L104 118 L96 122 L86 100Z" fill="#1d3a73"/>
+<!-- ball -->
+<circle cx="132" cy="32" r="14" fill="#ffffff"/>
+<path d="M120 26 C128 30 136 30 144 26 M132 18 C128 26 128 36 132 46" stroke="#f2d43a" stroke-width="3" fill="none"/>
+</svg>

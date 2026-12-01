@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Bowling Pins: a strike, ball smashing into ten pins on a wooden lane -->
+<rect width="192" height="192" fill="#1d3a73"/>
+<path d="M40 192 L76 70 H116 L152 192Z" fill="#e0b070"/>
+<path d="M76 70 L40 192 M116 70 L152 192 M96 70 V192" stroke="#c88a4a" stroke-width="3"/>
+<path d="M0 0 H192 V30 H0Z" fill="#f08a24"/>
+<!-- pins -->
+<g id="p"><path d="M-6 22 C-10 14 -6 8 -4 4 C-6 0 -4 -8 0 -8 C4 -8 6 0 4 4 C6 8 10 14 6 22Z" fill="#ffffff"/><path d="M-4 0 H4 V2 H-4Z" fill="#d8302a"/></g>
+<use href="#p" x="96" y="60"/><use href="#p" x="84" y="56"/><use href="#p" x="108" y="56"/>
+<use href="#p" x="72" y="50"/><use href="#p" x="96" y="50"/><use href="#p" x="120" y="50"/>
+<g transform="rotate(-40 60 70)"><use href="#p" x="60" y="62"/></g><g transform="rotate(50 140 66)"><use href="#p" x="140" y="58"/></g>
+<g transform="rotate(-70 40 90)"><use href="#p" x="40" y="82"/></g><g transform="rotate(70 156 96)"><use href="#p" x="156" y="88"/></g>
+<!-- ball -->
+<circle cx="96" cy="124" r="30" fill="#d8302a"/>
+<g fill="#1d1d1f"><circle cx="88" cy="112" r="4"/><circle cx="100" cy="110" r="4"/><circle cx="94" cy="122" r="4"/></g>
+</svg>

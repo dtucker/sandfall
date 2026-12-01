@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Baseball Bat: a wooden bat and ball on the infield diamond -->
+<rect width="192" height="192" fill="#2f9a57"/>
+<path d="M96 30 L170 104 L96 178 L22 104Z" fill="#c88a4a"/>
+<path d="M96 60 L140 104 L96 148 L52 104Z" fill="#2f9a57"/>
+<rect x="88" y="96" width="16" height="16" fill="#ffffff" transform="rotate(45 96 104)"/>
+<rect x="16" y="98" width="12" height="12" fill="#ffffff" transform="rotate(45 22 104)"/>
+<rect x="164" y="98" width="12" height="12" fill="#ffffff" transform="rotate(45 170 104)"/>
+<!-- bat -->
+<path d="M28 168 L36 176 L150 40 C160 28 168 20 162 14 C156 8 148 16 138 28Z" fill="#e0b070"/>
+<path d="M28 168 L36 176 L60 148 L52 140Z" fill="#1d3a73"/>
+<circle cx="28" cy="176" r="7" fill="#1d3a73"/>
+<!-- ball -->
+<circle cx="140" cy="140" r="20" fill="#ffffff"/>
+<path d="M126 128 C132 136 132 146 126 154 M154 128 C148 136 148 146 154 154" stroke="#f08a24" stroke-width="3" fill="none"/>
+</svg>

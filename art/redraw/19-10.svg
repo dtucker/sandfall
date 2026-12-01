@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Golf Flag: the pin flag on a putting green, bunker and trees -->
+<rect width="192" height="192" fill="#5aa9dd"/>
+<g fill="#1f6a3a"><circle cx="20" cy="84" r="20"/><circle cx="50" cy="76" r="22"/><circle cx="160" cy="80" r="22"/><circle cx="186" cy="88" r="16"/></g>
+<rect y="90" width="192" height="102" fill="#2f9a57"/>
+<ellipse cx="96" cy="140" rx="86" ry="38" fill="#3fb06a"/>
+<path d="M130 176 C140 160 176 158 188 172 C180 186 140 188 130 176Z" fill="#f2e0a0"/>
+<ellipse cx="96" cy="150" rx="12" ry="5" fill="#1d1d1f"/>
+<!-- flagstick and flag -->
+<rect x="94" y="30" width="5" height="122" fill="#ffffff"/>
+<path d="M99 30 L160 46 L99 64Z" fill="#f08a24"/>
+<text x="110" y="54" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">18</text>
+<circle cx="70" cy="146" r="6" fill="#ffffff"/>
+</svg>
