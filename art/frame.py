@@ -47,6 +47,11 @@ THEMES = {
         + '<path d="M0 22 C30 26 50 12 80 18" stroke="#3a2a24" stroke-width="5" fill="none"/>'
         + ''.join(f'<circle cx="{x}" cy="{y}" r="6" fill="#f2a9b8"/>' for x, y in ((10, 16), (30, 26), (52, 14), (72, 22), (150, 30), (176, 50), (120, 12)))
         + f'<circle cx="{r.choice([160, 170])}" cy="{r.choice([22, 26])}" r="16" fill="#c8372a"/>',
+    'map': lambda r, bg, dark: '<path d="M0 0 H60 C50 24 24 34 0 38Z M192 150 C164 154 146 172 142 192 H192Z M192 0 V40 C176 36 164 20 160 0Z" fill="#4a7fa8"/>'
+        + '<path d="M0 160 C20 150 36 160 40 192 H0Z" fill="#6a9a4a"/>'
+        + '<path d="M150 50 C160 80 140 110 160 140" stroke="#a07a4a" stroke-width="4" stroke-dasharray="7 6" fill="none"/>'
+        + '<path d="M152 142 L166 156 M166 142 L152 156" stroke="#c0392b" stroke-width="6"/>'
+        + '<rect x="2" y="2" width="188" height="188" fill="none" stroke="#6a4a2a" stroke-width="5" stroke-dasharray="10 4"/>',
     'plain': lambda r, bg, dark: hills(dark, 172, 4, r) + dots(r, 10, '#ffffff', 4, 60, (2,)),
 }
 
