@@ -89,7 +89,7 @@ ratings in localStorage only; then ask him to read the numbers from the page's s
 - Ratings are in `quality/ratings.json`; the artifact keeps the originals.
 
 Fix list (`python3 quality/fixlist.py [cut]` -> `quality/fixlist.csv`, with reason per level):
-- Looks: richness < cut (default 20: about 410 pictures, 16%; cut 25 would be about 550), Dan looks <= 2, Claude
+- Looks: richness < 25 (Dan chose 25 on 2026-12-01: about 550 pictures, 22%), Dan looks <= 2, Claude
   eye flags. Redraw these in Q4. Richness is low in whole worlds (Sports Day, Haunted Hollow, Outback, Sky Islands,
   Under the Sea, Frozen North, Rainy Day): redraw with more colours and less empty background, not a new style.
 - Fun: fun < 35 plus Dan fun <= 2 (19 levels), plus Q3's start-pot audit.

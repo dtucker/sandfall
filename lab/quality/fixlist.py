@@ -14,7 +14,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import artfeat
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-cut = float(sys.argv[1]) if len(sys.argv) > 1 else 20
+cut = float(sys.argv[1]) if len(sys.argv) > 1 else 25  # Dan chose 25 (2026-12-01)
 rows = {int(r['n']): r for r in csv.DictReader(open(os.path.join(HERE, 'scores.csv')))}
 rat = {r['n']: r for r in json.load(open(os.path.join(HERE, 'ratings.json')))}
 F = {n: artfeat.feats(f"{r['world']}-{r['index']}") for n, r in rows.items()}

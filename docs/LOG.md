@@ -110,4 +110,4 @@ Decisions:
 - Fun re-rolls only for real friction, not for `trivial`.
 Next: Q3. Start with the mode changes Dan asked for, then the start-pot audit across all levels, then re-roll the
 fun list. Then build the web file for Dan.
-Needs from Dan: confirm the looks cut (20, about 430 pictures, or 25, about 570).
+Dan chose cut 25: 572 levels on the fix list (553 redraw, 14 re-roll, 5 replace). Q4 may need three sessions.
