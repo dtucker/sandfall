@@ -26,7 +26,7 @@ THEMES = {
     'rain': lambda r, bg, dark: hills('#5a6a8a', 160, 6, r) + f'<rect y="176" width="192" height="16" fill="#3a4a6a"/>'
         + ''.join(f'<path d="M{x} {y} l-4 12" stroke="#c8d8f0" stroke-width="2"/>' for x, y in ((r.randint(0, 192), r.randint(0, 150)) for _ in range(26)))
         + ''.join(f'<ellipse cx="{x}" cy="182" rx="10" ry="3" fill="#8aa0c8"/>' for x in (30, 100, 160)),
-    'space': lambda r, bg, dark: dots(r, 26, '#f2e6c8', 4, 188, (1.5, 2, 2.5))
+    'space': lambda r, bg, dark: '<path d="M-10 60 C40 20 90 90 140 40 C170 10 200 30 210 20 V70 C180 80 160 60 140 90 C90 140 40 70 -10 110Z" fill="#3a2a6a"/>' + dots(r, 26, '#f2e6c8', 4, 188, (1.5, 2, 2.5))
         + f'<circle cx="{r.choice([24, 168])}" cy="{r.choice([28, 164])}" r="16" fill="#5fa0c8"/>'
         + f'<path d="M0 192 C40 170 80 176 120 168 C150 162 172 170 192 166 V192Z" fill="#5a5a78"/>',
     'candy': lambda r, bg, dark: ''.join(f'<rect x="{i * 24}" y="0" width="12" height="192" fill="#ffffff" opacity="1"/>' for i in range(0)) 

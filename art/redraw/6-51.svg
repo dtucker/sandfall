@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Moon Footprint: a deep boot print in grey moon dust, Earth hanging in the black sky -->
+<rect width="192" height="192" fill="#1c2b44"/>
+<circle cx="150" cy="34" r="20" fill="#3d7ab8"/><path d="M140 26 C148 22 154 30 150 38 C146 44 138 40 140 26Z M156 40 C162 38 166 44 162 48Z" fill="#5a9a5a"/>
+<g fill="#f2e6c8"><circle cx="20" cy="20" r="2"/><circle cx="60" cy="12" r="2"/><circle cx="100" cy="30" r="2"/><circle cx="40" cy="50" r="2"/></g>
+<path d="M0 70 C40 60 90 74 140 64 C164 60 180 62 192 62 V192 H0Z" fill="#a8a4b0"/>
+<g fill="#8a8694"><ellipse cx="30" cy="90" rx="14" ry="5"/><ellipse cx="170" cy="100" rx="12" ry="4"/><ellipse cx="40" cy="170" rx="16" ry="5"/></g>
+<!-- boot print -->
+<path d="M62 96 C62 76 130 76 130 96 L134 160 C134 180 58 180 58 160Z" fill="#6a6674"/>
+<g fill="#4a4654"><rect x="66" y="88" width="60" height="7"/><rect x="66" y="102" width="62" height="7"/><rect x="66" y="116" width="62" height="7"/><rect x="66" y="130" width="62" height="7"/><rect x="66" y="144" width="64" height="7"/><rect x="66" y="158" width="64" height="7"/></g>
+<path d="M58 160 C58 180 134 180 134 160" stroke="#c8c4d0" stroke-width="4" fill="none"/>
+</svg>
