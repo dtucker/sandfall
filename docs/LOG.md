@@ -176,3 +176,8 @@ Open items for Q5:
 - Re-run the full bot scoring on CI (fun scores changed with new palettes) and look at the bottom of the new list.
 - Frame-kept pictures shrink some subjects to ~80%; if Dan finds any too small on his phone, redraw those fresh.
 - Dan to play on his phone (Q5).
+
+## 2026-12-01  Q5  Re-score, final checks, ship web build  (In progress)
+Done:
+- finish.sh `bad []` on Q4's head. Full bot run dispatched on CI: run 46756148692.
+Next: fetch results (`quality/fetchci.sh 46756148692`), looks.js, score.js, check the bottom of both lists.
