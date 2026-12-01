@@ -25,7 +25,9 @@ def orig_png_uri(key, drop_bg=True):
     can keep the old subject and draw a new scene behind it: <image href="orig" width="192" height="192"/>."""
     import base64, io
     a = json.load(gzip.open(os.path.join(HERE, 'hi_all.orig.json.gz')))[key]
-    flat = ''.join(a['rows']); bg = max(a['pal'], key=flat.count)
+    flat = ''.join(a['rows'])
+    border = a['rows'][0] + a['rows'][-1] + ''.join(r[0] + r[-1] for r in a['rows'])
+    bg = max(a['pal'], key=border.count)   # the background is what fills the edges (not always the commonest colour)
     im = Image.new('RGBA', (len(a['rows'][0]), len(a['rows'])))
     im.putdata([(0, 0, 0, 0) if (drop_bg and c == bg) else hexrgb(a['pal'][c]) + (255,) for c in flat])
     b = io.BytesIO(); im.save(b, 'PNG')
@@ -95,10 +97,15 @@ if __name__ == '__main__':
             d.text((x, y + S + 4), f"{names.get(k, k)}  (before / after)", fill='#1d1b22')
         sheet.save(os.path.join(O, 'sheet.png')); print('sheet', len(keys))
         sys.exit()
+    # re-render only SVGs that changed since their preview was made
+    cache = os.path.join(HERE, 'redrawn.json')
+    old = json.load(open(cache)) if os.path.exists(cache) else {}
     new = {}
     for f in sorted(glob.glob(os.path.join(D, '*.svg'))):
-        k = os.path.basename(f)[:-4]
-        new[k] = render(f); png_of(new[k], 384).save(os.path.join(O, k + '.png'))
+        k = os.path.basename(f)[:-4]; prev = os.path.join(O, k + '.png')
+        if k in old and os.path.exists(prev) and os.path.getmtime(prev) >= os.path.getmtime(f) and '--all' not in args:
+            new[k] = old[k]; continue
+        new[k] = render(f); png_of(new[k], 384).save(prev)
         print(k, 'colours', len(new[k]['pal']))
     json.dump(new, open(os.path.join(HERE, 'redrawn.json'), 'w'))
     if '--apply' in args:
