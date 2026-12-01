@@ -179,5 +179,15 @@ Open items for Q5:
 
 ## 2026-12-01  Q5  Re-score, final checks, ship web build  (In progress)
 Done:
-- finish.sh `bad []` on Q4's head. Full bot run dispatched on CI: run 46756148692.
-Next: fetch results (`quality/fetchci.sh 46756148692`), looks.js, score.js, check the bottom of both lists.
+- finish.sh `bad []` on Q4's head. Bot run 46756148692 (one shard hit the 60 min limit; 3 levels missing).
+- `quality/rescore.py`: richness against the ORIGINAL pictures' percentiles (fixed yardstick), flags, bottom lists.
+- Found: Q4 redraws had near-identical colours (e.g. #f4f4ef vs #f4f6f8) = look-alike jars on 94 levels (was 1),
+  and 380 of 517 redraws had a colour pair < 16 apart (CIEDE2000); every original keeps >= 16.
+  Fix: `redraw.py separate()` (MIN_DE 16): a true duplicate merges in a 7-colour palette, otherwise one colour of the
+  pair moves lighter/darker/away by the smallest step. `art/de.py` = CIEDE2000. Now 0 look-alike jars.
+- 27 redraws dropped under richness 25 only because a phantom duplicate colour no longer counts; checked by eye
+  (sheets), all clearly better than their originals and not sparse: accepted.
+- Kept-subject sizes checked by eye (smallest 12): none too small. Phone screenshots at 4 sizes fine.
+- 4 hard fails in that run (395, 2141, 2171, 2463); puzzles change with the art, so re-run CI: 46770944056.
+Next: `quality/fetchci.sh 46770944056`, `node quality/score.js`, `python3 quality/rescore.py`; fix any hard fail
+(re-roll salt with `quality/reroll.js`); then hand Dan lab/phone/index.html.
