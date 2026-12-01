@@ -34,6 +34,7 @@ function playBelt(n, strategy, seed) {
   const R = rng(seed * 7 + 1);
   const out = { won: false, moves: 0, decisions: [], idleTicks: 0, totalTicks: 0, undos: 0, stuckAt: null, waste: 0, shuffle: 0, steps: 0 };
   const jarCount = Q.queues.reduce((a, q) => a + q.length, 0);
+  const sent = new Map(); // how often each jar has been sent (a jar that keeps coming back is worth less)
   let t = 0;
   for (; t < MAX_TICKS && !Q.finishing; t++) {
     const room = Q.belt.length + Q.pending.length < Q.N;
@@ -48,7 +49,7 @@ function playBelt(n, strategy, seed) {
         if (useful.length) {
           if (strategy === 'random') pick = useful[(R() * useful.length) | 0];
           else {
-            const val = i => { const q = Q.queues[i], c = q[0].c, now = c < 0 ? 40 : (bc[c] || 0);
+            const val = i => { const q = Q.queues[i], c = q[0].c, now = (c < 0 ? 40 : (bc[c] || 0)) / (1 + 2 * (sent.get(q[0]) || 0));
               if (strategy === 'greedy') return now;
               // search: also value what sending this jar uncovers in its line, and avoid doubling a colour already riding
               const nx = q[1], next = nx ? (nx.c < 0 ? 20 : (bc[nx.c] || 0)) : 0;
@@ -67,6 +68,7 @@ function playBelt(n, strategy, seed) {
         if (pick >= 0) {
           const colours = new Set(useful.map(i => Q.queues[i][0].c));
           out.decisions.push({ t, options: fronts.length, useful: colours.size, chosen: pick });
+          const jar = Q.queues[pick][0]; sent.set(jar, (sent.get(jar) || 0) + 1);
           T.place(pick); out.moves++; acted = true;
         }
       }
@@ -203,6 +205,20 @@ function playTray(n, strategy, seed) {
   }
   // Still sand left that no snapped spot reaches? A player can also hold a pot between two spots on the top edge
   // (jars drink while being dragged). Try that, and count it: a level that needs it is a fix candidate.
+  // Park: the last few grains of a colour fly into a pot of that colour waiting on the top edge (sweepScraps),
+  // wherever it sits. So put one pot of every colour still in the picture on the top edge.
+  out.park = 0;
+  for (let pass = 0; pass < 2 && !Q.finishing && out.totalTicks < MAX_TICKS; pass++) {
+    const left = new Set(); Q.remC.forEach((v, c) => { if (v > 0) left.add(c); });
+    let moved = false;
+    for (const c of left) {
+      if (Q.pieces.some(p => p.jar && p.jar.c === c && Math.abs(p.r) < 0.02)) continue;
+      const i = Q.pieces.findIndex(p => p.jar && p.jar.c === c); if (i < 0) continue;
+      for (let col = 0; col + widthOf(Q.pieces[i]) <= Q.GC; col++) { const path = route(i, col); if (path && path.length) { applyRoute(path); out.moves++; out.park++; out.steps += path.length; moved = true; break; } }
+    }
+    if (!moved) break;
+    drain(out);
+  }
   out.hold = 0;
   if (!Q.finishing && out.totalTicks < MAX_TICKS) out.stuckSnapped = Math.round(100 * (1 - Q.rem / Q.totalGrains)) + '%';
   while (!Q.finishing && out.totalTicks < MAX_TICKS && out.hold < 12) {

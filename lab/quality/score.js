@@ -53,12 +53,13 @@ for (const r of rows) {
   const { L, P } = r;
   if (r.mode === 'pour' || r.mode === 'tilt') continue;
   if (!P || P.error || !P.search) { r.flags.push(P && P.error ? 'error' : 'unplayed'); continue; }
-  // best play = the better of the search and greedy runs (search is meant to be at least as good as greedy)
+  // best play = the best of the search and greedy runs (search is meant to be at least as good as greedy)
   const G = P.greedy, R = P.random, f = P.f;
-  const S = P.search.won && (!G.won || P.search.totalTicks <= G.totalTicks) ? P.search : G.won ? G : P.search;
+  // (and random, when the planned bots get stuck in a loop that random play escapes)
+  const S = [P.search, G, R].filter(x => x.won).sort((a, b) => a.totalTicks - b.totalTicks)[0] || P.search;
   r.best = S;
   if (!S.won) r.flags.push('hard-fail');
-  if (S.won && S.hold) r.flags.push('needs-hold');
+  if (S.won && S.hold) r.flags.push('end-sweep');
   // real choices: distinct colours worth moving per decision, and how often the level is on rails
   const rail = S.dN ? S.dRail / S.dN : 1;
   r.fun.choices = 0.6 * band(S.dUse, 1, 2, 4, 8) + 0.4 * (1 - rail);
@@ -76,6 +77,8 @@ for (const r of rows) {
   // busywork: belt, sends that came back unfinished; trays, cells moved that weren't the pot being placed
   r.raw.busy = +(r.mode === 'belt' ? S.waste / Math.max(1, S.moves) : S.shuffle / Math.max(1, S.steps)).toFixed(3);
   r.fun.busywork = lin(r.raw.busy, 0.5, 0.2);
+  // end-sweep: the last part only drains by sliding a pot back and forth between spots on the top edge
+  if (S.hold && S.stuckSnapped) { r.raw.sweep = +(1 - parseInt(S.stuckSnapped) / 100).toFixed(2); r.fun.busywork = Math.min(r.fun.busywork, lin(r.raw.sweep, 0.08, 0)); }
   // length against the world's curve
   r.raw.lenRatio = +(S.moves / fit[r.mode](r.i)).toFixed(2);
   r.fun.length = band(r.raw.lenRatio, 0.3, 0.7, 1.4, 2.5);
@@ -157,20 +160,19 @@ for (const r of rows) {
   r.funScore = r.flags.includes('hard-fail') || r.flags.includes('error') ? 0 : total(r.fun, bonus ? BONUS_W : FUN_W);
   r.looksScore = total(r.lk, LOOKS_W);
   if (r.flags.includes('same-colour-jars')) r.looksScore = Math.min(r.looksScore, 10);
-  if (r.flags.includes('needs-hold')) r.funScore = Math.min(r.funScore, 20);
   if (eye[r.n]) { r.flags.push('claude-eye'); r.looksScore = Math.min(r.looksScore, 30); r.eye = eye[r.n]; }
 }
 
 // ---------- write ----------
 const funKeys = Object.keys(FUN_W), lkKeys = Object.keys(LOOKS_W);
 const esc = s => /[",]/.test(s) ? '"' + String(s).replace(/"/g, '""') + '"' : s;
-const head = ['n', 'world', 'index', 'mode', 'name', 'fun', 'looks', ...funKeys.map(k => 'f_' + k), ...lkKeys.map(k => 'l_' + k), 'moves', 'idle', 'secPerMove', 'rGap', 'gGap', 'busy', 'lenRatio', 'nearest', 'flags'];
+const head = ['n', 'world', 'index', 'mode', 'name', 'fun', 'looks', ...funKeys.map(k => 'f_' + k), ...lkKeys.map(k => 'l_' + k), 'moves', 'idle', 'secPerMove', 'rGap', 'gGap', 'busy', 'lenRatio', 'nearest', 'sweep', 'flags'];
 const lines = [head.join(',')];
 for (const r of rows) {
   const S = r.best, raw = r.raw || {};
   lines.push([r.n, r.w + 1, r.i + 1, r.mode, esc(r.name), r.funScore, r.looksScore,
     ...funKeys.map(k => r.fun[k] === undefined ? '' : r.fun[k].toFixed(2)), ...lkKeys.map(k => r.lk[k].toFixed(2)),
-    S ? S.moves : '', raw.idle ?? '', raw.secPerMove ?? '', raw.rGap ?? '', raw.gGap ?? '', raw.busy ?? '', raw.lenRatio ?? '', raw.nearest ?? '', esc(r.flags.join(' '))].join(','));
+    S ? S.moves : '', raw.idle ?? '', raw.secPerMove ?? '', raw.rGap ?? '', raw.gGap ?? '', raw.busy ?? '', raw.lenRatio ?? '', raw.nearest ?? '', raw.sweep ?? '', esc(r.flags.join(' '))].join(','));
 }
 fs.writeFileSync(path.join(__dirname, 'scores.csv'), lines.join('\n') + '\n');
 fs.writeFileSync(path.join(OUT, 'scores.json'), JSON.stringify(rows.map(r => ({ n: r.n, w: r.w, i: r.i, mode: r.mode, name: r.name, fun: r.funScore, looks: r.looksScore, f: r.fun, l: r.lk, raw: r.raw, flags: r.flags, eye: r.eye }))));
