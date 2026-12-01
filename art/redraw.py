@@ -20,9 +20,27 @@ def hexrgb(h):
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 
 
+def orig_png_uri(key, drop_bg=True):
+    """The original picture as a PNG data URI, its most common colour (the background) made transparent, so an SVG
+    can keep the old subject and draw a new scene behind it: <image href="orig" width="192" height="192"/>."""
+    import base64, io
+    a = json.load(gzip.open(os.path.join(HERE, 'hi_all.orig.json.gz')))[key]
+    flat = ''.join(a['rows']); bg = max(a['pal'], key=flat.count)
+    im = Image.new('RGBA', (len(a['rows'][0]), len(a['rows'])))
+    im.putdata([(0, 0, 0, 0) if (drop_bg and c == bg) else hexrgb(a['pal'][c]) + (255,) for c in flat])
+    b = io.BytesIO(); im.save(b, 'PNG')
+    return 'data:image/png;base64,' + base64.b64encode(b.getvalue()).decode(), [hexrgb(h) for c, h in a['pal'].items() if c != bg]
+
+
 def render(svg_path):
     txt = open(svg_path).read()
     cols = []
+    if 'href="orig"' in txt:
+        uri, ocols = orig_png_uri(os.path.basename(svg_path)[:-4])
+        txt = txt.replace('href="orig"', 'href="%s"' % uri)
+        cols += [c for c in ocols if c not in cols]
+        import tempfile
+        tf = tempfile.NamedTemporaryFile('w', suffix='.svg', delete=False); tf.write(txt); tf.close(); svg_path = tf.name
     for h in re.findall(r'(?:fill|stroke)="(#[0-9a-fA-F]{3,6})"', txt) + re.findall(r'(?:fill|stroke):\s*(#[0-9a-fA-F]{3,6})', txt):
         c = hexrgb(h)
         if c not in cols: cols.append(c)

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Starting Line, Sports Day: the original pictogram athlete, now in a stadium: crowd stand, field colour, track lanes -->
+<rect width="192" height="192" fill="#b2a7ae"/>
+<rect width="192" height="32" fill="#1d3a73"/>
+<circle cx="6" cy="10" r="4" fill="#f08a24"/><circle cx="18" cy="20" r="4" fill="#f2d43a"/><circle cx="30" cy="10" r="4" fill="#ffffff"/><circle cx="42" cy="20" r="4" fill="#d8302a"/><circle cx="54" cy="10" r="4" fill="#2f9a57"/><circle cx="66" cy="20" r="4" fill="#f08a24"/><circle cx="78" cy="10" r="4" fill="#f2d43a"/><circle cx="90" cy="20" r="4" fill="#ffffff"/><circle cx="102" cy="10" r="4" fill="#d8302a"/><circle cx="114" cy="20" r="4" fill="#2f9a57"/><circle cx="126" cy="10" r="4" fill="#f08a24"/><circle cx="138" cy="20" r="4" fill="#f2d43a"/><circle cx="150" cy="10" r="4" fill="#ffffff"/><circle cx="162" cy="20" r="4" fill="#d8302a"/><circle cx="174" cy="10" r="4" fill="#2f9a57"/><circle cx="186" cy="20" r="4" fill="#f08a24"/>
+<rect y="32" width="192" height="6" fill="#ffffff"/>
+<path d="M0 166 H192 V192 H0Z" fill="#c8503a"/>
+<path d="M0 174 H192 M0 184 H192" stroke="#ffffff" stroke-width="2"/>
+<image href="orig" x="22" y="38" width="148" height="148" style="image-rendering:pixelated"/>
+</svg>
