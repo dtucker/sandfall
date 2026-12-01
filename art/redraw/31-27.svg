@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Cave Echo, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<path d="M10 80 C10 60 40 60 40 80 V140 C40 150 10 150 10 140Z" fill="#6a4f38"/>
+<circle cx="25" cy="76" r="8" fill="#e8d8d0"/>
+<g fill="none" stroke="#d4a850" stroke-width="6"><path d="M50 60 C80 80 80 130 50 150"/><path d="M76 52 C106 80 106 130 76 158"/><path d="M102 44 C132 80 132 130 102 166"/><path d="M128 36 C158 80 158 130 128 174"/></g>
+<g fill="#5a9ad0"><path d="M150 164 L162 128 L174 164Z"/><path d="M120 164 L128 140 L136 164Z"/></g>
+</svg>

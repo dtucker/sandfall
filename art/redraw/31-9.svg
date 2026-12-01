@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Stalagmites, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<path d="M10 164 L26 70 L42 164Z M44 164 L64 40 L84 164Z M90 164 L104 90 L118 164Z M120 164 L142 52 L164 164Z M160 164 L174 100 L188 164Z" fill="#8a7a62"/>
+<path d="M26 70 L34 164 H42Z M64 40 L74 164 H84Z M104 90 L111 164 H118Z M142 52 L153 164 H164Z" fill="#b8a888"/>
+<path d="M40 26 L48 60 L56 26Z M100 30 L106 70 L112 30Z M170 30 L176 56 L182 30Z" fill="#8a7a62"/>
+<g fill="#5a9ad0"><circle cx="48" cy="66" r="3"/><circle cx="106" cy="76" r="3"/></g>
+</svg>

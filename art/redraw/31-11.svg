@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Crystal Bat, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<path d="M96 80 C70 56 40 56 14 70 C26 80 28 92 26 104 C40 96 56 96 66 104 C72 94 84 90 96 96Z" fill="#5a4a7a"/>
+<path d="M96 80 C122 56 152 56 178 70 C166 80 164 92 166 104 C152 96 136 96 126 104 C120 94 108 90 96 96Z" fill="#5a4a7a"/>
+<ellipse cx="96" cy="96" rx="16" ry="22" fill="#2a2a3a"/>
+<path d="M84 76 L86 62 L92 74Z M108 76 L106 62 L100 74Z" fill="#2a2a3a"/>
+<circle cx="90" cy="84" r="3" fill="#a8d8f0"/><circle cx="102" cy="84" r="3" fill="#a8d8f0"/>
+<g fill="#a8d8f0"><path d="M40 70 L48 60 L56 72 L48 80Z"/><path d="M136 70 L144 60 L152 72 L144 80Z"/><path d="M88 108 L96 98 L104 108 L96 120Z"/></g>
+<g fill="#5a9ad0"><path d="M20 164 L30 128 L40 164Z"/><path d="M160 164 L172 120 L184 164Z"/></g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Jade Dragon, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<path d="M20 130 C40 100 60 140 80 110 C100 80 120 120 140 90 C150 76 160 70 170 72" stroke="#3d8a5a" stroke-width="20" fill="none" stroke-linecap="round"/>
+<path d="M20 130 C40 100 60 140 80 110 C100 80 120 120 140 90" stroke="#7ac08a" stroke-width="6" fill="none" stroke-dasharray="6 8"/>
+<path d="M162 60 C176 54 190 62 190 74 C184 84 170 86 160 82Z" fill="#3d8a5a"/>
+<path d="M170 56 L174 40 L180 56Z M160 60 L158 44 L166 58Z" fill="#d4a850"/>
+<circle cx="176" cy="68" r="3" fill="#d8402a"/>
+<path d="M40 110 L34 96 L46 104Z M80 100 L76 84 L88 96Z M120 96 L118 80 L128 92Z" fill="#d4a850"/>
+<g fill="#7ac08a"><path d="M10 164 L20 136 L30 164Z"/><path d="M160 164 L170 130 L180 164Z"/></g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Cave Fish, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<ellipse cx="96" cy="140" rx="84" ry="26" fill="#2a4a6a"/>
+<path d="M20 130 H172" stroke="#5a9ad0" stroke-width="3"/>
+<path d="M40 96 C60 70 120 66 150 90 C154 94 154 100 150 104 C120 126 60 122 40 96Z" fill="#e8d8d0"/>
+<path d="M44 96 L20 76 L26 96 L20 116Z" fill="#e8d8d0"/>
+<path d="M80 74 L96 58 L104 76Z" fill="#c8b8b0"/>
+<path d="M60 100 C90 108 120 106 146 98" stroke="#c8b8b0" stroke-width="4" fill="none"/>
+<circle cx="136" cy="90" r="3" fill="#c8b8b0"/>
+<g fill="#a8d8f0"><circle cx="160" cy="70" r="4"/><circle cx="168" cy="58" r="3"/></g>
+<g fill="#5a9ad0"><path d="M10 160 L22 120 L34 160Z"/><path d="M164 160 L176 124 L188 160Z"/></g>
+</svg>

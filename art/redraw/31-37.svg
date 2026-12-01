@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Underground River, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<path d="M0 100 C40 90 90 110 140 96 C164 90 180 94 192 92 V150 C160 156 120 140 80 150 C40 158 20 150 0 152Z" fill="#2a6a9a"/>
+<path d="M10 116 H60 M90 128 H150 M40 140 H100" stroke="#a8d8f0" stroke-width="3"/>
+<path d="M0 100 C40 90 90 110 140 96 C164 90 180 94 192 92 V80 C160 82 120 70 80 84 C40 96 20 80 0 86Z" fill="#6a4f38"/>
+<path d="M60 112 L90 112 L84 122 H66Z" fill="#8a5a3a"/><path d="M75 112 V96 M75 96 L88 104 L75 108Z" fill="#e8d8d0" stroke="#8a5a3a" stroke-width="2"/>
+<g fill="#5a9ad0"><path d="M20 80 L30 50 L40 80Z"/><path d="M150 80 L162 44 L174 80Z"/></g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Pickaxe, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<path d="M40 40 C80 20 130 30 160 60 L150 70 C126 48 90 40 50 54Z" fill="#a8acb4"/>
+<path d="M90 44 L104 40 L150 160 L136 166Z" fill="#8a5a3a"/>
+<rect x="88" y="34" width="20" height="20" rx="3" fill="#6a6a72"/>
+<g fill="#5a9ad0"><path d="M20 164 L34 110 L48 164Z"/><path d="M48 164 L58 130 L68 164Z"/></g>
+<g fill="#a8d8f0"><path d="M34 110 L40 164 H48Z"/></g>
+<g fill="#d4a850"><path d="M150 164 L162 136 L174 164Z"/><circle cx="130" cy="150" r="6"/><circle cx="170" cy="120" r="5"/></g>
+</svg>

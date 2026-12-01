@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Fire Crystal, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<path d="M96 30 L130 70 L120 150 H72 L62 70Z" fill="#d8402a"/>
+<path d="M96 30 L130 70 L106 150 H96Z" fill="#f08a3a"/>
+<path d="M96 30 L80 70 L88 150 H72 L62 70Z" fill="#a82a1a"/>
+<path d="M40 150 L54 100 L68 150Z M124 150 L140 90 L156 150Z" fill="#d8402a"/>
+<path d="M54 100 L60 150 H68Z M140 90 L148 150 H156Z" fill="#f08a3a"/>
+<path d="M30 160 C60 150 130 150 162 160 V170 H30Z" fill="#6a4f38"/>
+<g fill="#f2d43a"><circle cx="40" cy="70" r="3"/><circle cx="160" cy="60" r="3"/><circle cx="100" cy="20" r="3"/></g>
+</svg>

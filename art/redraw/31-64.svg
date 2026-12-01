@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Crystal Crown, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<path d="M40 140 L36 70 L64 100 L96 50 L128 100 L156 70 L152 140Z" fill="#d4a850"/>
+<rect x="40" y="130" width="112" height="16" fill="#a8803a"/>
+<g fill="#5a9ad0"><path d="M90 100 L96 88 L102 100 L96 112Z"/><path d="M60 116 L66 104 L72 116 L66 128Z"/><path d="M120 116 L126 104 L132 116 L126 128Z"/></g>
+<g fill="#d8402a"><circle cx="64" cy="138" r="5"/><circle cx="96" cy="138" r="5"/><circle cx="128" cy="138" r="5"/></g>
+<g fill="#a8d8f0"><circle cx="36" cy="66" r="6"/><circle cx="96" cy="46" r="6"/><circle cx="156" cy="66" r="6"/></g>
+<path d="M40 160 C70 150 120 150 152 160" stroke="#6a4f38" stroke-width="8" fill="none"/>
+</svg>

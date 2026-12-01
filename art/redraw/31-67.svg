@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Cave Camp, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<path d="M30 160 L76 80 L122 160Z" fill="#3d8a5a"/><path d="M76 80 L122 160 H100 L76 104Z" fill="#2a6a40"/>
+<path d="M66 160 L76 124 L86 160Z" fill="#1d1a18"/>
+<path d="M124 162 C124 136 140 128 136 104 C150 120 156 132 160 118 C172 132 174 148 170 162Z" fill="#f08a3a"/>
+<path d="M134 162 C134 146 146 140 146 126 C156 138 160 150 158 162Z" fill="#f2d43a"/>
+<path d="M128 166 L166 160 M130 158 L164 168" stroke="#6a4f38" stroke-width="5"/>
+<circle cx="148" cy="150" r="40" fill="none" stroke="#3a2a20" stroke-width="0"/>
+<g fill="#5a9ad0"><path d="M160 60 L170 36 L180 60Z"/><path d="M14 70 L24 44 L34 70Z"/></g>
+</svg>

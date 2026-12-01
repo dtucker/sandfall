@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Crystal Pendant, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<path d="M60 20 C70 60 80 80 96 92 C112 80 122 60 132 20" stroke="#d4a850" stroke-width="4" fill="none"/>
+<path d="M96 88 L130 120 L96 170 L62 120Z" fill="#5a9ad0"/>
+<path d="M96 88 L130 120 L96 120Z M96 120 L96 170 L62 120Z" fill="#a8d8f0"/>
+<circle cx="96" cy="92" r="7" fill="#d4a850"/>
+<g fill="#a8d8f0"><path d="M30 70 l4 -10 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4Z"/><path d="M154 140 l3 -8 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3Z"/></g>
+</svg>

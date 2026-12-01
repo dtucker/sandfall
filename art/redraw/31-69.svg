@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Sparkling Cave, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<g fill="#d4a850"><path d="M30 60 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3Z"/><path d="M70 80 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3Z"/><path d="M110 50 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3Z"/><path d="M150 76 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3Z"/><path d="M50 120 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3Z"/><path d="M96 110 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3Z"/><path d="M140 130 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3Z"/><path d="M170 46 l3 -9 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3Z"/></g>
+<g fill="#a8d8f0"><path d="M10 164 l8 -30 l8 30Z"/><path d="M30 164 l8 -44 l8 44Z"/><path d="M56 164 l8 -26 l8 26Z"/><path d="M120 164 l8 -36 l8 36Z"/><path d="M150 164 l8 -50 l8 50Z"/><path d="M172 164 l8 -30 l8 30Z"/></g>
+<g fill="#5a9ad0"><path d="M24 164 l6 -20 l6 20Z"/><path d="M46 164 l6 -30 l6 30Z"/><path d="M134 164 l6 -24 l6 24Z"/><path d="M164 164 l6 -36 l6 36Z"/></g>
+</svg>

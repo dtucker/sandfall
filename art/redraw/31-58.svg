@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Crystal Rain, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<g fill="#a8d8f0"><path d="M20 50 l5 -10 l5 10 l-5 14Z"/><path d="M50 80 l5 -10 l5 10 l-5 14Z"/><path d="M80 46 l5 -10 l5 10 l-5 14Z"/><path d="M110 90 l5 -10 l5 10 l-5 14Z"/><path d="M140 56 l5 -10 l5 10 l-5 14Z"/><path d="M170 84 l5 -10 l5 10 l-5 14Z"/><path d="M36 120 l5 -10 l5 10 l-5 14Z"/><path d="M66 130 l5 -10 l5 10 l-5 14Z"/><path d="M96 136 l5 -10 l5 10 l-5 14Z"/><path d="M126 126 l5 -10 l5 10 l-5 14Z"/><path d="M156 132 l5 -10 l5 10 l-5 14Z"/><path d="M90 70 l5 -10 l5 10 l-5 14Z"/></g>
+<g fill="#5a9ad0"><path d="M34 76 l4 -8 l4 8 l-4 11Z"/><path d="M64 100 l4 -8 l4 8 l-4 11Z"/><path d="M124 64 l4 -8 l4 8 l-4 11Z"/><path d="M154 110 l4 -8 l4 8 l-4 11Z"/><path d="M180 56 l4 -8 l4 8 l-4 11Z"/><path d="M10 100 l4 -8 l4 8 l-4 11Z"/></g>
+<path d="M30 164 L44 136 L58 164Z M134 164 L150 130 L166 164Z" fill="#5a9ad0"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Mole, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<ellipse cx="96" cy="140" rx="70" ry="24" fill="#6a4f38"/>
+<path d="M50 136 C50 100 80 86 110 90 C140 94 156 116 152 138Z" fill="#2a2420"/>
+<path d="M140 110 C154 106 166 112 168 122 C160 128 150 128 140 124Z" fill="#e8a0a0"/>
+<circle cx="132" cy="108" r="2.5" fill="#a8d8f0"/>
+<path d="M60 134 L44 146 L52 150 L56 144 L60 152 L64 144Z M120 136 L136 148 L128 152 L124 146 L118 152 L116 144Z" fill="#e8a0a0"/>
+<g fill="#d4a850"><path d="M20 120 L30 100 L40 120Z"/><path d="M160 80 L168 64 L176 80Z"/></g>
+<g fill="#5a9ad0"><path d="M40 60 L48 44 L56 60 L48 72Z"/><path d="M150 140 L158 124 L166 140 L158 152Z"/></g>
+</svg>

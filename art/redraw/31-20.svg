@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Crystal Bridge, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<path d="M0 120 L40 110 V192 H0Z M152 110 L192 120 V192 H152Z" fill="#4a4038"/>
+<path d="M40 112 C80 96 112 96 152 112 L152 124 C112 110 80 110 40 124Z" fill="#5a9ad0"/>
+<g fill="#a8d8f0"><path d="M44 100 l6 -18 l6 18Z"/><path d="M56 102 l6 -18 l6 18Z"/><path d="M68 104 l6 -18 l6 18Z"/><path d="M80 106 l6 -18 l6 18Z"/><path d="M92 108 l6 -18 l6 18Z"/><path d="M104 107 l6 -18 l6 18Z"/><path d="M116 105 l6 -18 l6 18Z"/><path d="M128 103 l6 -18 l6 18Z"/><path d="M140 101 l6 -18 l6 18Z"/></g>
+<path d="M0 192 V170 C60 160 130 176 192 164 V192Z" fill="#2a4a6a"/>
+<g fill="#d4a850"><circle cx="96" cy="60" r="5"/><circle cx="60" cy="70" r="3"/><circle cx="140" cy="66" r="3"/></g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Gem Hunter, Crystal Caves: drawn fresh -->
+<rect width="192" height="192" fill="#1d1a18"/>
+<path d="M0 0 H192 V26 C160 40 130 16 96 30 C60 44 30 20 0 34Z" fill="#4a4038"/>
+<path d="M20 26 L26 50 L32 28Z M150 28 L156 56 L162 28Z" fill="#4a4038"/>
+<path d="M0 192 V164 C30 154 60 168 96 160 C130 152 160 166 192 158 V192Z" fill="#4a4038"/>
+<circle cx="84" cy="62" r="14" fill="#e8b890"/>
+<path d="M68 54 C70 40 98 40 100 54Z" fill="#d4a850"/><circle cx="100" cy="50" r="5" fill="#f2f0a0"/>
+<path d="M66 78 H102 V128 H66Z" fill="#3d8a5a"/>
+<path d="M70 128 L62 160 H74 L80 132Z M98 128 L106 160 H94 L88 132Z" fill="#4a4038"/>
+<path d="M102 84 L130 100 M66 84 L50 110" stroke="#e8b890" stroke-width="8" stroke-linecap="round"/>
+<path d="M130 92 L146 108 L130 124 L114 108Z" fill="#d8402a"/>
+<path d="M150 60 L180 80" stroke="#f2f0a0" stroke-width="3"/>
+<g fill="#5a9ad0"><path d="M10 164 L22 130 L34 164Z"/><path d="M150 164 L162 136 L174 164Z"/></g>
+</svg>
