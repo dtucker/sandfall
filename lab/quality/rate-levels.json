@@ -1,0 +1,302 @@
+[
+ {
+  "n": 399,
+  "world": 6,
+  "index": 45,
+  "mode": "slide",
+  "name": "Space Whale",
+  "fun": 54,
+  "looks": 69,
+  "flags": "end-sweep"
+ },
+ {
+  "n": 729,
+  "world": 11,
+  "index": 20,
+  "mode": "blocks",
+  "name": "Ammonite",
+  "fun": 66,
+  "looks": 80,
+  "flags": ""
+ },
+ {
+  "n": 1809,
+  "world": 26,
+  "index": 35,
+  "mode": "blocks",
+  "name": "Senet Game",
+  "fun": 28,
+  "looks": 82,
+  "flags": ""
+ },
+ {
+  "n": 117,
+  "world": 2,
+  "index": 47,
+  "mode": "blocks",
+  "name": "Sandpiper",
+  "fun": 47,
+  "looks": 55,
+  "flags": ""
+ },
+ {
+  "n": 554,
+  "world": 8,
+  "index": 58,
+  "mode": "belt",
+  "name": "Gibbon",
+  "fun": 49,
+  "looks": 53,
+  "flags": ""
+ },
+ {
+  "n": 969,
+  "world": 14,
+  "index": 47,
+  "mode": "blocks",
+  "name": "Skeleton Key",
+  "fun": 55,
+  "looks": 66,
+  "flags": ""
+ },
+ {
+  "n": 1435,
+  "world": 21,
+  "index": 16,
+  "mode": "blocks",
+  "name": "Jewel Beetle",
+  "fun": 61,
+  "looks": 64,
+  "flags": ""
+ },
+ {
+  "n": 2141,
+  "world": 31,
+  "index": 12,
+  "mode": "blocks",
+  "name": "Mole",
+  "fun": 67,
+  "looks": 30,
+  "flags": "claude-eye"
+ },
+ {
+  "n": 679,
+  "world": 10,
+  "index": 41,
+  "mode": "slide",
+  "name": "Snow Cone",
+  "fun": 67,
+  "looks": 78,
+  "flags": ""
+ },
+ {
+  "n": 2419,
+  "world": 35,
+  "index": 6,
+  "mode": "belt",
+  "name": "Echidna",
+  "fun": 40,
+  "looks": 82,
+  "flags": ""
+ },
+ {
+  "n": 535,
+  "world": 8,
+  "index": 39,
+  "mode": "pour",
+  "name": "bands",
+  "fun": 57,
+  "looks": 69,
+  "flags": ""
+ },
+ {
+  "n": 2184,
+  "world": 31,
+  "index": 55,
+  "mode": "belt",
+  "name": "Cave Moss",
+  "fun": 50,
+  "looks": 72,
+  "flags": ""
+ },
+ {
+  "n": 155,
+  "world": 3,
+  "index": 14,
+  "mode": "belt",
+  "name": "Mesa Sunset",
+  "fun": 35,
+  "looks": 81,
+  "flags": "trivial"
+ },
+ {
+  "n": 1911,
+  "world": 27,
+  "index": 66,
+  "mode": "slide",
+  "name": "Blossom Bench",
+  "fun": 75,
+  "looks": 70,
+  "flags": "end-sweep"
+ },
+ {
+  "n": 430,
+  "world": 7,
+  "index": 5,
+  "mode": "slide",
+  "name": "Tractor",
+  "fun": 61,
+  "looks": 85,
+  "flags": ""
+ },
+ {
+  "n": 1073,
+  "world": 16,
+  "index": 9,
+  "mode": "slide",
+  "name": "Knight's Sword",
+  "fun": 41,
+  "looks": 51,
+  "flags": "end-sweep"
+ },
+ {
+  "n": 775,
+  "world": 11,
+  "index": 66,
+  "mode": "belt",
+  "name": "Archelon",
+  "fun": 57,
+  "looks": 75,
+  "flags": ""
+ },
+ {
+  "n": 1719,
+  "world": 25,
+  "index": 16,
+  "mode": "belt",
+  "name": "Party Hat",
+  "fun": 72,
+  "looks": 66,
+  "flags": ""
+ },
+ {
+  "n": 261,
+  "world": 4,
+  "index": 49,
+  "mode": "slide",
+  "name": "Bluebird",
+  "fun": 61,
+  "looks": 74,
+  "flags": "end-sweep"
+ },
+ {
+  "n": 437,
+  "world": 7,
+  "index": 12,
+  "mode": "blocks",
+  "name": "Hay Bale",
+  "fun": 77,
+  "looks": 84,
+  "flags": ""
+ },
+ {
+  "n": 1451,
+  "world": 21,
+  "index": 32,
+  "mode": "belt",
+  "name": "Paper Nest",
+  "fun": 73,
+  "looks": 63,
+  "flags": ""
+ },
+ {
+  "n": 2357,
+  "world": 34,
+  "index": 15,
+  "mode": "blocks",
+  "name": "Measuring Tape",
+  "fun": 73,
+  "looks": 77,
+  "flags": ""
+ },
+ {
+  "n": 1959,
+  "world": 28,
+  "index": 43,
+  "mode": "slide",
+  "name": "Foggy Window Drawing",
+  "fun": 68,
+  "looks": 64,
+  "flags": "end-sweep"
+ },
+ {
+  "n": 517,
+  "world": 8,
+  "index": 21,
+  "mode": "belt",
+  "name": "Zebra",
+  "fun": 62,
+  "looks": 55,
+  "flags": ""
+ },
+ {
+  "n": 2384,
+  "world": 34,
+  "index": 42,
+  "mode": "belt",
+  "name": "Funnel",
+  "fun": 60,
+  "looks": 77,
+  "flags": ""
+ },
+ {
+  "n": 2240,
+  "world": 32,
+  "index": 40,
+  "mode": "slide",
+  "name": "Pet Carrier",
+  "fun": 57,
+  "looks": 80,
+  "flags": "end-sweep"
+ },
+ {
+  "n": 1757,
+  "world": 25,
+  "index": 54,
+  "mode": "tilt",
+  "name": "Confetti Pop",
+  "fun": 49,
+  "looks": 67,
+  "flags": ""
+ },
+ {
+  "n": 957,
+  "world": 14,
+  "index": 35,
+  "mode": "blocks",
+  "name": "Shark Fin",
+  "fun": 59,
+  "looks": 74,
+  "flags": ""
+ },
+ {
+  "n": 1729,
+  "world": 25,
+  "index": 26,
+  "mode": "slide",
+  "name": "Fireplace",
+  "fun": 49,
+  "looks": 60,
+  "flags": ""
+ },
+ {
+  "n": 2317,
+  "world": 33,
+  "index": 46,
+  "mode": "blocks",
+  "name": "Charcoal Sketch",
+  "fun": 66,
+  "looks": 30,
+  "flags": "claude-eye"
+ }
+]

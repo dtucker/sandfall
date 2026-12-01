@@ -60,6 +60,19 @@ in 550 of 807 slide levels (typically the last 2-6% of the picture). It lowers b
 example a bigger scrap sweep on slide levels) is Dan's call. The bots also "park" a pot of each remaining colour on
 the top edge before sweeping (added after the first full run; it rarely changes the result).
 
+## How Q2 runs it
+
+| Step | Command | Output |
+| --- | --- | --- |
+| Pick 30 levels | `python3 quality/pick.py` | `quality/rate-levels.json` (committed): 26 main-mode levels as a Latin hypercube over fun x looks (bottom and top 3% bands included), 1 pour, 1 tilt, 2 Claude-flagged; shuffled |
+| Rating page | `python3 quality/mkrate.py` | `quality/out/rate/index.html`: the full game plus a rating bar; published as the artifact "Rate Sandfall levels" (https://claude.ai/artifact/EQ8CFoZ1NgizvRY2tsY56x, slug `6c8157c0-b255-492f-808d-68c599059e81`) with `db` declared (owner read/write) |
+| Read ratings | db tools: `db_list` on collection `ratings` (docs `L<n>`: fun, looks, note) and `db_get` `answers/endsweep` | save as `quality/ratings.json` (list of {n, fun, looks, note}) |
+| Fit | `python3 quality/fit.py` | agreement before/after (Spearman), leave-one-out check, blended weights, biggest disagreements; `out/fit.json` |
+
+Scores are hidden on the page so they can't sway Dan. The sheet opens on every win (with the start picture) and from
+the Rate button. The last screen also asks the slide end-sweep question. If Dan's db isn't reachable the page keeps
+ratings in localStorage only; then ask him to read the numbers from the page's summary.
+
 ## Fun score (0-100), per level
 
 Fun in a calm puzzle = a few real choices, an "aha" now and then, little waiting, little busywork, and variety.

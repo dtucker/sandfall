@@ -73,3 +73,26 @@ Open / next:
   CI run; neither is in scores.csv yet.
 Needs from Dan:
 - Q2 needs about 20 minutes of rating. And: should the slide end-sweep go (bigger scrap sweep)?
+
+## 2026-12-01  Q2  Calibrate with Dan  (Blocked on Dan: ratings)
+Done:
+- `quality/pick.py`: 30 levels to rate (Latin hypercube over fun x looks per mode, extremes included, 1 pour, 1 tilt,
+  2 eye-flagged), in `quality/rate-levels.json`.
+- `quality/mkrate.py`: rating page = the whole game + a bar ("3 of 30", prev/next, Rate). Sheet opens on each win
+  with the start picture; Fun 1-5, Looks 1-5, note; last screen asks the slide end-sweep question. Saves to the
+  artifact db (and localStorage). Screenshots checked at SE, 16, Pro Max, iPad; no page errors.
+- Published: https://claude.ai/artifact/EQ8CFoZ1NgizvRY2tsY56x
+- `quality/fit.py`: Spearman agreement, NNLS fit blended 50/50 with current weights, leave-one-out check. Tested on
+  fake ratings.
+Decisions:
+- Weights are fitted only for main modes; bonus levels (2 rated) are just compared by eye.
+- Fitted weights are shrunk halfway to the current ones (30 ratings is little data); keep old weights for a score if
+  held-out agreement doesn't improve.
+Open / next (when Dan has rated):
+- Pull ratings (db_list `ratings`, db_get `answers/endsweep`) -> `quality/ratings.json` -> `python3 quality/fit.py`.
+- Put fitted weights into `score.js` (FUN_W, LOOKS_W), `node quality/score.js` needs `out/` (re-fetch CI run
+  46598353660 with `fetchci.sh` and re-run `looks.js` first), or recompute from scores.csv metric columns.
+- Thresholds: start at bottom 15% fun / 10% looks + hard flags; show Dan the list size and a sample sheet; he approves.
+- Record the end-sweep answer in GAME.md; if "yes", add the bigger scrap sweep to Q3.
+Needs from Dan:
+- Rate the 30 levels on the page (about 20 minutes), including the end-sweep question at the end.
