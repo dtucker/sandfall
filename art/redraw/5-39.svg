@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Manatee: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#3d6ee0"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="44" cy="139" r="3" fill="#c8e4f8"/><circle cx="48" cy="112" r="3" fill="#c8e4f8"/><circle cx="13" cy="61" r="3" fill="#c8e4f8"/><circle cx="103" cy="89" r="5" fill="#c8e4f8"/><circle cx="69" cy="100" r="3" fill="#c8e4f8"/><circle cx="112" cy="130" r="4" fill="#c8e4f8"/><circle cx="173" cy="80" r="3" fill="#c8e4f8"/><circle cx="46" cy="125" r="5" fill="#c8e4f8"/><circle cx="143" cy="56" r="5" fill="#c8e4f8"/><circle cx="146" cy="128" r="4" fill="#c8e4f8"/><path d="M0 192 V168 L0 170 L24 169 L48 168 L72 166 L96 166 L120 165 L144 167 L168 172 L192 169 V192Z" fill="#e8d6a0"/><path d="M18 172 C12 150 26 140 18 98 C32 140 32 156 26 172Z" fill="#e8735a"/><path d="M170 172 C164 150 178 140 170 118 C184 140 184 156 178 172Z" fill="#3d8a5a"/><path d="M150 172 C144 150 158 140 150 118 C164 140 164 156 158 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Brain Coral: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1f3fbf"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="41" cy="93" r="3" fill="#c8e4f8"/><circle cx="103" cy="75" r="5" fill="#c8e4f8"/><circle cx="126" cy="147" r="5" fill="#c8e4f8"/><circle cx="46" cy="148" r="5" fill="#c8e4f8"/><circle cx="21" cy="113" r="4" fill="#c8e4f8"/><circle cx="87" cy="119" r="5" fill="#c8e4f8"/><circle cx="39" cy="63" r="3" fill="#c8e4f8"/><circle cx="169" cy="118" r="4" fill="#c8e4f8"/><circle cx="159" cy="141" r="4" fill="#c8e4f8"/><circle cx="39" cy="49" r="5" fill="#c8e4f8"/><path d="M0 192 V168 L0 173 L24 173 L48 165 L72 173 L96 164 L120 171 L144 163 L168 168 L192 169 V192Z" fill="#e8d6a0"/><path d="M4 172 C-2 150 12 140 4 102 C18 140 18 156 12 172Z" fill="#e8735a"/><path d="M176 172 C170 150 184 140 176 116 C190 140 190 156 184 172Z" fill="#3d8a5a"/><path d="M160 172 C154 150 168 140 160 101 C174 140 174 156 168 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

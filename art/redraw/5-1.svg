@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Clownfish: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1f3fbf"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="55" cy="51" r="3" fill="#c8e4f8"/><circle cx="123" cy="128" r="4" fill="#c8e4f8"/><circle cx="141" cy="47" r="5" fill="#c8e4f8"/><circle cx="4" cy="88" r="3" fill="#c8e4f8"/><circle cx="109" cy="143" r="3" fill="#c8e4f8"/><circle cx="61" cy="55" r="4" fill="#c8e4f8"/><circle cx="17" cy="133" r="5" fill="#c8e4f8"/><circle cx="162" cy="71" r="5" fill="#c8e4f8"/><circle cx="81" cy="68" r="5" fill="#c8e4f8"/><circle cx="116" cy="119" r="3" fill="#c8e4f8"/><path d="M0 192 V168 L0 171 L24 170 L48 168 L72 169 L96 170 L120 165 L144 171 L168 169 L192 173 V192Z" fill="#e8d6a0"/><path d="M19 172 C13 150 27 140 19 100 C33 140 33 156 27 172Z" fill="#e8735a"/><path d="M172 172 C166 150 180 140 172 103 C186 140 186 156 180 172Z" fill="#3d8a5a"/><path d="M150 172 C144 150 158 140 150 112 C164 140 164 156 158 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

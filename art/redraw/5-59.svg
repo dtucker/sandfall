@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Gold Coins: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1f3fbf"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="145" cy="127" r="4" fill="#c8e4f8"/><circle cx="26" cy="93" r="4" fill="#c8e4f8"/><circle cx="38" cy="119" r="4" fill="#c8e4f8"/><circle cx="171" cy="119" r="4" fill="#c8e4f8"/><circle cx="127" cy="117" r="3" fill="#c8e4f8"/><circle cx="154" cy="40" r="4" fill="#c8e4f8"/><circle cx="38" cy="138" r="5" fill="#c8e4f8"/><circle cx="65" cy="119" r="3" fill="#c8e4f8"/><circle cx="74" cy="46" r="5" fill="#c8e4f8"/><circle cx="78" cy="138" r="3" fill="#c8e4f8"/><path d="M0 192 V168 L0 164 L24 167 L48 167 L72 169 L96 169 L120 172 L144 171 L168 169 L192 164 V192Z" fill="#e8d6a0"/><path d="M16 172 C10 150 24 140 16 99 C30 140 30 156 24 172Z" fill="#e8735a"/><path d="M167 172 C161 150 175 140 167 105 C181 140 181 156 175 172Z" fill="#3d8a5a"/><path d="M158 172 C152 150 166 140 158 111 C172 140 172 156 166 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

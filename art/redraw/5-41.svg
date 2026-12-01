@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Barracuda: a long silver barracuda with toothy jaw cruising past a reef -->
+<rect width="192" height="192" fill="#2a4ab8"/><rect width="192" height="34" fill="#5aa0e0"/>
+<path d="M0 166 C40 158 90 172 140 164 C164 160 180 162 192 162 V192 H0Z" fill="#e8d6a0"/>
+<g fill="#e8735a"><path d="M14 170 C8 150 20 140 14 120 C26 136 30 156 24 170Z"/><path d="M170 168 C166 146 180 136 176 116 C188 134 186 154 180 168Z"/></g>
+<g fill="#c8e4f8"><circle cx="40" cy="60" r="4"/><circle cx="50" cy="48" r="3"/><circle cx="150" cy="140" r="4"/></g>
+<!-- barracuda -->
+<path d="M10 96 L30 80 L36 96 L30 112Z" fill="#8a9aa8"/>
+<path d="M30 96 C50 78 120 74 176 88 L186 96 L176 104 C120 116 50 114 30 96Z" fill="#c8d0d8"/>
+<path d="M40 102 C80 112 130 110 176 102" stroke="#8a9aa8" stroke-width="5" fill="none"/>
+<g fill="#5a6a7a"><path d="M60 88 l6 -4 l2 6Z"/><path d="M84 86 l6 -4 l2 6Z"/><path d="M108 86 l6 -4 l2 6Z"/><path d="M132 86 l6 -4 l2 6Z"/></g>
+<path d="M96 80 L104 66 L112 80Z M100 110 L108 122 L114 110Z" fill="#8a9aa8"/>
+<path d="M160 98 L184 98" stroke="#5a6a7a" stroke-width="2"/>
+<path d="M162 98 l3 4 l3 -4 l3 4 l3 -4 l3 4 l3 -4" stroke="#f4f6f8" stroke-width="2" fill="none"/>
+<circle cx="160" cy="90" r="4" fill="#1d1d2a"/>
+</svg>

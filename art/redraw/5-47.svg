@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Whale Shark: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#3d6ee0"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="82" cy="129" r="5" fill="#c8e4f8"/><circle cx="146" cy="94" r="4" fill="#c8e4f8"/><circle cx="57" cy="112" r="3" fill="#c8e4f8"/><circle cx="36" cy="142" r="4" fill="#c8e4f8"/><circle cx="33" cy="140" r="3" fill="#c8e4f8"/><circle cx="38" cy="114" r="4" fill="#c8e4f8"/><circle cx="122" cy="115" r="5" fill="#c8e4f8"/><circle cx="121" cy="142" r="4" fill="#c8e4f8"/><circle cx="40" cy="144" r="5" fill="#c8e4f8"/><circle cx="11" cy="108" r="4" fill="#c8e4f8"/><path d="M0 192 V168 L0 169 L24 163 L48 167 L72 173 L96 169 L120 170 L144 167 L168 168 L192 169 V192Z" fill="#e8d6a0"/><path d="M8 172 C2 150 16 140 8 113 C22 140 22 156 16 172Z" fill="#e8735a"/><path d="M175 172 C169 150 183 140 175 116 C189 140 189 156 183 172Z" fill="#3d8a5a"/><path d="M159 172 C153 150 167 140 159 111 C173 140 173 156 167 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

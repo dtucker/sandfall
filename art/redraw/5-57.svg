@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Diving Bell: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1f3fbf"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="177" cy="147" r="4" fill="#c8e4f8"/><circle cx="85" cy="137" r="3" fill="#c8e4f8"/><circle cx="157" cy="96" r="5" fill="#c8e4f8"/><circle cx="50" cy="98" r="3" fill="#c8e4f8"/><circle cx="174" cy="70" r="3" fill="#c8e4f8"/><circle cx="178" cy="41" r="5" fill="#c8e4f8"/><circle cx="76" cy="64" r="3" fill="#c8e4f8"/><circle cx="4" cy="72" r="5" fill="#c8e4f8"/><circle cx="49" cy="99" r="5" fill="#c8e4f8"/><circle cx="181" cy="105" r="4" fill="#c8e4f8"/><path d="M0 192 V168 L0 164 L24 169 L48 173 L72 165 L96 167 L120 172 L144 165 L168 167 L192 167 V192Z" fill="#e8d6a0"/><path d="M13 172 C7 150 21 140 13 105 C27 140 27 156 21 172Z" fill="#e8735a"/><path d="M176 172 C170 150 184 140 176 108 C190 140 190 156 184 172Z" fill="#3d8a5a"/><path d="M150 172 C144 150 158 140 150 98 C164 140 164 156 158 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

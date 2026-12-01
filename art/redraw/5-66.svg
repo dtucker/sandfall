@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Coral Castle: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#3d6ee0"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="48" cy="56" r="4" fill="#c8e4f8"/><circle cx="142" cy="76" r="4" fill="#c8e4f8"/><circle cx="38" cy="54" r="4" fill="#c8e4f8"/><circle cx="74" cy="108" r="4" fill="#c8e4f8"/><circle cx="134" cy="85" r="5" fill="#c8e4f8"/><circle cx="34" cy="99" r="3" fill="#c8e4f8"/><circle cx="122" cy="72" r="3" fill="#c8e4f8"/><circle cx="156" cy="86" r="5" fill="#c8e4f8"/><circle cx="117" cy="115" r="4" fill="#c8e4f8"/><circle cx="131" cy="81" r="3" fill="#c8e4f8"/><path d="M0 192 V168 L0 171 L24 168 L48 169 L72 170 L96 168 L120 169 L144 173 L168 173 L192 171 V192Z" fill="#e8d6a0"/><path d="M19 172 C13 150 27 140 19 99 C33 140 33 156 27 172Z" fill="#e8735a"/><path d="M168 172 C162 150 176 140 168 116 C182 140 182 156 176 172Z" fill="#3d8a5a"/><path d="M159 172 C153 150 167 140 159 114 C173 140 173 156 167 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Coral Reef: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1f3fbf"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="41" cy="69" r="3" fill="#c8e4f8"/><circle cx="17" cy="43" r="3" fill="#c8e4f8"/><circle cx="91" cy="45" r="5" fill="#c8e4f8"/><circle cx="25" cy="56" r="4" fill="#c8e4f8"/><circle cx="69" cy="58" r="3" fill="#c8e4f8"/><circle cx="101" cy="141" r="5" fill="#c8e4f8"/><circle cx="47" cy="70" r="5" fill="#c8e4f8"/><circle cx="178" cy="86" r="3" fill="#c8e4f8"/><circle cx="119" cy="50" r="3" fill="#c8e4f8"/><circle cx="45" cy="137" r="4" fill="#c8e4f8"/><path d="M0 192 V168 L0 168 L24 163 L48 173 L72 166 L96 168 L120 166 L144 163 L168 165 L192 164 V192Z" fill="#e8d6a0"/><path d="M4 172 C-2 150 12 140 4 106 C18 140 18 156 12 172Z" fill="#e8735a"/><path d="M170 172 C164 150 178 140 170 111 C184 140 184 156 178 172Z" fill="#3d8a5a"/><path d="M151 172 C145 150 159 140 151 115 C165 140 165 156 159 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

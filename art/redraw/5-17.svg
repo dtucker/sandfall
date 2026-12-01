@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Sea Urchin: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1f3fbf"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="119" cy="139" r="3" fill="#c8e4f8"/><circle cx="131" cy="76" r="4" fill="#c8e4f8"/><circle cx="29" cy="121" r="4" fill="#c8e4f8"/><circle cx="87" cy="54" r="3" fill="#c8e4f8"/><circle cx="101" cy="89" r="4" fill="#c8e4f8"/><circle cx="162" cy="67" r="5" fill="#c8e4f8"/><circle cx="154" cy="93" r="3" fill="#c8e4f8"/><circle cx="88" cy="73" r="3" fill="#c8e4f8"/><circle cx="95" cy="124" r="5" fill="#c8e4f8"/><circle cx="72" cy="86" r="5" fill="#c8e4f8"/><path d="M0 192 V168 L0 168 L24 166 L48 164 L72 165 L96 165 L120 165 L144 168 L168 168 L192 163 V192Z" fill="#e8d6a0"/><path d="M7 172 C1 150 15 140 7 102 C21 140 21 156 15 172Z" fill="#e8735a"/><path d="M171 172 C165 150 179 140 171 114 C185 140 185 156 179 172Z" fill="#3d8a5a"/><path d="M150 172 C144 150 158 140 150 103 C164 140 164 156 158 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Submarine: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1f3fbf"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="181" cy="141" r="5" fill="#c8e4f8"/><circle cx="108" cy="114" r="3" fill="#c8e4f8"/><circle cx="112" cy="90" r="5" fill="#c8e4f8"/><circle cx="25" cy="81" r="5" fill="#c8e4f8"/><circle cx="65" cy="137" r="5" fill="#c8e4f8"/><circle cx="153" cy="96" r="4" fill="#c8e4f8"/><circle cx="4" cy="105" r="5" fill="#c8e4f8"/><circle cx="57" cy="101" r="4" fill="#c8e4f8"/><circle cx="57" cy="41" r="4" fill="#c8e4f8"/><circle cx="42" cy="94" r="4" fill="#c8e4f8"/><path d="M0 192 V168 L0 170 L24 163 L48 169 L72 164 L96 163 L120 171 L144 163 L168 171 L192 167 V192Z" fill="#e8d6a0"/><path d="M14 172 C8 150 22 140 14 117 C28 140 28 156 22 172Z" fill="#e8735a"/><path d="M174 172 C168 150 182 140 174 116 C188 140 188 156 182 172Z" fill="#3d8a5a"/><path d="M160 172 C154 150 168 140 160 100 C174 140 174 156 168 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

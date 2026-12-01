@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Narwhal: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#3d6ee0"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="187" cy="116" r="3" fill="#c8e4f8"/><circle cx="60" cy="46" r="3" fill="#c8e4f8"/><circle cx="185" cy="45" r="4" fill="#c8e4f8"/><circle cx="79" cy="75" r="5" fill="#c8e4f8"/><circle cx="180" cy="140" r="3" fill="#c8e4f8"/><circle cx="166" cy="40" r="4" fill="#c8e4f8"/><circle cx="135" cy="88" r="4" fill="#c8e4f8"/><circle cx="73" cy="113" r="4" fill="#c8e4f8"/><circle cx="188" cy="61" r="4" fill="#c8e4f8"/><circle cx="84" cy="74" r="4" fill="#c8e4f8"/><path d="M0 192 V168 L0 168 L24 172 L48 170 L72 165 L96 167 L120 169 L144 173 L168 166 L192 167 V192Z" fill="#e8d6a0"/><path d="M17 172 C11 150 25 140 17 98 C31 140 31 156 25 172Z" fill="#e8735a"/><path d="M166 172 C160 150 174 140 166 108 C180 140 180 156 174 172Z" fill="#3d8a5a"/><path d="M160 172 C154 150 168 140 160 102 C174 140 174 156 168 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

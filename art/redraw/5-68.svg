@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Flying Fish: a flying fish leaping out of the waves with wing fins spread, sunny sky -->
+<rect width="192" height="192" fill="#8ac8f0"/>
+<circle cx="160" cy="34" r="18" fill="#f2d43a"/>
+<g fill="#f4f6f8"><ellipse cx="40" cy="30" rx="22" ry="8"/></g>
+<rect y="120" width="192" height="72" fill="#2a4ab8"/>
+<path d="M0 120 C20 110 40 130 60 120 C80 110 100 130 120 120 C140 110 160 130 192 118 V130 H0Z" fill="#5aa0e0"/>
+<path d="M30 156 C50 150 70 162 90 156 M110 172 C130 166 150 178 170 172" stroke="#5aa0e0" stroke-width="4" fill="none"/>
+<!-- splash -->
+<path d="M36 124 L40 104 L46 122 L52 100 L56 124Z" fill="#f4f6f8"/>
+<!-- fish -->
+<path d="M56 96 L40 80 L46 96 L40 112Z" fill="#2a4ab8"/>
+<path d="M50 96 C70 84 120 82 150 92 C156 94 156 100 150 102 C120 112 70 110 50 96Z" fill="#c8d8e8"/>
+<path d="M54 98 C80 108 120 108 150 100 C120 104 80 104 54 98Z" fill="#2a4ab8"/>
+<path d="M90 90 C80 60 70 46 56 40 C80 44 104 60 112 88Z" fill="#f4f6f8"/>
+<path d="M96 102 C90 120 80 132 66 138 C84 136 104 124 112 104Z" fill="#f4f6f8"/>
+<circle cx="140" cy="94" r="3.5" fill="#1d1d2a"/>
+</svg>

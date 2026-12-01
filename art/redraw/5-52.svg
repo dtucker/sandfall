@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Sea Sponge: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#3d6ee0"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="18" cy="45" r="5" fill="#c8e4f8"/><circle cx="16" cy="142" r="3" fill="#c8e4f8"/><circle cx="76" cy="83" r="3" fill="#c8e4f8"/><circle cx="29" cy="122" r="5" fill="#c8e4f8"/><circle cx="156" cy="144" r="3" fill="#c8e4f8"/><circle cx="157" cy="74" r="5" fill="#c8e4f8"/><circle cx="121" cy="51" r="3" fill="#c8e4f8"/><circle cx="173" cy="142" r="4" fill="#c8e4f8"/><circle cx="122" cy="59" r="4" fill="#c8e4f8"/><circle cx="72" cy="77" r="3" fill="#c8e4f8"/><path d="M0 192 V168 L0 173 L24 166 L48 167 L72 172 L96 163 L120 166 L144 163 L168 163 L192 167 V192Z" fill="#e8d6a0"/><path d="M5 172 C-1 150 13 140 5 105 C19 140 19 156 13 172Z" fill="#e8735a"/><path d="M170 172 C164 150 178 140 170 117 C184 140 184 156 178 172Z" fill="#3d8a5a"/><path d="M160 172 C154 150 168 140 160 99 C174 140 174 156 168 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

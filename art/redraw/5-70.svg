@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Ocean Sunfish: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1f3fbf"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="157" cy="49" r="4" fill="#c8e4f8"/><circle cx="12" cy="97" r="3" fill="#c8e4f8"/><circle cx="166" cy="144" r="5" fill="#c8e4f8"/><circle cx="88" cy="41" r="3" fill="#c8e4f8"/><circle cx="7" cy="84" r="3" fill="#c8e4f8"/><circle cx="139" cy="114" r="4" fill="#c8e4f8"/><circle cx="93" cy="138" r="4" fill="#c8e4f8"/><circle cx="53" cy="66" r="5" fill="#c8e4f8"/><circle cx="187" cy="102" r="4" fill="#c8e4f8"/><circle cx="171" cy="61" r="3" fill="#c8e4f8"/><path d="M0 192 V168 L0 166 L24 168 L48 170 L72 171 L96 168 L120 167 L144 166 L168 169 L192 170 V192Z" fill="#e8d6a0"/><path d="M19 172 C13 150 27 140 19 101 C33 140 33 156 27 172Z" fill="#e8735a"/><path d="M175 172 C169 150 183 140 175 98 C189 140 189 156 183 172Z" fill="#3d8a5a"/><path d="M160 172 C154 150 168 140 160 114 C174 140 174 156 168 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

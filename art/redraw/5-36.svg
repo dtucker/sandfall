@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Sea Cucumber: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#3d6ee0"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="156" cy="127" r="4" fill="#c8e4f8"/><circle cx="167" cy="85" r="3" fill="#c8e4f8"/><circle cx="130" cy="83" r="4" fill="#c8e4f8"/><circle cx="37" cy="65" r="3" fill="#c8e4f8"/><circle cx="90" cy="64" r="5" fill="#c8e4f8"/><circle cx="75" cy="109" r="5" fill="#c8e4f8"/><circle cx="162" cy="78" r="5" fill="#c8e4f8"/><circle cx="169" cy="140" r="3" fill="#c8e4f8"/><circle cx="184" cy="99" r="3" fill="#c8e4f8"/><circle cx="149" cy="103" r="3" fill="#c8e4f8"/><path d="M0 192 V168 L0 170 L24 171 L48 172 L72 173 L96 171 L120 167 L144 168 L168 170 L192 164 V192Z" fill="#e8d6a0"/><path d="M14 172 C8 150 22 140 14 114 C28 140 28 156 22 172Z" fill="#e8735a"/><path d="M166 172 C160 150 174 140 166 103 C180 140 180 156 174 172Z" fill="#3d8a5a"/><path d="M156 172 C150 150 164 140 156 99 C170 140 170 156 164 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

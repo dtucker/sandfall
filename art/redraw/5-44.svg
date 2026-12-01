@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Electric Eel: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1b1b1f"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="184" cy="45" r="3" fill="#c8e4f8"/><circle cx="18" cy="75" r="4" fill="#c8e4f8"/><circle cx="109" cy="125" r="5" fill="#c8e4f8"/><circle cx="5" cy="148" r="5" fill="#c8e4f8"/><circle cx="104" cy="146" r="4" fill="#c8e4f8"/><circle cx="61" cy="84" r="4" fill="#c8e4f8"/><circle cx="151" cy="128" r="5" fill="#c8e4f8"/><circle cx="15" cy="70" r="5" fill="#c8e4f8"/><circle cx="173" cy="45" r="5" fill="#c8e4f8"/><circle cx="24" cy="148" r="4" fill="#c8e4f8"/><path d="M0 192 V168 L0 164 L24 168 L48 166 L72 167 L96 173 L120 166 L144 168 L168 164 L192 173 V192Z" fill="#e8d6a0"/><path d="M10 172 C4 150 18 140 10 101 C24 140 24 156 18 172Z" fill="#e8735a"/><path d="M178 172 C172 150 186 140 178 112 C192 140 192 156 186 172Z" fill="#3d8a5a"/><path d="M160 172 C154 150 168 140 160 98 C174 140 174 156 168 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

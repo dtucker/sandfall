@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Sunken Ship: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1f3fbf"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="74" cy="124" r="5" fill="#c8e4f8"/><circle cx="122" cy="84" r="3" fill="#c8e4f8"/><circle cx="41" cy="96" r="4" fill="#c8e4f8"/><circle cx="153" cy="65" r="3" fill="#c8e4f8"/><circle cx="58" cy="79" r="4" fill="#c8e4f8"/><circle cx="68" cy="76" r="4" fill="#c8e4f8"/><circle cx="146" cy="131" r="4" fill="#c8e4f8"/><circle cx="127" cy="119" r="4" fill="#c8e4f8"/><circle cx="80" cy="41" r="4" fill="#c8e4f8"/><circle cx="139" cy="92" r="3" fill="#c8e4f8"/><path d="M0 192 V168 L0 172 L24 168 L48 166 L72 165 L96 167 L120 171 L144 173 L168 166 L192 166 V192Z" fill="#e8d6a0"/><path d="M5 172 C-1 150 13 140 5 103 C19 140 19 156 13 172Z" fill="#e8735a"/><path d="M177 172 C171 150 185 140 177 116 C191 140 191 156 185 172Z" fill="#3d8a5a"/><path d="M158 172 C152 150 166 140 158 102 C172 140 172 156 166 172Z" fill="#e8735a"/>
+<image href="orig" x="0" y="0" width="192" height="192"/>
+</svg>

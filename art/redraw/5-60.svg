@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Scuba Tank: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#3d6ee0"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="62" cy="76" r="4" fill="#c8e4f8"/><circle cx="181" cy="78" r="3" fill="#c8e4f8"/><circle cx="126" cy="140" r="3" fill="#c8e4f8"/><circle cx="9" cy="138" r="3" fill="#c8e4f8"/><circle cx="162" cy="150" r="5" fill="#c8e4f8"/><circle cx="85" cy="122" r="5" fill="#c8e4f8"/><circle cx="164" cy="62" r="5" fill="#c8e4f8"/><circle cx="71" cy="124" r="3" fill="#c8e4f8"/><circle cx="181" cy="132" r="4" fill="#c8e4f8"/><circle cx="38" cy="116" r="3" fill="#c8e4f8"/><path d="M0 192 V168 L0 173 L24 167 L48 166 L72 172 L96 173 L120 167 L144 163 L168 167 L192 167 V192Z" fill="#e8d6a0"/><path d="M7 172 C1 150 15 140 7 109 C21 140 21 156 15 172Z" fill="#e8735a"/><path d="M169 172 C163 150 177 140 169 114 C183 140 183 156 177 172Z" fill="#3d8a5a"/><path d="M158 172 C152 150 166 140 158 99 C172 140 172 156 166 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

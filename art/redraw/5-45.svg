@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Sawfish: a sawfish gliding over the sandy bottom, its long toothed snout out front -->
+<rect width="192" height="192" fill="#2a4ab8"/><rect width="192" height="34" fill="#5aa0e0"/>
+<path d="M0 156 C40 148 90 162 140 154 C164 150 180 152 192 152 V192 H0Z" fill="#e8d6a0"/>
+<g fill="#3d8a5a"><path d="M20 160 C14 140 26 130 20 110 C32 126 36 146 30 160Z"/></g>
+<g fill="#c8e4f8"><circle cx="150" cy="50" r="4"/><circle cx="160" cy="40" r="3"/></g>
+<!-- body -->
+<path d="M14 110 C30 92 60 84 96 86 C112 86 120 92 126 100 C120 110 110 116 96 118 C60 122 30 120 14 110Z" fill="#a8a08a"/>
+<path d="M50 96 L36 70 L70 90Z M60 116 L50 140 L76 116Z M88 118 L96 136 L102 116Z" fill="#a8a08a"/>
+<path d="M14 110 L0 92 L4 110 L0 128Z" fill="#a8a08a"/>
+<!-- saw -->
+<rect x="122" y="96" width="66" height="10" rx="4" fill="#d8d0b8"/>
+<g fill="#d8d0b8"><path d="M130 96 l3 -6 l3 6Z M142 96 l3 -6 l3 6Z M154 96 l3 -6 l3 6Z M166 96 l3 -6 l3 6Z M178 96 l3 -6 l3 6Z M130 106 l3 6 l3 -6Z M142 106 l3 6 l3 -6Z M154 106 l3 6 l3 -6Z M166 106 l3 6 l3 -6Z M178 106 l3 6 l3 -6Z"/></g>
+<circle cx="110" cy="96" r="3" fill="#1d1d2a"/>
+<path d="M30 114 C60 120 90 120 116 112" stroke="#d8d0b8" stroke-width="4" fill="none"/>
+</svg>

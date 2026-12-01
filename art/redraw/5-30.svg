@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- School of Fish: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1f3fbf"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="143" cy="131" r="3" fill="#c8e4f8"/><circle cx="165" cy="149" r="4" fill="#c8e4f8"/><circle cx="186" cy="137" r="5" fill="#c8e4f8"/><circle cx="171" cy="117" r="3" fill="#c8e4f8"/><circle cx="152" cy="107" r="5" fill="#c8e4f8"/><circle cx="36" cy="102" r="4" fill="#c8e4f8"/><circle cx="134" cy="125" r="4" fill="#c8e4f8"/><circle cx="128" cy="60" r="5" fill="#c8e4f8"/><circle cx="94" cy="73" r="3" fill="#c8e4f8"/><circle cx="33" cy="115" r="5" fill="#c8e4f8"/><path d="M0 192 V168 L0 169 L24 165 L48 165 L72 172 L96 169 L120 166 L144 163 L168 164 L192 165 V192Z" fill="#e8d6a0"/><path d="M16 172 C10 150 24 140 16 108 C30 140 30 156 24 172Z" fill="#e8735a"/><path d="M178 172 C172 150 186 140 178 104 C192 140 192 156 186 172Z" fill="#3d8a5a"/><path d="M159 172 C153 150 167 140 159 105 C173 140 173 156 167 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Cuttlefish: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1f3fbf"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="128" cy="43" r="4" fill="#c8e4f8"/><circle cx="178" cy="96" r="5" fill="#c8e4f8"/><circle cx="92" cy="69" r="4" fill="#c8e4f8"/><circle cx="78" cy="122" r="3" fill="#c8e4f8"/><circle cx="49" cy="138" r="5" fill="#c8e4f8"/><circle cx="48" cy="102" r="4" fill="#c8e4f8"/><circle cx="58" cy="122" r="5" fill="#c8e4f8"/><circle cx="188" cy="122" r="3" fill="#c8e4f8"/><circle cx="116" cy="104" r="3" fill="#c8e4f8"/><circle cx="73" cy="98" r="4" fill="#c8e4f8"/><path d="M0 192 V168 L0 165 L24 169 L48 172 L72 168 L96 170 L120 169 L144 169 L168 172 L192 170 V192Z" fill="#e8d6a0"/><path d="M20 172 C14 150 28 140 20 102 C34 140 34 156 28 172Z" fill="#e8735a"/><path d="M175 172 C169 150 183 140 175 102 C189 140 189 156 183 172Z" fill="#3d8a5a"/><path d="M156 172 C150 150 164 140 156 99 C170 140 170 156 164 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

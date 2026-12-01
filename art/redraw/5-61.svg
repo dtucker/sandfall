@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Underwater Volcano: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1f3fbf"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="29" cy="94" r="4" fill="#c8e4f8"/><circle cx="131" cy="104" r="5" fill="#c8e4f8"/><circle cx="78" cy="130" r="4" fill="#c8e4f8"/><circle cx="62" cy="131" r="3" fill="#c8e4f8"/><circle cx="168" cy="99" r="4" fill="#c8e4f8"/><circle cx="152" cy="138" r="3" fill="#c8e4f8"/><circle cx="70" cy="125" r="5" fill="#c8e4f8"/><circle cx="181" cy="78" r="3" fill="#c8e4f8"/><circle cx="30" cy="48" r="3" fill="#c8e4f8"/><circle cx="101" cy="148" r="3" fill="#c8e4f8"/><path d="M0 192 V168 L0 167 L24 164 L48 169 L72 167 L96 169 L120 168 L144 168 L168 164 L192 173 V192Z" fill="#e8d6a0"/><path d="M4 172 C-2 150 12 140 4 107 C18 140 18 156 12 172Z" fill="#e8735a"/><path d="M178 172 C172 150 186 140 178 99 C192 140 192 156 186 172Z" fill="#3d8a5a"/><path d="M151 172 C145 150 159 140 151 117 C165 140 165 156 159 172Z" fill="#e8735a"/>
+<image href="orig" x="0" y="0" width="192" height="192"/>
+</svg>

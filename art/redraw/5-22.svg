@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Moray Eel: a green moray leaning out of its rocky reef hole, mouth open -->
+<rect width="192" height="192" fill="#2a4ab8"/><rect width="192" height="34" fill="#5aa0e0"/>
+<g fill="#c8e4f8"><circle cx="140" cy="60" r="4"/><circle cx="150" cy="48" r="3"/><circle cx="40" cy="50" r="3"/></g>
+<path d="M0 192 V90 C20 70 60 76 80 96 C96 110 100 140 96 192Z" fill="#5a5a78"/>
+<path d="M96 192 C110 160 150 150 192 160 V192Z" fill="#e8d6a0"/>
+<g fill="#e8735a"><circle cx="20" cy="96" r="8"/><circle cx="60" cy="88" r="7"/><circle cx="160" cy="160" r="9"/></g>
+<ellipse cx="46" cy="126" rx="22" ry="18" fill="#1d1d2a"/>
+<!-- eel body curving out of the hole -->
+<path d="M46 126 C70 100 96 70 126 64 C150 60 168 70 172 84 L164 96 C154 84 140 80 126 84 C104 90 80 116 60 140Z" fill="#3d8a5a"/>
+<g fill="#2a6a40"><circle cx="70" cy="112" r="3"/><circle cx="86" cy="94" r="3"/><circle cx="104" cy="80" r="3"/><circle cx="124" cy="72" r="3"/><circle cx="80" cy="104" r="2.5"/></g>
+<path d="M150 70 C164 66 176 74 180 84 L166 86 C160 82 154 80 150 80Z" fill="#3d8a5a"/>
+<path d="M164 96 C170 100 178 100 184 94 L180 84 L166 86Z" fill="#e8735a"/>
+<circle cx="154" cy="74" r="3.5" fill="#f2d43a"/>
+</svg>

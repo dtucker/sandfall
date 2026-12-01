@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Sea Slug: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#3d6ee0"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="128" cy="105" r="3" fill="#c8e4f8"/><circle cx="57" cy="97" r="4" fill="#c8e4f8"/><circle cx="86" cy="149" r="4" fill="#c8e4f8"/><circle cx="59" cy="130" r="4" fill="#c8e4f8"/><circle cx="22" cy="124" r="4" fill="#c8e4f8"/><circle cx="102" cy="147" r="4" fill="#c8e4f8"/><circle cx="18" cy="132" r="3" fill="#c8e4f8"/><circle cx="18" cy="77" r="3" fill="#c8e4f8"/><circle cx="47" cy="94" r="3" fill="#c8e4f8"/><circle cx="161" cy="42" r="5" fill="#c8e4f8"/><path d="M0 192 V168 L0 168 L24 166 L48 165 L72 172 L96 168 L120 168 L144 169 L168 163 L192 164 V192Z" fill="#e8d6a0"/><path d="M16 172 C10 150 24 140 16 116 C30 140 30 156 24 172Z" fill="#e8735a"/><path d="M178 172 C172 150 186 140 178 101 C192 140 192 156 186 172Z" fill="#3d8a5a"/><path d="M160 172 C154 150 168 140 160 117 C174 140 174 156 168 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

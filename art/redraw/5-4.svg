@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Octopus: original subject kept, sea setting (art/frame.py) -->
+<rect width="192" height="192" fill="#1f3fbf"/><rect width="192" height="40" fill="#5aa0e0"/><circle cx="97" cy="93" r="3" fill="#c8e4f8"/><circle cx="129" cy="94" r="5" fill="#c8e4f8"/><circle cx="149" cy="109" r="3" fill="#c8e4f8"/><circle cx="178" cy="93" r="5" fill="#c8e4f8"/><circle cx="79" cy="117" r="5" fill="#c8e4f8"/><circle cx="150" cy="76" r="4" fill="#c8e4f8"/><circle cx="81" cy="72" r="4" fill="#c8e4f8"/><circle cx="93" cy="48" r="3" fill="#c8e4f8"/><circle cx="166" cy="79" r="4" fill="#c8e4f8"/><circle cx="65" cy="123" r="4" fill="#c8e4f8"/><path d="M0 192 V168 L0 173 L24 165 L48 169 L72 168 L96 168 L120 173 L144 170 L168 166 L192 165 V192Z" fill="#e8d6a0"/><path d="M12 172 C6 150 20 140 12 106 C26 140 26 156 20 172Z" fill="#e8735a"/><path d="M167 172 C161 150 175 140 167 110 C181 140 181 156 175 172Z" fill="#3d8a5a"/><path d="M160 172 C154 150 168 140 160 105 C174 140 174 156 168 172Z" fill="#e8735a"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>
