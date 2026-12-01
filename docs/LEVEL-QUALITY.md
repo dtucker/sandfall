@@ -1,0 +1,93 @@
+# Level quality: scoring fun and looks, then fixing the worst
+
+Phase 0 of the plan (sessions Q1-Q5), before any native work, because the native app exports whatever levels exist.
+Dan's ask (Nov 30): "create a way to score levels based on how fun they are, go through all of the levels and find
+ones below a threshold to be redone or thrown out and replaced entirely. Similarly, score how nice they look at the
+start, and replace the ugly ones."
+
+Everything runs in `lab/` against the Node harness (`t36b.js`, see `WEB-LAB.md`) and Playwright for images.
+Outputs go to `lab/quality/` (gitignored except the final `scores.csv` and `decisions.csv`).
+
+## Ground truth first: what the bots can and can't tell us
+
+`lab/finish.sh` today only proves every level *builds* and runs 20 frames. Real solvability was checked per mode
+by one-off bots, now in `lab/bots/` (belt: `beltrun2.js`, `greedy.js`; slide: `potsolve.js`, `solvecheck.js`,
+`sandcheck.js`, `potfill*.js`; blocks: `pathblocks.js`, `aimblocks.js`, `blockplay.js`; pour/tilt: `pourbot.js`,
+`tiltbot.js` via Playwright). Q1 starts by unifying these into one `lab/quality/play.js` with a common interface:
+
+```
+play(n, strategy) -> { won, moves, decisions:[{t, options, chosen}], idleTicks, totalTicks, undos, stuckAt }
+strategies: 'search' (best play, bounded search), 'greedy' (one-step look-ahead), 'random' (seeded random legal moves)
+```
+
+Any level `search` can't win is a hard fail, whatever its scores.
+
+## Fun score (0-100), per level
+
+Fun in a calm puzzle = a few real choices, an "aha" now and then, little waiting, little busywork, and variety.
+Each metric is normalised 0-1 *within its mode* (a belt level is compared with belt levels), then weighted.
+
+| Metric | How it's measured | Good | Bad | Weight |
+| --- | --- | --- | --- | --- |
+| Real choices | Mean number of meaningfully different moves per decision (moves leading to different outcomes within 2 steps) | 2-4 | 1 (on rails) or 8+ (anything works) | 20 |
+| Thinking needed | Greedy win rate over 20 seeded runs, and random win rate | greedy sometimes fails, search wins | random wins (trivial) or greedy never close (opaque) | 20 |
+| Aha | Search finds the win; greedy fails at a point where the right move looks worse one step ahead | at least one such point | none | 10 |
+| Pace | Share of ticks with no decision available (watching sand) | under 40% | over 70% | 15 |
+| Busywork | Moves that don't change which colour drains next (shuffling) as a share of the search solution | under 20% | over 50% | 10 |
+| Length | Search solution length against the level's spot in its world (gentle rise, saw-tooth) | within the curve | far below (too short) or far above | 10 |
+| Variety | Similarity to the 3 levels before it (same mode + similar jar set + similar layout fingerprint) | distinct | near-copy | 10 |
+| Colour use | Colours in play (3+ required), and whether every jar matters | 4-6 colours, all matter | 3 with one jar irrelevant | 5 |
+
+Bonus levels (pour, tilt) get their own simpler score: win rate across strategies, duration, and idle share.
+
+## Looks score (0-100), per level, at the start before any move
+
+Measured on the 192x192 picture plus a rendered screenshot of the starting board (iPhone 16 size).
+
+| Metric | How it's measured | Bad sign | Weight |
+| --- | --- | --- | --- |
+| Specks and noise | Isolated cells or 1-3 cell islands of a colour, per 1,000 cells | confetti, dirty edges | 20 |
+| Readability | Largest connected subject vs background: fills 25-80% of the frame; outline smooth (perimeter / sqrt(area)) | tiny subject, shapeless blob | 20 |
+| Colour balance | No colour under 1.5% of cells (barely visible but needs a jar), none over 65% | one colour floods the picture | 15 |
+| Contrast | Colour difference (CIEDE2000) between touching colours; flag pairs under 12 | muddy neighbours that blur together | 15 |
+| Jaggies | Staircase steps along diagonals and curves vs a smoothed outline | chunky, broken curves | 10 |
+| Fits its world | Palette distance from the world theme's palette | colours that clash with the world | 10 |
+| Board tidiness | Screenshot: overlapping or crowded pots, jar colours that are hard to tell apart in the tray | cluttered start | 5 |
+| Not a repeat | Perceptual hash distance to every other picture | near-duplicate picture elsewhere | 5 |
+
+Metrics catch most ugly pictures, not all. So Claude also reviews contact sheets by eye (64 thumbnails per sheet,
+about 40 sheets) and can flag any level as ugly with a one-line reason.
+
+## Calibration with Dan (Q2)
+
+Scores mean nothing until they agree with Dan's taste.
+- A small rating page (artifact with a shared database) shows 30 levels picked across the score range: Dan plays each
+  or looks at it and taps Fun 1-5 and Looks 1-5, with an optional note.
+- Fit the weights so the scores rank his ratings as closely as possible (Spearman). Report the agreement.
+- Set thresholds from the calibrated scores. Starting points: fix the bottom 15% on fun, the bottom 10% on looks,
+  plus every hard fail. Dan approves the final list size before Q3.
+
+## Fixing (Q3, Q4)
+
+Every flagged level gets one of three fixes, chosen by why it scored low:
+- **Re-roll the puzzle** (fun problems, picture is fine): regenerate jars, pots, order, tray layout or block salt
+  for the same picture; keep the best of up to 50 candidates by fun score; must pass the threshold.
+- **Redraw the picture** (looks problems, puzzle is fine): redraw in the world's style with the same art pipeline
+  (`art/hi_all.json.gz` -> `packart.py`); keep the puzzle if it still works with the new palette, else re-roll it.
+- **Replace entirely** (both bad, or a near-duplicate): new subject, new picture, new puzzle.
+
+Rules that stay true after every fix: 71 levels per world, 2,556 total; at least 3 colours; nothing drains before
+the first move; `search` wins; mode counts per world stay roughly the same; a replaced level keeps its index, so
+players' finished-level records stay valid.
+
+## Sessions
+
+| Id | Session | Done when |
+| --- | --- | --- |
+| Q1 | Scoring tools: unified bots, fun metrics, looks metrics, reports | `lab/quality/score.js` scores all 2,556 levels in one run; `scores.csv`; histograms per mode; contact sheets of the bottom 5% on each score reviewed by Claude |
+| Q2 | Calibrate with Dan, set thresholds, pick the fix list | Dan has rated 30 levels; weights fitted; agreement reported; Dan approved the list and its size |
+| Q3 | Fix fun: re-roll puzzles | Every fun-flagged level re-rolled and above threshold; all checks pass; web build for Dan to play |
+| Q4 | Fix looks: redraw and replace pictures (may need two sessions, by world) | Every looks-flagged level redrawn or replaced and above threshold; before/after sheets reviewed by Claude and Dan |
+| Q5 | Re-score everything, final checks, ship the web build | Full re-score shows no level under threshold; finish.sh clean; Dan has played the new levels on his phone |
+
+Estimated usage: Q1 $25-45, Q2 $10-20, Q3 $20-40, Q4 $40-80, Q5 $10-20. Total about $105-205.

@@ -1,0 +1,78 @@
+# The polish bar
+
+The goal: an iPhone game that John Gruber or Marco Arment would hold up as an example of a well-made native app.
+The games they praise (Threes, Good Sudoku, The Iconfactory's Ollie's Arcade) aren't new ideas; they win on feel,
+detail and respect for the player. Every item below is checkable. A session isn't done until its items pass.
+
+Background research: Dan's Claude Doc "Sandfall: going truly native" (link in `PLAN.md`).
+
+## 1. Feel and speed
+
+- [ ] The board draws at the screen's full rate: 120 fps on ProMotion iPhones, 60 on others. A full drain on an
+      iPhone 13-class phone drops no frames (debug frame-time overlay, Dan checks on device).
+- [ ] Cold launch to a usable title screen in under 1 second on an iPhone 13. No white or blank flash, ever.
+- [ ] A pot follows the finger with no visible lag and settles with a spring, never a linear slide.
+- [ ] Every touch that changes something answers within one frame: visually, and with a haptic where iOS would give one.
+- [ ] The sand looks at least as good as the web version at rest (same pictures, same crisp grains) and better in
+      motion (lit grains, smooth falling, no flicker).
+- [ ] Sound and haptics follow the sand flow and never get annoying in a 20-minute session (Dan's judgement).
+
+## 2. Behaves like iOS
+
+- [ ] No web view anywhere in the shipping app.
+- [ ] Sheets swipe down to dismiss; pushed screens swipe back from the left edge; nothing traps the user.
+- [ ] System components where they exist (sheets, menus, toggles, share sheet, Game Center). Custom controls behave
+      like system ones: 44 pt touch targets, pressed states, VoiceOver traits.
+- [ ] iOS 26 design: Liquid Glass on buttons and bars floating over the art. With Reduce Transparency on, glass
+      becomes solid.
+- [ ] Gallery to level is a zoom: the picture grows out of its frame, and shrinks back into it when you finish.
+- [ ] Status bar and home indicator correct on every screen; nothing under the Dynamic Island; board above the
+      home indicator.
+- [ ] Respects the silent switch, other audio playing (mixes, doesn't stop Music), and Low Power Mode (still smooth,
+      may drop to 60).
+- [ ] Pauses cleanly on a call, Control Center or app switch, and resumes exactly where it was, even after iOS
+      terminates the app in the background.
+
+## 3. Accessibility
+
+- [ ] Larger Text (Dynamic Type) up to the largest accessibility size: all text outside the board scales, nothing
+      clips or overlaps.
+- [ ] Bold Text, Increase Contrast honoured.
+- [ ] Reduce Motion: zooms become crossfades; pulses stop; the sand still falls (it's the game).
+- [ ] Differentiate Without Color turns on the colour patterns automatically (the in-game toggle stays too).
+- [ ] VoiceOver: every screen and every gallery frame is navigable and labelled ("Picture 12, Snail, finished").
+      Jars and pots on the board have labels ("Red jar, half full"). Stretch goal: a level is playable with
+      VoiceOver actions.
+
+## 4. Looks right everywhere
+
+- [ ] Screenshots reviewed for every screen at iPhone SE (375x667), iPhone 16 (393x852), Pro Max (440x956),
+      iPad 11" and iPad 13" (portrait and landscape).
+- [ ] All 36 worlds reviewed on a screenshot sheet (title, gallery, one level, win) before each TestFlight build.
+- [ ] Pictures match the web version cell for cell (automated image diff on sample levels).
+- [ ] No clipped text, no placeholder text, no misaligned edges (things that should line up do, to the point).
+- [ ] Header pinned to the top in the same place on every level; the board anchored to the bottom.
+
+## 5. Correct
+
+- [ ] All 2,556 levels replay their recorded solutions to a win in the Swift engine, on every engine change (CI).
+- [ ] The engine is deterministic: same moves, same result, on every device.
+- [ ] No crash in an automated run of 300 levels (UI test), and none in TestFlight crash reports at release.
+- [ ] Web-version players (wrapper app) keep their progress when the native app replaces it.
+
+## 6. Respect
+
+- [ ] No ads, no tracking, no accounts, no network calls except Apple's (Game Center, iCloud). Privacy manifest:
+      Data Not Collected.
+- [ ] One price, everything included. No nagging for reviews (at most iOS's own prompt, rarely, after a world).
+- [ ] No timers, streaks or guilt. The game stays calm.
+- [ ] The listing says honestly how the pictures were made: drawn in code with an AI assistant, not by an image
+      generator.
+
+## 7. The details people write about
+
+- [ ] Home Screen widget (latest finished picture / world progress).
+- [ ] Share a finished picture as a short video of it draining into its jars; save to Photos.
+- [ ] App icon built in Icon Composer as glass layers, with dark and tinted versions.
+- [ ] iPad: big board, wide gallery, keyboard shortcuts (undo Cmd-Z, restart Cmd-R, pause Esc), pointer hover.
+- [ ] A 20-second screen recording of the first minute that makes someone want to play.

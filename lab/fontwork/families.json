@@ -1,0 +1,548 @@
+{
+ "Fraunces": [
+  [
+   "italic",
+   600
+  ],
+  [
+   "italic",
+   800
+  ]
+ ],
+ "Work Sans": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   500
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   800
+  ]
+ ],
+ "Oswald": [
+  [
+   "normal",
+   500
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Libre Franklin": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "DM Serif Display": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Karla": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ],
+  [
+   "normal",
+   800
+  ]
+ ],
+ "Righteous": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Nunito": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   800
+  ]
+ ],
+ "IM Fell English": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Lora": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Playfair Display": [
+  [
+   "italic",
+   700
+  ],
+  [
+   "normal",
+   800
+  ]
+ ],
+ "Source Sans 3": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Manrope": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   800
+  ]
+ ],
+ "Rubik Mono One": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Rubik": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   800
+  ]
+ ],
+ "Amatic SC": [
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Mulish": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   800
+  ]
+ ],
+ "Federo": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Cormorant Garamond": [
+  [
+   "normal",
+   500
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "UnifrakturMaguntia": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "IBM Plex Sans Condensed": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Pirata One": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Old Standard TT": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Bungee": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Uncial Antiqua": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "EB Garamond": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Caveat Brush": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Inter Tight": [
+  [
+   "normal",
+   700
+  ],
+  [
+   "normal",
+   800
+  ]
+ ],
+ "Inter": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Shrikhand": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Bangers": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Big Shoulders Display": [
+  [
+   "normal",
+   800
+  ],
+  [
+   "normal",
+   900
+  ]
+ ],
+ "Barlow": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Abril Fatface": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Cinzel Decorative": [
+  [
+   "normal",
+   700
+  ],
+  [
+   "normal",
+   900
+  ]
+ ],
+ "Marcellus SC": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Zen Old Mincho": [
+  [
+   "normal",
+   700
+  ],
+  [
+   "normal",
+   900
+  ]
+ ],
+ "Zen Kaku Gothic New": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   500
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Spectral": [
+  [
+   "italic",
+   500
+  ],
+  [
+   "italic",
+   700
+  ]
+ ],
+ "Syncopate": [
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Jost": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   500
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ],
+  [
+   "normal",
+   800
+  ]
+ ],
+ "Bodoni Moda": [
+  [
+   "italic",
+   500
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Archivo Black": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Archivo": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Fredoka": [
+  [
+   "normal",
+   500
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Permanent Marker": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Russo One": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Roboto Condensed": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ]
+ ],
+ "Outfit": [
+  [
+   "normal",
+   300
+  ],
+  [
+   "normal",
+   500
+  ]
+ ],
+ "Syne": [
+  [
+   "normal",
+   700
+  ],
+  [
+   "normal",
+   800
+  ]
+ ],
+ "Shippori Mincho B1": [
+  [
+   "normal",
+   700
+  ],
+  [
+   "normal",
+   800
+  ]
+ ],
+ "Limelight": [
+  [
+   "normal",
+   400
+  ]
+ ],
+ "Josefin Sans": [
+  [
+   "normal",
+   400
+  ],
+  [
+   "normal",
+   600
+  ],
+  [
+   "normal",
+   700
+  ]
+ ]
+}

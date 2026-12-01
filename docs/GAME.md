@@ -1,0 +1,86 @@
+# Sandfall: the game and the decisions behind it
+
+The web version in `lab/sandfall.html` is the reference: when this file and the code disagree, the code wins and
+this file gets fixed.
+
+## In one paragraph
+
+Every level is a picture made of sand. Jars and pots sit under it; each jar catches one colour. Move the pots so
+every colour drains into a jar of its own, and the picture empties into the jars. It's meant to be calm: no timers,
+no lives, no pressure. Dan finds it peaceful, and that's the point.
+
+## Size
+
+- 36 worlds x 71 levels = **2,556 levels**. `PER_WORLD = 71`.
+- Each world is an art movement (Bauhaus, Ukiyo-e, Art Deco, Pop Art, Memphis, ...). The world's theme styles
+  everything in it: colours, type, the title poster, and the sand pictures themselves. `THEMES` in the code.
+- The jars and pots look the same in every world, whatever the art style (Dan's decision).
+
+## Level types
+
+| Mode | Count | How it plays |
+| --- | --- | --- |
+| belt | 771 | Jars ride a conveyor under the picture; you choose which jar goes next |
+| slide | 807 | Pots sit in a tray under the picture; slide them into place |
+| blocks | 600 | Tray with blocks in the way, like a sliding-block puzzle; each has a verified "salt" in `BLOCK_SALT` |
+| pour | 189 | Bonus level: pour colours into jars |
+| tilt | 189 | Bonus level: lean the phone to roll a jar under its colour (motion sensor in the app) |
+
+Dig and sort bonus levels were removed (Nov 30): Dan found them not fun. Their spots became ordinary belt or slide
+levels with the same pictures, so the total stays 2,556 and nobody's progress changed.
+
+Rules every level obeys (`lab/finish.sh` checks every level builds and runs; real solvability was checked per mode
+by the bots in `lab/bots/`, to be unified in session Q1):
+- At least 3 colours.
+- Solvable.
+- Nothing drains before your first move, so you can look at the picture first.
+
+## Progression
+
+- World 1 is always Bauhaus (Dan loves that art). After that the order is the player's choice.
+- Finishing a world offers 2-3 random locked worlds; you pick the next one. No stars or gems gate anything.
+  (Stars still exist in the code as a record of finished levels; Dan doesn't care about them, so they stay quiet.)
+- Inside a world, the gallery shows 71 frames in order. Bonus levels open early beside the level they used to
+  branch from. Dan may later want one-at-a-time opening; ask before changing it.
+- A shelf of jars on the title screen shows overall progress (pictures and worlds finished).
+- After a win: **Next level** is the primary button, then back to the gallery, then replay.
+
+## Screens (web version, Nov 30)
+
+- Title: the last-played world's poster, the game name, progress shelf, Play/Continue.
+- Gallery (per world): grid of framed pictures; finished in colour, open ones as grey sketches, locked frames empty,
+  the next one pulses. Bonus levels in round frames tagged Pour/Tilt. At the end: pick the next world.
+- Level: header pinned to the top (gallery button, world + level name, undo, pause), board anchored to the bottom.
+  No bottom bar, no hint button, no drain-progress bar (all removed Nov 30).
+- Pause: Resume, Restart level, How to play, Settings, Back to gallery.
+- Settings: sound, haptics, colour patterns (colour-blind), reduced motion, Game Center (app only).
+- Hints: only on the first level of each tray type, pointing at a move until you make one.
+
+## Saves (what a native app must migrate)
+
+The web game saves to localStorage; the wrapper app mirrors it to iCloud key-value storage (newest `sandfall-savedAt`
+wins). Keys all start with `sandfall-`:
+
+| Key | Holds |
+| --- | --- |
+| `sandfall-stars` | `{ "L<n>": stars }` for every finished level n (0-based global index) |
+| `sandfall-level` | last level played |
+| `sandfall-order` | worlds in the order the player unlocked them (world 0 = Bauhaus first) |
+| `sandfall-offer` | the worlds currently offered to pick from |
+| `sandfall-layout` | save-format version (migrations run on load) |
+| `sandfall-seen`, `-seen-slide`, `-seen-blocks` | tutorials already shown |
+| `sandfall-sound`, `sandfall-haptics` | toggles; other prefs are `sandfall-<pref>` = "1"/"0" |
+| `sandfall-gems`, `-gates`, `-glass`, `-owned`, `-mypics` | legacy, keep reading them, never write new meaning into them |
+
+The native app must read these (from the iCloud copy) on first launch, so wrapper-app players keep their progress.
+
+## App Store details already decided
+
+- Name: **Sandfall** for now (a list of alternatives was checked for App Store availability; no change chosen yet).
+- Bundle ID `com.tucker.sandfall`, iPhone first, portrait.
+- Icon: a big glass jar filled with sunset-coloured sand (pink layer on top) on a purple background, glare centred on
+  the glass. Source in `lab/` history; the iOS 26 version gets rebuilt as layers in Icon Composer (session N16).
+- Game Center: leaderboard `sandfall.pictures`; achievements `sandfall.pictures.{1,25,100,500,1000,all}` and
+  `sandfall.worlds.{1,5,12,all}` (`all` = 2,556 pictures / 36 worlds). Table in `ios-wrapper/README.md`.
+- Business: one price, no ads, no tracking, no accounts. Privacy: "Data Not Collected".
+- Spelling in the game is "colour".

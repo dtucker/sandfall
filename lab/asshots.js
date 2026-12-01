@@ -1,0 +1,15 @@
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 440, height: 956 }, deviceScaleFactor: 3 });
+await p.addInitScript(() => { if (sessionStorage.getItem('x')) return; sessionStorage.setItem('x', 1);
+  const st = {}; for (let i = 0; i < 30; i++) st['L' + i] = 1; for (let i = 0; i < 18; i++) st['L' + (17 * 71 + i)] = 1; for (let i = 0; i < 9; i++) st['L' + (9 * 71 + i)] = 1;
+  localStorage.setItem('sandfall-stars', JSON.stringify(st)); localStorage.setItem('sandfall-layout', '3');
+  localStorage.setItem('sandfall-order', JSON.stringify([0, 17, 9])); localStorage.setItem('sandfall-level', '30');
+  localStorage.setItem('sandfall-seen', JSON.stringify({ slide: 1, pots: 1, blocks: 1, gems: 1, belt: 1, 'lab-pour': 1, 'lab-sort': 1, 'lab-dig': 1 })); });
+await p.goto('file://' + process.cwd() + '/sf_hook.html'); await p.waitForTimeout(1200);
+const shot = async (n, fn, wait = 600) => { await p.evaluate(fn); await p.waitForTimeout(wait); await p.evaluate(() => document.querySelectorAll('#coach,.toast').forEach(e => e.hidden = true)); await p.screenshot({ path: `appstore/raw-${n}.png` }); };
+await shot(1, () => __T.openTitle());
+await shot(2, () => { document.getElementById('title').hidden = true; __T.closeMap(); __T.startLevel(71 * 17 + 18); __T.hideOverlay(); });
+await shot(3, () => { __T.startLevel(71 * 9 + 10); __T.hideOverlay(); });
+await shot(4, () => { __T.openMap(17, 'world'); });
+await shot(5, () => { __T.openMap(null, 'worlds'); });
+await b.close(); })();
