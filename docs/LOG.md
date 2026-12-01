@@ -111,3 +111,14 @@ Decisions:
 Next: Q3. Start with the mode changes Dan asked for, then the start-pot audit across all levels, then re-roll the
 fun list. Then build the web file for Dan.
 Dan chose cut 25: 572 levels on the fix list (553 redraw, 14 re-roll, 5 replace). Q4 may need three sessions.
+
+## 2026-12-01  Q3  Fix fun  (In progress)
+Done:
+- Belt always shows 3 rows of jars: waiting rows drawn at 72% size (`QS`, `qRowY`, `qScale`) and 72% opacity, so
+  they fit on SE through iPad without dropping a row. Screenshots checked at 4 sizes.
+- Start-pot rule: at level start, if no front jar can drink, the nearest usable jar moves to the front of its line.
+  `quality/startpot.js` audit: 42 belt levels failed before, 0 after (slide/blocks never failed).
+- Pour: an empty colour stays empty (sel = -1, "PICK A COLOR"); no auto switch.
+- Tilt: sloped bottom corners (edge 14, like trays), no sideways creep; pot starts centred.
+- `LEVEL_SALT` (belt/slide) beside `BLOCK_SALT`; `quality/reroll.js` tries salts and scores fun parts.
+Next: pick re-rolls (keep only clear gains), finish.sh, screenshots, phone file for Dan.

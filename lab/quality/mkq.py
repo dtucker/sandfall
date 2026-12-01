@@ -5,7 +5,7 @@ import os
 here = os.path.dirname(os.path.abspath(__file__))
 s = open(os.path.join(here, '..', 't36b.js')).read()
 inj = '''globalThis.Q={restore,snapshot,artFor,worldOf,indexIn,THEMES,WORLDS,mapLabDef,labPictureFor,levelFeatures,
- seedId,PER_WORLD,GW,GH,GC,TYPES,BLOCK_SALT,beltWidth,
+ seedId,PER_WORLD,LEVEL_SALT,BLOCK_SALT,GW,GH,GC,TYPES,BLOCK_SALT,beltWidth,
  get sandHeld(){return sandHeld}, set sandHeld(v){sandHeld=v},
  get art(){return art}, get totalGrains(){return totalGrains}, get colTotal(){return colTotal},
  get remC(){return remC}, get pieces(){return pieces}, get queues(){return queues}, get belt(){return belt},
