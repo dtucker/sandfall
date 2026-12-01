@@ -4851,7 +4851,8 @@ const pourMode = {
         const x = Math.max(0, Math.min(GW - 1, Math.round(L.spout + (Math.random() * 7 - 3))));
         if (putGrain(L.S, newGrain(L.sel, x, 0))) { L.left[L.sel]--; } else break;
       }
-      if (L.left[L.sel] <= 0) { this.tools(L); const nx = L.left.findIndex(v => v > 0); if (nx >= 0) L.sel = nx; }
+      // an empty colour stays empty: the player picks the next one (Dan, Q2)
+      if (L.left[L.sel] <= 0) { L.sel = -1; L.pouring = false; this.tools(L); }
       if ((L.t * 60 | 0) % 8 === 0) labStatus();
     }
     // all the sand is in and has settled: score it
@@ -4880,7 +4881,9 @@ const pourMode = {
     const ty = POUR_TOP / GH * P;
     c.strokeStyle = 'rgba(21,21,21,.35)'; c.setLineDash([4, 6]); c.beginPath(); c.moveTo(0, ty); c.lineTo(P, ty); c.stroke(); c.setLineDash([]);
     c.restore();
-    if (L.tool === 'pour') {
+    if (L.tool === 'pour' && L.sel < 0 && L.left.some(v => v > 0)) {
+      c.fillStyle = CV.ink; c.font = '600 11px Jost, Futura, sans-serif'; c.textAlign = 'center'; c.fillText('PICK A COLOR', L.spout / GW * P, 32);
+    } else if (L.tool === 'pour' && L.sel >= 0) {
       const sx = L.spout / GW * P, col = L.art.pal[L.art.keys[L.sel]];
       c.fillStyle = col; c.strokeStyle = CV.ink; c.lineWidth = 2;
       c.beginPath(); c.moveTo(sx - 16, 0); c.lineTo(sx + 16, 0); c.lineTo(sx + 4, 16); c.lineTo(sx - 4, 16); c.closePath(); c.fill(); c.stroke();
@@ -5066,7 +5069,10 @@ function askTilt(after) {
 }
 const tiltMode = {
   start(L) {
-    const S = L.S = newSand();
+    // sloped corners at the bottom, sized like the main levels' (Dan, Q2), so sand slides in toward the pot
+    const edge = 14, depth = Array.from({ length: GW }, (_, x) => 2 * Math.max(0, Math.ceil(edge - (Math.min(x, GW - 1 - x) + 0.5))));
+    const S = L.S = newSand(depth);
+    S.flow = new Int8Array(GW);
     fillFrom(S, L.art, 0, 0, GW, GH);
     L.total = sandCountIn(S);
     // pots: each color's sand split into pots of about the same size, in a mixed-up line
@@ -5079,7 +5085,7 @@ const tiltMode = {
     this.next(L);
     this.tools(L);
   },
-  next(L) { L.pot = L.queue.shift() || null; L.x = POT_W / 2 + 4; L.v = 0; L.trip = 0; L.pop = 0; L.win = 0; L.winT = 0; },
+  next(L) { L.pot = L.queue.shift() || null; L.x = GW / 2; L.v = 0; L.trip = 0; L.pop = 0; L.win = 0; L.winT = 0; },
   tools(L) {
     const items = [btn('Send back', () => this.sendBack(L), 'labtool'), btn('Restart', () => openLab(L.i, L.d), 'labtool')];
     const D = window.DeviceOrientationEvent;
