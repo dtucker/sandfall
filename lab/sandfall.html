@@ -2296,6 +2296,14 @@ function startLevel(n, opts) {
       const j = newJar(jd.c, jd.cap, 0, jd.type); j.home = qi;
       queues[qi].push(j);
     });
+    // A usable jar always starts at the front of some line (Dan, Q2): bring the nearest jar whose colour is
+    // already at the bottom of the picture to the front of its own line. Order never decides a belt level.
+    const ex = exposedSet(cols), use = j => j.c < 0 ? ex.size > 0 : ex.has(j.c);
+    if (!queues.some(q => q.length && use(q[0]))) {
+      let best = null;
+      queues.forEach((q, qi) => q.forEach((j, r) => { if (use(j) && (!best || r < best.r)) best = { qi, r }; }));
+      if (best) { const q = queues[best.qi]; q.unshift(q.splice(best.r, 1)[0]); }
+    }
   }
   placeLevelGem(n);
   const jarCount = queues.flat().length + pieces.filter(p => p.jar).length;
@@ -2631,17 +2639,21 @@ function dims(W, k = 1, qRows = 3) {
   const slotTop = drainY + W * 0.04;
   const railY = slotTop + jh;
   const qTop = railY + 34;
-  const H = qTop + qRows * (jh + 9) + 22;
+  const H = qTop + qRowY(jh, qRows) + 22;
   return { pad, top, P, jw, jh, drainY, slotTop, railY, qTop, H, qRows };
 }
+// Belt queue rows: the front row is full size; waiting rows are drawn at QS so three rows fit on every
+// screen (Dan: seeing three rows of jars ahead makes it plain which colours are coming).
+const QS = 0.72;
+const qRowY = (jh, r) => r <= 0 ? 0 : (jh + 9) + (r - 1) * (jh * QS + 7);
+const qScale = (y) => { const d = y - L.qTop, r1 = qRowY(L.jh, 1); return d <= 0 ? 1 : d >= r1 ? QS : 1 - (1 - QS) * d / r1; };
 function layout() {
   // the board takes the whole stage: as wide as it can be while its full height still fits
   const st = $('stage'), num = (v, d) => typeof v === 'number' && v > 0 ? v : d, availW = num(st.clientWidth, 360), availH = num(st.clientHeight, 600);
   let W = Math.floor(Math.min(availW, 720)), k = 1, qr = 3;
-  // too tall: on belts first show one less waiting row, then squash the jars a little (never below 85%,
-  // so they keep their shape), and only then shrink the whole board
+  // too tall: squash the jars a little (never below 85%, so they keep their shape), and only then shrink
+  // the whole board. Belts always show three rows of jars
   const KMIN = 0.85, fit = (W, k) => dims(W, k, qr).H <= availH + 0.5;
-  if (mode === 'belt' && !fit(W, 1)) qr = 2;
   if (!fit(W, 1)) {
     const h1 = dims(W, 1, qr), h0 = dims(W, KMIN, qr);
     k = h1.H === h0.H ? 1 : Math.max(KMIN, 1 - (1 - KMIN) * (h1.H - availH) / (h1.H - h0.H));
@@ -2673,7 +2685,7 @@ function jarBox(j) {
 const qX = q => L.W * (q + 0.5) / QC;
 function setTargets(snap) {
   queues.forEach((q, qi) => q.forEach((j, r) => {
-    j.tx = qX(qi); j.ty = L.qTop + Math.min(r, L.qRows || 3) * (L.jh + 9);
+    j.tx = qX(qi); j.ty = L.qTop + qRowY(L.jh, Math.min(r, L.qRows || 3));
     if (snap) { j.px = j.tx; j.py = j.ty; }
   }));
   pending.forEach((j, i) => { j.tx = beltX(ENTRY) + i * 6; j.ty = L.slotTop - i * 6; if (snap) { j.px = j.tx; j.py = j.ty; } });
@@ -6603,12 +6615,14 @@ function render() {
   queues.forEach((q, qi) => {
     const QR = L.qRows || 3;
     for (let r = Math.min(q.length, QR) - 1; r >= 0; r--) {
-      const j = q[r];
-      paintJar(j, j.px, j.py, j.got / j.cap, r === 0 ? 1 : 0.42);
+      const j = q[r], sc = qScale(j.py);
+      if (sc < 1) { ctx.save(); ctx.translate(j.px, j.py); ctx.scale(sc, sc); ctx.translate(-j.px, -j.py); }
+      paintJar(j, j.px, j.py, j.got / j.cap, r === 0 ? 1 : 0.72);
+      if (sc < 1) ctx.restore();
     }
     if (q.length > QR) {
       ctx.fillStyle = CV.text;
-      ctx.fillText(`+${q.length - QR} MORE`, qX(qi), L.qTop + QR * (L.jh + 9) - 2);
+      ctx.fillText(`+${q.length - QR} MORE`, qX(qi), L.qTop + qRowY(L.jh, QR) - 2);
     }
   });
 }
