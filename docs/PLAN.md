@@ -17,9 +17,9 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | --- | --- | --- | --- | --- | --- |
 | N0 | Home base: repo, docs, plan | Setup | Done | Connect GitHub to Claude; create the repo | $5-10 |
 | Q1 | Level scoring tools: fun + looks | 0 Levels | Done | none | $25-45 |
-| Q2 | Calibrate with Dan, set thresholds, fix list | 0 Levels | Blocked on Dan | Rate 30 levels (about 20 min) | $10-20 |
-| Q3 | Fix fun: re-roll weak puzzles | 0 Levels | Not started | Play the new web build | $20-40 |
-| Q4 | Fix looks: redraw and replace pictures | 0 Levels | Not started | Review before/after sheets | $40-80 |
+| Q2 | Calibrate with Dan, set thresholds, fix list | 0 Levels | Done | Rate 30 levels (about 20 min) | $10-20 |
+| Q3 | Fix fun: Dan's mode changes (belt 3 rows, pour, tilt), start-pot audit, re-roll weak puzzles | 0 Levels | Not started | Play the new web build | $25-45 |
+| Q4 | Fix looks: redraw ~430 pictures (richness cut), drop dirt strips | 0 Levels | Not started | Confirm the cut (20 or 25); review before/after sheets | $60-120 |
 | Q5 | Re-score all, final checks, ship web build | 0 Levels | Not started | Play on phone | $10-20 |
 | N1 | Native project skeleton + CI | 1 Board | Not started | Confirm iOS 26 minimum | $15-30 |
 | N2 | Export levels, pictures, themes, golden fixtures | 1 Board | Not started | none | $20-40 |

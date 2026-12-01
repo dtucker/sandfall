@@ -84,3 +84,13 @@ The native app must read these (from the iCloud copy) on first launch, so wrappe
   `sandfall.worlds.{1,5,12,all}` (`all` = 2,556 pictures / 36 worlds). Table in `ios-wrapper/README.md`.
 - Business: one price, no ads, no tracking, no accounts. Privacy: "Data Not Collected".
 - Spelling in the game is "colour".
+
+## Decisions from Dan's level ratings (Q2, 2026-12-01)
+
+- Slide end-sweep: keep it as it is (the last grains drain when you slide a pot along the top). No auto sweep.
+- Belt: show 3 rows of pots, so the player can see which colours are coming (Dan's suggestion). Every level must
+  have at least one usable pot visible at the start.
+- Pour: never switch colour by itself when a pot runs out; the player always picks the next colour.
+- Tilt: add the bottom-left and bottom-right sand corners the other modes have; jars start in the middle, not the left.
+- Pictures: drop the dirt strips that appear at the bottom of some levels.
+- Easy levels are fine. Peaceful beats clever; don't re-roll a level just because the bots find it trivial.

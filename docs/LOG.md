@@ -74,7 +74,7 @@ Open / next:
 Needs from Dan:
 - Q2 needs about 20 minutes of rating. And: should the slide end-sweep go (bigger scrap sweep)?
 
-## 2026-12-01  Q2  Calibrate with Dan  (Blocked on Dan: ratings)
+## 2026-12-01  Q2  Calibrate with Dan  (Done)
 Done:
 - `quality/pick.py`: 30 levels to rate (Latin hypercube over fun x looks per mode, extremes included, 1 pour, 1 tilt,
   2 eye-flagged), in `quality/rate-levels.json`.
@@ -96,3 +96,18 @@ Open / next (when Dan has rated):
 - Record the end-sweep answer in GAME.md; if "yes", add the bigger scrap sweep to Q3.
 Needs from Dan:
 - Rate the 30 levels on the page (about 20 minutes), including the end-sweep question at the end.
+
+### Q2, second half (Dan rated all 30; end-sweep answer: no)
+Done:
+- Fit: Q1 looks score agreed -0.10 with Dan; fun +0.35. New `richness` looks score (`quality/artfeat.py`,
+  no fitted weights) agrees +0.68. Fun weights left as they were.
+- `quality/fixlist.py` -> `quality/fixlist.csv`: 430 levels at cut 20 (411 redraw, 14 re-roll, 5 replace).
+  Threshold sheet reviewed: below ~18 the pictures are clearly sparse; 18-28 mixed; 45+ look good.
+- Dan's notes turned into rules in GAME.md (belt 3 rows + start pot, pour picks colour, tilt corners/centre,
+  no dirt strips, keep end-sweep, easy is fine).
+Decisions:
+- Looks cut defaults to 20 (Q4 budget raised to $60-120); Dan can move it to 25.
+- Fun re-rolls only for real friction, not for `trivial`.
+Next: Q3. Start with the mode changes Dan asked for, then the start-pot audit across all levels, then re-roll the
+fun list. Then build the web file for Dan.
+Needs from Dan: confirm the looks cut (20, about 430 pictures, or 25, about 570).

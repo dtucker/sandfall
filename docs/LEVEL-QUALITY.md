@@ -73,7 +73,28 @@ Scores are hidden on the page so they can't sway Dan. The sheet opens on every w
 the Rate button. The last screen also asks the slide end-sweep question. If Dan's db isn't reachable the page keeps
 ratings in localStorage only; then ask him to read the numbers from the page's summary.
 
-## Fun score (0-100), per level
+## Q2 result: what Dan's 30 ratings showed (2026-12-01)
+
+| Score | Agreement with Dan (Spearman, 28 main-mode levels) | Decision |
+| --- | --- | --- |
+| Q1 looks score | -0.10 | Not used to rank. Its metrics stay as hard flags only |
+| `richness` (new) | +0.68 | The looks ranking. Equal-weight percentiles of colour entropy, edge density, palette size and (inverted) background share, from `art/hi_all.json.gz` (`quality/artfeat.py`). No fitted weights, so no overfitting on 30 ratings |
+| Q1 fun score | +0.35 (fitted: +0.38 held out) | Kept as is; not worth refitting. Used only for the extreme bottom (fun < 35) |
+
+- Dan rated fun 4-5 on almost every level, including ones the bots call `trivial` (155: Dan 5). Easy is fine: the
+  game is meant to be peaceful. Low fun came from friction: no usable pot visible at the start (2419), too many
+  mixed colours on a long slide level (1073), and 1809 (blocks, no note).
+- Low looks came from sparse pictures (few colours, big empty background) and from pictures that don't read as their
+  subject (969 key, 554 monkey, 1959, 775). Richness catches the first kind; the second needs eyes.
+- Ratings are in `quality/ratings.json`; the artifact keeps the originals.
+
+Fix list (`python3 quality/fixlist.py [cut]` -> `quality/fixlist.csv`, with reason per level):
+- Looks: richness < cut (default 20: about 410 pictures, 16%; cut 25 would be about 550), Dan looks <= 2, Claude
+  eye flags. Redraw these in Q4. Richness is low in whole worlds (Sports Day, Haunted Hollow, Outback, Sky Islands,
+  Under the Sea, Frozen North, Rainy Day): redraw with more colours and less empty background, not a new style.
+- Fun: fun < 35 plus Dan fun <= 2 (19 levels), plus Q3's start-pot audit.
+- Sample sheet around the cut: `quality/out/threshold-sheet.png` (rebuild with fixlist.py).
+
 
 Fun in a calm puzzle = a few real choices, an "aha" now and then, little waiting, little busywork, and variety.
 Each metric is normalised 0-1 *within its mode* (a belt level is compared with belt levels), then weighted.
