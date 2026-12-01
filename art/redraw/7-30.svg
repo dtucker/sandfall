@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Harvest Moon: a huge orange moon over haystacks and a barn at night -->
+<rect width="192" height="192" fill="#263a5a"/>
+<g fill="#f4efe2"><circle cx="20" cy="20" r="2"/><circle cx="60" cy="40" r="2"/><circle cx="170" cy="20" r="2"/><circle cx="150" cy="90" r="2"/></g>
+<circle cx="110" cy="70" r="44" fill="#e8a040"/>
+<g fill="#d08a30"><circle cx="96" cy="58" r="8"/><circle cx="124" cy="84" r="10"/></g>
+<path d="M0 130 C40 120 90 132 140 124 C164 120 180 122 192 122 V192 H0Z" fill="#3a5a3a"/>
+<path d="M0 160 C50 150 120 166 192 154 V192 H0Z" fill="#2a4a2a"/>
+<rect x="130" y="100" width="50" height="40" fill="#8a2a22"/><path d="M126 102 L155 80 L184 102Z" fill="#5a1a16"/><rect x="148" y="116" width="14" height="24" fill="#e8c060"/>
+<g fill="#e8c060"><path d="M20 160 C20 136 50 136 50 160Z"/><path d="M56 166 C56 140 90 140 90 166Z"/><path d="M96 158 C96 140 120 140 120 158Z"/></g>
+<path d="M28 150 H44 M64 154 H84 M102 150 H116" stroke="#b8902a" stroke-width="3"/>
+</svg>

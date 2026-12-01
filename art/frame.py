@@ -36,7 +36,10 @@ THEMES = {
         + ''.join(f'<path d="M{x} {28 + r.randint(0, 6)} L{x + 6} {54 + r.randint(0, 16)} L{x + 12} {30}Z" fill="#4a4038"/>' for x in (20, 70, 120, 168))
         + ''.join(f'<path d="M{x} 176 L{x + 8} {136 - r.randint(0, 20)} L{x + 16} 176Z" fill="#8fd0e0"/>' for x in (r.randint(2, 18), r.randint(160, 174)))
         + hills('#4a4038', 172, 4, r),
-    'farm': lambda r, bg, dark: f'<rect width="192" height="40" fill="#a8d4ec"/>' + hills('#7ab050', 150, 6, r) + hills('#5a9040', 172, 4, r)
+    'farm': lambda r, bg, dark: '<rect width="192" height="192" fill="#a8d4ec"/><circle cx="160" cy="34" r="16" fill="#f2d43a"/>'
+        + hills('#9ac070', 110, 8, r)
+        + (f'<g transform="translate({r.choice([6, 140])} 66)"><rect y="18" width="46" height="34" fill="#b8332a"/><path d="M-4 20 L23 0 L50 20Z" fill="#f4efe2"/><rect x="16" y="32" width="14" height="20" fill="#f4efe2"/></g>')
+        + hills('#7ab050', 150, 6, r) + hills('#5a9040', 172, 4, r)
         + ''.join(f'<rect x="{x}" y="150" width="6" height="28" fill="#f4efe2"/>' for x in range(4, 192, 28))
         + '<path d="M0 158 H192 M0 168 H192" stroke="#f4efe2" stroke-width="3"/>',
     'town': lambda r, bg, dark: ''.join(f'<rect x="{x}" y="{168 - h}" width="{w}" height="{h}" fill="{c}"/>' for x, w, h, c in
