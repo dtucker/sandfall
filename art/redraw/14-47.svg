@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Skeleton Key, Pirate Cove: a big old brass key lying across a treasure map -->
+<rect width="192" height="192" fill="#e8d9b0"/>
+<path d="M0 0 H70 C60 30 30 40 0 44Z M192 140 C160 146 140 170 136 192 H192Z" fill="#4a7fa8"/>
+<path d="M0 150 C30 140 50 160 60 192 H0Z M120 0 H192 V40 C170 50 140 30 120 0Z" fill="#4a7fa8"/>
+<path d="M18 160 C26 150 40 154 42 168 C34 176 20 174 18 160Z M150 12 C160 6 176 12 172 24 C162 30 150 24 150 12Z M128 132 C140 124 160 130 156 146 C146 156 128 150 128 132Z" fill="#6a9a4a"/>
+<path d="M30 30 L34 42 L46 46 L34 50 L30 62 L26 50 L14 46 L26 42Z" fill="#5a3a1a"/>
+<path d="M20 70 C40 60 60 80 80 70 M110 40 C130 50 150 30 170 44 M30 120 C50 110 64 130 90 124 M120 160 C100 150 90 170 70 168" stroke="#4a7fa8" stroke-width="6" fill="none" stroke-dasharray="6 5"/>
+<path d="M150 96 L164 110 M164 96 L150 110" stroke="#5a3a1a" stroke-width="7"/>
+<!-- key, drawn diagonally: bow (ring with clover), shank, bit with teeth -->
+<g transform="rotate(-35 96 96)">
+<circle cx="52" cy="96" r="30" fill="#5a3a1a"/>
+<circle cx="52" cy="96" r="25" fill="#d9a62e"/>
+<circle cx="52" cy="82" r="8" fill="#e8d9b0"/><circle cx="52" cy="110" r="8" fill="#e8d9b0"/>
+<circle cx="38" cy="96" r="8" fill="#e8d9b0"/><circle cx="66" cy="96" r="8" fill="#e8d9b0"/>
+<circle cx="52" cy="96" r="5" fill="#5a3a1a"/>
+<rect x="80" y="88" width="10" height="16" fill="#5a3a1a"/>
+<rect x="84" y="90" width="92" height="12" fill="#5a3a1a"/>
+<rect x="84" y="92" width="90" height="8" fill="#d9a62e"/>
+<rect x="88" y="86" width="6" height="20" rx="2" fill="#d9a62e"/>
+<path d="M146 100 H176 V132 H168 V120 H162 V128 H154 V114 H146Z" fill="#5a3a1a"/>
+<path d="M149 102 H173 V129 H171 V117 H159 V125 H157 V111 H149Z" fill="#d9a62e"/>
+</g>
+</svg>

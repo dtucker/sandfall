@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Archelon, Dino Valley: a giant prehistoric sea turtle swimming over seaweed -->
+<rect width="192" height="192" fill="#2f6f8f"/>
+<path d="M0 0 H192 V36 C150 46 120 26 80 36 C50 44 20 30 0 38Z" fill="#5fa0b5"/>
+<path d="M0 192 V170 C40 160 80 176 120 166 C150 160 172 170 192 166 V192Z" fill="#c9b37a"/>
+<path d="M18 192 C10 170 26 156 18 136 C30 150 30 170 26 192Z M168 192 C176 168 160 158 170 134 C182 152 178 170 176 192Z" fill="#3d6b3a"/>
+<!-- flippers -->
+<path d="M70 98 C44 72 18 66 8 70 C22 84 40 104 66 112Z M120 98 C150 70 176 70 186 76 C170 88 150 108 124 114Z" fill="#8a9a6a"/>
+<path d="M66 138 C46 150 34 164 34 172 C52 166 66 156 76 146Z M124 138 C144 150 154 164 154 172 C138 166 124 156 114 146Z" fill="#8a9a6a"/>
+<!-- head -->
+<path d="M84 74 C80 54 88 40 96 40 C104 40 112 54 108 74Z" fill="#8a9a6a"/>
+<circle cx="90" cy="54" r="2.5" fill="#6b4a32"/><circle cx="102" cy="54" r="2.5" fill="#6b4a32"/>
+<path d="M92 44 L96 38 L100 44Z" fill="#6b4a32"/>
+<!-- shell -->
+<ellipse cx="96" cy="118" rx="42" ry="50" fill="#6b4a32"/>
+<path d="M96 72 L110 92 L96 112 L82 92Z M96 116 L110 136 L96 158 L82 136Z M66 98 L80 110 L74 132 L60 120Z M126 98 L112 110 L118 132 L132 120Z" fill="#a87a4a"/>
+<g fill="#5fa0b5"><circle cx="150" cy="50" r="4"/><circle cx="158" cy="38" r="3"/><circle cx="40" cy="120" r="3"/><circle cx="34" cy="108" r="2.5"/></g>
+</svg>

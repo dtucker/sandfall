@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Hay Bale, Farmyard: two big round bales in a stubble field, red barn behind -->
+<rect width="192" height="192" fill="#c9e0ec"/>
+<path d="M118 92 V56 L144 36 L170 56 V92Z" fill="#b8332a"/>
+<path d="M114 58 L144 34 L174 58 L170 60 L144 40 L118 60Z" fill="#f4efe2"/>
+<rect x="134" y="66" width="20" height="26" fill="#f4efe2"/><path d="M134 66 L154 92 M154 66 L134 92" stroke="#b8332a" stroke-width="3"/>
+<rect y="88" width="192" height="104" fill="#6aa04a"/>
+<path d="M0 120 L192 108 V192 H0Z" fill="#c9a24a"/>
+<g stroke="#b6873a" stroke-width="2"><path d="M10 150 L14 140 M30 170 L34 160 M150 160 L154 150 M170 140 L174 130 M120 180 L124 170"/></g>
+<!-- big bale, round face toward us -->
+<circle cx="74" cy="122" r="46" fill="#e8c04a"/>
+<circle cx="74" cy="122" r="46" fill="none" stroke="#b6873a" stroke-width="4"/>
+<path d="M74 122 m-34 0 a34 34 0 1 1 68 0 a34 34 0 1 1 -68 0 M74 122 m-22 0 a22 22 0 1 1 44 0 a22 22 0 1 1 -44 0 M74 122 m-10 0 a10 10 0 1 1 20 0 a10 10 0 1 1 -20 0" fill="none" stroke="#b6873a" stroke-width="3"/>
+<!-- second bale, side view -->
+<rect x="120" y="112" width="58" height="48" rx="20" fill="#e8c04a"/>
+<path d="M134 112 V160 M164 112 V160" stroke="#b8332a" stroke-width="4"/>
+<path d="M120 150 C140 158 160 158 178 150 V156 C160 164 140 164 120 156Z" fill="#b6873a"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Gibbon, Jungle: friendly gibbon hanging from a branch, framed by leaves -->
+<rect width="192" height="192" fill="#c9cf9a"/>
+<path d="M0 0 H192 V40 C150 30 120 52 96 44 C70 36 40 50 0 38Z" fill="#8fb060"/>
+<path d="M-4 40 C40 28 120 22 196 34 L196 44 C120 32 40 38 -4 50Z" fill="#6b4a2e"/>
+<!-- arms up to branch -->
+<path d="M70 40 C66 60 74 86 82 100 L92 96 C84 80 80 60 82 40Z" fill="#3b2a20"/>
+<path d="M122 40 C126 60 118 86 110 100 L100 96 C108 80 112 60 110 40Z" fill="#3b2a20"/>
+<circle cx="76" cy="40" r="8" fill="#3b2a20"/><circle cx="116" cy="40" r="8" fill="#3b2a20"/>
+<!-- body -->
+<ellipse cx="96" cy="128" rx="28" ry="34" fill="#3b2a20"/>
+<path d="M78 152 C70 166 66 176 72 184 L82 182 C80 172 86 162 90 156Z M114 152 C122 166 126 176 120 184 L110 182 C112 172 106 162 102 156Z" fill="#3b2a20"/>
+<!-- head with pale face ring -->
+<circle cx="96" cy="92" r="26" fill="#3b2a20"/>
+<circle cx="96" cy="94" r="19" fill="#e2bf94"/>
+<ellipse cx="96" cy="96" rx="13" ry="12" fill="#3b2a20"/>
+<ellipse cx="96" cy="100" rx="9" ry="6" fill="#e2bf94"/>
+<circle cx="90" cy="91" r="3" fill="#e2bf94"/><circle cx="102" cy="91" r="3" fill="#e2bf94"/>
+<!-- belly -->
+<ellipse cx="96" cy="132" rx="15" ry="20" fill="#6b4a2e"/>
+<!-- leaves -->
+<g fill="#2f6b2a">
+<path d="M0 120 C20 108 40 116 46 132 C30 140 10 136 0 128Z"/><path d="M0 160 C24 150 44 160 48 178 C28 184 8 178 0 170Z"/>
+<path d="M192 112 C170 102 150 110 146 126 C162 134 182 130 192 122Z"/><path d="M192 156 C168 148 148 158 146 176 C166 182 186 176 192 168Z"/>
+<path d="M30 192 C40 176 60 172 70 186 L70 192Z"/><path d="M162 192 C152 176 132 172 122 186 L122 192Z"/>
+</g>
+<g fill="#5f9a3a">
+<path d="M6 92 C22 84 36 90 40 102 C26 108 12 104 6 98Z"/><path d="M186 84 C170 78 156 84 152 96 C166 102 180 98 186 90Z"/>
+<path d="M140 50 C150 62 166 64 174 56 C166 46 150 44 140 50Z"/><path d="M52 50 C42 62 26 64 18 56 C26 46 42 44 52 50Z"/>
+</g>
+</svg>

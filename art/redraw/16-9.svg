@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Knight's Sword, Castle Kingdom: a sword over a two-colour shield; big, clear colour areas -->
+<rect width="192" height="192" fill="#c8371e"/>
+<path d="M0 0 H192 V24 H0Z M0 168 H192 V192 H0Z" fill="#2a2220"/>
+<path d="M36 36 H156 V100 C156 140 126 162 96 174 C66 162 36 140 36 100Z" fill="#e0b22a"/>
+<path d="M44 44 H96 V164 C70 152 44 132 44 100Z" fill="#2a4a9a"/>
+<path d="M96 44 H148 V100 C148 132 122 152 96 164Z" fill="#f2ead8"/>
+<!-- sword -->
+<path d="M90 10 L96 2 L102 10 V122 H90Z" fill="#cfd6dc"/>
+<rect x="62" y="120" width="68" height="12" rx="3" fill="#e0b22a"/>
+<rect x="62" y="120" width="68" height="12" rx="3" fill="none" stroke="#2a2220" stroke-width="2"/>
+<rect x="90" y="132" width="12" height="30" fill="#2a2220"/>
+<circle cx="96" cy="170" r="9" fill="#e0b22a"/>
+</svg>

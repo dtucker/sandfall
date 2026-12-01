@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Foggy Window Drawing, Rainy Day: a fogged window with a smiley and a heart drawn by finger -->
+<rect width="192" height="192" fill="#4b4e7a"/>
+<rect x="18" y="14" width="156" height="150" fill="#8b6a4a"/>
+<rect x="26" y="22" width="66" height="134" fill="#c7d2dc"/><rect x="100" y="22" width="66" height="134" fill="#c7d2dc"/>
+<!-- finger drawing shows the dark rainy outside through the fog -->
+<circle cx="59" cy="70" r="22" fill="none" stroke="#4a6a90" stroke-width="5"/>
+<circle cx="51" cy="64" r="3.5" fill="#4a6a90"/><circle cx="67" cy="64" r="3.5" fill="#4a6a90"/>
+<path d="M48 78 C54 86 64 86 70 78" stroke="#4a6a90" stroke-width="4" fill="none"/>
+<path d="M133 96 C133 86 118 82 118 96 C118 106 133 112 133 120 C133 112 148 106 148 96 C148 82 133 86 133 96Z" fill="none" stroke="#4a6a90" stroke-width="5"/>
+<path d="M36 124 C46 116 56 132 66 124 C76 116 82 128 86 124" stroke="#4a6a90" stroke-width="4" fill="none"/>
+<!-- drips running down -->
+<path d="M40 92 V110 M72 94 V118 M126 122 V146 M152 112 V132" stroke="#4a6a90" stroke-width="3"/>
+<!-- droplets -->
+<!-- sill and a plant -->
+<rect x="10" y="164" width="172" height="14" fill="#8b6a4a"/>
+<path d="M66 132 C56 108 72 100 78 118 C80 96 98 96 92 120 C102 104 116 112 98 134Z" fill="#5f8a4a"/>
+<path d="M62 134 H102 L98 164 H66Z" fill="#c0563a"/>
+</svg>

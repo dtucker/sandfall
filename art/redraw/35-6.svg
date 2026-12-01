@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Echidna, Outback: dusk sky, red earth, big spiny echidna with snout, spinifex -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<rect y="70" width="192" height="40" fill="#e0a060"/>
+<circle cx="150" cy="58" r="22" fill="#e0a060"/>
+<rect y="118" width="192" height="74" fill="#c4562e"/>
+<path d="M0 118 L30 104 L58 112 L92 100 L130 110 L162 98 L192 108 L192 120 L0 120Z" fill="#8a3a20"/>
+<path d="M20 150 L60 146 L70 156 L18 160Z M150 168 L182 164 L186 174 L146 176Z" fill="#8a3a20"/>
+<!-- body dome -->
+<path d="M36 146 C36 96 80 76 116 80 C146 84 160 110 162 146 Z" fill="#2b2422"/>
+<!-- spines -->
+<path d="M40 136 L30 120 L50 128 L44 108 L62 120 L62 96 L76 112 L82 88 L92 106 L102 84 L108 104 L122 84 L124 104 L140 90 L138 110 L154 102 L148 120 L164 118 L156 132 L170 136 L160 146 L40 146Z" fill="#8a5a3a"/>
+<path d="M56 140 L52 128 L64 134 L66 118 L76 130 L84 112 L90 128 L102 108 L106 126 L120 108 L120 128 L134 116 L132 132 L146 128 L142 140Z" fill="#2b2422"/>
+<!-- head and long snout -->
+<path d="M150 124 C162 116 176 122 180 132 L190 140 L188 144 L172 142 C164 148 152 146 148 138Z" fill="#8a5a3a"/>
+<circle cx="164" cy="130" r="3" fill="#2b2422"/>
+<!-- legs -->
+<rect x="56" y="144" width="12" height="12" rx="3" fill="#2b2422"/><rect x="132" y="144" width="12" height="12" rx="3" fill="#2b2422"/>
+<!-- spinifex tufts -->
+<path d="M4 182 L10 160 L14 178 L20 156 L24 178 L32 162 L32 184Z M96 186 L102 166 L106 180 L112 160 L116 182 L124 168 L124 188Z" fill="#7d8450"/>
+</svg>

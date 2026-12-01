@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Fox Statue, Cherry Blossom Garden: a stone fox guardian with a red bib under blossom branches -->
+<rect width="192" height="192" fill="#6aa38a"/>
+<path d="M0 0 C40 20 60 14 100 30 C130 40 160 30 192 40 V0Z" fill="#3b2a24"/>
+<g fill="#f2a9b8"><circle cx="20" cy="18" r="9"/><circle cx="44" cy="26" r="8"/><circle cx="74" cy="22" r="9"/><circle cx="108" cy="34" r="8"/><circle cx="140" cy="30" r="9"/><circle cx="170" cy="40" r="8"/><circle cx="10" cy="40" r="6"/><circle cx="160" cy="16" r="7"/></g>
+<rect y="164" width="192" height="28" fill="#4f7f68"/>
+<!-- pedestal -->
+<rect x="44" y="150" width="104" height="24" fill="#a8a29a"/><rect x="36" y="168" width="120" height="16" fill="#a8a29a"/>
+<!-- fox: sitting, tall ears, tail curling up -->
+<path d="M120 150 C150 140 160 110 150 84 C146 104 136 116 124 120Z" fill="#e8e2d6"/>
+<path d="M66 150 C62 120 70 100 80 92 L112 92 C122 100 130 120 126 150Z" fill="#e8e2d6"/>
+<path d="M72 96 L66 40 L88 72Z M120 96 L126 40 L104 72Z" fill="#e8e2d6"/>
+<path d="M74 72 L70 50 L84 68Z M118 72 L122 50 L108 68Z" fill="#a8a29a"/>
+<path d="M70 70 C70 56 122 56 122 70 L112 100 C104 108 88 108 80 100Z" fill="#e8e2d6"/>
+<path d="M82 80 L90 84 M110 80 L102 84" stroke="#3b2a24" stroke-width="3"/>
+<path d="M92 98 L96 102 L100 98Z" fill="#3b2a24"/>
+<!-- red bib -->
+<path d="M74 106 H118 L96 134Z" fill="#c0392b"/>
+<path d="M80 150 V134 M112 150 V134" stroke="#a8a29a" stroke-width="3"/>
+</svg>
