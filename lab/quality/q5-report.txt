@@ -1,0 +1,36 @@
+levels 2556
+looks: non-pour under 25: 0  median 56.5  (originals median 47.0 )
+fun: main-mode under 35: 19  median 59
+flag hard-fail: 4 [395, 2141, 2171, 2463]
+flag error: 0 []
+flag unplayed: 1 [2472]
+flag same-colour-jars: 94 [456, 488, 611, 612, 613, 615, 635, 636, 770, 854, 1008, 1023, 1025, 1029, 1031, 1035, 1045, 1242, 1697, 1802]
+flag near-repeat: 2 [2017, 2044]
+flag name-repeat: 2 [1069, 1826]
+bottom 15 fun:
+    395 belt   fun   0 rich   66  Supernova                    hard-fail
+   2141 blocks fun   0 rich   56  Mole                         hard-fail same-colour-jars claude-eye
+   2171 blocks fun   0 rich   34  Crystal Pendulum             hard-fail claude-eye
+   2463 blocks fun   0 rich   73  Billabong                    hard-fail
+    772 belt   fun  25 rich   70  Microraptor                  trivial
+   1806 blocks fun  28 rich   71  Sundial                      
+    943 belt   fun  29 rich   67  Rowboat Landing              
+   1895 belt   fun  30 rich   67  Sunset Pagoda                trivial same-colour-jars
+   1865 belt   fun  31 rich   55  Dango                        trivial same-colour-jars
+     21 belt   fun  32 rich   29  Wheelbarrow                  
+    617 belt   fun  32 rich   67  Snow Fort                    
+   2052 blocks fun  32 rich   85  Tram Ticket                  same-colour-jars
+    990 belt   fun  33 rich   54  Dinghy                       
+   1824 blocks fun  33 rich   67  Step Pyramid                 
+    572 belt   fun  34 rich   64  Seal                         
+bottom 10 looks (non-pour):
+    651 slide  rich   25  Popsicle
+   1261 blocks rich   25  Night Skyline
+    645 belt   rich   25  Gingerbread Man
+   2438 slide  rich   25  Rain Tank
+   1871 belt   rich   25  Blossom Butterfly
+   2443 belt   rich   25  Bottle Tree
+     42 belt   rich   25  Tricycle
+    208 belt   rich   25  Spurs
+    873 belt   rich   25  Night Scarecrow
+    973 belt   rich   25  Cannon Blast

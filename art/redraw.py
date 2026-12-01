@@ -67,11 +67,45 @@ def render(svg_path):
         elif L > 190: tgt = max(big, key=lambda j: lum(cols[j]))         # light ones the lightest
         else: tgt = min(big, key=lambda j: abs(lum(cols[j]) - L) + 0.3 * sum(abs(a - b) for a, b in zip(cols[j], cols[i])) / 3)
         out[out == i] = tgt
+    out, cols = separate(out, cols)
     used = sorted(set(out.flatten().tolist()))
     remap = {u: i for i, u in enumerate(used)}
     pal_out = {CH[remap[u]]: '#%02x%02x%02x' % cols[u] for u in used}
     rows = [''.join(CH[remap[v]] for v in r) for r in out.tolist()]
     return {'pal': pal_out, 'rows': rows}
+
+
+MIN_DE = 16   # the original pictures keep every pair of colours >= 16 apart (CIEDE2000), so jars are easy to tell apart
+
+
+def separate(out, cols):
+    """Q5: make every pair of used colours at least MIN_DE apart. Near-duplicates (< 6, usually a kept subject's
+    colour next to an almost identical scene colour) merge into the more common one when the palette has 7 colours;
+    otherwise one of the pair (the rarer first) moves lighter, darker or straight away from the other, by the
+    smallest step that clears every colour; only if nothing works do they merge."""
+    import de
+    cols = [tuple(int(v) for v in c) for c in cols]
+    for _ in range(40):
+        cnt = np.bincount(out.flatten(), minlength=len(cols)); live = [i for i in range(len(cols)) if cnt[i]]
+        pairs = sorted((de.de2000(cols[i], cols[j]), i, j) for k, i in enumerate(live) for j in live[k + 1:])
+        d, i, j = pairs[0] if pairs else (99, 0, 0)
+        if d >= MIN_DE: break
+        if cnt[i] > cnt[j]: i, j = j, i                       # i: the less common colour, the one that changes
+        others = [cols[k] for k in live if k != i]
+        if d < 6 and len(live) > 6: out[out == i] = j; continue   # a true duplicate only merges in a crowded palette
+        best = None
+        for t in np.arange(0.02, 0.81, 0.02):                    # smallest change first
+            for who, other in ((i, j), (j, i)):                  # move the rarer colour first, else the commoner
+                rest = [cols[k] for k in live if k != who]
+                v0, ov = np.array(cols[who], float), np.array(cols[other], float)
+                for tgt in (np.full(3, 255.), np.zeros(3), v0 + (v0 - ov) * 3):   # lighter, darker, straight away
+                    c = tuple(int(v) for v in np.clip(np.round(v0 + (tgt - v0) * t), 0, 255))
+                    if min(de.de2000(c, o) for o in rest) >= MIN_DE: best = (who, c); break
+                if best: break
+            if best: break
+        if best: cols[best[0]] = best[1]; continue
+        out[out == i] = j                                # no room anywhere: merge
+    return out, cols
 
 
 def png_of(a, size=192):
