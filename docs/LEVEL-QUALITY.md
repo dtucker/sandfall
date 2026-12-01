@@ -93,6 +93,8 @@ Fix list (`python3 quality/fixlist.py [cut]` -> `quality/fixlist.csv`, with reas
   eye flags. Redraw these in Q4. Richness is low in whole worlds (Sports Day, Haunted Hollow, Outback, Sky Islands,
   Under the Sea, Frozen North, Rainy Day): redraw with more colours and less empty background, not a new style.
 - Fun: fun < 35 plus Dan fun <= 2 (19 levels), plus Q3's start-pot audit.
+- Q3 added 1073 (Knight's Sword) to the redraw list: six finely mixed colours made it a chore; redraw with fewer,
+  larger colour areas.
 - Sample sheet around the cut: `quality/out/threshold-sheet.png` (rebuild with fixlist.py).
 
 

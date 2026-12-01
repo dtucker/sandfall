@@ -112,7 +112,7 @@ Next: Q3. Start with the mode changes Dan asked for, then the start-pot audit ac
 fun list. Then build the web file for Dan.
 Dan chose cut 25: 572 levels on the fix list (553 redraw, 14 re-roll, 5 replace). Q4 may need three sessions.
 
-## 2026-12-01  Q3  Fix fun  (In progress)
+## 2026-12-01  Q3  Fix fun  (Done)
 Done:
 - Belt always shows 3 rows of jars: waiting rows drawn at 72% size (`QS`, `qRowY`, `qScale`) and 72% opacity, so
   they fit on SE through iPad without dropping a row. Screenshots checked at 4 sizes.
@@ -121,4 +121,11 @@ Done:
 - Pour: an empty colour stays empty (sel = -1, "PICK A COLOR"); no auto switch.
 - Tilt: sloped bottom corners (edge 14, like trays), no sideways creep; pot starts centred.
 - `LEVEL_SALT` (belt/slide) beside `BLOCK_SALT`; `quality/reroll.js` tries salts and scores fun parts.
-Next: pick re-rolls (keep only clear gains), finish.sh, screenshots, phone file for Dan.
+- Re-rolls (`reroll.js` + `pickroll.py`, keep only if all three bots finish and fun +8): 10 of 14 kept
+  (belt 115, 818, 2029, 2258; blocks 501, 543, 1788, 1794, 1809, 1815). 182 and 1782 stayed (no better salt).
+  Blocks are slow to bot-test (minutes each), so they got 4 salts, belt/slide 12; search capped at 10 game-minutes.
+- 1073 (Dan: fun 1, "so many mixed colours"): no salt helps; the picture has 6 finely mixed colours. Moved to Q4:
+  redraw with fewer, larger colour areas.
+- finish.sh `bad []`; start-pot audit 0; tilt screenshots at 4 sizes reviewed; pour "PICK A COLOR" checked.
+Next: Q4 (redraw 553 pictures + 1073, drop dirt strips). Start by finding what draws the dirt strips.
+Needs from Dan: play the new web file (belt rows, pour, tilt) and say how it feels.

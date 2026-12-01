@@ -8,6 +8,8 @@ const { play } = require('./play');
 const { T, Q } = require('./harness');
 const [K, ...levels] = process.argv.slice(2).map(Number);
 const file = path.join(__dirname, 'out', 'reroll.jsonl');
+// resumable: (level, salt) pairs already in the file are skipped
+const have = new Set(fs.existsSync(file) ? fs.readFileSync(file, 'utf8').split('\n').filter(Boolean).map(l => { const r = JSON.parse(l); return r.n + ':' + r.salt; }) : []);
 const clamp = v => Math.max(0, Math.min(1, v)), lin = (v, bad, good) => clamp((v - bad) / (good - bad));
 const band = (v, bad0, good0, good1, bad1) => v < good0 ? lin(v, bad0, good0) : v > good1 ? lin(v, bad1, good1) : 1;
 const W = { choices: 20, thinking: 20, aha: 10, pace: 15, busywork: 10, colour: 5 };
@@ -34,10 +36,11 @@ function fun(mode, S, G, R) {
 for (const n of levels) {
   const mode = T.levelMode(n), table = mode === 'blocks' ? Q.BLOCK_SALT : Q.LEVEL_SALT, was = table[n];
   for (let salt = 0; salt <= K; salt++) {
+    if (have.has(n + ':' + salt)) continue;
     if (salt) table[n] = salt; else delete table[n];
     const t0 = Date.now(), rec = { n, mode, salt };
     try {
-      const s = play(n, 'search'), cap = Math.max(60 * 120, s.totalTicks * 2);
+      const s = play(n, 'search', { maxTicks: 60 * 600 }), cap = Math.min(60 * 600, Math.max(60 * 120, s.totalTicks * 2));
       const S = sum(s), G = sum(play(n, 'greedy', { maxTicks: cap })), R = sum(play(n, 'random', { seed: 2, maxTicks: cap }));
       T.startLevel(n);
       Object.assign(rec, { won: S.won, moves: S.moves, gWon: G.won, rWon: R.won, colours: Q.colTotal.filter(v => v).length, ...fun(mode, S, G, R) });
