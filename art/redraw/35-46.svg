@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Fairy Bread: triangles of buttered bread covered in hundreds-and-thousands, on a party plate -->
+<rect width="192" height="192" fill="#8ac8d8"/>
+<path d="M0 0 H192 V192 H0Z M16 16 V176 H176 V16Z" fill="#f2c0cc"/>
+<circle cx="96" cy="96" r="76" fill="#f4f0e6"/>
+<circle cx="96" cy="96" r="64" fill="#e6dccb"/>
+<!-- three triangles -->
+<path d="M40 70 L120 40 L100 120Z" fill="#e8c890"/><path d="M46 72 L116 46 L98 114Z" fill="#f4f0e6"/>
+<path d="M110 130 L160 70 L160 150Z" fill="#e8c890"/><path d="M116 130 L156 82 L156 146Z" fill="#f4f0e6"/>
+<path d="M40 110 L96 128 L56 166Z" fill="#e8c890"/><path d="M46 114 L90 128 L58 158Z" fill="#f4f0e6"/>
+<!-- sprinkles -->
+<g fill="#e0302a"><circle cx="70" cy="66" r="3"/><circle cx="96" cy="70" r="3"/><circle cx="84" cy="92" r="3"/><circle cx="140" cy="100" r="3"/><circle cx="148" cy="128" r="3"/><circle cx="64" cy="132" r="3"/><circle cx="72" cy="148" r="3"/></g>
+<g fill="#3a7ad0"><circle cx="80" cy="60" r="3"/><circle cx="104" cy="88" r="3"/><circle cx="62" cy="80" r="3"/><circle cx="134" cy="118" r="3"/><circle cx="150" cy="96" r="3"/><circle cx="56" cy="122" r="3"/><circle cx="80" cy="134" r="3"/></g>
+<g fill="#f2c83a"><circle cx="90" cy="56" r="3"/><circle cx="74" cy="80" r="3"/><circle cx="96" cy="104" r="3"/><circle cx="144" cy="112" r="3"/><circle cx="140" cy="136" r="3"/><circle cx="68" cy="140" r="3"/><circle cx="60" cy="152" r="3"/></g>
+<g fill="#4ab060"><circle cx="102" cy="60" r="3"/><circle cx="88" cy="78" r="3"/><circle cx="148" cy="88" r="3"/><circle cx="152" cy="140" r="3"/><circle cx="74" cy="124" r="3"/></g>
+</svg>

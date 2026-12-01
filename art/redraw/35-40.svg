@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Black Swan: a black swan gliding on a lake, red beak, reeds -->
+<rect width="192" height="192" fill="#f2c88a"/>
+<circle cx="150" cy="44" r="22" fill="#f6e0b0"/>
+<path d="M0 90 C40 82 80 92 120 84 C150 78 172 84 192 80 V96 H0Z" fill="#7d8450"/>
+<rect y="94" width="192" height="98" fill="#3f7a9a"/>
+<path d="M10 120 H60 M120 128 H180 M30 170 H90 M130 176 H176" stroke="#6aa0c0" stroke-width="4"/>
+<!-- swan body with ruffled wing -->
+<path d="M40 140 C40 120 70 110 110 112 C140 114 158 126 156 140 C150 152 120 158 90 158 C60 158 40 154 40 140Z" fill="#1d1b1a"/>
+<path d="M60 128 C76 116 100 112 124 118 L112 124 L124 130 L104 132 L114 140 L90 138 L96 146 L70 142Z" fill="#4a4a50"/>
+<!-- neck and head -->
+<path d="M128 122 C140 100 128 72 136 52 C144 36 162 38 166 50 C160 48 150 50 148 60 C142 80 156 104 142 128Z" fill="#1d1b1a"/>
+<path d="M164 48 L184 58 L166 58Z" fill="#d8302a"/>
+<circle cx="156" cy="48" r="2.5" fill="#d8302a"/>
+<!-- reflection -->
+<path d="M50 162 C80 170 120 170 150 162 C120 176 80 176 50 162Z" fill="#2a5a7a"/>
+<!-- reeds -->
+<path d="M10 96 V40 M18 96 V54 M178 96 V48 M186 96 V60" stroke="#7d8450" stroke-width="5"/>
+<path d="M7 50 h6 v-14 h-6Z M175 58 h6 v-14 h-6Z" fill="#6a4a32"/>
+</svg>

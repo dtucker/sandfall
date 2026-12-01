@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Bush Camp Tent: a canvas tent under a gum, campfire and swag at dusk -->
+<rect width="192" height="192" fill="#e0905a"/>
+<rect y="0" width="192" height="50" fill="#c86a5a"/>
+<circle cx="40" cy="70" r="20" fill="#f2c83a"/>
+<path d="M0 120 C40 110 90 122 140 112 C164 108 180 112 192 110 V192 H0Z" fill="#8a3a20"/>
+<!-- gum tree -->
+<path d="M160 120 C162 96 158 80 150 64 L158 64 C162 74 164 84 166 72 L172 72 C168 88 168 104 172 120Z" fill="#f4f0e6"/>
+<g fill="#5a7a50"><circle cx="146" cy="56" r="18"/><circle cx="168" cy="48" r="20"/><circle cx="186" cy="62" r="14"/></g>
+<!-- tent -->
+<path d="M30 160 L84 70 L138 160Z" fill="#d8c8a0"/>
+<path d="M84 70 L138 160 H112 L84 92Z" fill="#b8a07a"/>
+<path d="M72 160 L84 106 L96 160Z" fill="#3a2a20"/>
+<path d="M84 70 L84 60" stroke="#3a2a20" stroke-width="4"/>
+<!-- fire -->
+<path d="M140 170 C140 156 150 152 148 140 C156 148 160 156 162 148 C168 156 168 164 166 172Z" fill="#f2c83a"/>
+<path d="M134 174 L172 168 M138 166 L170 176" stroke="#3a2a20" stroke-width="5"/>
+</svg>

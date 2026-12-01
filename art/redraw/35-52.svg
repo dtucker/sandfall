@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Sheep Station: homestead with a red roof and windmill, sheep in the paddock -->
+<rect width="192" height="192" fill="#8ac0d8"/>
+<path d="M0 96 C40 88 80 100 120 92 C150 86 172 92 192 88 V192 H0Z" fill="#c8b070"/>
+<path d="M0 140 C40 132 90 146 140 136 C164 132 180 136 192 134 V192 H0Z" fill="#a89050"/>
+<!-- homestead -->
+<rect x="22" y="70" width="86" height="40" fill="#f4f0e6"/>
+<path d="M14 72 L40 46 H92 L116 72Z" fill="#c4362a"/>
+<rect x="18" y="86" width="94" height="6" fill="#c4362a"/>
+<g fill="#3a4a6a"><rect x="32" y="94" width="12" height="12"/><rect x="58" y="92" width="12" height="18"/><rect x="86" y="94" width="12" height="12"/></g>
+<!-- windmill -->
+<path d="M146 112 L156 40 L162 40 L172 112Z" fill="none" stroke="#5a5a5a" stroke-width="4"/>
+<circle cx="159" cy="38" r="20" fill="#9a9a9e"/><circle cx="159" cy="38" r="10" fill="#8ac0d8"/>
+<path d="M159 38 L180 46 L180 34Z" fill="#c4362a"/>
+<!-- sheep -->
+<g fill="#f4f0e6"><ellipse cx="40" cy="152" rx="18" ry="12"/><ellipse cx="96" cy="160" rx="18" ry="12"/><ellipse cx="148" cy="152" rx="18" ry="12"/><ellipse cx="70" cy="128" rx="14" ry="9"/><ellipse cx="130" cy="126" rx="14" ry="9"/></g>
+<g fill="#3a3030"><circle cx="58" cy="148" r="6"/><circle cx="114" cy="156" r="6"/><circle cx="166" cy="148" r="6"/><circle cx="84" cy="126" r="5"/><circle cx="144" cy="124" r="5"/></g>
+<path d="M0 118 H192" stroke="#8a5a3a" stroke-width="3"/>
+</svg>

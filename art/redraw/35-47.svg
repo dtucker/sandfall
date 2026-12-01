@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Pavlova: a tall pavlova piled with cream, strawberries, kiwi and passionfruit -->
+<rect width="192" height="192" fill="#f2c0cc"/>
+<path d="M0 120 H192 V192 H0Z" fill="#8ac8d8"/>
+<ellipse cx="96" cy="160" rx="84" ry="18" fill="#f4f0e6"/>
+<!-- meringue base -->
+<path d="M30 150 C26 120 30 96 40 92 H152 C162 96 166 120 162 150 C140 160 52 160 30 150Z" fill="#f4e8c8"/>
+<path d="M40 104 C60 112 132 112 152 104 M34 126 C60 136 132 136 158 126" stroke="#e6d4a8" stroke-width="4" fill="none"/>
+<!-- cream -->
+<path d="M32 96 C26 80 46 70 58 76 C62 60 84 58 92 70 C102 56 124 58 128 74 C142 68 164 76 158 96 C130 104 60 104 32 96Z" fill="#fbfaf6"/>
+<!-- fruit -->
+<g fill="#d8302a"><path d="M50 78 C44 66 56 56 64 64 C70 72 60 84 50 78Z"/><path d="M118 66 C112 54 124 44 132 52 C138 60 128 72 118 66Z"/><path d="M144 86 C138 74 150 64 158 72 C164 80 154 92 144 86Z"/><path d="M84 56 C78 44 90 34 98 42 C104 50 94 62 84 56Z"/></g>
+<g fill="#6ab040"><circle cx="76" cy="80" r="11"/><circle cx="110" cy="84" r="11"/></g>
+<g fill="#f4f0e6"><circle cx="76" cy="80" r="4"/><circle cx="110" cy="84" r="4"/></g>
+<g fill="#f2c83a"><circle cx="96" cy="70" r="8"/><circle cx="132" cy="94" r="6"/><circle cx="60" cy="94" r="6"/></g>
+</svg>

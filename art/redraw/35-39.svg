@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Brolga Dance: two tall grey cranes dancing with wings spread, red heads, by a waterhole -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<circle cx="96" cy="60" r="40" fill="#e0a060"/>
+<path d="M0 140 C40 130 90 142 140 132 C164 128 180 132 192 130 V192 H0Z" fill="#c4562e"/>
+<ellipse cx="96" cy="168" rx="70" ry="14" fill="#5a9ab0"/>
+<!-- left brolga -->
+<path d="M22 70 C30 60 50 64 60 84 L64 100 C48 96 30 86 22 70Z" fill="#9a9a9e"/>
+<ellipse cx="62" cy="104" rx="16" ry="20" fill="#9a9a9e"/>
+<path d="M66 88 C70 70 70 52 74 40" stroke="#9a9a9e" stroke-width="6" fill="none"/>
+<circle cx="76" cy="38" r="7" fill="#d8302a"/>
+<path d="M82 36 L94 34 L82 40Z" fill="#3a3030"/>
+<path d="M58 122 L52 160 M66 122 L72 160" stroke="#3a3030" stroke-width="4"/>
+<path d="M44 96 C34 104 30 116 32 124 C42 118 50 110 54 102Z" fill="#3a3030"/>
+<!-- right brolga -->
+<path d="M170 64 C160 56 140 62 132 82 L128 98 C144 94 162 82 170 64Z" fill="#9a9a9e"/>
+<ellipse cx="130" cy="104" rx="16" ry="20" fill="#9a9a9e"/>
+<path d="M126 88 C120 72 120 56 114 46" stroke="#9a9a9e" stroke-width="6" fill="none"/>
+<circle cx="112" cy="44" r="7" fill="#d8302a"/>
+<path d="M106 42 L94 42 L106 46Z" fill="#3a3030"/>
+<path d="M126 122 L120 160 M134 122 L140 160" stroke="#3a3030" stroke-width="4"/>
+<path d="M148 96 C158 104 162 116 160 124 C150 118 142 110 138 102Z" fill="#3a3030"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Billabong: a still waterhole with gums reflected, a kangaroo drinking -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<path d="M0 80 C40 72 80 84 120 76 C150 70 172 76 192 72 V192 H0Z" fill="#c4562e"/>
+<ellipse cx="96" cy="140" rx="90" ry="38" fill="#4a8aa0"/>
+<!-- gums on the far bank and their reflections -->
+<path d="M30 84 V52 M150 82 V48" stroke="#f4f0e6" stroke-width="6"/>
+<g fill="#7d9a70"><circle cx="30" cy="44" r="18"/><circle cx="150" cy="40" r="20"/><circle cx="46" cy="54" r="12"/><circle cx="166" cy="52" r="12"/></g>
+<g fill="#6a8a8a"><circle cx="40" cy="146" r="14"/><circle cx="150" cy="150" r="16"/></g>
+<path d="M30 112 V128 M150 112 V132" stroke="#8ab0b8" stroke-width="5"/>
+<!-- lily pads and a pair of ducks -->
+<g fill="#7d9a70"><ellipse cx="60" cy="168" rx="12" ry="5"/><ellipse cx="84" cy="160" rx="10" ry="4"/><ellipse cx="128" cy="170" rx="12" ry="5"/></g>
+<g fill="#6a4a32"><ellipse cx="98" cy="126" rx="14" ry="7"/><circle cx="110" cy="118" r="6"/><ellipse cx="134" cy="138" rx="12" ry="6"/><circle cx="144" cy="131" r="5"/></g>
+<path d="M115 118 L122 120 L115 122Z M148 131 L154 133 L148 135Z" fill="#e0a020"/>
+<!-- reeds -->
+<path d="M8 120 V96 M14 124 V100 M180 126 V100 M186 124 V104" stroke="#7d8450" stroke-width="4"/>
+</svg>

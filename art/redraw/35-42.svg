@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Flying Doctor Plane: a white-and-red plane flying low over the red outback -->
+<rect width="192" height="192" fill="#7ab8d8"/>
+<g fill="#f4f0e6"><ellipse cx="40" cy="40" rx="26" ry="10"/><ellipse cx="150" cy="30" rx="30" ry="10"/></g>
+<path d="M0 140 L40 126 L70 134 L110 120 L150 132 L192 122 V192 H0Z" fill="#c4562e"/>
+<path d="M0 160 C50 150 100 166 192 154 V192 H0Z" fill="#8a3a20"/>
+<!-- plane -->
+<path d="M30 92 C30 82 50 78 100 78 C140 78 160 82 170 90 C160 98 140 100 100 100 C50 100 30 100 30 92Z" fill="#f4f0e6"/>
+<path d="M34 92 H168 C160 98 140 100 100 100 C60 100 40 98 34 92Z" fill="#d8302a"/>
+<path d="M76 84 L56 46 L74 46 L104 84Z M76 96 L64 128 L80 128 L100 96Z" fill="#f4f0e6"/>
+<path d="M56 46 H74 L78 54 H60Z" fill="#d8302a"/>
+<path d="M150 82 L168 58 L176 58 L166 86Z" fill="#d8302a"/>
+<path d="M30 84 V100" stroke="#3a3030" stroke-width="4"/>
+<path d="M44 84 H136" stroke="#3a3030" stroke-width="0"/>
+<g fill="#3a4a6a"><rect x="40" y="84" width="10" height="6"/><rect x="112" y="84" width="8" height="5"/><rect x="124" y="84" width="8" height="5"/><rect x="136" y="84" width="8" height="5"/></g>
+<!-- shadow on the ground -->
+<ellipse cx="110" cy="170" rx="40" ry="5" fill="#5a2a1a"/>
+</svg>

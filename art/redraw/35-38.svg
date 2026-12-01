@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Bilby: big-eared bilby by its burrow under a starry sky -->
+<rect width="192" height="192" fill="#2a3050"/>
+<circle cx="150" cy="40" r="18" fill="#f2e6c8"/>
+<g fill="#f2e6c8"><circle cx="30" cy="30" r="2"/><circle cx="70" cy="20" r="2"/><circle cx="110" cy="50" r="2"/><circle cx="20" cy="80" r="2"/><circle cx="180" cy="90" r="2"/></g>
+<path d="M0 130 C40 120 90 132 140 122 C164 118 180 122 192 120 V192 H0Z" fill="#c4562e"/>
+<path d="M120 192 C120 160 140 146 162 150 C180 154 190 170 192 192Z" fill="#8a3a20"/>
+<ellipse cx="158" cy="176" rx="16" ry="10" fill="#1d1b1a"/>
+<!-- tail: black then white tip -->
+<path d="M44 138 C30 134 18 124 14 112 C24 116 34 124 50 128Z" fill="#1d1b1a"/>
+<path d="M14 112 C10 104 12 96 16 92 C20 100 22 108 24 116Z" fill="#f2e6c8"/>
+<!-- body -->
+<ellipse cx="78" cy="132" rx="38" ry="26" fill="#a8a0a8"/>
+<path d="M50 150 C70 160 100 158 110 146 C100 156 70 162 50 150Z" fill="#f2e6c8"/>
+<!-- head with long snout and huge ears -->
+<path d="M100 120 C104 106 118 100 130 104 L156 120 C150 126 132 128 112 136Z" fill="#a8a0a8"/>
+<path d="M106 108 C100 84 102 56 112 46 C120 62 118 90 116 108Z" fill="#a8a0a8"/>
+<path d="M118 108 C120 84 128 60 140 54 C142 74 134 96 126 112Z" fill="#a8a0a8"/>
+<path d="M108 98 C106 82 108 66 112 58 C114 70 114 86 112 98Z M122 102 C124 86 130 72 136 66 C136 80 132 92 126 104Z" fill="#e8a0b0"/>
+<circle cx="126" cy="112" r="3" fill="#1d1b1a"/><circle cx="156" cy="120" r="3" fill="#e8a0b0"/>
+<path d="M66 154 L62 164 M92 156 L94 166" stroke="#a8a0a8" stroke-width="6"/>
+</svg>

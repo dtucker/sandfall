@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Desert Pea: Sturt's desert pea, red flowers with black bosses, grey leaves on sand -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<path d="M0 140 C40 130 90 144 140 134 C164 130 180 134 192 132 V192 H0Z" fill="#c4562e"/>
+<g fill="#9aa08a"><ellipse cx="30" cy="160" rx="22" ry="10"/><ellipse cx="80" cy="170" rx="22" ry="10"/><ellipse cx="140" cy="164" rx="22" ry="10"/><ellipse cx="176" cy="176" rx="18" ry="9"/><ellipse cx="110" cy="146" rx="18" ry="8"/></g>
+<path d="M96 150 V90 M96 120 L60 96 M96 120 L132 96" stroke="#7a8070" stroke-width="5" fill="none"/>
+<!-- flowers: each a red claw with a shiny black boss -->
+<g>
+<path d="M96 90 C76 86 66 66 72 50 C82 62 92 70 100 72 C110 66 120 58 124 46 C130 62 120 84 96 90Z" fill="#d8302a"/>
+<path d="M88 72 C88 62 104 62 104 72 C104 80 88 80 88 72Z" fill="#1d1b1a"/>
+<path d="M60 96 C40 92 30 72 36 56 C46 68 56 76 64 78 C74 72 84 64 88 52 C94 68 84 90 60 96Z" fill="#d8302a"/>
+<path d="M52 78 C52 68 68 68 68 78 C68 86 52 86 52 78Z" fill="#1d1b1a"/>
+<path d="M132 96 C112 92 102 72 108 56 C118 68 128 76 136 78 C146 72 156 64 160 52 C166 68 156 90 132 96Z" fill="#d8302a"/>
+<path d="M124 78 C124 68 140 68 140 78 C140 86 124 86 124 78Z" fill="#1d1b1a"/>
+<path d="M96 40 C80 36 72 20 76 8 C84 18 92 24 98 26 C106 20 112 14 116 6 C120 20 112 36 96 40Z" fill="#d8302a"/>
+<path d="M90 26 C90 18 102 18 102 26 C102 32 90 32 90 26Z" fill="#1d1b1a"/>
+</g>
+<path d="M96 40 V50" stroke="#7a8070" stroke-width="4"/>
+</svg>
