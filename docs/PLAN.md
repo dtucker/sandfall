@@ -19,7 +19,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | Q1 | Level scoring tools: fun + looks | 0 Levels | Done | none | $25-45 |
 | Q2 | Calibrate with Dan, set thresholds, fix list | 0 Levels | Done | Rate 30 levels (about 20 min) | $10-20 |
 | Q3 | Fix fun: Dan's mode changes (belt 3 rows, pour, tilt), start-pot audit, re-roll weak puzzles | 0 Levels | Done | Play the new web build | $25-45 |
-| Q4 | Fix looks: redraw ~530 pictures (richness < 25), drop dirt strips | 0 Levels | In progress (217 of ~530) | Review before/after sheets | $150-250 (4-6 sessions) |
+| Q4 | Fix looks: redraw ~530 pictures (richness < 25), drop dirt strips | 0 Levels | In progress (228 of ~530) | Review before/after sheets | $150-250 (4-6 sessions) |
 | Q5 | Re-score all, final checks, ship web build | 0 Levels | Not started | Play on phone | $10-20 |
 | N1 | Native project skeleton + CI | 1 Board | Not started | Confirm iOS 26 minimum | $15-30 |
 | N2 | Export levels, pictures, themes, golden fixtures | 1 Board | Not started | none | $20-40 |

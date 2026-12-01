@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Snow Hare: a white hare sitting in deep snow among dark pines, pink dusk sky -->
+<rect width="192" height="192" fill="#e8a8b8"/>
+<rect width="192" height="50" fill="#a87aa8"/>
+<g fill="#1a3a30"><path d="M0 140 L20 60 L40 140Z"/><path d="M24 140 L46 40 L68 140Z"/><path d="M140 140 L162 50 L184 140Z"/><path d="M164 140 L184 70 L204 140Z"/></g>
+<path d="M0 130 C40 120 90 134 140 126 C164 122 180 124 192 124 V192 H0Z" fill="#f4f6f8"/>
+<path d="M10 160 C40 156 70 164 100 158 M110 176 C140 170 170 178 190 172" stroke="#c8dce8" stroke-width="4" fill="none"/>
+<!-- hare -->
+<ellipse cx="96" cy="130" rx="38" ry="28" fill="#f4f6f8"/>
+<path d="M60 136 C70 146 110 148 130 140" stroke="#c8dce8" stroke-width="5" fill="none"/>
+<circle cx="118" cy="98" r="20" fill="#f4f6f8"/>
+<path d="M108 82 C100 56 104 34 112 28 C120 40 120 62 116 82Z M122 82 C124 56 134 36 142 34 C146 48 138 66 128 84Z" fill="#f4f6f8"/>
+<path d="M108 30 L112 28 L114 36Z M140 34 L142 34 L140 42Z" fill="#2a2a30"/>
+<path d="M109 72 C106 56 108 44 112 38 C114 50 114 62 113 72Z M124 74 C126 60 132 48 138 44 C138 56 132 66 127 76Z" fill="#e8a8b8"/>
+<circle cx="124" cy="96" r="4" fill="#2a2a30"/><circle cx="136" cy="104" r="3" fill="#e8a8b8"/>
+</svg>

@@ -138,7 +138,7 @@ How redraws work (also in art/redraw.py's header):
   writes hi_all.json.gz, packs, runs finish.sh and the start-pot audit. Originals: art/hi_all.orig.json.gz.
 - Before/after sheet: `python3 art/redraw.py --sheet KEYS...` -> art/redraw/out/sheet.png. Review every batch.
 - Pour levels use generated scenes (pourScene), not their picture: skip them on the fix list.
-Done: packed-sand strips removed (rng draws kept). 217 redrawn and in the game (Outback, Sports Day, Haunted Hollow and Sky Islands finished;: the 12-picture pilot (Dan's notes)
+Done: packed-sand strips removed (rng draws kept). 228 redrawn and in the game (Outback, Sports Day, Haunted Hollow and Sky Islands finished;: the 12-picture pilot (Dan's notes)
   pilot 12). All checks pass (finish.sh bad [], start-pot 0, richness >= 25).
 Next: rest of the fix list by world, worst first (19 Sports Day, 13 Haunted Hollow, 35 Outback, 30 Sky Islands,
 5 Under the Sea, 9 Frozen North, 27 Rainy Day, ...). List: `python3 art/todo.py`.
@@ -151,6 +151,8 @@ Sports Day (world 19) is done: its pictogram athletes ARE the world's style, so 
   subjects drawn fresh (30-3, 14, 20, 21, 38, 44). The transparent background is now the colour filling the
   picture's edges. `redraw.py` only re-renders changed SVGs (`--all` forces). Use the same
   keep-the-subject trick for any world whose originals are a deliberate flat style that only lacks a setting.
+Frozen North (9): white-on-pale originals don't frame well, so they are drawn fresh with deeper skies (night teal
+  #1d4a5a + aurora, ice blue, pink dusk). 11 of 37 done (9-1..9-30); continue from 9-31 (`python3 art/todo.py 9`).
 Pace: a batch of 12 SVGs + review + apply is one step; about 40 batches remain (469 pictures). Each session should
 do as many batches as it can, committing after each. Order: finish Outback (12 left), then 19, 13, 30, 9, 5, 27, ...
 Tips learned: draw eyes/sparkles freely (they fold into the darkest/lightest big colour), but make sure a dark big

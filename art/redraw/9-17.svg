@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Ice Skates: a pair of laced skates hanging by their laces over a frozen pond -->
+<rect width="192" height="192" fill="#d84a44"/>
+<path d="M0 0 H192 V24 H0Z" fill="#a83a34"/>
+<path d="M0 150 C40 144 90 154 140 146 C164 142 180 146 192 144 V192 H0Z" fill="#a8d0e8"/>
+<path d="M20 168 L60 160 M110 176 L160 168" stroke="#f4f6f8" stroke-width="4"/>
+<!-- laces from a peg -->
+<circle cx="96" cy="20" r="6" fill="#5a3a22"/>
+<path d="M96 20 L60 54 M96 20 L132 54" stroke="#f4f6f8" stroke-width="3"/>
+<!-- skates -->
+<g id="sk"><path d="M42 54 H76 V110 C88 112 100 118 100 128 H42Z" fill="#f4f6f8"/>
+<path d="M46 66 H72 M46 76 H72 M46 86 H72 M46 96 H72" stroke="#2a2a30" stroke-width="3"/>
+<rect x="40" y="128" width="64" height="8" fill="#2a2a30"/>
+<path d="M36 142 H108 C112 142 112 136 108 136" stroke="#c8ccd4" stroke-width="5" fill="none"/>
+<path d="M52 136 V142 M90 136 V142" stroke="#c8ccd4" stroke-width="4"/></g>
+<use href="#sk" x="72" y="0"/>
+</svg>

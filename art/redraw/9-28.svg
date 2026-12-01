@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Snow Globe: a snow globe with a cabin and pine inside, snow swirling, on a red table -->
+<rect width="192" height="192" fill="#d84a44"/>
+<path d="M0 0 H192 V20 H0Z M0 172 H192 V192 H0Z" fill="#a83a34"/>
+<circle cx="96" cy="86" r="66" fill="#a8d0e8"/>
+<path d="M36 112 C60 100 132 100 156 112 C150 136 128 150 96 152 C64 150 42 136 36 112Z" fill="#f4f6f8"/>
+<path d="M118 108 L136 72 L154 108Z M126 88 L136 64 L146 88Z" fill="#1a3a30"/>
+<rect x="56" y="86" width="40" height="26" fill="#8a5a3a"/>
+<path d="M50 88 L76 66 L102 88Z" fill="#f4f6f8"/>
+<rect x="70" y="96" width="10" height="16" fill="#e8b040"/>
+<g fill="#f4f6f8"><circle cx="60" cy="40" r="3"/><circle cx="96" cy="32" r="3"/><circle cx="130" cy="44" r="3"/><circle cx="80" cy="60" r="3"/><circle cx="114" cy="58" r="3"/><circle cx="50" cy="66" r="3"/><circle cx="146" cy="66" r="3"/></g>
+<path d="M60 40 C50 52 48 66 52 78" stroke="#f4f6f8" stroke-width="4" fill="none"/>
+<path d="M40 148 H152 L164 178 H28Z" fill="#1d4a5a"/>
+<path d="M48 160 H144" stroke="#e8b040" stroke-width="4"/>
+</svg>

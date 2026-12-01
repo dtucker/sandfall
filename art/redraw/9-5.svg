@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Seal: a spotted grey seal lounging on an ice edge above blue water -->
+<rect width="192" height="192" fill="#a8d0e8"/>
+<path d="M0 0 H192 V40 C150 50 120 30 80 42 C50 50 20 40 0 46Z" fill="#c8e4f2"/>
+<rect y="130" width="192" height="62" fill="#2a6a80"/>
+<path d="M20 150 H70 M110 168 H170 M40 182 H90" stroke="#5aa0c0" stroke-width="3"/>
+<path d="M0 104 H192 V134 C150 140 60 140 0 134Z" fill="#f4f6f8"/>
+<!-- seal -->
+<path d="M30 112 C30 88 70 80 110 84 C140 86 160 96 164 110 C150 122 120 126 80 126 C50 126 30 124 30 112Z" fill="#7a7a86"/>
+<path d="M30 112 C18 104 10 96 8 88 C20 92 26 98 34 104Z M30 116 C18 120 10 128 8 136 C20 132 28 126 34 120Z" fill="#7a7a86"/>
+<circle cx="150" cy="92" r="22" fill="#7a7a86"/>
+<g fill="#5a5a66"><circle cx="70" cy="100" r="4"/><circle cx="90" cy="94" r="4"/><circle cx="106" cy="104" r="4"/><circle cx="124" cy="98" r="4"/><circle cx="58" cy="112" r="3.5"/></g>
+<circle cx="146" cy="86" r="4" fill="#2a2a30"/><circle cx="162" cy="88" r="4" fill="#2a2a30"/>
+<ellipse cx="160" cy="98" rx="6" ry="4" fill="#2a2a30"/>
+<path d="M140 116 C150 112 156 118 150 124 C144 124 140 120 140 116Z" fill="#5a5a66"/>
+</svg>
