@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Kookaburra: laughing on a gum branch, beak open -->
+<rect width="192" height="192" fill="#9ec4c8"/>
+<circle cx="150" cy="44" r="26" fill="#f2e6c8"/>
+<path d="M0 150 C40 140 80 146 120 136 C150 130 172 134 192 128 V146 C160 150 120 156 80 160 C40 164 20 162 0 166Z" fill="#8a5a3a"/>
+<path d="M150 134 C160 112 176 104 192 104 V114 C178 116 166 124 160 136Z" fill="#8a5a3a"/>
+<g fill="#7d8450"><path d="M170 100 C176 84 190 80 192 84 C190 96 180 104 170 100Z"/><path d="M10 160 C4 176 14 190 20 188 C24 178 20 166 10 160Z"/><path d="M30 162 C30 178 42 188 46 184 C46 174 40 166 30 162Z"/></g>
+<!-- tail -->
+<path d="M44 130 L14 150 L22 158 L54 140Z" fill="#7a4a2a"/>
+<path d="M22 142 L28 152 M32 136 L38 146" stroke="#2b2422" stroke-width="3"/>
+<!-- body -->
+<ellipse cx="80" cy="110" rx="42" ry="34" fill="#f2e6c8"/>
+<path d="M52 92 C70 76 104 80 116 100 C104 120 80 130 56 124 C44 116 44 102 52 92Z" fill="#7a4a2a"/>
+<path d="M60 104 h14 M58 112 h20 M64 120 h16" stroke="#3e6a9a" stroke-width="4"/>
+<!-- head -->
+<circle cx="112" cy="74" r="26" fill="#f2e6c8"/>
+<path d="M98 64 C110 56 126 60 132 70 L106 76Z" fill="#7a4a2a"/>
+<circle cx="118" cy="74" r="4" fill="#2b2422"/>
+<path d="M112 72 L104 76" stroke="#7a4a2a" stroke-width="4"/>
+<!-- open beak -->
+<path d="M132 76 L178 66 L136 84Z" fill="#2b2422"/>
+<path d="M134 88 L174 92 L134 94Z" fill="#2b2422"/>
+<path d="M66 140 L60 152 M90 142 L92 154" stroke="#2b2422" stroke-width="4"/>
+</svg>

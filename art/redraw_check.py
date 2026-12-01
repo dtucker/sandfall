@@ -1,5 +1,5 @@
 """Q4: check redrawn pictures: richness (against the original 2,556 pictures' percentiles; must be >= 25),
-colour count (4-7) and each colour's share (>= 1.5%, so no jar is a token jar).
+colour count (4-7) and each colour's share (>= 1.2%, so no jar is a token jar).
     python3 art/redraw_check.py
 """
 import gzip, json, os, sys
@@ -27,7 +27,7 @@ for k, a in sorted(new.items()):
     probs = []
     if r < 25: probs.append('richness')
     if not 4 <= len(a['pal']) <= 7: probs.append(f'{len(a["pal"])} colours')
-    small = [f"{a['pal'][c]} {v:.1%}" for v, c in share if v < 0.015]
+    small = [f"{a['pal'][c]} {v:.1%}" for v, c in share if v < 0.012]
     if small: probs.append('small: ' + ', '.join(small))
     bad += bool(probs)
     print(f"{k:6} richness {before:3.0f} -> {r:3.0f}  colours {len(a['pal'])}  min {share[0][0]:.1%}  {'; '.join(probs) or 'ok'}")

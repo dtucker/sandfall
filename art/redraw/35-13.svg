@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Wallaby: a small wallaby resting among rocks and grass -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<path d="M0 90 C30 70 50 84 70 74 C90 64 110 80 130 70 C150 60 172 72 192 66 V192 H0Z" fill="#c4562e"/>
+<path d="M120 90 C140 70 170 70 192 84 V140 H112Z" fill="#8a3a20"/>
+<path d="M0 120 C20 104 44 108 58 122 V150 H0Z" fill="#8a3a20"/>
+<rect y="160" width="192" height="32" fill="#7d8450"/>
+<!-- tail -->
+<path d="M70 160 C46 164 30 172 22 184 L34 186 C44 176 58 172 76 170Z" fill="#9a7a62"/>
+<!-- body crouched -->
+<path d="M62 166 C54 136 66 110 92 104 C114 100 126 116 122 138 C120 154 108 166 92 168Z" fill="#9a7a62"/>
+<path d="M88 168 L120 172 L120 178 L84 176Z" fill="#9a7a62"/>
+<path d="M96 128 C88 140 90 156 96 166 C102 152 104 140 96 128Z" fill="#e6d4b8"/>
+<!-- head -->
+<path d="M100 108 C94 88 104 74 118 72 C130 72 140 80 142 90 C134 94 124 94 116 98 C112 104 106 108 100 108Z" fill="#9a7a62"/>
+<path d="M108 78 L100 52 L116 74Z M118 74 L120 48 L128 74Z" fill="#9a7a62"/>
+<path d="M107 72 L103 58 L112 70Z" fill="#e6d4b8"/>
+<circle cx="124" cy="84" r="3" fill="#2b2422"/><circle cx="140" cy="88" r="2.5" fill="#2b2422"/>
+<path d="M110 118 C118 120 124 126 122 134 L116 132 C116 126 112 122 106 122Z" fill="#9a7a62"/>
+<path d="M150 186 L154 166 L158 182 L164 162 L168 184 L176 170 L176 188Z M4 186 L8 168 L12 182 L18 164 L22 186Z" fill="#5a6a38"/>
+</svg>

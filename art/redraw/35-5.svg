@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Platypus: swimming in a billabong among reeds -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<rect y="60" width="192" height="132" fill="#3f7a8a"/>
+<path d="M0 60 C40 52 80 66 120 58 C150 52 172 60 192 56 V70 H0Z" fill="#7d8450"/>
+<path d="M0 120 C30 114 60 124 96 118 C130 112 160 124 192 118" stroke="#6aa0aa" stroke-width="5" fill="none"/>
+<path d="M0 160 C30 154 60 164 96 158 C130 152 160 164 192 158" stroke="#6aa0aa" stroke-width="5" fill="none"/>
+<!-- tail -->
+<path d="M30 112 C14 104 4 112 6 124 C10 134 26 132 40 122Z" fill="#5a3a22"/>
+<!-- body -->
+<ellipse cx="88" cy="114" rx="56" ry="26" fill="#8a5a3a"/>
+<path d="M44 126 C70 138 110 138 136 126 C120 140 70 142 44 126Z" fill="#5a3a22"/>
+<!-- feet -->
+<path d="M60 134 L50 150 L66 148 L70 136Z M110 136 L104 152 L120 150 L120 136Z" fill="#5a3a22"/>
+<!-- head and duck bill -->
+<circle cx="140" cy="104" r="20" fill="#8a5a3a"/>
+<path d="M150 96 C168 92 186 96 188 104 C186 112 168 116 150 112Z" fill="#2b2422"/>
+<circle cx="142" cy="96" r="3" fill="#2b2422"/>
+<!-- reeds -->
+<path d="M8 60 V20 M16 60 V30 M176 60 V16 M184 60 V28 M168 60 V34" stroke="#7d8450" stroke-width="5"/>
+<path d="M5 30 h6 v-12 h-6Z M173 26 h6 v-12 h-6Z" fill="#5a3a22"/>
+</svg>

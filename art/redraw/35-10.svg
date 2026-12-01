@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Galah: pink-and-grey galah on a fence post, sunset -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<rect y="120" width="192" height="72" fill="#c4562e"/>
+<path d="M0 64 H192 V84 H0Z" fill="#e0a060"/>
+<!-- fence -->
+<rect x="0" y="134" width="192" height="8" fill="#8a5a3a"/><rect x="0" y="160" width="192" height="8" fill="#8a5a3a"/>
+<rect x="76" y="118" width="40" height="74" fill="#8a5a3a"/>
+<rect x="10" y="124" width="12" height="68" fill="#8a5a3a"/><rect x="168" y="124" width="12" height="68" fill="#8a5a3a"/>
+<!-- tail and wings grey -->
+<path d="M70 110 L56 160 L80 160 L88 116Z" fill="#9a9a9e"/>
+<path d="M60 70 C40 90 46 118 70 124 L96 120 C88 100 80 82 60 70Z" fill="#9a9a9e"/>
+<!-- pink body -->
+<ellipse cx="100" cy="90" rx="34" ry="38" fill="#e46a8a"/>
+<!-- head -->
+<circle cx="112" cy="48" r="24" fill="#e46a8a"/>
+<path d="M92 40 C96 22 128 20 134 38 C122 32 104 32 92 40Z" fill="#f2c0cc"/>
+<circle cx="118" cy="48" r="5" fill="#f2e6c8"/><circle cx="119" cy="48" r="2.5" fill="#2b2422"/>
+<path d="M132 54 C142 54 144 64 136 70 C134 64 130 62 128 62Z" fill="#f2e6c8"/>
+<path d="M90 126 L88 134 M108 126 L110 134" stroke="#2b2422" stroke-width="4"/>
+</svg>

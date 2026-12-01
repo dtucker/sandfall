@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Joey in Pouch: close-up of a mother roo's belly, joey peeking out of the pouch -->
+<rect width="192" height="192" fill="#e0a060"/>
+<rect y="150" width="192" height="42" fill="#c4562e"/>
+<path d="M30 192 C20 120 40 40 100 20 C150 6 180 40 180 100 C180 150 160 180 150 192Z" fill="#a8603a"/>
+<path d="M60 192 C56 140 70 100 104 90 C140 80 160 110 156 150 C154 170 146 184 140 192Z" fill="#f2e6c8"/>
+<!-- pouch rim -->
+<path d="M66 130 C80 116 136 112 150 128 C146 136 134 140 108 140 C88 140 72 138 66 130Z" fill="#8a5a3a"/>
+<!-- joey head -->
+<path d="M86 128 C82 106 94 92 110 92 C126 92 138 104 134 124 Z" fill="#c8804a"/>
+<path d="M92 100 L82 70 L102 94Z M124 96 L132 66 L114 92Z" fill="#c8804a"/>
+<path d="M92 92 L86 76 L98 90Z M124 90 L128 74 L118 88Z" fill="#f2e6c8"/>
+<circle cx="102" cy="110" r="4" fill="#2b2422"/><circle cx="120" cy="110" r="4" fill="#2b2422"/>
+<ellipse cx="111" cy="122" rx="5" ry="3.5" fill="#2b2422"/>
+<!-- little paws on the rim -->
+<ellipse cx="94" cy="132" rx="6" ry="4" fill="#c8804a"/><ellipse cx="128" cy="132" rx="6" ry="4" fill="#c8804a"/>
+<!-- mum's arms -->
+<path d="M40 110 C50 116 56 130 52 144 L44 142 C46 132 42 122 34 118Z M170 104 C164 112 162 126 166 140 L174 138 C172 128 174 118 180 112Z" fill="#8a5a3a"/>
+</svg>

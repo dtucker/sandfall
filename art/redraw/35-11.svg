@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Dingo: golden dingo standing alert on a red rock -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<circle cx="150" cy="50" r="20" fill="#f2e6c8"/>
+<path d="M0 132 L30 110 L70 116 L110 104 L150 114 L192 104 V192 H0Z" fill="#c4562e"/>
+<path d="M0 150 L40 140 L90 150 L140 138 L192 146 V192 H0Z" fill="#8a3a20"/>
+<!-- tail -->
+<path d="M40 100 C26 92 18 76 22 64 C30 74 40 84 52 92Z" fill="#d4943a"/>
+<!-- legs -->
+<rect x="54" y="112" width="10" height="34" fill="#d4943a"/><rect x="70" y="114" width="10" height="34" fill="#d4943a"/>
+<rect x="116" y="112" width="10" height="34" fill="#d4943a"/><rect x="132" y="110" width="10" height="36" fill="#d4943a"/>
+<rect x="54" y="140" width="10" height="6" fill="#f2e6c8"/><rect x="132" y="140" width="10" height="6" fill="#f2e6c8"/>
+<!-- body -->
+<path d="M46 98 C46 82 70 76 100 78 C126 80 146 84 148 98 C150 112 130 120 100 120 C70 120 46 114 46 98Z" fill="#d4943a"/>
+<path d="M60 112 C80 120 120 120 140 110 C126 122 74 124 60 112Z" fill="#f2e6c8"/>
+<!-- head -->
+<path d="M136 88 C134 66 146 52 160 54 C172 56 180 66 186 74 L178 82 C170 84 160 92 152 100Z" fill="#d4943a"/>
+<path d="M146 60 L144 34 L160 56Z M160 56 L168 32 L172 60Z" fill="#d4943a"/>
+<path d="M148 58 L148 42 L156 56Z" fill="#8a3a20"/>
+<path d="M156 92 C166 90 176 86 182 80 L184 84 C176 92 166 98 156 98Z" fill="#f2e6c8"/>
+<circle cx="164" cy="68" r="3" fill="#2b2422"/><circle cx="186" cy="76" r="3" fill="#2b2422"/>
+</svg>

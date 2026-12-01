@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Emu: a tall shaggy emu striding across the plain -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<rect y="110" width="192" height="82" fill="#c4562e"/>
+<path d="M0 110 C30 100 60 112 96 104 C130 96 160 108 192 102 V114 H0Z" fill="#7d8450"/>
+<circle cx="40" cy="44" r="18" fill="#f2e6c8"/>
+<!-- legs -->
+<path d="M84 120 L72 170 L58 178 M72 170 L78 182" stroke="#8a5a3a" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M108 120 L118 168 L134 174 M118 168 L114 182" stroke="#8a5a3a" stroke-width="7" fill="none" stroke-linecap="round"/>
+<!-- shaggy body -->
+<path d="M50 96 C50 64 86 54 120 60 C150 66 160 88 150 110 C140 130 70 132 50 96Z" fill="#5a3a22"/>
+<path d="M56 100 L50 120 L64 108 L66 128 L76 112 L82 132 L90 114 L98 134 L104 114 L114 132 L118 112 L128 128 L130 110 L142 122 L146 104Z" fill="#5a3a22"/>
+<path d="M70 80 C90 70 120 72 136 86" stroke="#8a5a3a" stroke-width="5" fill="none"/>
+<path d="M64 96 C86 88 118 90 140 102" stroke="#8a5a3a" stroke-width="5" fill="none"/>
+<!-- neck and head -->
+<path d="M132 70 C140 50 140 32 146 22 L156 24 C152 38 150 56 146 74Z" fill="#3e5a7a"/>
+<ellipse cx="154" cy="22" rx="12" ry="9" fill="#3e5a7a"/>
+<path d="M164 20 L178 24 L164 28Z" fill="#2b2422"/>
+<circle cx="156" cy="19" r="2.5" fill="#f2e6c8"/>
+</svg>

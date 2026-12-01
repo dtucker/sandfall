@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Frilled Lizard: frill spread wide, mouth open, on a rock -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<rect y="146" width="192" height="46" fill="#c4562e"/>
+<path d="M20 150 C30 126 70 120 110 126 C150 132 176 140 186 150Z" fill="#8a3a20"/>
+<!-- frill -->
+<path d="M96 26 L116 34 L138 30 L148 50 L168 58 L164 80 L178 98 L160 110 L158 132 L136 128 L120 142 L104 128 L82 132 L76 112 L56 104 L66 84 L56 64 L76 56 L80 36Z" fill="#d4643a"/>
+<path d="M96 46 L112 52 L128 50 L134 64 L148 72 L144 86 L152 98 L138 104 L136 116 L120 112 L108 122 L98 110 L84 112 L82 98 L70 92 L78 80 L72 66 L86 62Z" fill="#f2c83a"/>
+<!-- head -->
+<path d="M96 70 C116 66 132 76 132 90 C132 104 116 110 96 106 C86 100 84 78 96 70Z" fill="#8a6a4a"/>
+<path d="M110 92 C118 96 128 96 132 90 C130 104 118 108 106 104Z" fill="#e46a5a"/>
+<circle cx="110" cy="80" r="3.5" fill="#2b2422"/>
+<!-- body and tail -->
+<path d="M90 100 C80 120 70 136 58 142 L66 148 C82 140 96 126 104 108Z" fill="#8a6a4a"/>
+<path d="M58 142 C40 150 24 146 8 156 L10 162 C28 154 44 158 64 150Z" fill="#8a6a4a"/>
+<path d="M84 124 L74 142 M100 112 L108 134" stroke="#8a6a4a" stroke-width="6" stroke-linecap="round"/>
+</svg>

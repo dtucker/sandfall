@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Kangaroo: standing roo in profile on red earth, big sun behind -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<circle cx="96" cy="78" r="56" fill="#e0a060"/>
+<rect y="140" width="192" height="52" fill="#c4562e"/>
+<path d="M0 140 L40 130 L80 138 L120 128 L160 136 L192 130 V146 H0Z" fill="#8a3a20"/>
+<!-- tail -->
+<path d="M70 150 C40 156 20 168 6 184 L16 186 C30 174 50 166 76 162Z" fill="#a8603a"/>
+<!-- body -->
+<path d="M70 160 C56 130 68 96 92 86 C112 78 124 92 122 112 C120 132 108 150 96 162Z" fill="#a8603a"/>
+<path d="M96 162 L124 168 C130 170 132 176 124 176 L86 174Z" fill="#a8603a"/>
+<path d="M100 104 C110 108 116 118 112 128 L104 126 C106 118 102 112 96 110Z" fill="#a8603a"/>
+<!-- head and ears -->
+<path d="M100 92 C96 70 104 56 116 54 C130 52 142 60 146 70 C140 74 128 74 120 78 C116 86 110 92 100 92Z" fill="#a8603a"/>
+<path d="M108 58 L100 30 L116 52Z M118 54 L116 26 L126 52Z" fill="#a8603a"/>
+<path d="M106 52 L102 36 L112 50Z" fill="#f2e6c8"/>
+<circle cx="124" cy="64" r="3" fill="#2b2422"/><circle cx="144" cy="68" r="2.5" fill="#2b2422"/>
+<!-- pale belly -->
+<path d="M100 104 C92 120 92 140 98 156 C104 140 108 120 100 104Z" fill="#f2e6c8"/>
+<path d="M20 180 L26 160 L30 176 L36 154 L40 176 L48 162 L48 182Z M150 178 L156 160 L160 174 L166 156 L170 176 L178 164 L178 182Z" fill="#7d8450"/>
+</svg>

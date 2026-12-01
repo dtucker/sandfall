@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Quokka: the smiling quokka, close up, with a leaf, island bush behind -->
+<rect width="192" height="192" fill="#8ac0c8"/>
+<path d="M0 120 C40 104 80 116 120 104 C150 96 172 104 192 100 V192 H0Z" fill="#6a8a40"/>
+<path d="M0 160 C40 150 90 166 140 152 C164 146 180 150 192 148 V192 H0Z" fill="#e8d6a0"/>
+<!-- body -->
+<ellipse cx="96" cy="146" rx="44" ry="40" fill="#6a4a32"/>
+<ellipse cx="96" cy="156" rx="24" ry="26" fill="#d4b890"/>
+<!-- head -->
+<circle cx="96" cy="86" r="42" fill="#6a4a32"/>
+<circle cx="62" cy="54" r="14" fill="#6a4a32"/><circle cx="130" cy="54" r="14" fill="#6a4a32"/>
+<circle cx="62" cy="54" r="7" fill="#d4b890"/><circle cx="130" cy="54" r="7" fill="#d4b890"/>
+<path d="M66 80 C66 60 126 60 126 80 C126 100 116 122 96 122 C76 122 66 100 66 80Z" fill="#d4b890"/>
+<circle cx="80" cy="84" r="6" fill="#2b2422"/><circle cx="112" cy="84" r="6" fill="#2b2422"/>
+<ellipse cx="96" cy="96" rx="6" ry="4" fill="#2b2422"/>
+<path d="M84 106 C90 114 102 114 108 106" stroke="#2b2422" stroke-width="3" fill="none"/>
+<!-- leaf in paws -->
+<path d="M70 132 C84 118 108 118 122 132 C108 140 84 140 70 132Z" fill="#6a8a40"/>
+<ellipse cx="78" cy="136" rx="8" ry="6" fill="#6a4a32"/><ellipse cx="114" cy="136" rx="8" ry="6" fill="#6a4a32"/>
+</svg>

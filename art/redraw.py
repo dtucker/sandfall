@@ -33,6 +33,20 @@ def render(svg_path):
     idx = ((rgb[:, :, None, :] - pal[None, None]) ** 2).sum(-1).argmin(-1)          # nearest palette colour
     blocks = idx.reshape(192, 4, 192, 4).transpose(0, 2, 1, 3).reshape(192, 192, 16)
     out = np.apply_along_axis(lambda b: np.bincount(b, minlength=len(cols)).argmax(), 2, blocks)
+    # tiny detail colours (eyes, sparkles) would become token jars: fold each into the big colour closest in
+    # lightness (so a dark eye stays dark), and keep at most 7 colours
+    lum = lambda c: 0.3 * c[0] + 0.59 * c[1] + 0.11 * c[2]
+    while True:
+        cnt = np.bincount(out.flatten(), minlength=len(cols)); live = [i for i in range(len(cols)) if cnt[i]]
+        small = sorted((cnt[i], i) for i in live if cnt[i] < 0.012 * out.size or len(live) > 7)
+        if not small or len(live) <= 3: break
+        _, i = small[0]
+        big = [j for j in live if j != i and cnt[j] >= 0.012 * out.size]
+        L = lum(cols[i])
+        if L < 90: tgt = min(big, key=lambda j: lum(cols[j]))            # dark details stay the darkest there is
+        elif L > 190: tgt = max(big, key=lambda j: lum(cols[j]))         # light ones the lightest
+        else: tgt = min(big, key=lambda j: abs(lum(cols[j]) - L) + 0.3 * sum(abs(a - b) for a, b in zip(cols[j], cols[i])) / 3)
+        out[out == i] = tgt
     used = sorted(set(out.flatten().tolist()))
     remap = {u: i for i, u in enumerate(used)}
     pal_out = {CH[remap[u]]: '#%02x%02x%02x' % cols[u] for u in used}
