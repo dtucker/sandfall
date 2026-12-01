@@ -1,5 +1,5 @@
 """Q4: keep a picture's original subject (href="orig") and give it a themed setting.
-    python3 art/frame.py THEME KEY...     THEME: snow, sea, rain, space, candy, cave, farm, town, plain
+    python3 art/frame.py THEME KEY...     THEME: snow, sea, japan, rain, space, candy, cave, farm, town, plain
 A subject whose own ground runs along the bottom stays full size; others shrink a little so the setting shows.
 (Sports Day, Haunted Hollow and Sky Islands have their own scripts: sportsframe.py, hauntframe.py, skyframe.py.)
 """
@@ -42,6 +42,11 @@ THEMES = {
     'town': lambda r, bg, dark: ''.join(f'<rect x="{x}" y="{168 - h}" width="{w}" height="{h}" fill="{c}"/>' for x, w, h, c in
         ((0, 30, 50, '#6a7a9a'), (30, 24, 70, '#8a9ab8'), (140, 26, 64, '#6a7a9a'), (166, 26, 44, '#8a9ab8')))
         + f'<rect y="168" width="192" height="24" fill="#4a4a58"/><path d="M0 180 H192" stroke="#f2d43a" stroke-width="3" stroke-dasharray="12 10"/>',
+    'japan': lambda r, bg, dark: f'<rect y="162" width="192" height="30" fill="#2a4a9a"/>'
+        + ''.join(f'<path d="M{x} 192 a12 12 0 0 1 24 0" fill="none" stroke="#f4efe2" stroke-width="3"/><path d="M{x + 12} 176 a12 12 0 0 1 24 0" fill="none" stroke="#f4efe2" stroke-width="3"/>' for x in range(-12, 192, 24))
+        + '<path d="M0 22 C30 26 50 12 80 18" stroke="#3a2a24" stroke-width="5" fill="none"/>'
+        + ''.join(f'<circle cx="{x}" cy="{y}" r="6" fill="#f2a9b8"/>' for x, y in ((10, 16), (30, 26), (52, 14), (72, 22), (150, 30), (176, 50), (120, 12)))
+        + f'<circle cx="{r.choice([160, 170])}" cy="{r.choice([22, 26])}" r="16" fill="#c8372a"/>',
     'plain': lambda r, bg, dark: hills(dark, 172, 4, r) + dots(r, 10, '#ffffff', 4, 60, (2,)),
 }
 
