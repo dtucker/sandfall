@@ -153,6 +153,10 @@ Sports Day (world 19) is done: its pictogram athletes ARE the world's style, so 
   keep-the-subject trick for any world whose originals are a deliberate flat style that only lacks a setting.
 Frozen North (9): white-on-pale originals don't frame well, so they are drawn fresh with deeper skies (night teal
   #1d4a5a + aurora, ice blue, pink dusk). 11 of 37 done (9-1..9-30); continue from 9-31 (`python3 art/todo.py 9`).
+Dec 1 afternoon (Dan: "keep going until all of these new pictures are done"): `art/frame.py THEME KEY...` gives a
+  kept subject a themed setting (snow, sea, japan, space, map, candy, farm, rain, cave, town, plain). Worlds done:
+  Frozen North, Under the Sea, Cherry Blossom (japan), Outer Space, Pirate Cove (map), Candy Land, Crystal Caves
+  (all 18 fresh), Farmyard (farm), Rainy Day (all 15 fresh). `python3 art/todo.py` shows what's left.
 Pace: a batch of 12 SVGs + review + apply is one step; about 40 batches remain (469 pictures). Each session should
 do as many batches as it can, committing after each. Order: finish Outback (12 left), then 19, 13, 30, 9, 5, 27, ...
 Tips learned: draw eyes/sparkles freely (they fold into the darkest/lightest big colour), but make sure a dark big
