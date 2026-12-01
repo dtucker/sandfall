@@ -13,3 +13,5 @@ native/**/.build/
 DerivedData/
 *.xcuserstate
 xcuserdata/
+lab/quality/tq.js
+lab/quality/out/
