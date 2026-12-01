@@ -32,6 +32,15 @@ jobs:
           node quality/run.js $b 32 ${{ inputs.from }} ${{ inputs.to }} > quality/out-$b.log 2>&1 &
           wait
           tail -n 2 quality/out-*.log || true
+      # Claude's workspace can't reach the artifact storage host, so the results also go into the log
+      - name: Print results
+        if: always()
+        working-directory: lab/quality/out
+        run: |
+          echo "=====BEGIN-PLAY====="
+          cat play.*.jsonl | gzip -9 | base64 -w 0
+          echo
+          echo "=====END-PLAY====="
       - if: always()
         uses: actions/upload-artifact@v4
         with:
