@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Rock Wallaby: a brush-tailed rock wallaby perched on stacked red boulders -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<circle cx="40" cy="44" r="22" fill="#f2e6c8"/>
+<path d="M60 192 C50 150 70 124 100 120 C140 116 170 140 176 192Z" fill="#c4562e"/>
+<path d="M0 192 C0 160 20 140 50 144 C70 148 80 170 76 192Z M130 140 C140 110 170 104 192 114 V160 C170 150 150 150 130 140Z" fill="#a8402a"/>
+<path d="M90 150 C110 140 140 142 156 156 M20 170 C30 160 50 160 60 170" stroke="#8a3a20" stroke-width="5" fill="none"/>
+<!-- long tail hanging down the rock -->
+<path d="M100 120 C90 140 88 160 96 184 L104 184 C98 162 100 142 110 124Z" fill="#5a4a46"/>
+<!-- body -->
+<path d="M90 122 C82 96 92 72 114 66 C132 62 140 78 138 96 C136 112 126 122 112 126Z" fill="#8a7a72"/>
+<path d="M112 126 L134 128 L134 134 L104 132Z" fill="#8a7a72"/>
+<path d="M112 84 C104 96 104 112 110 122 C116 110 118 96 112 84Z" fill="#e6d4b8"/>
+<!-- head -->
+<path d="M118 72 C114 54 122 42 134 40 C146 40 154 48 156 58 C150 62 140 62 134 66 C130 70 124 72 118 72Z" fill="#8a7a72"/>
+<path d="M124 46 L118 24 L132 42Z M134 42 L136 22 L142 42Z" fill="#8a7a72"/>
+<path d="M132 56 L150 56" stroke="#e6d4b8" stroke-width="3"/>
+<circle cx="140" cy="50" r="3" fill="#2b2422"/>
+<path d="M120 84 C128 88 132 96 128 104 L122 102 C124 96 120 92 114 90Z" fill="#8a7a72"/>
+</svg>

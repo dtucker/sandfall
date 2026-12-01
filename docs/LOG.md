@@ -142,7 +142,8 @@ Done: packed-sand strips removed (rng draws kept). 60 redrawn and in the game: t
   + 48 Outback pictures (world 35, up to 35-53). All checks pass (finish.sh bad [], start-pot 0, richness >= 25).
 Next: rest of the fix list by world, worst first (19 Sports Day, 13 Haunted Hollow, 35 Outback, 30 Sky Islands,
 5 Under the Sea, 9 Frozen North, 27 Rainy Day, ...). List: `python3 art/todo.py`.
-Asked Dan: is the pilot direction right (sheet sent)? Waiting; drawing continues in the same style meanwhile.
+Dan approved the pilot style (2026-12-01: "much better, please keep going"); taken as a go-ahead on the
+  raised Q4 estimate too.
 Pace: a batch of 12 SVGs + review + apply is one step; about 40 batches remain (469 pictures). Each session should
 do as many batches as it can, committing after each. Order: finish Outback (12 left), then 19, 13, 30, 9, 5, 27, ...
 Tips learned: draw eyes/sparkles freely (they fold into the darkest/lightest big colour), but make sure a dark big

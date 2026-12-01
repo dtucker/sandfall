@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Koala Nap: a koala asleep in the fork of a gum tree, leaves around -->
+<rect width="192" height="192" fill="#a8c8b0"/>
+<path d="M70 192 C76 150 72 120 60 90 L80 88 C88 110 92 130 96 110 L112 110 C104 140 104 170 110 192Z" fill="#f4f0e6"/>
+<path d="M60 90 C50 70 40 50 30 30 L38 26 C48 44 60 64 72 84Z M112 110 C124 90 140 70 156 54 L162 60 C148 76 132 96 120 116Z" fill="#f4f0e6"/>
+<g fill="#5a7a50"><path d="M20 30 C10 10 30 0 40 10 C44 24 34 34 20 30Z"/><path d="M150 50 C150 30 172 26 180 36 C178 52 164 58 150 50Z"/><path d="M0 70 C10 56 28 58 30 70 C20 80 6 80 0 70Z"/><path d="M170 90 C178 76 192 78 192 90 C186 100 174 100 170 90Z"/><path d="M130 20 C140 8 156 12 154 24 C146 32 132 30 130 20Z"/></g>
+<g fill="#7d9a70"><path d="M40 50 C30 40 36 26 48 30 C54 38 50 48 40 50Z"/><path d="M164 70 C160 56 176 52 182 62 C180 72 170 76 164 70Z"/><path d="M10 110 C14 96 30 96 32 106 C26 116 14 118 10 110Z"/></g>
+<!-- koala curled up in the fork -->
+<ellipse cx="96" cy="104" rx="36" ry="28" fill="#8a8a92"/>
+<circle cx="70" cy="86" r="24" fill="#8a8a92"/>
+<circle cx="52" cy="70" r="12" fill="#8a8a92"/><circle cx="84" cy="64" r="12" fill="#8a8a92"/>
+<circle cx="52" cy="70" r="6" fill="#e8e2d6"/><circle cx="84" cy="64" r="6" fill="#e8e2d6"/>
+<ellipse cx="66" cy="94" rx="8" ry="10" fill="#2b2422"/>
+<path d="M58 82 C60 86 64 86 66 82 M74 80 C76 84 80 84 82 80" stroke="#2b2422" stroke-width="3" fill="none"/>
+<path d="M100 120 C110 128 124 126 130 116" stroke="#e8e2d6" stroke-width="6" fill="none"/>
+<text x="120" y="70" font-family="sans-serif" font-size="20" font-weight="bold" fill="#f4f0e6">z</text>
+<text x="136" y="52" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f4f0e6">Z</text>
+</svg>

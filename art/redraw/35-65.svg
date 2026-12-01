@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Dingo Howl: a dingo howling on a rock under a big full moon -->
+<rect width="192" height="192" fill="#2a3050"/>
+<circle cx="120" cy="70" r="50" fill="#f2e6c8"/>
+<circle cx="104" cy="56" r="8" fill="#e0d4b0"/><circle cx="134" cy="86" r="10" fill="#e0d4b0"/>
+<g fill="#f2e6c8"><circle cx="20" cy="30" r="2"/><circle cx="40" cy="80" r="2"/><circle cx="180" cy="140" r="2"/><circle cx="30" cy="120" r="2"/></g>
+<path d="M0 150 C30 140 60 150 90 140 C120 132 150 148 192 140 V192 H0Z" fill="#5a2a1a"/>
+<path d="M20 192 C24 160 60 140 100 146 C130 150 150 170 156 192Z" fill="#8a3a20"/>
+<!-- dingo sitting, head thrown back -->
+<path d="M64 146 C56 120 64 100 80 92 C92 88 100 100 98 116 L102 146Z" fill="#d4943a"/>
+<path d="M62 144 C46 146 36 152 34 160 C44 160 54 156 66 152Z" fill="#d4943a"/>
+<path d="M80 98 C80 80 86 64 98 56 C104 52 112 50 118 44 L122 48 C118 56 110 60 106 66 C100 76 96 90 92 104Z" fill="#d4943a"/>
+<path d="M98 60 L92 42 L104 56Z" fill="#d4943a"/>
+<path d="M84 110 C80 124 82 136 88 146 C92 134 92 120 84 110Z" fill="#f2e6c8"/>
+<path d="M94 146 V134 M102 146 V132" stroke="#d4943a" stroke-width="6"/>
+</svg>

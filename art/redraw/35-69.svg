@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Cork Hat: an akubra hat with dangling corks, on a fence post, flies buzzing -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<rect y="140" width="192" height="52" fill="#c4562e"/>
+<rect x="84" y="120" width="24" height="72" fill="#8a5a3a"/>
+<path d="M0 150 H84 M108 150 H192" stroke="#8a5a3a" stroke-width="5"/>
+<!-- hat -->
+<ellipse cx="96" cy="104" rx="80" ry="22" fill="#a8703a"/>
+<path d="M50 104 C48 64 70 46 96 46 C122 46 144 64 142 104 Z" fill="#a8703a"/>
+<path d="M50 88 H142 V100 H50Z" fill="#5a3a22"/>
+<path d="M72 50 C84 62 108 62 120 50" stroke="#8a5a2a" stroke-width="4" fill="none"/>
+<!-- corks on strings -->
+<g stroke="#5a3a22" stroke-width="2"><path d="M26 110 V136 M50 120 V148 M78 124 V152 M114 124 V152 M142 120 V148 M166 110 V136"/></g>
+<g fill="#e8c890"><rect x="21" y="134" width="10" height="14" rx="2"/><rect x="45" y="146" width="10" height="14" rx="2"/><rect x="73" y="150" width="10" height="14" rx="2"/><rect x="109" y="150" width="10" height="14" rx="2"/><rect x="137" y="146" width="10" height="14" rx="2"/><rect x="161" y="134" width="10" height="14" rx="2"/></g>
+<g fill="#2b2422"><circle cx="40" cy="40" r="3"/><circle cx="150" cy="30" r="3"/><circle cx="170" cy="60" r="3"/></g>
+<path d="M36 36 L32 32 M44 36 L48 32 M146 26 L142 22 M154 26 L158 22" stroke="#f4f0e6" stroke-width="2"/>
+</svg>

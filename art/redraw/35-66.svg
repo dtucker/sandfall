@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Emu Race: three emus sprinting in a row, dust flying -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<rect y="130" width="192" height="62" fill="#c4562e"/>
+<path d="M0 130 C40 124 80 134 120 126 C150 120 172 126 192 122 V136 H0Z" fill="#7d8450"/>
+<g fill="#e0a060"><circle cx="16" cy="150" r="10"/><circle cx="30" cy="160" r="8"/><circle cx="8" cy="168" r="7"/></g>
+<g id="e">
+<path d="M40 100 C40 80 64 72 84 76 C100 80 104 94 96 106 C84 118 50 116 40 100Z" fill="#5a3a22"/>
+<path d="M88 82 C94 66 94 50 100 42 L108 44 C102 56 100 72 96 86Z" fill="#3e5a7a"/>
+<ellipse cx="106" cy="40" rx="9" ry="7" fill="#3e5a7a"/><path d="M114 38 L124 41 L114 44Z" fill="#2b2422"/>
+<path d="M60 112 L46 136 L34 138 M76 112 L92 132 L104 128" stroke="#8a5a3a" stroke-width="6" stroke-linecap="round" fill="none"/>
+</g>
+<g transform="translate(52 22) scale(0.8)"><path d="M40 100 C40 80 64 72 84 76 C100 80 104 94 96 106 C84 118 50 116 40 100Z" fill="#5a3a22"/>
+<path d="M88 82 C94 66 94 50 100 42 L108 44 C102 56 100 72 96 86Z" fill="#3e5a7a"/>
+<ellipse cx="106" cy="40" rx="9" ry="7" fill="#3e5a7a"/><path d="M114 38 L124 41 L114 44Z" fill="#2b2422"/>
+<path d="M60 112 L72 136 L86 134 M76 112 L66 134 L56 140" stroke="#8a5a3a" stroke-width="6" stroke-linecap="round" fill="none"/></g>
+<g transform="translate(90 50) scale(0.95)"><path d="M40 100 C40 80 64 72 84 76 C100 80 104 94 96 106 C84 118 50 116 40 100Z" fill="#5a3a22"/>
+<path d="M88 82 C94 66 94 50 100 42 L108 44 C102 56 100 72 96 86Z" fill="#3e5a7a"/>
+<ellipse cx="106" cy="40" rx="9" ry="7" fill="#3e5a7a"/><path d="M114 38 L124 41 L114 44Z" fill="#2b2422"/>
+<path d="M60 112 L50 136 L38 138 M76 112 L90 134 L102 132" stroke="#8a5a3a" stroke-width="6" stroke-linecap="round" fill="none"/></g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Pelican Jetty: pelicans resting on the posts of an old wooden jetty -->
+<rect width="192" height="192" fill="#f2c88a"/>
+<circle cx="150" cy="50" r="24" fill="#f6e0b0"/>
+<rect y="110" width="192" height="82" fill="#3f8aa0"/>
+<path d="M10 140 H60 M120 150 H180 M30 176 H90" stroke="#7ab8c8" stroke-width="4"/>
+<!-- jetty deck and posts -->
+<path d="M0 104 H192 V114 H0Z" fill="#8a5a3a"/>
+<g fill="#6a4a32"><rect x="20" y="96" width="14" height="80"/><rect x="88" y="96" width="14" height="80"/><rect x="156" y="96" width="14" height="80"/></g>
+<!-- pelicans on posts -->
+<g>
+<ellipse cx="27" cy="80" rx="16" ry="14" fill="#f4f0e6"/><path d="M14 80 C10 92 20 96 28 92Z" fill="#2b2422"/>
+<path d="M32 70 C32 56 40 50 46 54 C44 62 40 66 38 72Z" fill="#f4f0e6"/><path d="M44 54 L70 66 L46 62Z" fill="#e8a040"/>
+<ellipse cx="95" cy="78" rx="18" ry="16" fill="#f4f0e6"/><path d="M80 78 C76 92 86 96 96 92Z" fill="#2b2422"/>
+<path d="M100 66 C100 50 108 44 114 48 C112 56 108 60 106 68Z" fill="#f4f0e6"/><path d="M112 48 L140 60 L114 56Z" fill="#e8a040"/>
+<ellipse cx="163" cy="80" rx="16" ry="14" fill="#f4f0e6"/><path d="M176 80 C180 92 170 96 162 92Z" fill="#2b2422"/>
+<path d="M158 70 C158 56 150 50 144 54 C146 62 150 66 152 72Z" fill="#f4f0e6"/><path d="M146 54 L120 66 L144 62Z" fill="#e8a040"/>
+</g>
+</svg>
