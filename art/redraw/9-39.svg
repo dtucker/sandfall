@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Harp Seal Pup: a fluffy white pup with big dark eyes lying on blue ice -->
+<rect width="192" height="192" fill="#8ac0e0"/><rect width="192" height="50" fill="#6aa8d8"/>
+<path d="M0 110 L60 100 L120 108 L192 98 V192 H0Z" fill="#c8e0f0"/>
+<path d="M0 150 C40 144 100 156 192 146 V192 H0Z" fill="#a8d0e8"/>
+<path d="M20 120 L60 116 M120 130 L170 124" stroke="#f4f6f8" stroke-width="4"/>
+<!-- pup -->
+<path d="M24 140 C24 112 60 100 100 102 C134 104 158 114 162 130 C164 146 140 154 100 154 C60 154 24 152 24 140Z" fill="#f4f6f8"/>
+<path d="M24 140 C14 134 8 126 8 118 C18 122 24 128 30 134Z M24 144 C14 148 8 156 8 162 C18 160 26 154 30 148Z" fill="#f4f6f8"/>
+<circle cx="140" cy="112" r="30" fill="#f4f6f8"/>
+<circle cx="128" cy="106" r="7" fill="#2a2a30"/><circle cx="152" cy="106" r="7" fill="#2a2a30"/>
+<circle cx="130" cy="104" r="2" fill="#f4f6f8"/><circle cx="154" cy="104" r="2" fill="#f4f6f8"/>
+<ellipse cx="140" cy="120" rx="5" ry="3.5" fill="#2a2a30"/>
+<path d="M60 128 C80 136 110 136 126 130" stroke="#c8dce8" stroke-width="5" fill="none"/>
+<ellipse cx="100" cy="150" rx="12" ry="5" fill="#c8dce8"/>
+</svg>

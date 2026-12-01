@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Ermine: a white stoat with a black tail tip bounding over snow drifts by a log -->
+<rect width="192" height="192" fill="#e8b040"/><rect width="192" height="60" fill="#d89020"/>
+<path d="M0 120 C40 108 90 124 140 114 C164 110 180 112 192 112 V192 H0Z" fill="#f4f6f8"/>
+<path d="M0 150 C50 140 110 158 192 146 V192 H0Z" fill="#c8dce8"/>
+<rect x="110" y="118" width="80" height="22" rx="11" fill="#8a5a3a"/><circle cx="182" cy="129" r="9" fill="#c8a070"/>
+<!-- ermine: long arched body -->
+<path d="M30 116 C40 84 70 72 96 82 C112 88 120 98 134 96 C140 84 156 80 166 88 C172 94 170 104 162 108 L130 112 C110 114 90 104 76 108 C60 112 50 124 40 128Z" fill="#f4f6f8"/>
+<path d="M30 116 C20 112 10 104 6 94 C16 96 24 102 34 108Z" fill="#f4f6f8"/>
+<path d="M6 94 C2 88 2 80 6 76 C10 82 12 88 12 96Z" fill="#2a2a30"/>
+<path d="M156 84 L152 74 L162 82Z" fill="#f4f6f8"/>
+<circle cx="160" cy="94" r="3" fill="#2a2a30"/><circle cx="170" cy="100" r="2.5" fill="#2a2a30"/>
+<path d="M56 120 L50 134 M74 112 L70 128 M126 110 L128 126 M144 108 L148 124" stroke="#f4f6f8" stroke-width="6" stroke-linecap="round"/>
+<path d="M40 96 C60 90 80 92 96 98" stroke="#c8dce8" stroke-width="4" fill="none"/>
+</svg>

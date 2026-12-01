@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Ice Hockey: a player's stick slapping the puck toward the goal on the rink -->
+<rect width="192" height="192" fill="#dceef8"/>
+<rect width="192" height="40" fill="#1d3a5a"/>
+<g fill="#d84a44"><circle cx="12" cy="20" r="5"/><circle cx="40" cy="22" r="5"/><circle cx="96" cy="20" r="5"/><circle cx="150" cy="22" r="5"/><circle cx="178" cy="20" r="5"/></g>
+<g fill="#f2d43a"><circle cx="26" cy="20" r="5"/><circle cx="68" cy="22" r="5"/><circle cx="124" cy="20" r="5"/></g>
+<rect y="40" width="192" height="10" fill="#f4f6f8"/><rect y="50" width="192" height="4" fill="#d84a44"/>
+<rect x="94" y="54" width="4" height="138" fill="#d84a44"/><circle cx="96" cy="130" r="30" fill="none" stroke="#3a6ab8" stroke-width="4"/>
+<!-- goal -->
+<path d="M140 60 H184 V100 H140Z" fill="none" stroke="#d84a44" stroke-width="5"/>
+<path d="M146 66 H180 M146 76 H180 M146 86 H180 M150 62 V98 M160 62 V98 M170 62 V98" stroke="#a8b8c8" stroke-width="2"/>
+<!-- stick and puck -->
+<path d="M20 60 L84 156 L118 156 L118 168 L76 168 L10 66Z" fill="#8a5a3a"/>
+<rect x="84" y="156" width="34" height="12" fill="#2a2a30"/>
+<ellipse cx="132" cy="150" rx="12" ry="6" fill="#2a2a30"/>
+<path d="M146 146 L164 136 M146 154 L168 150" stroke="#a8b8c8" stroke-width="3"/>
+</svg>

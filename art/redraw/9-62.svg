@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Sea Ice Floe: broken ice floes drifting on a dark sea, a seal on one, mountains behind -->
+<rect width="192" height="192" fill="#a8d0e8"/>
+<path d="M0 70 L30 40 L60 66 L100 30 L140 64 L170 44 L192 60 V80 H0Z" fill="#f4f6f8"/>
+<rect y="78" width="192" height="114" fill="#1d4a6a"/>
+<g fill="#f4f6f8"><path d="M10 110 L60 100 L74 118 L30 126Z"/><path d="M90 96 L150 92 L162 112 L100 118Z"/><path d="M40 150 L110 140 L126 166 L50 172Z"/><path d="M140 140 L186 134 L190 158 L150 160Z"/></g>
+<g fill="#a8d0e8"><path d="M30 126 L74 118 L72 124 L32 130Z"/><path d="M100 118 L162 112 L160 118 L102 122Z"/><path d="M50 172 L126 166 L124 172 L54 176Z"/></g>
+<path d="M100 104 C104 94 130 92 140 98 C146 96 152 100 150 104 C140 108 110 110 100 104Z" fill="#6a6a76"/>
+<circle cx="146" cy="98" r="2" fill="#2a2a30"/>
+<path d="M10 90 H50 M140 84 H180" stroke="#3a6a8a" stroke-width="3"/>
+</svg>

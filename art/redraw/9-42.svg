@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Snow Angel: a child in a red snowsuit lying in the snow making an angel, seen from above -->
+<rect width="192" height="192" fill="#f4f6f8"/>
+<g fill="#dce8f0"><path d="M96 20 C150 20 186 70 180 120 C176 150 140 160 120 150 L96 180 L72 150 C52 160 16 150 12 120 C6 70 42 20 96 20Z"/></g>
+<path d="M0 0 H40 C30 20 10 30 0 30Z M192 192 H150 C160 172 180 162 192 162Z" fill="#a8d0e8"/>
+<!-- child -->
+<circle cx="96" cy="58" r="16" fill="#e8b890"/>
+<path d="M78 52 C80 36 112 36 114 52 C104 46 88 46 78 52Z" fill="#2a5aa0"/>
+<circle cx="96" cy="36" r="6" fill="#e8b040"/>
+<circle cx="90" cy="58" r="2.5" fill="#2a2a30"/><circle cx="102" cy="58" r="2.5" fill="#2a2a30"/>
+<path d="M90 66 C94 70 98 70 102 66" stroke="#2a2a30" stroke-width="2" fill="none"/>
+<path d="M78 76 H114 V126 H78Z" fill="#d84a44"/>
+<path d="M80 80 L40 60 L34 70 L78 94Z M112 80 L152 60 L158 70 L114 94Z" fill="#d84a44"/>
+<path d="M82 124 L60 164 L72 170 L94 128Z M110 124 L132 164 L120 170 L98 128Z" fill="#2a5aa0"/>
+<g fill="#2a5aa0"><circle cx="36" cy="64" r="7"/><circle cx="156" cy="64" r="7"/></g>
+</svg>

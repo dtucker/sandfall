@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Arctic Char: a red-bellied char swimming under the ice, seen through a fishing hole -->
+<rect width="192" height="192" fill="#2a5aa0"/>
+<rect width="192" height="34" fill="#dce8f0"/>
+<path d="M0 34 L20 44 L40 34 L60 46 L80 34 L100 44 L120 34 L140 46 L160 34 L180 44 L192 34Z" fill="#dce8f0"/>
+<ellipse cx="150" cy="18" rx="16" ry="6" fill="#1d3a6a"/>
+<path d="M150 18 V120" stroke="#f4f6f8" stroke-width="2"/>
+<path d="M146 120 C146 128 154 128 154 122" stroke="#c8ccd4" stroke-width="3" fill="none"/>
+<g fill="#5a8ac8"><circle cx="40" cy="70" r="4"/><circle cx="48" cy="60" r="3"/><circle cx="120" cy="150" r="4"/></g>
+<path d="M0 176 C30 166 60 180 96 172 C130 164 160 178 192 170 V192 H0Z" fill="#3d6a5a"/>
+<!-- char -->
+<path d="M20 116 C40 90 100 84 136 102 L166 86 L160 116 L166 146 L136 130 C100 148 40 142 20 116Z" fill="#8a9aa8"/>
+<path d="M24 120 C50 136 100 140 134 126 C100 144 50 142 24 120Z" fill="#d84a44"/>
+<path d="M28 116 C50 130 100 134 134 120 C110 132 60 134 28 116Z" fill="#d84a44"/>
+<g fill="#f2c8a0"><circle cx="60" cy="104" r="3"/><circle cx="80" cy="100" r="3"/><circle cx="100" cy="102" r="3"/><circle cx="118" cy="106" r="3"/></g>
+<circle cx="38" cy="110" r="4" fill="#2a2a30"/>
+<path d="M76 92 L90 78 L100 94Z" fill="#8a9aa8"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Lantern in Snow: an old lantern glowing on the snow, warm light spilling, snow falling -->
+<rect width="192" height="192" fill="#1d4a5a"/>
+<circle cx="96" cy="110" r="70" fill="#2a6a6a"/>
+<circle cx="96" cy="110" r="44" fill="#3a7a6a"/>
+<g fill="#f4f6f8"><circle cx="20" cy="20" r="3"/><circle cx="60" cy="40" r="2.5"/><circle cx="150" cy="30" r="3"/><circle cx="176" cy="70" r="2.5"/><circle cx="30" cy="90" r="2.5"/><circle cx="160" cy="110" r="3"/><circle cx="110" cy="20" r="2.5"/></g>
+<path d="M0 150 C40 140 90 154 140 144 C164 140 180 142 192 142 V192 H0Z" fill="#f4f6f8"/>
+<ellipse cx="96" cy="156" rx="50" ry="10" fill="#f2d48a"/>
+<!-- lantern -->
+<path d="M76 54 C76 36 116 36 116 54" stroke="#2a2a30" stroke-width="5" fill="none"/>
+<path d="M72 60 H120 L114 68 H78Z" fill="#2a2a30"/>
+<rect x="78" y="68" width="36" height="58" fill="#e8b040"/>
+<path d="M78 68 V126 M114 68 V126 M96 68 V126" stroke="#2a2a30" stroke-width="4"/>
+<path d="M92 112 C88 100 96 92 96 84 C102 94 104 104 100 112Z" fill="#f4f6f8"/>
+<path d="M70 126 H122 L126 140 H66Z" fill="#2a2a30"/>
+</svg>

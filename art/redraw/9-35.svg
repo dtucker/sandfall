@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Snow Goose: a white goose with black wingtips flying over a frozen marsh at dawn -->
+<rect width="192" height="192" fill="#f2b8a0"/><rect width="192" height="50" fill="#d88a8a"/>
+<circle cx="40" cy="100" r="20" fill="#f6dcc0"/>
+<path d="M0 130 C40 122 90 134 140 126 C164 122 180 124 192 124 V192 H0Z" fill="#a8d0e8"/>
+<path d="M10 150 L20 120 L24 150 M30 152 L38 126 L40 152 M160 150 L168 122 L170 150 M176 152 L184 128 L184 152" stroke="#8a7a5a" stroke-width="4" fill="none"/>
+<!-- goose -->
+<path d="M96 80 C70 50 40 40 8 46 C30 58 52 74 66 94Z" fill="#f4f6f8"/>
+<path d="M96 80 C122 56 150 46 184 52 C162 62 140 78 124 96Z" fill="#f4f6f8"/>
+<path d="M8 46 C18 46 26 50 32 54 L22 60Z M184 52 C174 52 166 56 160 60 L170 66Z" fill="#2a2a30"/>
+<ellipse cx="96" cy="94" rx="40" ry="14" fill="#f4f6f8"/>
+<path d="M130 90 C142 80 150 72 160 70 C166 70 170 74 168 78 C160 80 150 88 140 98Z" fill="#f4f6f8"/>
+<path d="M166 74 L180 78 L166 80Z" fill="#e88a6a"/>
+<circle cx="162" cy="74" r="2" fill="#2a2a30"/>
+</svg>

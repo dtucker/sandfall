@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Arctic Tern: a tern swooping over icy water, black cap, red beak, forked tail -->
+<rect width="192" height="192" fill="#5aa0e0"/><rect width="192" height="40" fill="#3a80c8"/>
+<rect y="130" width="192" height="62" fill="#1d4a6a"/>
+<path d="M0 130 L30 118 L60 130 Z M120 130 L150 112 L180 130Z" fill="#f4f6f8"/>
+<path d="M10 150 H60 M100 166 H160 M40 180 H90" stroke="#5aa0e0" stroke-width="3"/>
+<!-- tern -->
+<path d="M96 86 C70 60 40 50 10 56 C34 66 56 80 74 96Z" fill="#f4f6f8"/>
+<path d="M96 86 C120 60 150 44 184 44 C162 58 140 76 118 96Z" fill="#f4f6f8"/>
+<path d="M10 56 C20 56 26 60 30 64 M184 44 C176 46 170 50 164 54" stroke="#8a9aa8" stroke-width="5" fill="none"/>
+<ellipse cx="96" cy="96" rx="34" ry="12" fill="#f4f6f8"/>
+<path d="M62 96 L36 110 L52 100 L34 92 Z" fill="#f4f6f8"/>
+<path d="M118 88 C126 82 138 84 140 92 C134 96 124 98 118 96Z" fill="#2a2a30"/>
+<path d="M140 92 L160 96 L140 98Z" fill="#d84a44"/>
+<circle cx="132" cy="92" r="2" fill="#f4f6f8"/>
+</svg>
