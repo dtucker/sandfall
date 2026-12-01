@@ -15,7 +15,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 
 | Id | Session | Phase | Status | Dan's part | Est. usage |
 | --- | --- | --- | --- | --- | --- |
-| N0 | Home base: repo, docs, plan | Setup | Blocked on Dan | Connect GitHub to Claude; create the repo | $5-10 |
+| N0 | Home base: repo, docs, plan | Setup | Done | Connect GitHub to Claude; create the repo | $5-10 |
 | Q1 | Level scoring tools: fun + looks | 0 Levels | Not started | none | $25-45 |
 | Q2 | Calibrate with Dan, set thresholds, fix list | 0 Levels | Not started | Rate 30 levels (about 20 min) | $10-20 |
 | Q3 | Fix fun: re-roll weak puzzles | 0 Levels | Not started | Play the new web build | $20-40 |

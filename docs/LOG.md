@@ -27,7 +27,7 @@ Last web version: v86 of the web artifact (https://claude.ai/artifact/YTSuEFXPkx
 Usage over that chat: about $404 at API rates; 85% of it was re-reading the long conversation, which is why this
 plan uses fresh sessions.
 
-## 2026-11-30  N0  Home base  (In progress)
+## 2026-11-30  N0  Home base  (Done)
 Done:
 - Curated the project into this repo layout; wrote CLAUDE.md and docs/ (PLAN, QUALITY, ARCHITECTURE, GAME, WEB-LAB).
 - `lab/finish.sh` runs from the new layout: `bad []`.
@@ -35,9 +35,9 @@ Done:
 - Dan made level quality the first phase (Q1-Q5); designed the scoring in docs/LEVEL-QUALITY.md; copied the
   per-mode solver bots into lab/bots/.
 - Dan: OK with GitHub + CI; decide on paid macOS minutes later.
+- Repo: github.com/dtucker/sandfall (private, Dan's personal account; keep it out of his work organization).
+  Pushed to `main`.
 Open / next:
-- Push to GitHub once Dan has connected it; then start Q1.
-- GitHub is not connected to Claude yet (list_repos: "no GitHub account linked").
+- Start Q1 (level scoring tools) in a fresh session. Spec: docs/LEVEL-QUALITY.md.
 Needs from Dan:
-- Connect GitHub in claude.ai settings, create an empty private repo `sandfall`, give the Claude GitHub app access
-  to it, then say "Keep going on Sandfall".
+- Nothing. Say "Keep going on Sandfall" in a new session.
