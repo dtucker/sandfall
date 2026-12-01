@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Gym Rings, Sports Day: original pictogram kept, set in a gym frame (art/sportsframe.py) -->
+<rect width="192" height="192" fill="#1d3a73"/><path d="M0 8 H192" stroke="#1d3a73" stroke-width="3"/><path d="M0 8 h24 l-12 22Z" fill="#f08a24"/><path d="M24 8 h24 l-12 22Z" fill="#ffffff"/><path d="M48 8 h24 l-12 22Z" fill="#2f9a57"/><path d="M72 8 h24 l-12 22Z" fill="#f2d43a"/><path d="M96 8 h24 l-12 22Z" fill="#d8302a"/><path d="M120 8 h24 l-12 22Z" fill="#5aa9dd"/><path d="M144 8 h24 l-12 22Z" fill="#f08a24"/><path d="M168 8 h24 l-12 22Z" fill="#ffffff"/><path d="M0 160 H192 V192 H0Z" fill="#d8a060"/><path d="M0 170 H192 M40 160 V192 M120 160 V192" stroke="#b07a40" stroke-width="3"/><path d="M0 160 H192" stroke="#ffffff" stroke-width="4"/>
+<image href="orig" x="22" y="26" width="140" height="140"/>
+</svg>
