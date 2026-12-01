@@ -1,0 +1,38 @@
+# Level quality bot runs (Phase 0). Plays every main-mode level with the search, greedy and random bots,
+# split over 32 shards (16 jobs x 2 processes). Artifacts: play.<shard>.jsonl, merged by lab/quality/score.js.
+name: quality
+on:
+  workflow_dispatch:
+    inputs:
+      from: { description: 'first level', default: '0' }
+      to: { description: 'last level + 1', default: '2556' }
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Build harness
+        working-directory: lab
+        run: |
+          python3 mk36.py sandfall.html t36b.js >/dev/null
+          sed -i "s/^openMap(worldOf(saved), 'world');$//; s/^openTitle();$//" t36b.js
+          python3 quality/mkq.py
+      - name: Play
+        working-directory: lab
+        run: |
+          a=$(( ${{ matrix.job }} * 2 )); b=$(( a + 1 ))
+          node quality/run.js $a 32 ${{ inputs.from }} ${{ inputs.to }} > quality/out-$a.log 2>&1 &
+          node quality/run.js $b 32 ${{ inputs.from }} ${{ inputs.to }} > quality/out-$b.log 2>&1 &
+          wait
+          tail -2 quality/out-*.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: play-${{ matrix.job }}
+          path: lab/quality/out/play.*.jsonl
