@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Frigatebird: drawn fresh -->
+<rect width="192" height="192" fill="#5ac0c8"/><circle cx="150" cy="40" r="18" fill="#f2e6a0"/>
+<rect y="140" width="192" height="52" fill="#2a6a9a"/><path d="M0 140 L40 110 L60 100 L80 140Z" fill="#4a3a3a"/><path d="M52 104 L60 100 L56 94Z" fill="#d8402a"/>
+<path d="M96 80 C70 60 36 60 6 74 C30 76 50 84 62 96Z M96 80 C122 60 156 60 186 74 C162 76 142 84 130 96Z" fill="#1d1d2a"/>
+<ellipse cx="96" cy="94" rx="14" ry="22" fill="#1d1d2a"/>
+<circle cx="96" cy="114" r="16" fill="#d8302a"/>
+<circle cx="96" cy="70" r="11" fill="#1d1d2a"/><path d="M100 70 L122 74 L100 78Z" fill="#a8a8b4"/>
+<path d="M90 116 L82 150 L96 128 L110 150 L102 116Z" fill="#1d1d2a"/>
+</svg>

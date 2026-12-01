@@ -130,7 +130,7 @@ Done:
 Next: Q4 (redraw 553 pictures + 1073, drop dirt strips). Start by finding what draws the dirt strips.
 Needs from Dan: play the new web file (belt rows, pour, tilt) and say how it feels.
 
-## 2026-12-01  Q4  Fix looks  (In progress)
+## 2026-12-01  Q4  Fix looks  (Done)
 How redraws work (also in art/redraw.py's header):
 - Each picture is hand-drawn as `art/redraw/<world>-<index>.svg` (192x192, flat fills, a big clear subject, a full
   scene, 5-7 colours). `art/apply.sh` renders (rsvg-convert at 4x, majority per 4x4 block, nearest palette colour),
@@ -162,3 +162,17 @@ do as many batches as it can, committing after each. Order: finish Outback (12 l
 Tips learned: draw eyes/sparkles freely (they fold into the darkest/lightest big colour), but make sure a dark big
 colour exists where eyes must show (put light face masks under eyes). Avoid thin 1-2px lines; they fold away.
 Reference style Dan rated 5: framed medallions, ornaments in the corners, big centred subject, 5-7 colours.
+
+### Q4 finished (2026-12-01 evening)
+- All 517 pictures on the fix list (every non-pour level with richness < 25, Dan's <= 2 ratings, eye flags, 1073)
+  are redrawn: `art/redraw/*.svg` -> `art/hi_all.json.gz` (originals in `art/hi_all.orig.json.gz`).
+  Re-score: 0 non-pour levels under richness 25. finish.sh `bad []`, start-pot audit 0.
+- Approach by world: fresh drawings where subjects didn't read (Outback, Frozen North, Crystal Caves, Rainy Day,
+  Pet Shop, Dino Valley, others piecemeal); keep-the-subject frames where the world's flat style was the point
+  (Sports Day, Haunted Hollow, Sky Islands, Under the Sea, Cherry Blossom, Outer Space, Pirate Cove, Candy Land,
+  Farmyard, Things That Go, Desert Canyon, Bauhaus worlds: Backyard, Toy Box, Science Lab).
+- The 5 "replace" levels got new pictures; their puzzles regenerate from the new art and pass the checks.
+Open items for Q5:
+- Re-run the full bot scoring on CI (fun scores changed with new palettes) and look at the bottom of the new list.
+- Frame-kept pictures shrink some subjects to ~80%; if Dan finds any too small on his phone, redraw those fresh.
+- Dan to play on his phone (Q5).

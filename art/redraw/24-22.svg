@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Peanuts Bag: drawn fresh -->
+<rect width="192" height="192" fill="#d8302a"/>
+<rect x="16" y="0" width="16" height="192" fill="#f4efe2"/><rect x="64" y="0" width="16" height="192" fill="#f4efe2"/><rect x="112" y="0" width="16" height="192" fill="#f4efe2"/><rect x="160" y="0" width="16" height="192" fill="#f4efe2"/>
+<path d="M50 50 H142 L134 170 H58Z" fill="#c8a070"/><path d="M50 50 H142 L136 64 H56Z" fill="#a8804a"/>
+<rect x="64" y="90" width="64" height="36" fill="#f4efe2"/><path d="M72 108 C80 98 92 98 96 108 C100 118 112 118 120 108" stroke="#d8302a" stroke-width="5" fill="none"/>
+<g fill="#e8c890"><ellipse cx="70" cy="40" rx="12" ry="7" transform="rotate(20 70 40)"/><ellipse cx="96" cy="34" rx="12" ry="7" transform="rotate(-10 96 34)"/><ellipse cx="120" cy="42" rx="12" ry="7" transform="rotate(30 120 42)"/><ellipse cx="40" cy="170" rx="12" ry="7" transform="rotate(10 40 170)"/><ellipse cx="160" cy="176" rx="12" ry="7" transform="rotate(-20 160 176)"/></g>
+</svg>

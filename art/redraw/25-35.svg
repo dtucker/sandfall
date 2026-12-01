@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Wrapping Paper: a gift wrapped in striped paper with a big gold bow, holly beside -->
+<rect width="192" height="192" fill="#3d8a5a"/>
+<g fill="#2a6a40"><circle cx="20" cy="20" r="6"/><circle cx="170" cy="30" r="6"/><circle cx="30" cy="170" r="6"/><circle cx="176" cy="172" r="6"/><circle cx="96" cy="14" r="5"/></g>
+<rect x="36" y="70" width="120" height="100" fill="#d8302a"/>
+<g fill="#f2e6c8">
+<path d="M36 90 L56 70 H70 L36 104Z M36 124 L90 70 H104 L36 138Z M36 158 L124 70 H138 L48 170 H36Z M70 170 L156 84 V98 L84 170Z M104 170 L156 118 V132 L118 170Z M138 170 L156 152 V166 L152 170Z"/></g>
+<rect x="88" y="70" width="16" height="100" fill="#f2c83a"/><rect x="36" y="112" width="120" height="16" fill="#f2c83a"/>
+<path d="M96 70 C70 40 50 54 64 70Z M96 70 C122 40 142 54 128 70Z" fill="#f2c83a"/>
+<circle cx="96" cy="70" r="9" fill="#d8a820"/>
+<path d="M150 40 C160 30 176 34 178 44 C170 46 160 46 150 40Z M150 40 C146 26 154 16 164 16 C164 26 158 34 150 40Z" fill="#2a6a40"/>
+<g fill="#d8302a"><circle cx="148" cy="44" r="5"/><circle cx="156" cy="48" r="5"/></g>
+</svg>

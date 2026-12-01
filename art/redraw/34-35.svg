@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Giant Bubble: original subject kept, bauhaus setting (art/frame.py) -->
+<rect width="192" height="192" fill="#efe6d0"/><path d="M0 0 H54 A54 54 0 0 1 0 54Z" fill="#d6392b"/><rect x="150" y="0" width="42" height="18" fill="#1f4f9e"/><circle cx="176" cy="176" r="30" fill="#f3b61f"/><rect x="0" y="170" width="70" height="22" fill="#151515"/><rect x="180" y="40" width="12" height="80" fill="#151515"/>
+<image href="orig" x="20" y="8" width="152" height="152"/>
+</svg>

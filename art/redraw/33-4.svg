@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Paint Tubes: drawn fresh -->
+<rect width="192" height="192" fill="#f2e8d4"/><rect y="140" width="192" height="52" fill="#b07a4a"/>
+<g transform="translate(44 50) rotate(-15)"><rect x="-14" y="0" width="28" height="80" rx="4" fill="#d8d8dc"/><rect x="-14" y="10" width="28" height="30" fill="#d8302a"/><rect x="-6" y="-14" width="12" height="14" fill="#2a2a30"/><path d="M-14 80 H14 L10 88 H-10Z" fill="#a8a8b4"/></g><g transform="translate(96 50) rotate(0)"><rect x="-14" y="0" width="28" height="80" rx="4" fill="#d8d8dc"/><rect x="-14" y="10" width="28" height="30" fill="#2a5ab8"/><rect x="-6" y="-14" width="12" height="14" fill="#2a2a30"/><path d="M-14 80 H14 L10 88 H-10Z" fill="#a8a8b4"/></g><g transform="translate(148 50) rotate(15)"><rect x="-14" y="0" width="28" height="80" rx="4" fill="#d8d8dc"/><rect x="-14" y="10" width="28" height="30" fill="#f2c83a"/><rect x="-6" y="-14" width="12" height="14" fill="#2a2a30"/><path d="M-14 80 H14 L10 88 H-10Z" fill="#a8a8b4"/></g>
+<g><path d="M30 160 C50 150 70 170 90 158" stroke="#d8302a" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M100 168 C120 156 140 174 160 162" stroke="#2a5ab8" stroke-width="10" fill="none" stroke-linecap="round"/></g>
+</svg>

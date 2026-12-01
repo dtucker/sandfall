@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Lava Footprints: drawn fresh -->
+<rect width="192" height="192" fill="#3a2a2a"/>
+<path d="M0 150 C40 140 90 156 140 146 C164 142 180 146 192 144 V192 H0Z" fill="#d8402a"/>
+<path d="M0 162 C40 154 90 168 140 158 C164 154 180 158 192 156" stroke="#f2d43a" stroke-width="5" fill="none"/>
+<path d="M150 0 L192 0 V60 L170 40Z" fill="#d8402a"/>
+<g transform="translate(40 120) rotate(-10)"><ellipse cx="0" cy="10" rx="12" ry="16" fill="#f08a3a"/><circle cx="-10" cy="-10" r="4" fill="#f08a3a"/><circle cx="-2" cy="-14" r="4" fill="#f08a3a"/><circle cx="7" cy="-12" r="4" fill="#f08a3a"/><circle cx="13" cy="-6" r="3" fill="#f08a3a"/></g><g transform="translate(76 92) rotate(10)"><ellipse cx="0" cy="10" rx="12" ry="16" fill="#f08a3a"/><circle cx="-10" cy="-10" r="4" fill="#f08a3a"/><circle cx="-2" cy="-14" r="4" fill="#f08a3a"/><circle cx="7" cy="-12" r="4" fill="#f08a3a"/><circle cx="13" cy="-6" r="3" fill="#f08a3a"/></g><g transform="translate(100 60) rotate(-10)"><ellipse cx="0" cy="10" rx="12" ry="16" fill="#f08a3a"/><circle cx="-10" cy="-10" r="4" fill="#f08a3a"/><circle cx="-2" cy="-14" r="4" fill="#f08a3a"/><circle cx="7" cy="-12" r="4" fill="#f08a3a"/><circle cx="13" cy="-6" r="3" fill="#f08a3a"/></g><g transform="translate(136 32) rotate(10)"><ellipse cx="0" cy="10" rx="12" ry="16" fill="#f08a3a"/><circle cx="-10" cy="-10" r="4" fill="#f08a3a"/><circle cx="-2" cy="-14" r="4" fill="#f08a3a"/><circle cx="7" cy="-12" r="4" fill="#f08a3a"/><circle cx="13" cy="-6" r="3" fill="#f08a3a"/></g>
+<g fill="#6a5a5a"><ellipse cx="160" cy="110" rx="20" ry="10"/><ellipse cx="30" cy="40" rx="16" ry="8"/></g>
+</svg>

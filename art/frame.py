@@ -64,6 +64,10 @@ THEMES = {
         + '<path d="M0 90 H60 M140 76 H192" stroke="#a84a2a" stroke-width="4"/>'
         + hills('#d8783a', 140, 6, r) + hills('#b8582a', 168, 4, r)
         + ''.join(f'<path d="M{x} 168 V{136} a6 6 0 0 1 12 0 V168Z M{x - 8} 150 V140 a4 4 0 0 1 8 0 V150Z" fill="#5a8a4a"/>' for x in (r.randint(6, 20), r.randint(170, 176))),
+    'bauhaus': lambda r, bg, dark: '<path d="M0 0 H54 A54 54 0 0 1 0 54Z" fill="#d6392b"/><rect x="150" y="0" width="42" height="18" fill="#1f4f9e"/>'
+        + '<circle cx="176" cy="176" r="30" fill="#f3b61f"/><rect x="0" y="170" width="70" height="22" fill="#151515"/><rect x="180" y="40" width="12" height="80" fill="#151515"/>',
+    'border': lambda r, bg, dark: f'<rect width="192" height="192" fill="{dark}"/><rect x="12" y="12" width="168" height="168" fill="{bg}"/>'
+        + ''.join(f'<circle cx="{c}" cy="6" r="3" fill="{bg}"/><circle cx="{c}" cy="186" r="3" fill="{bg}"/><circle cx="6" cy="{c}" r="3" fill="{bg}"/><circle cx="186" cy="{c}" r="3" fill="{bg}"/>' for c in range(12, 184, 16)),
     'plain': lambda r, bg, dark: hills(dark, 172, 4, r) + dots(r, 10, '#ffffff', 4, 60, (2,)),
 }
 

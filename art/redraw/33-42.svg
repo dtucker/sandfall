@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Paint Smock: drawn fresh -->
+<rect width="192" height="192" fill="#f2e8d4"/><rect y="0" width="192" height="20" fill="#b07a4a"/>
+<path d="M60 30 C76 40 116 40 132 30 L170 60 L152 84 L140 72 V176 H52 V72 L40 84 L22 60Z" fill="#8ac0e0"/>
+<path d="M76 34 C84 48 108 48 116 34" stroke="#f2e8d4" stroke-width="6" fill="none"/>
+<rect x="72" y="110" width="48" height="30" fill="#6aa0c8"/>
+<g fill="#d8302a"><circle cx="70" cy="80" r="9"/><circle cx="124" cy="150" r="7"/></g><g fill="#f2c83a"><circle cx="120" cy="86" r="8"/><circle cx="66" cy="156" r="6"/></g><g fill="#3d8a5a"><circle cx="96" cy="160" r="8"/><circle cx="140" cy="100" r="6"/></g>
+<path d="M96 2 V30" stroke="#8a5a32" stroke-width="4"/>
+</svg>

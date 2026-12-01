@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Treasure Vault: drawn fresh -->
+<rect width="192" height="192" fill="#2a2420"/>
+<path d="M20 192 V40 H172 V192Z" fill="#5a4a38"/><path d="M40 192 V60 H152 V192Z" fill="#3a2e24"/>
+<path d="M50 192 C50 150 70 130 96 130 C122 130 142 150 142 192Z" fill="#e8b040"/>
+<g fill="#f2d478"><circle cx="70" cy="160" r="6"/><circle cx="90" cy="146" r="6"/><circle cx="110" cy="156" r="6"/><circle cx="126" cy="170" r="6"/><circle cx="80" cy="176" r="6"/><circle cx="104" cy="180" r="6"/></g>
+<rect x="66" y="94" width="60" height="36" fill="#8a4a2a"/><path d="M66 94 C66 74 126 74 126 94Z" fill="#a85a32"/><rect x="90" y="100" width="12" height="14" fill="#e8b040"/>
+<g fill="#2a8a9a"><path d="M150 150 l8 -14 l8 14 l-8 12Z"/><path d="M30 160 l6 -10 l6 10 l-6 9Z"/></g>
+</svg>

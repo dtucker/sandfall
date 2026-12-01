@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Glowing Cave: drawn fresh -->
+<rect width="192" height="192" fill="#2a1a2a"/>
+<path d="M0 0 H192 V40 C160 56 130 30 96 44 C60 58 30 34 0 48Z" fill="#4a2a3a"/>
+<path d="M30 192 C30 120 60 80 96 80 C132 80 162 120 162 192Z" fill="#d8402a"/>
+<path d="M56 192 C56 136 76 108 96 108 C116 108 136 136 136 192Z" fill="#f08a3a"/>
+<path d="M80 192 C80 152 88 136 96 136 C104 136 112 152 112 192Z" fill="#f2d43a"/>
+<g fill="#4a2a3a"><path d="M0 192 V120 L20 100 L30 192Z"/><path d="M192 192 V110 L172 96 L160 192Z"/></g>
+<g fill="#f2d43a"><circle cx="40" cy="70" r="3"/><circle cx="150" cy="80" r="3"/><circle cx="96" cy="60" r="3"/></g>
+</svg>

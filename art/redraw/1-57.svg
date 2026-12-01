@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Pinwheel: drawn fresh -->
+<rect width="192" height="192" fill="#8ab8e0"/><circle cx="160" cy="34" r="18" fill="#f3b61f"/>
+<path d="M0 150 H192 V192 H0Z" fill="#2f7a4a"/><rect y="150" width="192" height="8" fill="#151515"/>
+<rect x="92" y="96" width="8" height="70" fill="#151515"/>
+<g transform="translate(96 90)"><path d="M0 0 L0 -56 L40 -40Z" fill="#d6392b"/><path d="M0 0 L56 0 L40 40Z" fill="#1f4f9e"/><path d="M0 0 L0 56 L-40 40Z" fill="#f3b61f"/><path d="M0 0 L-56 0 L-40 -40Z" fill="#f4efe2"/><circle r="7" fill="#151515"/></g>
+<path d="M20 60 C30 50 44 50 50 56 M150 120 C160 112 172 114 176 120" stroke="#f4efe2" stroke-width="4" fill="none"/>
+</svg>

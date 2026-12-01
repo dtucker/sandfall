@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Circus Lights: drawn fresh -->
+<rect width="192" height="192" fill="#1d1830"/>
+<path d="M0 150 L96 40 L192 150Z" fill="#d8302a"/><path d="M24 150 L96 66 L96 150Z" fill="#f4efe2"/><path d="M96 66 L168 150 H96Z" fill="#d8302a"/>
+<path d="M96 40 V20" stroke="#f2d43a" stroke-width="4"/><path d="M96 20 L116 26 L96 32Z" fill="#f2d43a"/>
+<path d="M0 30 C50 60 140 60 192 30 M0 80 C50 110 140 110 192 80" stroke="#5a5a6a" stroke-width="2" fill="none"/>
+<g><circle cx="10" cy="38.072386834864716" r="5" fill="#f2d43a"/><circle cx="30" cy="45.78491842064994" r="5" fill="#5af0e0"/><circle cx="50" cy="52.24660181744589" r="5" fill="#f04a9a"/><circle cx="70" cy="56.7715956230294" r="5" fill="#f2d43a"/><circle cx="90" cy="58.879618166804924" r="5" fill="#5af0e0"/><circle cx="110" cy="58.34692448193334" r="5" fill="#f04a9a"/><circle cx="130" cy="55.230054538164474" r="5" fill="#f2d43a"/><circle cx="150" cy="49.85983210409114" r="5" fill="#5af0e0"/><circle cx="170" cy="42.806251198030836" r="5" fill="#f04a9a"/><circle cx="190" cy="34.8179770705444" r="5" fill="#f2d43a"/></g>
+<rect y="150" width="192" height="42" fill="#3a2a50"/><path d="M70 192 V150 H122 V192Z" fill="#2a2440"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Falcon: drawn fresh -->
+<rect width="192" height="192" fill="#e8c890"/><rect y="0" width="192" height="60" fill="#f2b880"/>
+<path d="M0 120 L30 80 L60 110 L100 60 L140 110 L170 86 L192 104 V192 H0Z" fill="#8a5a42"/>
+<path d="M0 150 L40 130 L80 150 L130 126 L192 146 V192 H0Z" fill="#5a3a2a"/>
+<path d="M96 80 C70 56 40 50 10 56 C30 66 46 78 58 94Z M96 80 C122 56 152 50 182 56 C162 66 146 78 134 94Z" fill="#4a5a7a"/>
+<path d="M30 60 L42 72 M150 60 L162 72" stroke="#2a2a30" stroke-width="4"/>
+<ellipse cx="96" cy="96" rx="16" ry="26" fill="#4a5a7a"/><path d="M86 96 C90 110 102 110 106 96 C102 116 90 116 86 96Z" fill="#f2e6c8"/>
+<circle cx="96" cy="70" r="13" fill="#4a5a7a"/><path d="M90 74 C92 82 100 82 102 74" stroke="#f2e6c8" stroke-width="3" fill="none"/>
+<path d="M100 72 L110 76 L100 80Z" fill="#e8c050"/><circle cx="99" cy="68" r="2.5" fill="#e8c050"/>
+<path d="M90 120 L96 138 L102 120Z" fill="#4a5a7a"/>
+</svg>

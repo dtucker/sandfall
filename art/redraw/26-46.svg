@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Hidden Chamber: drawn fresh -->
+<rect width="192" height="192" fill="#d8b870"/>
+<path d="M30 192 V60 L96 20 L162 60 V192Z" fill="#b8904a"/>
+<path d="M60 192 V100 H132 V192Z" fill="#2a2420"/><path d="M60 100 H132 L120 88 H72Z" fill="#8a6a3a"/>
+<g fill="#e8c860"><path d="M80 160 h32 v20 h-32Z"/><circle cx="96" cy="150" r="10"/></g>
+<g fill="#2a5a8a"><rect x="40" y="70" width="12" height="20"/><rect x="140" y="70" width="12" height="20"/></g>
+<g stroke="#8a6a3a" stroke-width="3"><path d="M40 110 H56 M40 130 H56 M136 110 H152 M136 130 H152"/></g>
+<path d="M88 50 a8 8 0 1 1 16 0 a8 8 0 1 1 -16 0 M96 58 V72" stroke="#2a2420" stroke-width="4" fill="none"/>
+</svg>

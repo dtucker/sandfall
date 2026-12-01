@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Sketchbook: drawn fresh -->
+<rect width="192" height="192" fill="#5a8ab0"/>
+<rect x="24" y="30" width="144" height="136" rx="4" fill="#2a2a30"/><rect x="30" y="34" width="132" height="126" fill="#f4f0e6"/>
+<g fill="#2a2a30"><circle cx="40" cy="30" r="4"/><circle cx="54" cy="30" r="4"/><circle cx="68" cy="30" r="4"/><circle cx="82" cy="30" r="4"/><circle cx="96" cy="30" r="4"/><circle cx="110" cy="30" r="4"/><circle cx="124" cy="30" r="4"/><circle cx="138" cy="30" r="4"/><circle cx="152" cy="30" r="4"/></g>
+<path d="M50 130 C60 90 90 70 120 80 C140 88 146 110 136 126" stroke="#2a2a30" stroke-width="4" fill="none"/>
+<circle cx="110" cy="70" r="14" fill="none" stroke="#2a2a30" stroke-width="4"/><path d="M60 140 H140" stroke="#2a2a30" stroke-width="3"/>
+<path d="M150 150 L176 110 L184 116 L158 156Z" fill="#f2c83a"/><path d="M150 150 L148 162 L158 156Z" fill="#e8c8a0"/>
+</svg>
