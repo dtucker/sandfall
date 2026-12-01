@@ -138,7 +138,7 @@ How redraws work (also in art/redraw.py's header):
   writes hi_all.json.gz, packs, runs finish.sh and the start-pot audit. Originals: art/hi_all.orig.json.gz.
 - Before/after sheet: `python3 art/redraw.py --sheet KEYS...` -> art/redraw/out/sheet.png. Review every batch.
 - Pour levels use generated scenes (pourScene), not their picture: skip them on the fix list.
-Done: packed-sand strips removed (rng draws kept). 126 redrawn and in the game (Outback and Sports Day finished;: the 12-picture pilot (Dan's notes)
+Done: packed-sand strips removed (rng draws kept). 178 redrawn and in the game (Outback, Sports Day and Haunted Hollow finished;: the 12-picture pilot (Dan's notes)
   pilot 12). All checks pass (finish.sh bad [], start-pot 0, richness >= 25).
 Next: rest of the fix list by world, worst first (19 Sports Day, 13 Haunted Hollow, 35 Outback, 30 Sky Islands,
 5 Under the Sea, 9 Frozen North, 27 Rainy Day, ...). List: `python3 art/todo.py`.
@@ -146,7 +146,8 @@ Dan approved the pilot style (2026-12-01: "much better, please keep going"); tak
   raised Q4 estimate too.
 Sports Day (world 19) is done: its pictogram athletes ARE the world's style, so 39 of its pictures keep the original
   subject (SVG `<image href="orig">`, background colour made transparent) inside a new setting from
-  `art/sportsframe.py` (stadium, gym with bunting, locker room); 12 object pictures were drawn fresh. Use the same
+  `art/sportsframe.py` (stadium, gym with bunting, locker room); 12 object pictures were drawn fresh. Haunted Hollow (13) did the same with `art/hauntframe.py`
+  (night graveyard; 13-17 drawn fresh, don't re-run the frame script on it). Use the same
   keep-the-subject trick for any world whose originals are a deliberate flat style that only lacks a setting.
 Pace: a batch of 12 SVGs + review + apply is one step; about 40 batches remain (469 pictures). Each session should
 do as many batches as it can, committing after each. Order: finish Outback (12 left), then 19, 13, 30, 9, 5, 27, ...
