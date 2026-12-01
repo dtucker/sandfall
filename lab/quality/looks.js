@@ -10,7 +10,8 @@
 //   jaggies    share of cells a 3x3 majority filter would change (ragged edges and stair noise), specks excluded
 //   paletteOff mean CIEDE2000 from each colour to the nearest colour used by the other pictures in its world
 //   jarMinDE   smallest CIEDE2000 between two jar colours on the board (hard to tell apart in the tray)
-//   hash       64-bit perceptual hash (8x8 block luminance, as hex); score.js finds near-repeats from it
+//   hash       64-bit perceptual hash (8x8 block luminance, as hex)
+//   thumb      12x12 mean-Lab thumbnail; score.js finds near-repeat pictures from it
 const fs = require('fs'), path = require('path');
 const H = require('./harness'), { Q, T } = H;
 
@@ -104,12 +105,16 @@ function metrics(p) {
   // perceptual hash: 8x8 block luminance against the median
   const lum = new Float64Array(64);
   for (let y = 0; y < Hh; y++) for (let x = 0; x < W; x++) { const [L] = labs[g[y * W + x]]; lum[((y * 8 / Hh) | 0) * 8 + ((x * 8 / W) | 0)] += L; }
+  // 12x12 colour thumbnail (mean Lab per block) for near-repeat checks
+  const th = new Float64Array(12 * 12 * 3), tc = new Float64Array(144);
+  for (let y = 0; y < Hh; y++) for (let x = 0; x < W; x++) { const b = ((y * 12 / Hh) | 0) * 12 + ((x * 12 / W) | 0), c = labs[g[y * W + x]]; th[b * 3] += c[0]; th[b * 3 + 1] += c[1]; th[b * 3 + 2] += c[2]; tc[b]++; }
+  const thumb = Array.from(th, (v, i) => Math.round(v / tc[(i / 3) | 0]));
   const med = Array.from(lum).sort((a, b) => a - b)[32]; let hash = 0n;
   for (let i = 0; i < 64; i++) if (lum[i] > med) hash |= 1n << BigInt(i);
   return { W, colours: present.length, specks: +(1000 * speckCells / N).toFixed(2), subject: +subject.toFixed(3), mainPiece: +mainPiece.toFixed(3),
     shape: +shape.toFixed(2), minShare: +Math.min(...shares).toFixed(4), maxShare: +Math.max(...shares).toFixed(4),
     lowPairs: +(edges ? low / edges : 0).toFixed(3), minDE: +minDE.toFixed(1), jaggies: +(1000 * jag / N).toFixed(2),
-    hash: hash.toString(16).padStart(16, '0'), labs: present.map(k => labs[k].map(v => +v.toFixed(1))) };
+    hash: hash.toString(16).padStart(16, '0'), thumb, labs: present.map(k => labs[k].map(v => +v.toFixed(1))) };
 }
 
 function jarMinDE(n) {

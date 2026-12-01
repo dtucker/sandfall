@@ -53,12 +53,16 @@ function playBelt(n, strategy, seed) {
               // search: also value what sending this jar uncovers in its line, and avoid doubling a colour already riding
               const nx = q[1], next = nx ? (nx.c < 0 ? 20 : (bc[nx.c] || 0)) : 0;
               const riding = Q.belt.concat(Q.pending).filter(j => j.c === c).length;
-              return now + 0.5 * next - 30 * riding; };
+              return now * (1 - 0.3 * Math.min(2, riding)) + 0.5 * next; };
             pick = useful.reduce((b, i) => val(i) > val(b) ? i : b, useful[0]);
           }
         } else if (onBelt < Math.min(2, Q.N)) {
-          // nothing matches the bottom: cycle a jar so the line moves (random just sends anything)
-          pick = strategy === 'random' ? fronts[(R() * fronts.length) | 0] : fronts[0];
+          // nothing matches the bottom: cycle a jar so a line moves. Search digs the line with a useful colour
+          // nearest its front; greedy takes turns between lines; random sends anything.
+          if (strategy === 'random') pick = fronts[(R() * fronts.length) | 0];
+          else if (strategy === 'greedy') pick = fronts[out.moves % fronts.length];
+          else { const depth = i => { const k = Q.queues[i].findIndex(j => j.c < 0 || ex.has(j.c)); return k < 0 ? 99 : k; };
+            pick = fronts.reduce((b, i) => depth(i) < depth(b) ? i : b, fronts[0]); }
         }
         if (pick >= 0) {
           const colours = new Set(useful.map(i => Q.queues[i][0].c));
@@ -196,6 +200,20 @@ function playTray(n, strategy, seed) {
       if (resumed) drain(out);
     }
     if (!resumed) break;
+  }
+  // Still sand left that no snapped spot reaches? A player can also hold a pot between two spots on the top edge
+  // (jars drink while being dragged). Try that, and count it: a level that needs it is a fix candidate.
+  out.hold = 0;
+  if (!Q.finishing && out.totalTicks < MAX_TICKS) out.stuckSnapped = Math.round(100 * (1 - Q.rem / Q.totalGrains)) + '%';
+  while (!Q.finishing && out.totalTicks < MAX_TICKS && out.hold < 12) {
+    let best = null;
+    Q.pieces.forEach(p => { if (!p.jar) return; for (let c = 0; c + widthOf(p) <= Q.GC + 1e-9; c += 0.25) {
+      const sr = p.r, sc = p.c; p.r = 0; p.c = c; const n = T.reachCount(p, p.jar.c); p.r = sr; p.c = sc;
+      if (n > 0 && (!best || n > best.n)) best = { p, c, n }; } });
+    if (!best) break;
+    Q.pieces.forEach(p => { if (p !== best.p && Math.abs(p.r) < 0.02) p.r = 0.5; });  // out of the way (modelled, not routed)
+    best.p.r = 0; best.p.c = best.c; Q.sandHeld = false; out.hold++;
+    const r0 = Q.rem; drain(out); if (Q.rem >= r0) break;
   }
   out.won = !!Q.finishing;
   if (!out.won) out.stuckAt = Math.round(100 * (1 - Q.rem / Q.totalGrains)) + '%';
