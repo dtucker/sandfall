@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Gum Leaves: a spray of long eucalyptus leaves and gumnuts -->
+<rect width="192" height="192" fill="#f2e6c8"/>
+<path d="M0 0 H192 V192 H0Z M12 12 V180 H180 V12Z" fill="#c4562e"/>
+<path d="M20 172 C60 140 110 90 176 24" stroke="#8a3a20" stroke-width="6" fill="none"/>
+<g fill="#7d9a70">
+<path d="M50 146 C30 120 24 90 30 70 C46 92 56 120 54 146Z"/><path d="M70 126 C96 120 120 128 140 146 C112 150 88 144 70 126Z"/>
+<path d="M90 106 C74 80 72 52 80 32 C94 56 98 82 94 106Z"/><path d="M112 84 C138 80 160 90 176 108 C150 110 128 102 112 84Z"/>
+<path d="M140 54 C130 36 132 22 140 14 C150 28 150 42 144 56Z"/></g>
+<g fill="#5a7a50">
+<path d="M36 156 C60 150 80 156 96 172 C72 176 52 170 36 156Z"/><path d="M128 66 C112 44 112 24 118 14 C130 32 134 50 132 66Z"/>
+<path d="M100 96 C126 90 150 98 166 116 C140 120 118 112 100 96Z"/></g>
+<g fill="#8a5a3a"><circle cx="62" cy="108" r="7"/><circle cx="72" cy="100" r="7"/><circle cx="58" cy="96" r="6"/><circle cx="150" cy="38" r="6"/><circle cx="160" cy="44" r="6"/></g>
+</svg>

@@ -129,3 +129,16 @@ Done:
 - finish.sh `bad []`; start-pot audit 0; tilt screenshots at 4 sizes reviewed; pour "PICK A COLOR" checked.
 Next: Q4 (redraw 553 pictures + 1073, drop dirt strips). Start by finding what draws the dirt strips.
 Needs from Dan: play the new web file (belt rows, pour, tilt) and say how it feels.
+
+## 2026-12-01  Q4  Fix looks  (In progress)
+How redraws work (also in art/redraw.py's header):
+- Each picture is hand-drawn as `art/redraw/<world>-<index>.svg` (192x192, flat fills, a big clear subject, a full
+  scene, 5-7 colours). `art/apply.sh` renders (rsvg-convert at 4x, majority per 4x4 block, nearest palette colour),
+  folds tiny colours (< 1.2%: dark -> darkest, light -> lightest, else nearest lightness), checks richness >= 25,
+  writes hi_all.json.gz, packs, runs finish.sh and the start-pot audit. Originals: art/hi_all.orig.json.gz.
+- Before/after sheet: `python3 art/redraw.py --sheet KEYS...` -> art/redraw/out/sheet.png. Review every batch.
+- Pour levels use generated scenes (pourScene), not their picture: skip them on the fix list.
+Done: packed-sand strips removed (rng draws kept). 24 redrawn: the 12-picture pilot (Dan's notes) + Outback 1-15.
+Next: rest of the fix list by world, worst first (19 Sports Day, 13 Haunted Hollow, 35 Outback, 30 Sky Islands,
+5 Under the Sea, 9 Frozen North, 27 Rainy Day, ...). List: `python3 art/todo.py`.
+Asked Dan: is the pilot direction right (sheet sent)? Waiting; drawing continues in the same style meanwhile.

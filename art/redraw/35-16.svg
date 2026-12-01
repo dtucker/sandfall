@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Thorny Devil: side view of the spiky little lizard on a sand ridge, spikes all over -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<circle cx="40" cy="40" r="20" fill="#f2e6c8"/>
+<path d="M0 140 C40 128 90 138 140 128 C164 124 180 128 192 126 V192 H0Z" fill="#d8a868"/>
+<path d="M0 166 C40 158 90 170 140 160 C164 156 180 160 192 158 V192 H0Z" fill="#c4562e"/>
+<!-- tail -->
+<path d="M30 124 C20 118 12 106 14 96 C20 104 28 112 40 116Z" fill="#b86a3a"/>
+<!-- body -->
+<path d="M30 124 C34 98 66 86 100 86 C130 86 150 98 156 116 C150 130 120 136 90 136 C60 136 38 134 30 124Z" fill="#b86a3a"/>
+<!-- head -->
+<path d="M148 110 C150 94 164 86 176 90 C186 94 188 106 182 116 C174 122 160 122 148 118Z" fill="#b86a3a"/>
+<path d="M156 92 L152 74 L164 88Z M170 88 L174 70 L178 90Z" fill="#5a3a22"/>
+<circle cx="170" cy="102" r="4" fill="#2b2422"/>
+<!-- false head knob on the neck -->
+<circle cx="140" cy="92" r="9" fill="#e8b860"/>
+<!-- tan saddle pattern -->
+<path d="M50 112 C60 100 76 98 86 106 C78 118 62 122 50 112Z M96 104 C106 94 122 94 132 102 C124 114 108 116 96 104Z" fill="#e8b860"/>
+<!-- legs -->
+<path d="M60 132 L52 152 L40 156 M80 134 L84 154 L94 158 M118 132 L112 152 L100 156 M138 128 L146 148 L158 150" stroke="#b86a3a" stroke-width="8" stroke-linecap="round" fill="none"/>
+<!-- spikes along the back and sides -->
+<path d="M36 112 L34 96 L46 104 L48 88 L58 98 L62 82 L72 94 L78 78 L86 92 L94 76 L100 90 L110 76 L114 92 L124 80 L126 96 L136 86 L138 102 L148 98 L144 112Z" fill="#5a3a22"/>
+<g fill="#5a3a22"><path d="M56 122 l-4 -8 l8 2Z"/><path d="M76 124 l-4 -8 l8 2Z"/><path d="M96 124 l-4 -8 l8 2Z"/><path d="M116 122 l-4 -8 l8 2Z"/><path d="M134 118 l-4 -8 l8 2Z"/><path d="M22 114 l-6 -4 l8 -2Z"/></g>
+</svg>

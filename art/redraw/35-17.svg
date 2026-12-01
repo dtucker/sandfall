@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Goanna: a big spotted monitor lizard crossing red earth -->
+<rect width="192" height="192" fill="#c4562e"/>
+<path d="M0 0 H192 V40 C150 50 110 34 70 44 C40 50 20 42 0 46Z" fill="#e9c58b"/>
+<path d="M0 46 C20 42 40 50 70 44 C110 34 150 50 192 40 V60 H0Z" fill="#8a3a20"/>
+<path d="M10 170 C30 162 50 172 70 166 M120 178 C140 170 160 178 186 172" stroke="#8a3a20" stroke-width="5" fill="none"/>
+<!-- tail curving -->
+<path d="M60 120 C30 130 14 156 30 178 C40 190 60 186 72 176 C56 178 44 172 44 158 C46 142 62 136 74 132Z" fill="#5a4a36"/>
+<!-- body -->
+<path d="M60 112 C70 90 110 80 140 86 C150 96 148 116 136 124 C110 134 76 132 60 112Z" fill="#5a4a36"/>
+<!-- neck and head -->
+<path d="M138 90 C150 80 166 70 182 72 C188 76 186 84 180 86 C168 88 156 96 144 108Z" fill="#5a4a36"/>
+<circle cx="174" cy="76" r="2.5" fill="#e9c58b"/>
+<path d="M186 78 L192 74 M186 80 L192 84" stroke="#e46a5a" stroke-width="2"/>
+<!-- legs -->
+<path d="M84 124 L72 150 L60 152 M118 128 L132 152 L146 150 M88 96 L76 70 L64 68 M128 90 L142 66 L156 66" stroke="#5a4a36" stroke-width="9" stroke-linecap="round" fill="none"/>
+<!-- spots -->
+<g fill="#e8c070"><circle cx="80" cy="108" r="4"/><circle cx="96" cy="100" r="4"/><circle cx="112" cy="96" r="4"/><circle cx="128" cy="100" r="4"/><circle cx="92" cy="116" r="3.5"/><circle cx="110" cy="112" r="3.5"/><circle cx="126" cy="114" r="3.5"/><circle cx="56" cy="138" r="3.5"/><circle cx="44" cy="152" r="3"/><circle cx="46" cy="168" r="3"/><circle cx="152" cy="88" r="3"/></g>
+</svg>

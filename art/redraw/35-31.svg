@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Spinifex: big spiky spinifex hummocks across red sand dunes -->
+<rect width="192" height="192" fill="#e9c58b"/>
+<path d="M0 70 C40 56 80 72 120 60 C150 52 172 60 192 56 V192 H0Z" fill="#e0904a"/>
+<path d="M0 110 C40 96 90 112 140 100 C164 94 180 98 192 96 V192 H0Z" fill="#c4562e"/>
+<!-- hummocks: rings of spikes -->
+<path d="M10 150 L18 112 L26 140 L32 100 L40 138 L50 98 L56 138 L66 104 L70 140 L80 114 L84 150Z" fill="#9a9a50"/>
+<path d="M20 150 L28 124 L36 144 L44 116 L50 144 L60 120 L64 144 L72 128 L76 150Z" fill="#c8c070"/>
+<path d="M100 172 L110 124 L118 158 L126 110 L134 156 L144 106 L150 156 L160 116 L164 158 L174 126 L180 172Z" fill="#9a9a50"/>
+<path d="M112 172 L122 138 L130 164 L138 128 L146 164 L156 134 L160 164 L168 144 L172 172Z" fill="#c8c070"/>
+<path d="M150 84 L156 62 L160 78 L166 58 L170 78 L176 64 L180 84Z" fill="#9a9a50"/>
+<path d="M0 176 C40 170 80 184 120 178 C150 174 172 180 192 176 V192 H0Z" fill="#8a3a20"/>
+</svg>

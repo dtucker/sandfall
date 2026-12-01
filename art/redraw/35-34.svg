@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Waratah: one big crimson waratah flower head with its ring of bracts -->
+<rect width="192" height="192" fill="#2f5a40"/>
+<path d="M0 0 H192 V192 H0Z M10 10 V182 H182 V10Z" fill="#1d3a28"/>
+<path d="M96 192 V120" stroke="#4a7a3a" stroke-width="8"/>
+<path d="M96 168 C70 160 50 166 34 182 C56 186 80 180 96 168Z M96 150 C122 142 142 148 158 164 C136 168 112 162 96 150Z" fill="#4a7a3a"/>
+<!-- bracts -->
+<path d="M96 128 L40 140 L70 120 L28 110 L66 104 L42 80 L78 92 L96 70 L114 92 L150 80 L126 104 L164 110 L122 120 L152 140Z" fill="#a8201e"/>
+<!-- dome of florets -->
+<path d="M60 108 C56 60 76 26 96 24 C116 26 136 60 132 108 C120 116 72 116 60 108Z" fill="#e0302a"/>
+<g fill="#a8201e"><circle cx="80" cy="50" r="5"/><circle cx="96" cy="40" r="5"/><circle cx="112" cy="50" r="5"/><circle cx="72" cy="70" r="5"/><circle cx="88" cy="62" r="5"/><circle cx="104" cy="62" r="5"/><circle cx="120" cy="70" r="5"/><circle cx="68" cy="92" r="5"/><circle cx="84" cy="84" r="5"/><circle cx="100" cy="84" r="5"/><circle cx="116" cy="84" r="5"/><circle cx="124" cy="96" r="5"/><circle cx="92" cy="100" r="5"/><circle cx="108" cy="102" r="5"/><circle cx="76" cy="104" r="5"/></g>
+</svg>

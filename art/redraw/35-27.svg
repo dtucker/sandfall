@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Red Dirt Road: a red dirt road running to the horizon, ute kicking up dust -->
+<rect width="192" height="192" fill="#8ac0d8"/>
+<rect y="0" width="192" height="40" fill="#5a9ac0"/>
+<path d="M0 86 L40 76 L60 82 L80 74 L110 80 L140 72 L192 82 V96 H0Z" fill="#8a3a20"/>
+<rect y="94" width="192" height="98" fill="#d8a868"/>
+<path d="M88 94 H104 L176 192 H16Z" fill="#c4562e"/>
+<path d="M95 100 H97 V110 H95Z M94 120 H98 V134 H94Z M92 148 H100 V168 H92Z" fill="#e9c58b"/>
+<!-- dust cloud -->
+<g fill="#e9c58b"><circle cx="120" cy="96" r="12"/><circle cx="134" cy="92" r="10"/><circle cx="146" cy="96" r="8"/></g>
+<!-- ute -->
+<path d="M100 92 H116 L118 86 H108 L104 80 H100Z" fill="#f4f0e6"/>
+<path d="M98 92 H120" stroke="#2b2422" stroke-width="3"/>
+<!-- roadside scrub -->
+<g fill="#7d8450"><circle cx="20" cy="120" r="12"/><circle cx="40" cy="140" r="9"/><circle cx="170" cy="118" r="11"/><circle cx="160" cy="146" r="10"/><circle cx="10" cy="166" r="10"/><circle cx="184" cy="170" r="9"/></g>
+</svg>

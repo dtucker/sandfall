@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<!-- Billy Can: a tin billy hanging over a campfire at dusk -->
+<rect width="192" height="192" fill="#3a3050"/>
+<g fill="#f2e6c8"><circle cx="30" cy="24" r="2"/><circle cx="160" cy="18" r="2"/><circle cx="120" cy="40" r="1.5"/><circle cx="60" cy="50" r="1.5"/></g>
+<rect y="150" width="192" height="42" fill="#8a3a20"/>
+<!-- tripod sticks -->
+<path d="M30 160 L96 30 L104 30 L40 164Z M162 160 L96 30 L88 30 L152 164Z" fill="#8a5a3a"/>
+<!-- fire -->
+<path d="M56 160 C56 130 76 128 72 104 C88 116 90 128 96 112 C104 126 120 124 116 100 C132 118 140 140 136 160Z" fill="#e0602a"/>
+<path d="M72 160 C72 140 86 140 86 124 C96 136 100 140 104 128 C112 140 120 148 120 160Z" fill="#f2c83a"/>
+<path d="M44 158 L148 168 M50 168 L144 156" stroke="#5a3a22" stroke-width="8"/>
+<!-- chain and billy -->
+<path d="M96 32 V62" stroke="#2b2422" stroke-width="3"/>
+<path d="M72 74 C72 56 120 56 120 74" stroke="#2b2422" stroke-width="3" fill="none"/>
+<path d="M70 72 H122 L118 112 H74Z" fill="#b8bcc4"/>
+<path d="M70 72 H122 V80 H70Z" fill="#8a8e96"/>
+<path d="M84 90 V104 M100 88 V106" stroke="#8a8e96" stroke-width="4"/>
+<path d="M90 64 C86 54 94 48 90 40 M104 64 C100 54 108 48 104 40" stroke="#b8bcc4" stroke-width="3" fill="none"/>
+</svg>
