@@ -2071,7 +2071,9 @@ function patch(S, ax0, ay0, w, h, fn) {
 function applyFeatures(S, f, rng) {
   const ri = (lo, hi) => lo + ((rng() * (hi - lo + 1)) | 0);
   for (let k = 0; k < f.hidden; k++) patch(S, ri(0, AW - 5), ri(4, 9), 5, 3, g => g.hid = true);
-  for (let k = 0; k < f.packed; k++) patch(S, ri(1, AW - 2), ri(3, 8), 1, 4, g => g.pk = true);
+  // packed-sand strips are gone (Dan, Q2: "we don't need the weird dirt strips"). The draws stay, so every level's
+  // random sequence, and so its puzzle, is unchanged.
+  for (let k = 0; k < f.packed; k++) { ri(1, AW - 2); ri(3, 8); }
   for (let k = 0; k < f.rainbow; k++) patch(S, ri(1, AW - 3), ri(3, 9), 2, 1, g => { g.kd = KD_RAINBOW; g.hid = false; g.pk = false; });
   for (let k = 0, tries = 0; k < f.gems && tries < 500; tries++) {
     const g = cellAt(S, ri(1, GW - 2), ri(3, GH - 5));
