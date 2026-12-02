@@ -5,7 +5,8 @@
 // Needs the quality harness: (from lab/) ./finish.sh && python3 quality/mkq.py
 //
 // How a fixture is made:
-//  1. Play: a bot finds actions (belt: the greedy bot, it always finishes; trays: the search bot). Every action is
+//  1. Play: a bot finds actions (the greedy bot; on a tray level it can't finish, the search bot, capped at 10
+//     minutes of game time). Every action is
 //     logged with the tick it happens before. When the search backs up (restore), the log is cut back too, so
 //     what's left is one straight line of play.
 //  2. Replay: start the level fresh with SIM_SEED = n + 1, apply the logged actions at their ticks, and hash the
@@ -29,6 +30,11 @@ if (process.argv[2] === '--merge') {
   fs.mkdirSync(fixDir, { recursive: true });
   const byWorld = {};
   ns.forEach(n => (byWorld[Math.floor(n / 71)] = byWorld[Math.floor(n / 71)] || []).push(per[n]));
+  // keep the checks after actions, every 120 ticks, and the last (halves the size; divergence still found within 2 s)
+  for (const r of Object.values(per)) {
+    const at = new Set(r.actions.map(a => a.t)), last = r.hashes.length - 1;
+    r.hashes = r.hashes.filter((h, i) => i === last || at.has(h[0]) || h[0] % 120 === 119);
+  }
   for (const w in byWorld) fs.writeFileSync(path.join(fixDir, `world-${String(+w + 1).padStart(2, '0')}.json`),
     '{"version":1,"levels":[\n' + byWorld[w].map(r => JSON.stringify(r)).join(',\n') + '\n]}\n');
   const won = ns.filter(n => per[n].won).length;
@@ -101,7 +107,11 @@ function record(n) {
   T.startLevel = (...a) => { const r = st(...a); indexStart(); pos = posNow(); t = 0; log.length = 0; return r; };
   let res;
   T.setSimSeed(n + 1);   // same dice as the replay, so a run that never backs up replays exactly
-  try { res = play(n, T.levelMode(n) === 'belt' ? 'greedy' : 'search', { seed: 1 }); }
+  try {
+    // greedy first: it never backs up, so its run replays exactly (and it wins nearly every level, Q5)
+    res = play(n, 'greedy', { seed: 1 });
+    if (!res.won && T.levelMode(n) !== 'belt') { T.setSimSeed(n + 1); res = play(n, 'search', { seed: 1, maxTicks: 60 * 600 }); }
+  }
   finally { T.setSimSeed(null); Object.assign(T, { tick: orig.tick, place: orig.place, snapshot: orig.snapshot, startLevel: st }); Q.restore = orig.restore; }
   return { log, ticks: t, botWon: !!res.won };
 }

@@ -76,7 +76,7 @@ Action: { t, place: line }               belt: tap the front jar of that line, b
         { t, set: [[k, r, c], ...] }      tray: start-piece k now sits at (r, c) (may be fractional); sand flows
 ```
 Replay: start level `n` with the sand dice seeded to `seed` (`SIM_SEED`, mulberry32), then for t = 0, 1, 2...:
-apply the actions for tick t, run one tick (1/60 s), and after ticks with an action or with t % 60 == 59 the state
+apply the actions for tick t, run one tick (1/60 s), and after ticks with an action or with t % 120 == 119 the state
 must hash to the recorded `grid` and `jars`, with `rem` grains left. The last entry is the final state at `end`.
 `won`: whether the replay finished the picture. Pour and tilt have no fixtures yet (N5).
 
