@@ -398,3 +398,24 @@ Open / next:
 - Next: N7, motion at 120 Hz.
 Needs from Dan: nothing to unblock N7. Optional: open native/Sandfall.xcodeproj, add `-board 389` under
   Scheme > Run > Arguments, and run it on his phone to see a native board.
+
+## 2026-12-02  N7  Board renderer: motion at 120 Hz  (In progress)
+Done:
+- SandfallKit: `Board.events` (`BoardEvents`: pulled, swept, boarded, wrapped, sentBack, done, finishing), the web's
+  `EV`. `BoardEventsTests`: replays still match with hooks on; every grain is drunk, swept or left at the finish.
+- App `BoardMotion`: the Metal view's display link is the clock; the game steps at a fixed 60 Hz, everything else
+  animates per frame (port of the web's tick visuals): jars glide (dt*13), ride the belt in lockstep, fade in after
+  a lap, squash on boarding, wobble while filling; grains fly in clumps of 8 (gravity timing as the web); jars fill
+  by real shape volume (`FillTable`, the web's FILL traced with CGPath) with grainy sand (`SandPattern`); pots fill
+  row by row; full jars crouch, hop and fade with sparks; hitstop 35 ms; the finish tops jars up and brings the
+  picture back with the sheen (in the shader). Belt treads move; the "Move a pot" pill pulses.
+- Debug: `-autoplay` plays the 21 sample levels by the golden bot (Resources/Debug/autoplay.json), skipping idle
+  waits; `-overlay` shows fps, worst frame, missed frames; `-still` keeps N6's still board for screenshots.
+  CADisableMinimumFrameDurationOnPhone on, so ProMotion iPhones get 120 Hz.
+Decisions:
+- Sand is redrawn per game step (60 Hz, like the web); jars, grains in flight and the belt move at 120 Hz. Grains
+  inside the picture move one cell per step, so there's nothing between steps to interpolate.
+- Pour and tilt boards split out to N7b, to keep this session to the main modes.
+Open / next:
+- (in progress) app CI: unit tests (headless autoplay of belt, slide, blocks to the finish), motion screenshots.
+- Debug autoplay.json ships in the bundle (43 KB); drop it from Release builds in N17.
