@@ -257,3 +257,22 @@ Done:
   the puzzle (the `2*cellW-6` jug term only applies to jugs in trays, and trays have no jugs).
 - `tools/export/hook.py`: builds `tools/export/build/export_hook.html` (the game + `window.__X`); exporters run in
   Chromium so volumes are the real ones.
+- `tools/export/levels.js`: every level's start (mode, jars per line, tray pieces, par, bonus defs, startHash) per
+  world in `native/Sandfall/Resources/Levels/`, `engine.json` (constants, jar types with measured volumes, floors),
+  picture packs (`Pictures/world-NN.sfpx`, run-length, 9.9 MB). `--check`: byte-identical on re-run.
+  `tools/export/verify.py` rebuilds all 2,556 starts from pictures + floor with no game code: all hashes match,
+  every colour's jar caps add up to its sand exactly.
+- SandfallKit: `Levels/LevelData.swift` (Codable), `Levels/Pictures.swift` (SFPX reader, StartGrid, FNV). Linux CI
+  (engine run 46806630824): every level decodes and Swift reproduces all 2,556 start hashes.
+- `tools/export/themes.js`: 36 themes (CSS tokens read from the live page, canvas palette), title posters SVG+PDF at
+  4 web sizes (checked by eye: Bauhaus, Ukiyo-e, Deco, Sky Islands render), 104 theme font files as TTF
+  (`Fonts/LICENSES.md`: OFL, except Permanent Marker and Syncopate, Apache 2.0). Posters will be re-exported at
+  the native title's sizes in N11.
+- Randomness: the sand now has its own dice (`simRand`, mulberry32, `SIM_SEED`) used only by stepSand, drinkSpan
+  and the pour spout; sparks/particles keep Math.random. `scrapT` resets per level. Play feels the same (still a
+  fresh seed every level). finish.sh `bad []`.
+- Golden fixtures: `tools/export/golden.js` (bot plays, actions logged with rollback on the search's backtracks,
+  then a fresh replay with SIM_SEED = n + 1 records hashes every 60 ticks and after each action); CI `golden.yml`,
+  `fetchgolden.sh`, `--merge`. Run 46806177484.
+- App bundles Levels/Pictures/Themes/Fonts as folders (project.yml); app test reads them from the bundle.
+- `docs/DATA.md`: all schemas, replay rules, hash definitions, randomness order.
