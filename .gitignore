@@ -18,3 +18,4 @@ lab/quality/out/
 __pycache__/
 art/redraw/out/
 art/redrawn.json
+tools/export/build/
