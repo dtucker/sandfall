@@ -46,6 +46,11 @@ tools/export/             Node scripts that export levels, pictures, themes and 
 
 - Sim grid: picture is 192x192 cells, 1 cell per grain (`GW`, `GH`). Columns structure `cols` with per-column
   bottoms.
-- Randomness: find every `Math.random` and seeded RNG in the JS sim; port the exact PRNG so replays match.
+- Randomness (N2, done): the sand's dice are `simRand` (mulberry32, seeded per level; `SIM_SEED` in tests). Order of
+  rolls is in docs/DATA.md; port it exactly. Visual randomness stays separate and needn't match.
+- Data the engine reads instead of copying: `Resources/Levels/engine.json` (constants, jar types with measured
+  volumes, floors, flows). Start states come from pictures + floor (`StartGrid` in SandfallKit, already matching).
+- Tray drink spans: openings are `trayJarW` (22.98 grain columns) x mouth, centred on the jar; the same at every
+  screen size. Pots (blocks) drink across every column they span.
 - Frame rate: the JS sim steps per animation frame (60 Hz). The Swift sim keeps a fixed 60 Hz step; the renderer
   draws at 120 Hz and interpolates falling grains, so replays stay identical.
