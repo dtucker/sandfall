@@ -49,3 +49,34 @@ final class BoardSceneTests: XCTestCase {
         XCTAssertEqual(opaque, s.board.totalGrains + walls)
     }
 }
+
+/// The board in motion, without a screen: autoplay whole levels at 120 frames a second and check every grain lands
+/// and the finish plays out (all jars gone, nothing in flight, the picture coming back).
+@MainActor
+final class BoardMotionTests: XCTestCase {
+    func play(_ n: Int, seconds: Double = 400) -> BoardMotion {
+        let m = BoardMotion(scene: BoardScene(level: n), autoplay: true)
+        m.use(m.scene.layout(width: 393, height: 697))
+        var t = 0.0
+        while t < seconds && (m.reveal ?? 0) < 1.5 { m.frame(dt: 1.0 / 120); t += 1.0 / 120 }
+        return m
+    }
+
+    func testAutoplayFinishesEveryMode() {
+        for n in [0, 1, 2] {   // belt, slide, blocks
+            let m = play(n)
+            XCTAssertTrue(m.board.won, "level \(n) won")
+            XCTAssertNotNil(m.reveal, "level \(n) reveal")
+            XCTAssertTrue(m.particles.isEmpty && m.completing.isEmpty, "level \(n) settled")
+            XCTAssertTrue(m.looks.values.allSatisfy { $0.inflight == 0 }, "level \(n) nothing in flight")
+        }
+    }
+
+    func testJarsFillByShapeVolume() {
+        // a round flask fills its belly first: half full is well under half its height
+        XCTAssertLessThan(FillTable.height("flask", 0.5), 0.5)
+        XCTAssertEqual(FillTable.height("jar", 1), 1)
+        XCTAssertEqual(FillTable.height("jar", 0), 0)
+        for t in ["jar", "vial", "flask", "jug", "bottle"] { XCTAssertEqual(FillTable.table(t).last ?? 0, 1, accuracy: 1e-9, t) }
+    }
+}

@@ -45,6 +45,7 @@ targets:
       path: Sandfall/Info.plist
       properties:
         CFBundleDisplayName: Sandfall
+        CADisableMinimumFrameDurationOnPhone: true   # lets the board run at 120 Hz on ProMotion iPhones
         ITSAppUsesNonExemptEncryption: false
         LSApplicationCategoryType: public.app-category.puzzle-games
         UILaunchScreen:

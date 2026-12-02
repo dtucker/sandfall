@@ -16,6 +16,8 @@ final class BoardScene {
     let grainShade: [UInt8]
     /// The level's sand as RGBA, one pixel per cell, top row first; empty cells are clear. Rebuilt by `paint()`.
     private(set) var pixels: [UInt8]
+    /// The sand as the level started, kept for the finish, when the picture comes back whole (`snapPicture`).
+    private(set) var startPixels: [UInt8] = []
 
     init(level n: Int, data: GameData = .shared) {
         self.n = n
@@ -28,6 +30,7 @@ final class BoardScene {
         grainShade = GrainShades.crisp(board.sand)
         pixels = [UInt8](repeating: 0, count: engine.GW * engine.GH * 4)
         paint()
+        startPixels = pixels
     }
 
     var mode: Mode { board.level.mode }

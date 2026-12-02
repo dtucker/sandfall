@@ -3,10 +3,11 @@ import SandfallKit
 
 @main
 struct SandfallApp: App {
-    /// `-board <level>` opens that level's board (N6 screenshots); otherwise the placeholder home screen.
+    /// Debug launch arguments: `-board <level>` opens that level's board; with `-autoplay` it plays itself, with
+    /// `-still` it draws the start once and stops, with `-overlay` it shows frame times.
+    static let args = ProcessInfo.processInfo.arguments
     static let boardLevel: Int? = {
-        let a = ProcessInfo.processInfo.arguments
-        guard let i = a.firstIndex(of: "-board"), i + 1 < a.count, let n = Int(a[i + 1]),
+        guard let i = args.firstIndex(of: "-board"), i + 1 < args.count, let n = Int(args[i + 1]),
               (0..<Game.levelCount).contains(n) else { return nil }
         return n
     }()
@@ -14,7 +15,8 @@ struct SandfallApp: App {
     var body: some Scene {
         WindowGroup {
             if let n = Self.boardLevel {
-                BoardPreviewScreen(scene: BoardScene(level: n))
+                BoardPreviewScreen(level: n, autoplay: Self.args.contains("-autoplay"),
+                                   still: Self.args.contains("-still"), overlay: Self.args.contains("-overlay"))
             } else {
                 HomeView()
             }

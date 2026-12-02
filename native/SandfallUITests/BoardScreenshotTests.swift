@@ -12,7 +12,7 @@ final class BoardScreenshotTests: XCTestCase {
     func testSampleBoards() {
         for n in Self.SAMPLES {
             let app = XCUIApplication()
-            app.launchArguments = ["-board", String(n)]
+            app.launchArguments = ["-board", String(n), "-still"]
             app.launch()
             XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 15), "level \(n)")
             Thread.sleep(forTimeInterval: 0.6)  // let Metal present its first frame

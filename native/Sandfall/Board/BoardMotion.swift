@@ -1,0 +1,302 @@
+import Foundation
+import QuartzCore
+import SandfallKit
+
+/// The board in motion: runs the game at a fixed 60 steps a second and everything you see between steps at the
+/// display's rate (120 Hz on ProMotion). Ports the visual half of the web's `tick` and its `EV` handlers: jars
+/// gliding to their places, riding the belt, squashing when they land and wobbling while they fill; grains flying
+/// from the picture into the jars; full jars crouching, hopping and fading; the finish topping every jar up and
+/// bringing the picture back. Nothing here changes the game.
+@MainActor
+final class BoardMotion {
+    let scene: BoardScene
+    var board: Board { scene.board }
+    private var e: EngineConstants { scene.engine }
+    /// The layout the view drew last; a new one snaps everything into place.
+    private(set) var L: BoardLayout?
+    func use(_ l: BoardLayout) { if L != l { L = l; snapAll() } }
+
+    /// One jar's drawn state (the web keeps these fields on the jar itself).
+    final class Look {
+        var px = 0.0, py = 0.0, fade = 1.0, bump = 0.0, pourA = 0.0
+        var acc = 0, inflight = 0
+        /// At the finish a jar tops up to the brim before it hops away; until then it shows `got`.
+        var shownGot: Double?
+        let id: Int
+        init(id: Int) { self.id = id }
+    }
+    struct Particle { var w: Int; var x0: Double; var y0: Double; let jar: PlayJar; var t: Double; var d: Double; let col: RGBA }
+    struct Completing { let jar: PlayJar; var t = 0.0; var popped = false; var fillTo: Double?; var rate = 0.0 }
+    struct Spark { var x: Double, y: Double, vx: Double, vy: Double, life: Double; let max: Double; let col: RGBA }
+    struct PieceAt { var r: Double, c: Double }
+
+    private(set) var looks: [ObjectIdentifier: Look] = [:]
+    private(set) var pieceAt: [ObjectIdentifier: PieceAt] = [:]
+    private(set) var particles: [Particle] = []
+    private(set) var completing: [Completing] = []
+    private(set) var sparks: [Spark] = []
+    /// Seconds of game time; the belt treads and the "Move a pot" pill run on it.
+    private(set) var simT = 0.0
+    private(set) var railPhase = 0.0
+    /// The finished picture fading back in: seconds since it started.
+    private(set) var reveal: Double?
+    private var endTimer = 0.0, hitstop = 0.0, acc = 0.0
+    private var autoplay: Autoplay?
+    /// Set when the sand changed since the Metal view last uploaded it.
+    var sandDirty = true
+    let stats = FrameStats()
+
+    static let PW = 8, BUMP = 0.3, HOP_CROUCH = 0.12
+
+    init(scene: BoardScene, autoplay: Bool = false) {
+        self.scene = scene
+        if autoplay { self.autoplay = Autoplay(level: scene.n) }
+        hook()
+    }
+
+    func look(_ j: PlayJar) -> Look {
+        let k = ObjectIdentifier(j)
+        if let l = looks[k] { return l }
+        let l = Look(id: j.index); looks[k] = l
+        return l
+    }
+    func drawnPiece(_ p: PlayPiece) -> PieceAt { pieceAt[ObjectIdentifier(p)] ?? PieceAt(r: p.r, c: p.c) }
+
+    // MARK: the clock
+
+    /// Advance by one display frame of `dt` seconds (from the Metal view's draw).
+    func frame(dt raw: Double) {
+        stats.add(raw)
+        let dt = min(0.1, raw)
+        if hitstop > 0 { hitstop -= dt } else { acc += dt }
+        while acc >= e.STEP {
+            autoplay?.act(on: board)
+            board.tick()
+            acc -= e.STEP
+            sandDirty = true
+            if let a = autoplay, a.fastForward(board, idle: particles.isEmpty && completing.isEmpty) { sandDirty = true }
+        }
+        visuals(dt)
+    }
+
+    // MARK: the web's EV handlers
+
+    private func hook() {
+        board.events.pulled = { [unowned self] j, g in onPull(j, g) }
+        board.events.swept = { [unowned self] j, g in
+            guard let L else { return }
+            let s = board.sand, lk = look(j)
+            particles.append(Particle(w: 1, x0: L.picX + (Double(s.gx[Int(g)]) + 0.5) * L.gs, y0: L.picY + (Double(s.gy[Int(g)]) + 0.5) * L.gs,
+                                      jar: j, t: -Double.random(in: 0..<0.3), d: 0.35 + Double.random(in: 0..<0.25), col: grainColour(g)))
+            lk.inflight += 1
+        }
+        board.events.done = { [unowned self] j in completing.append(Completing(jar: j)) }
+        board.events.wrapped = { [unowned self] j in
+            guard let L else { return }
+            let lk = look(j); lk.fade = 0; lk.px = L.beltX(j.x)
+        }
+        board.events.boarded = { [unowned self] j in look(j).bump = Self.BUMP }
+        board.events.sentBack = { [unowned self] j in look(j).fade = 1 }
+        board.events.finishing = { [unowned self] live, sand in startFinish(live, sand) }
+    }
+
+    private func grainColour(_ g: Int32) -> RGBA {
+        let s = board.sand, c = Int(s.gc[Int(g)])
+        return scene.shades[c][Int(scene.grainShade[Int(g)])]
+    }
+
+    /// The web's `onPull`: grains fly to the jar in clumps of PW.
+    private func onPull(_ j: PlayJar, _ g: Int32) {
+        guard let L else { return }
+        let lk = look(j)
+        lk.pourA = min(1, lk.pourA + 0.12)
+        lk.acc += 1
+        if lk.acc < Self.PW && j.got < j.cap { return }
+        let w = lk.acc; lk.acc = 0
+        let s = board.sand
+        let x0 = L.picX + (Double(s.gx[Int(g)]) + 0.5) * L.gs, y0 = L.picY + (Double(s.gy[Int(g)]) + 0.5) * L.gs
+        let fall = max(10, (lk.py + 2) - y0)
+        particles.append(Particle(w: w, x0: x0, y0: y0, jar: j, t: 0, d: max(0.1, (2 * fall / (5200 * L.W / 400)).squareRoot()), col: grainColour(g)))
+        lk.inflight += w
+    }
+
+    /// The web's `startFinish`: the last of the sand pours into the jars still in play, which top up and pop.
+    private func startFinish(_ live: [PlayJar], _ sand: Sand) {
+        guard let L else { return }
+        var byColour: [Int: [PlayJar]] = [:]
+        for j in live where j.c >= 0 { byColour[j.c, default: []].append(j) }
+        var n: [ObjectIdentifier: Int] = [:]
+        for i in 0..<sand.cell.count {
+            let g = sand.cell[i]
+            if g < 0 { continue }
+            let x = i % sand.width, y = i / sand.width
+            let x0 = L.picX + (Double(x) + 0.5) * L.gs, y0 = L.picY + (Double(y) + 0.5) * L.gs
+            if let js = byColour[Int(sand.gc[Int(g)])], !js.isEmpty {
+                let j = js[(x * 7 + y) % js.count], k = ObjectIdentifier(j), c = (n[k] ?? 0) + 1
+                if c < Self.PW { n[k] = c; continue }
+                n[k] = 0
+                let lk = look(j), fall = max(10, (lk.py + 2) - y0)
+                particles.append(Particle(w: c, x0: x0, y0: y0, jar: j, t: -Double.random(in: 0..<0.35),
+                                          d: max(0.12, (2 * fall / (5200 * L.W / 400)).squareRoot()), col: grainColour(g)))
+                lk.inflight += c
+            } else if Double.random(in: 0..<1) < 0.03 {
+                burst(x0, y0, RGBA(hex: 0xffe9a8), 1)
+            }
+        }
+        for j in live {
+            look(j).shownGot = Double(j.got)
+            completing.append(Completing(jar: j, fillTo: Double(j.c >= 0 ? j.cap : j.got), rate: max(1, Double(j.cap - j.got) / 0.55)))
+        }
+        endTimer = 0
+    }
+
+    private func burst(_ x: Double, _ y: Double, _ col: RGBA, _ n: Int) {
+        for _ in 0..<n * 4 {
+            let a = Double.random(in: 0..<(2 * .pi)), v = 40 + Double.random(in: 0..<80)
+            sparks.append(Spark(x: x, y: y, vx: cos(a) * v, vy: sin(a) * v - 40, life: 0.4, max: 0.5, col: col))
+        }
+    }
+
+    // MARK: per frame (the visual half of the web's tick)
+
+    private func visuals(_ dt: Double) {
+        guard let L else { return }
+        simT += dt; railPhase += dt
+        if let r = reveal { reveal = r + dt }
+        for (_, l) in looks {
+            if l.bump > 0 { l.bump = max(0, l.bump - dt) }
+            if l.pourA > 0 { l.pourA = max(0, l.pourA - dt * 1.6) }
+        }
+        // jars glide to their places
+        let k = min(1, dt * 13)
+        func ease(_ l: Look, _ tx: Double, _ ty: Double) { l.px += (tx - l.px) * k; l.py += (ty - l.py) * k }
+        for (qi, q) in board.queues.enumerated() {
+            for (r, j) in q.enumerated() { let s = L.queueSpot(line: qi, row: r); ease(look(j), s.x, s.y) }
+        }
+        for (i, j) in board.pending.enumerated() { ease(look(j), L.beltX(e.ENTRY) + Double(i) * 6, L.slotTop - Double(i) * 6) }
+        for j in board.belt {
+            let l = look(j), tx = L.beltX(j.x), ty = L.slotTop
+            // ride the belt exactly once caught up, so jars move in lockstep
+            if abs(tx - l.px) < 1.5 && abs(ty - l.py) < 1.5 { l.px = tx; l.py = ty }
+            else { l.px += e.SPEED * L.gs * dt; ease(l, tx, ty) }
+            l.fade = min(1, l.fade + dt * 3.5)
+        }
+        // tray pieces: the drawn position trails the real one a little (and so animates any jump)
+        let sn = min(1, dt * 20)
+        for p in board.pieces {
+            let key = ObjectIdentifier(p)
+            var at = pieceAt[key] ?? PieceAt(r: p.r, c: p.c)
+            at.r += (p.r - at.r) * sn; at.c += (p.c - at.c) * sn
+            pieceAt[key] = at
+            placeJar(p, at, L)
+        }
+        // grains in flight
+        for i in particles.indices.reversed() {
+            particles[i].t += dt
+            if particles[i].t >= particles[i].d { look(particles[i].jar).inflight -= particles[i].w; particles.remove(at: i) }
+        }
+        // finished jars crouch, then hop up and away
+        for i in completing.indices.reversed() {
+            var c = completing[i]
+            let l = look(c.jar)
+            if let to = c.fillTo, (l.shownGot ?? 0) < to {
+                l.shownGot = min(to, (l.shownGot ?? 0) + c.rate * dt); l.pourA = 1; completing[i] = c; continue
+            }
+            if l.inflight > 0 { continue }
+            c.t += dt
+            if !c.popped && c.t >= Self.HOP_CROUCH {
+                c.popped = true
+                let mx = l.px, my = l.py + L.jh * 0.1
+                for k in 0..<10 {
+                    let a = Double.random(in: 0..<(2 * .pi)), v = 50 + Double.random(in: 0..<90)
+                    sparks.append(Spark(x: mx, y: my, vx: cos(a) * v, vy: sin(a) * v - 70, life: 0.4 + Double.random(in: 0..<0.3), max: 0.7,
+                                        col: k % 3 != 0 ? scene.topShade(c.jar.c) : RGBA(hex: 0xffe9a8)))
+                }
+                if !board.finishing { hitstop = 0.035 }
+            }
+            if c.t > Self.HOP_CROUCH + 0.5 { completing.remove(at: i) } else { completing[i] = c }
+        }
+        for i in sparks.indices.reversed() {
+            sparks[i].life -= dt; sparks[i].vy += 260 * dt; sparks[i].x += sparks[i].vx * dt; sparks[i].y += sparks[i].vy * dt
+            if sparks[i].life <= 0 { sparks.remove(at: i) }
+        }
+        // the finished picture fades back in whole once everything has landed
+        if board.finishing && completing.isEmpty && particles.isEmpty {
+            endTimer += dt
+            if reveal == nil && endTimer > 0.15 { reveal = 0 }
+        }
+    }
+
+    private func placeJar(_ p: PlayPiece, _ at: PieceAt, _ L: BoardLayout) {
+        guard let j = p.jar else { return }
+        let l = look(j)
+        if p.isShape { l.px = L.picX + (at.c + 0.5) * L.cellW; l.py = L.gridTop + at.r * L.rowH + 4 }
+        else { let s = L.trayJarSpot(r: at.r, c: at.c, type: j.type, engine: e); l.px = s.x; l.py = s.y }
+    }
+
+    /// Everything jumps to where it belongs (a new layout, or the start).
+    private func snapAll() {
+        guard let L else { return }
+        for (qi, q) in board.queues.enumerated() { for (r, j) in q.enumerated() { let s = L.queueSpot(line: qi, row: r); let l = look(j); l.px = s.x; l.py = s.y } }
+        for (i, j) in board.pending.enumerated() { let l = look(j); l.px = L.beltX(e.ENTRY) + Double(i) * 6; l.py = L.slotTop - Double(i) * 6 }
+        for j in board.belt { let l = look(j); l.px = L.beltX(j.x); l.py = L.slotTop }
+        for p in board.pieces { let at = PieceAt(r: p.r, c: p.c); pieceAt[ObjectIdentifier(p)] = at; placeJar(p, at, L) }
+    }
+
+    /// How full a jar looks: what it holds minus the grains still flying to it.
+    func shownFraction(_ j: PlayJar) -> Double {
+        let l = look(j)
+        return max(0, min(1, ((l.shownGot ?? Double(j.got)) - Double(l.inflight)) / Double(j.cap)))
+    }
+}
+
+/// Frame times for the debug overlay: frames per second and the frames that missed their slot over the last second.
+@MainActor
+final class FrameStats {
+    private var times: [Double] = []
+    private(set) var fps = 0.0, worstMs = 0.0, dropped = 0, totalDropped = 0
+    private var target = 1.0 / 120
+    func setTarget(fps: Int) { target = 1 / Double(max(30, fps)) }
+    func add(_ dt: Double) {
+        times.append(dt)
+        if dt > target * 1.5 { totalDropped += 1 }
+        let sum = times.reduce(0, +)
+        if sum >= 1 {
+            fps = Double(times.count) / sum
+            worstMs = (times.max() ?? 0) * 1000
+            dropped = times.filter { $0 > target * 1.5 }.count
+            times.removeAll(keepingCapacity: true)
+        }
+    }
+}
+
+/// Debug: plays a sample level by the golden bot's moves (Resources/Debug/autoplay.json), skipping the waits
+/// where nothing moves, so a whole level can be watched (and screenshotted) in a minute or two.
+@MainActor
+final class Autoplay {
+    struct File: Decodable { let levels: [String: GoldenLevelLite] }
+    struct GoldenLevelLite: Decodable { let end: Int; let actions: [GoldenLevel.Action] }
+    private let actions: [GoldenLevel.Action]
+    private var next = 0
+    init?(level n: Int) {
+        guard let url = Bundle.main.url(forResource: "autoplay", withExtension: "json"),
+              let f = try? JSONDecoder().decode(File.self, from: Data(contentsOf: url)), let lv = f.levels[String(n)] else { return nil }
+        actions = lv.actions
+    }
+    func act(on b: Board) {
+        while next < actions.count && actions[next].t <= b.ticks {
+            switch actions[next] {
+            case .place(_, let line): b.place(line)
+            case .set(_, let moves): for m in moves where m.piece < b.startPieces.count { b.setPiece(b.startPieces[m.piece], r: m.r, c: m.c) }
+            }
+            next += 1
+        }
+    }
+    /// When nothing is moving and the next move is a while off, jump the board's clock to just before it.
+    func fastForward(_ b: Board, idle: Bool) -> Bool {
+        guard idle, !b.sand.isBusy, b.belt.isEmpty, b.pending.isEmpty, next < actions.count, actions[next].t > b.ticks + 20 else { return false }
+        var n = 0
+        while b.ticks < actions[next].t - 10 && n < 1200 && !b.sand.isBusy { b.tick(); n += 1 }
+        return n > 0
+    }
+}

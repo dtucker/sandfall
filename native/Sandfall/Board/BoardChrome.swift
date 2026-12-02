@@ -8,6 +8,7 @@ import SwiftUI
 struct BoardChrome {
     let scene: BoardScene
     let L: BoardLayout
+    let motion: BoardMotion
 
     private var t: WorldTheme { scene.theme }
     private var e: EngineConstants { scene.engine }
@@ -31,6 +32,12 @@ struct BoardChrome {
             g.fill(slots, with: .color(cv("yellow")))
         }
         if b.level.mode == .belt { drawBelt(&g) } else { drawTray(&g); if b.sandHeld { drawHeldPill(&g) } }
+        drawCompleting(&g)
+        drawParticles(&g)
+        for s in motion.sparks {
+            g.fill(rect(s.x - 1.5, s.y - 1.5, 3, 3), with: .color(s.col.opacity(max(0, s.life / s.max)).color))
+        }
+        if b.level.mode == .belt { drawLines(&g) }
     }
 
     // MARK: belt
@@ -40,7 +47,8 @@ struct BoardChrome {
         g.fill(rect(bx0, by, bx1 - bx0, bh), with: .color(cv("belt")))
         g.drawLayer { l in
             l.clip(to: rect(bx0 + bh, by, bx1 - bx0 - bh * 2, bh))
-            var treads = Path(), x = bx0 - 12
+            let off = (motion.railPhase * e.SPEED * L.gs).truncatingRemainder(dividingBy: 12)
+            var treads = Path(), x = bx0 - 12 + off
             while x < bx1 { treads.addRect(CGRect(x: x, y: by + 3, width: 5, height: bh - 6)); x += 12 }
             l.fill(treads, with: .color(cv("tread")))
         }
@@ -56,16 +64,20 @@ struct BoardChrome {
             if i < used { g.fill(rect(cx - 4, cy - 4, 8, 8), with: .color(cv("text"))) }
             else { g.stroke(rect(cx - 3.5, cy - 3.5, 7, 7), with: .color(cv("text")), lineWidth: 1.5) }
         }
-        // the lines of waiting jars: the front one full size, the next rows smaller and faded
+        // jars riding the belt, and any waiting to board at the left
+        for j in b.belt { paintJar(&g, j, alpha: motion.look(j).fade) }
+        for j in b.pending { paintJar(&g, j, alpha: 0.9) }
+    }
+
+    /// The lines of waiting jars: the front one full size, the next rows smaller and faded. Drawn last, as on the web.
+    private func drawLines(_ g: inout GraphicsContext) {
         for (qi, q) in b.queues.enumerated() {
             let QR = L.qRows
             for r in stride(from: min(q.count, QR) - 1, through: 0, by: -1) {
-                let j = q[r], p = L.queueSpot(line: qi, row: r), sc = L.qScale(p.y)
+                let j = q[r], lk = motion.look(j), sc = L.qScale(lk.py)
                 g.drawLayer { l in
-                    if sc < 1 { l.translateBy(x: p.x, y: p.y); l.scaleBy(x: sc, y: sc); l.translateBy(x: -p.x, y: -p.y) }
-                    let box = L.jarBox(j.type, engine: e)
-                    drawJar(&l, j.type, x: p.x, y: p.y, w: box.w, h: box.h, c: j.c, frac: Double(j.got) / Double(j.cap),
-                            alpha: r == 0 ? 1 : 0.72)
+                    if sc < 1 { l.translateBy(x: lk.px, y: lk.py); l.scaleBy(x: sc, y: sc); l.translateBy(x: -lk.px, y: -lk.py) }
+                    paintJar(&l, j, alpha: r == 0 ? 1 : 0.72)
                 }
             }
             if q.count > QR {
@@ -104,22 +116,21 @@ struct BoardChrome {
             }
         }
         for p in b.pieces where p.jar == nil { drawStone(&g, p) }
-        for p in b.pieces where p.isShape { drawShapePot(&g, p) }
+        for p in b.pieces where p.isShape { let at = motion.drawnPiece(p); drawShapePot(&g, p.cells, p.jar!, r: at.r, c: at.c) }
         for p in b.pieces where p.jar != nil && !p.isShape {
-            let j = p.jar!, spot = L.trayJarSpot(r: p.r, c: p.c, type: j.type, engine: e)
+            let j = p.jar!, lk = motion.look(j)
             if b.isDrinking(p) {
-                let r = L.cellW * 0.48, cy = spot.y + L.jh * 0.55
-                g.fill(Path(ellipseIn: CGRect(x: spot.x - r, y: cy - r, width: r * 2, height: r * 2)),
+                let r = L.cellW * 0.48, cy = lk.py + L.jh * 0.55
+                g.fill(Path(ellipseIn: CGRect(x: lk.px - r, y: cy - r, width: r * 2, height: r * 2)),
                        with: .color(scene.colour(j.c).opacity(0.28).color))
             }
-            let box = L.jarBox(j.type, engine: e)
-            drawJar(&g, j.type, x: spot.x, y: spot.y, w: box.w, h: box.h, c: j.c, frac: Double(j.got) / Double(j.cap), alpha: 1)
+            paintJar(&g, j, alpha: 1)
         }
     }
 
     /// A stone: a flat slab joined across its cells, one paper dot per cell.
     private func drawStone(_ g: inout GraphicsContext, _ p: PlayPiece) {
-        let cw = L.cellW, rh = L.rowH, ins = 3.0, o = L.trayOrigin(r: p.r, c: p.c), oy = o.y - 2
+        let cw = L.cellW, rh = L.rowH, ins = 3.0, at = motion.drawnPiece(p), o = L.trayOrigin(r: at.r, c: at.c), oy = o.y - 2
         let has = { (a: Int, b: Int) in p.cells.contains { $0[0] == a && $0[1] == b } }
         var slab = Path(), marks = Path()
         for cell in p.cells {
@@ -138,10 +149,9 @@ struct BoardChrome {
     }
 
     /// A shaped pot (blocks levels): a rim in its colour round tinted glass, outlined along its outside edges only.
-    private func drawShapePot(_ g: inout GraphicsContext, _ p: PlayPiece) {
-        guard let j = p.jar else { return }
-        let cw = L.cellW, rh = L.rowH, o = L.trayOrigin(r: p.r, c: p.c), ox = o.x, oy = o.y
-        let has = { (a: Int, b: Int) in p.cells.contains { $0[0] == a && $0[1] == b } }
+    private func drawShapePot(_ g: inout GraphicsContext, _ cells: [[Int]], _ j: PlayJar, r: Double, c: Double) {
+        let cw = L.cellW, rh = L.rowH, o = L.trayOrigin(r: r, c: c), ox = o.x, oy = o.y
+        let has = { (a: Int, b: Int) in cells.contains { $0[0] == a && $0[1] == b } }
         let col = scene.colour(j.c), RIM = 2.5, IN = max(6, min(cw, rh) * 0.11)
         func cellRect(_ a: Int, _ b: Int, _ d: Double) -> CGRect {
             let x = ox + Double(b) * cw, y = oy + Double(a) * rh
@@ -150,12 +160,12 @@ struct BoardChrome {
         }
         func shape(_ d: Double) -> Path {
             var s = Path()
-            for c in p.cells { let r = cellRect(c[0], c[1], d); s.addRect(CGRect(x: r.minX, y: r.minY, width: r.width + 0.5, height: r.height + 0.5)) }
+            for c in cells { let r = cellRect(c[0], c[1], d); s.addRect(CGRect(x: r.minX, y: r.minY, width: r.width + 0.5, height: r.height + 0.5)) }
             return s
         }
         func outline(_ d: Double) -> Path {
             var s = Path()
-            for cell in p.cells {
+            for cell in cells {
                 let a = cell[0], bb = cell[1], x = ox + Double(bb) * cw, y = oy + Double(a) * rh
                 let ext = { (n: Bool, dg: Bool) -> Double in n ? (dg ? -d : 0) : d }
                 if !has(a - 1, bb) { let l = ext(has(a, bb - 1), has(a - 1, bb - 1)), r = ext(has(a, bb + 1), has(a - 1, bb + 1)); s.move(to: pt(x + l, y + d)); s.addLine(to: pt(x + cw - r, y + d)) }
@@ -174,12 +184,33 @@ struct BoardChrome {
             l.fill(rect(ox - cw, oy - rh, cw * 9, IN * 0.45 + RIM), with: .color(.white.opacity(0.28)))
         }
         g.fill(shape(IN), with: .color(scene.glass(j.c).color))
-        // TODO(N7): sand inside, filling the shape from its lowest row up (drawShapePot's frac block)
+        // sand: fills the shape from its lowest row up
+        let frac = motion.shownFraction(j)
+        if frac > 0 {
+            g.drawLayer { l in
+                l.clip(to: shape(IN))
+                var rows: [Int: Int] = [:]
+                for cell in cells { rows[cell[0], default: 0] += 1 }
+                var left = frac * Double(cells.count)
+                var sand = Path(), tops = Path()
+                for a in rows.keys.sorted(by: >) where left > 0 {
+                    let k = Double(rows[a]!), f = min(1, left / k); left -= k
+                    let y0 = oy + Double(a) * rh + (1 - f) * rh
+                    for cell in cells where cell[0] == a {
+                        let x = ox + Double(cell[1]) * cw - 2
+                        sand.addRect(CGRect(x: x, y: y0, width: cw + 4, height: rh * f + 2))
+                        if f < 1 { tops.addRect(CGRect(x: x, y: y0, width: cw + 4, height: 1.5)) }
+                    }
+                }
+                l.fill(sand, with: SandPattern.shading(scene, j.c))
+                l.fill(tops, with: .color(scene.topShade(j.c).color))
+            }
+        }
         // glass shading: a highlight down the left inside edge of each cell column that faces out
         g.drawLayer { l in
             l.clip(to: shape(IN))
             var hl = Path()
-            for cell in p.cells where !has(cell[0], cell[1] - 1) {
+            for cell in cells where !has(cell[0], cell[1] - 1) {
                 let a = cell[0], bb = cell[1], r = cellRect(a, bb, IN)
                 let top = has(a - 1, bb) ? 0.0 : 4, bot = has(a + 1, bb) ? 0.0 : 6
                 hl.addRect(CGRect(x: r.minX + 3, y: r.minY + top, width: max(2, cw * 0.05), height: r.height - top - bot))
@@ -188,7 +219,7 @@ struct BoardChrome {
         }
         // inside corners get filled back in with the rim
         var notch = Path()
-        for cell in p.cells {
+        for cell in cells {
             let a = cell[0], bb = cell[1], x = ox + Double(bb) * cw, y = oy + Double(a) * rh
             for (da, db) in [(-1, -1), (-1, 1), (1, -1), (1, 1)] where has(a + da, bb) && has(a, bb + db) && !has(a + da, bb + db) {
                 notch.addRect(CGRect(x: db < 0 ? x : x + cw - IN, y: da < 0 ? y : y + rh - IN, width: IN, height: IN))
@@ -206,11 +237,76 @@ struct BoardChrome {
         let tw = text.measure(in: CGSize(width: 1000, height: 100)).width + 26, th = 26.0
         let cx = L.picX + L.P / 2, by = L.drainY - th - 10
         let pill = Path(roundedRect: CGRect(x: cx - tw / 2, y: by, width: tw, height: th), cornerRadius: th / 2)
-        g.fill(pill, with: .color(cv("ink").opacity(0.94)))
-        g.draw(text, at: CGPoint(x: cx, y: by + th / 2 + 0.5), anchor: .center)
+        g.drawLayer { l in
+            l.opacity = 0.88 + 0.12 * sin(motion.simT * 3)
+            l.fill(pill, with: .color(cv("ink")))
+            l.draw(text, at: CGPoint(x: cx, y: by + th / 2 + 0.5), anchor: .center)
+        }
     }
 
     // MARK: jars
+
+    /// A jar at its drawn place (`paintJar`): a squash when it lands, a wobble while sand pours in. `scale` grows it
+    /// about its middle, `sx`/`sy` squash it about its base (the hop away uses both).
+    func paintJar(_ g: inout GraphicsContext, _ j: PlayJar, alpha: Double, dy: Double = 0, scale: Double = 1, sx sx0: Double = 1, sy sy0: Double = 1) {
+        let lk = motion.look(j), box = L.jarBox(j.type, engine: e), x = lk.px, y = lk.py - dy
+        var sx = sx0, sy = sy0
+        if lk.bump > 0 { let u = 1 - lk.bump / BoardMotion.BUMP, d = sin(u * .pi) * (1 - u) * 1.8; sx += 0.09 * d; sy -= 0.11 * d }
+        if lk.pourA > 0.02 { let w = sin(motion.simT * 22 + Double(lk.id)) * 0.022 * lk.pourA; sx += w; sy -= w }
+        g.drawLayer { l in
+            if sx != 1 || sy != 1 { l.translateBy(x: x, y: y + box.h); l.scaleBy(x: sx, y: sy); l.translateBy(x: -x, y: -(y + box.h)) }
+            if scale != 1 { l.translateBy(x: x, y: y + box.h / 2); l.scaleBy(x: scale, y: scale); l.translateBy(x: -x, y: -(y + box.h / 2)) }
+            drawJar(&l, j.type, x: x, y: y, w: box.w, h: box.h, c: j.c, frac: motion.shownFraction(j), alpha: alpha)
+        }
+    }
+
+    /// Finished jars crouch, then hop up and fade; a full pot lifts away and fades.
+    private func drawCompleting(_ g: inout GraphicsContext) {
+        let H = BoardMotion.HOP_CROUCH
+        for c in motion.completing {
+            let j = c.jar
+            if j.type == "shape", let cells = j.cells {
+                let u = max(0, (c.t - H) / 0.5), lk = motion.look(j)
+                let r = (lk.py - 4 - L.gridTop) / L.rowH, col = (lk.px - L.picX) / L.cellW - 0.5
+                g.drawLayer { l in
+                    l.opacity = max(0, 1 - u)
+                    l.translateBy(x: 0, y: -u * L.rowH * 0.6)
+                    drawShapePot(&l, cells, j, r: r, c: col)
+                }
+                continue
+            }
+            if c.t < H {
+                let a = sin((c.t / H) * .pi / 2)
+                paintJar(&g, j, alpha: 1, sx: 1 + 0.12 * a, sy: 1 - 0.15 * a)
+            } else {
+                let u = min(1, (c.t - H) / 0.5), lift = (1 - pow(1 - u, 3)) * L.jh * 0.8
+                paintJar(&g, j, alpha: 1 - u, dy: lift, scale: 1 + u * 0.12, sx: 1 - 0.06 * (1 - u), sy: 1 + 0.1 * (1 - u))
+            }
+        }
+    }
+
+    /// Grains in flight: each drops straight down under gravity into the opening nearest it.
+    private func drawParticles(_ g: inout GraphicsContext) {
+        let ps = L.gs * 2.4
+        for p in motion.particles where p.t >= 0 {
+            let u = min(1, p.t / p.d), j = p.jar, lk = motion.look(j), ty = lk.py + 2
+            var x: Double
+            if j.type == "shape", let cells = j.cells {
+                let sc = (lk.px - L.picX) / L.cellW - 0.5
+                let tops = cells.filter { $0[0] == 0 }.map { L.picX + (sc + Double($0[1]) + 0.5) * L.cellW }
+                let tx = tops.min { abs($0 - p.x0) < abs($1 - p.x0) } ?? lk.px
+                x = p.x0 + (max(tx - L.cellW * 0.35, min(tx + L.cellW * 0.35, p.x0)) - p.x0) * u
+            } else {
+                let t = e.types[j.type]!, bw = L.jarBox(j.type, engine: e).w
+                let ops = (t.necks ?? [0]).map { (dx: $0 * bw, half: t.mouth * bw / 2) }
+                let o = ops.min { abs(lk.px + $0.dx - p.x0) < abs(lk.px + $1.dx - p.x0) }!
+                let half = max(1, o.half - ps), ox = lk.px + o.dx
+                x = max(ox - half, min(ox + half, p.x0))
+            }
+            let y = p.y0 + (ty - p.y0) * u * u
+            g.fill(rect(x - ps / 2, y - ps / 2, ps, ps), with: .color(p.col.color))
+        }
+    }
 
     /// One jar (`drawJar`): x is its centre line, y the top of its drawing box.
     func drawJar(_ g: inout GraphicsContext, _ type: String, x: Double, y: Double, w: Double, h: Double, c: Int, frac: Double, alpha: Double) {
@@ -225,10 +321,9 @@ struct BoardChrome {
             g.drawLayer { l in
                 l.clip(to: parts.body)
                 if frac > 0 {
-                    // TODO(N7): fill to the shape's real volume (`fillHeight` with the exported FILL table) and with
-                    // grainy sand (`potPattern`); a straight fraction for now
-                    let fy = y + h - h * min(1, frac)
-                    l.fill(rect(x - w / 2, fy, w, y + h - fy), with: .color(col.color))
+                    // the sand level follows the shape's real volume, so a round flask fills its belly first
+                    let fy = y + h - h * FillTable.height(type, min(1, frac))
+                    l.fill(rect(x - w / 2, fy, w, y + h - fy), with: SandPattern.shading(scene, c))
                     l.fill(rect(x - w / 2, fy, w, max(1.2, h * 0.018)), with: .color(scene.topShade(c).color))
                 }
                 // the far side of the glass is a touch darker, the near side catches the light
@@ -291,6 +386,62 @@ struct BoardChrome {
             return (p, [CGRect(x: x - w * 0.3, y: y + h * 0.075, width: w * 0.6, height: h * 0.13)],
                     [CGRect(x: x - w * 0.37, y: y, width: w * 0.74, height: h * 0.095)])
         }
+    }
+}
+
+/// How high the sand sits in each jar shape when it is some fraction full (the web's `FILL` / `fillHeight`):
+/// the shape is traced at 100 x 132 and its area counted row by row from the bottom.
+@MainActor
+enum FillTable {
+    private static var rows: [String: [Double]] = [:]
+    static func height(_ type: String, _ frac: Double) -> Double {
+        if frac <= 0 { return 0 }
+        if frac >= 1 { return 1 }
+        let r = table(type)
+        var lo = 0, hi = r.count - 1
+        while lo < hi { let m = (lo + hi) >> 1; if r[m] < frac { lo = m + 1 } else { hi = m } }
+        return Double(lo + 1) / Double(r.count)
+    }
+    static func table(_ type: String) -> [Double] {
+        if let r = rows[type] { return r }
+        let bh: Double = type == "bottle" ? 2.2 : 1, bw: Double = type == "jug" ? 1.7 : 1
+        let w = 100 * bw, h = 132 * bh
+        let path = BoardChrome.shape(type, 0, 0, w, h).body.cgPath
+        var out: [Double] = [], total = 0.0
+        var yy = h - 0.5
+        while yy > 0 {
+            var n = 0, xx = -w / 2 + 0.5
+            while xx < w / 2 { if path.contains(CGPoint(x: xx, y: yy), using: .winding) { n += 1 }; xx += 1 }
+            total += Double(n); out.append(total); yy -= 1
+        }
+        let r = total > 0 ? out.map { $0 / total } : out.indices.map { Double($0 + 1) / Double(out.count) }
+        rows[type] = r
+        return r
+    }
+}
+
+/// Grainy sand for inside jars and pots (`potPattern`): a 16 x 16 tile of the colour's four shades, one point per
+/// grain, repeated.
+@MainActor
+enum SandPattern {
+    private static var tiles: [String: Image] = [:]
+    static func shading(_ scene: BoardScene, _ c: Int) -> GraphicsContext.Shading {
+        let key = "\(scene.n):\(c)"
+        if tiles[key] == nil {
+            let N = 16, sh = c >= 0 && c < scene.shades.count ? scene.shades[c] : [RGBA(hex: 0xcfcbe0), RGBA(hex: 0xe4e0f2), RGBA(hex: 0xf4f1ff), RGBA(hex: 0xffffff)]
+            var px = [UInt8](repeating: 255, count: N * N * 4)
+            var rng = SystemRandomNumberGenerator()
+            for i in 0..<(N * N) {
+                let r = Double.random(in: 0..<1, using: &rng)
+                let s = sh[r < 0.15 ? 0 : r < 0.6 ? 1 : r < 0.9 ? 2 : 3].rgba8
+                px[i * 4] = s.0; px[i * 4 + 1] = s.1; px[i * 4 + 2] = s.2
+            }
+            let cg = CGImage(width: N, height: N, bitsPerComponent: 8, bitsPerPixel: 32, bytesPerRow: N * 4,
+                             space: CGColorSpace(name: CGColorSpace.sRGB)!, bitmapInfo: CGBitmapInfo(rawValue: CGImageAlphaInfo.noneSkipLast.rawValue),
+                             provider: CGDataProvider(data: Data(px) as CFData)!, decode: nil, shouldInterpolate: false, intent: .defaultIntent)!
+            tiles[key] = Image(decorative: cg, scale: 1).interpolation(.none)
+        }
+        return .tiledImage(tiles[key]!, origin: .zero, sourceRect: CGRect(x: 0, y: 0, width: 1, height: 1), scale: 1)
     }
 }
 
