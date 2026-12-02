@@ -13,4 +13,5 @@
 <path d="M80 80 L40 60 L34 70 L78 94Z M112 80 L152 60 L158 70 L114 94Z" fill="#d84a44"/>
 <path d="M82 124 L60 164 L72 170 L94 128Z M110 124 L132 164 L120 170 L98 128Z" fill="#2a5aa0"/>
 <g fill="#2a5aa0"><circle cx="36" cy="64" r="7"/><circle cx="156" cy="64" r="7"/></g>
+<!-- q5 --><circle cx="170" cy="28" r="16" fill="#2f6b4a"/><circle cx="170" cy="28" r="7" fill="#1a3a30"/><circle cx="22" cy="170" r="16" fill="#2f6b4a"/><circle cx="22" cy="170" r="7" fill="#1a3a30"/><circle cx="178" cy="120" r="16" fill="#2f6b4a"/><circle cx="178" cy="120" r="7" fill="#1a3a30"/>
 </svg>

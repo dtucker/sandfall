@@ -1,5 +1,5 @@
 levels 2556
-looks: non-pour under 25: 0  median 55.8  (originals median 47.0 )
+looks: non-pour under 25: 0  median 55.0  (originals median 47.0 )
 fun: main-mode under 35: 17  median 59
 flag hard-fail: 5 [395, 2141, 2171, 2408, 2463]
 flag error: 0 []
@@ -9,21 +9,22 @@ flag near-repeat: 7 [863, 871, 896, 897, 915, 2017, 2044]
 flag name-repeat: 2 [1069, 1826]
 bottom 15 fun:
     395 belt   fun   0 rich   66  Supernova                    hard-fail
-   2141 blocks fun   0 rich   56  Mole                         hard-fail claude-eye
+   2141 blocks fun   0 rich   33  Mole                         hard-fail claude-eye
    2171 blocks fun   0 rich   34  Crystal Pendulum             hard-fail claude-eye
-   2408 blocks fun   0 rich   57  Weather Balloon              hard-fail
+   2408 blocks fun   0 rich   44  Weather Balloon              hard-fail
    2463 blocks fun   0 rich   73  Billabong                    hard-fail
     772 belt   fun  25 rich   70  Microraptor                  trivial
    1806 blocks fun  28 rich   71  Sundial                      
     943 belt   fun  29 rich   67  Rowboat Landing              
      21 belt   fun  32 rich   29  Wheelbarrow                  
-    617 belt   fun  32 rich   67  Snow Fort                    
+    617 belt   fun  32 rich   46  Snow Fort                    
     990 belt   fun  33 rich   54  Dinghy                       
    1824 blocks fun  33 rich   67  Step Pyramid                 
     572 belt   fun  34 rich   64  Seal                         
    1542 belt   fun  34 rich   78  Dish Rack                    trivial
    1791 blocks fun  34 rich   80  Felucca Sail                 
 bottom 10 looks (non-pour):
+    896 blocks rich   25  Ghost Pirate
     651 slide  rich   25  Popsicle
    1261 blocks rich   25  Night Skyline
     645 belt   rich   25  Gingerbread Man
@@ -33,4 +34,3 @@ bottom 10 looks (non-pour):
      42 belt   rich   25  Tricycle
     208 belt   rich   25  Spurs
     873 belt   rich   25  Night Scarecrow
-    973 belt   rich   25  Cannon Blast
