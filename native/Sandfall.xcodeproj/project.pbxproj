@@ -8,11 +8,15 @@
 
 /* Begin PBXBuildFile section */
 		9BED8D89497703C8FDF986F9 /* SandfallAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E44EF69D2C569DE2F0FEB807 /* SandfallAppTests.swift */; };
+		9E3886AE789D894E7A337595 /* Pictures in Resources */ = {isa = PBXBuildFile; fileRef = 17C3D27C23DC6C52100349BD /* Pictures */; };
 		9F61397CFCB4052C1038B13E /* SandfallWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 695EE9F46334F9F36288483B /* SandfallWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A8AEB4A9FFFAE9A9A9E7B09E /* Fonts in Resources */ = {isa = PBXBuildFile; fileRef = AC54505B69248DBF500DB428 /* Fonts */; };
 		AE0565CD0CFF378CB9501C21 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0F980171C64F7F4882D80A25 /* Assets.xcassets */; };
 		B2765ACAE32D470BF3378399 /* SandfallWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E7E3076161B4044A2BADBB /* SandfallWidget.swift */; };
+		BBD637C410E29D078647EA32 /* Levels in Resources */ = {isa = PBXBuildFile; fileRef = A7F68387CDED5F2F91659DF6 /* Levels */; };
 		CB83E1459AA00A85915DA441 /* SandfallKit in Frameworks */ = {isa = PBXBuildFile; productRef = 097232A770F9FD22C9E73B38 /* SandfallKit */; };
 		CFAEEE55DC86FF06B87F062E /* SandfallApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFF606405C21DF0ACCD3EC65 /* SandfallApp.swift */; };
+		D8DDE208E4B706AE5982EE22 /* Themes in Resources */ = {isa = PBXBuildFile; fileRef = AC656967A00CBF7082BAA3A9 /* Themes */; };
 		DABFB22A4B1915EB955AEC82 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 07D53C9404F7B374B8E48829 /* PrivacyInfo.xcprivacy */; };
 		FF63FEF9D7E04C9184F66F8C /* ScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 196E84652876A78D71E83880 /* ScreenshotTests.swift */; };
 		FFE1B3E60D4BFB96BAA83AB9 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F3BB9106BC2BFA3840B281C /* HomeView.swift */; };
@@ -60,6 +64,7 @@
 		07D53C9404F7B374B8E48829 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		08A89C1712FCE7A9B5ED3D44 /* SandfallUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SandfallUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		0F980171C64F7F4882D80A25 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		17C3D27C23DC6C52100349BD /* Pictures */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Pictures; path = Sandfall/Resources/Pictures; sourceTree = SOURCE_ROOT; };
 		196E84652876A78D71E83880 /* ScreenshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTests.swift; sourceTree = "<group>"; };
 		22679816CE587D2CABD7E321 /* Sandfall.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Sandfall.entitlements; sourceTree = "<group>"; };
 		52FEE2D3819B146BA00424CF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -68,6 +73,9 @@
 		6E4DE94938039182D735C089 /* SandfallTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SandfallTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		76E84E314FC19A70D017DDA6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		9F3BB9106BC2BFA3840B281C /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A7F68387CDED5F2F91659DF6 /* Levels */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Levels; path = Sandfall/Resources/Levels; sourceTree = SOURCE_ROOT; };
+		AC54505B69248DBF500DB428 /* Fonts */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Fonts; path = Sandfall/Resources/Fonts; sourceTree = SOURCE_ROOT; };
+		AC656967A00CBF7082BAA3A9 /* Themes */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Themes; path = Sandfall/Resources/Themes; sourceTree = SOURCE_ROOT; };
 		C13DB4E6E8B0B5C6DA123669 /* SandfallKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = SandfallKit; path = SandfallKit; sourceTree = SOURCE_ROOT; };
 		CFF606405C21DF0ACCD3EC65 /* SandfallApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandfallApp.swift; sourceTree = "<group>"; };
 		D2E7E3076161B4044A2BADBB /* SandfallWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandfallWidget.swift; sourceTree = "<group>"; };
@@ -98,7 +106,11 @@
 			isa = PBXGroup;
 			children = (
 				0F980171C64F7F4882D80A25 /* Assets.xcassets */,
+				AC54505B69248DBF500DB428 /* Fonts */,
+				A7F68387CDED5F2F91659DF6 /* Levels */,
+				17C3D27C23DC6C52100349BD /* Pictures */,
 				07D53C9404F7B374B8E48829 /* PrivacyInfo.xcprivacy */,
+				AC656967A00CBF7082BAA3A9 /* Themes */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -308,7 +320,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				AE0565CD0CFF378CB9501C21 /* Assets.xcassets in Resources */,
+				A8AEB4A9FFFAE9A9A9E7B09E /* Fonts in Resources */,
+				BBD637C410E29D078647EA32 /* Levels in Resources */,
+				9E3886AE789D894E7A337595 /* Pictures in Resources */,
 				DABFB22A4B1915EB955AEC82 /* PrivacyInfo.xcprivacy in Resources */,
+				D8DDE208E4B706AE5982EE22 /* Themes in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
