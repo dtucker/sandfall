@@ -3,9 +3,15 @@
 ## Run it on your iPhone (Dan)
 
 1. `git pull` in your clone (or download the repo zip), then open `native/Sandfall.xcodeproj` in Xcode 26.
-2. Click the **Sandfall** project in the sidebar, then for each of the targets **Sandfall** and **SandfallWidget**:
-   Signing & Capabilities, Team = your Apple Developer team. (Only needed once; Xcode remembers it on your Mac.)
-3. Plug in your iPhone (or pick it from the device menu at the top), press Run (Cmd-R).
+2. Xcode > Settings > Accounts: add your Apple Account if it isn't there. A free account is fine for now.
+3. Click the **Sandfall** project in the sidebar, then for each of the targets **Sandfall** and **SandfallWidget**:
+   Signing & Capabilities, Team = "Your Name (Personal Team)". If Xcode says the bundle id is taken, add `.dev` to the
+   end of both bundle ids locally (`com.tucker.sandfall.dev`, `com.tucker.sandfall.dev.widget`).
+4. Plug in your iPhone (or pick it from the device menu at the top), press Run (Cmd-R). The first time, the phone
+   asks you to trust the developer: Settings > General > VPN & Device Management.
+
+With the free Personal Team the app runs for 7 days, then needs another Run from Xcode. Game Center and iCloud are
+switched off in Debug builds until you have the paid account (they're only in Release builds for now).
 
 It shows a placeholder home screen for now; the game arrives session by session (see `docs/PLAN.md`).
 The bundle id is `com.tucker.sandfall`, the same as the wrapper app, so if that is on your phone this replaces the

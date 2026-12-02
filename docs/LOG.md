@@ -239,4 +239,8 @@ Open:
 - iPad layout of the placeholder is small-but-fine; real iPad layouts are N15.
 Next: N2 (export levels, pictures, themes, golden fixtures). Start with `tools/export/levels.js` on the Node harness.
 Needs from Dan: run the app on his iPhone (native/README.md); his Apple Team ID.
+- Later (Dec 1 evening): Dan's Apple Developer enrollment page loops, so he's on a free account for now. Game Center +
+  iCloud entitlements moved to Release only (`native/project.yml` configs.Release), so Debug signs with the free
+  Personal Team; README updated. Dan asked to keep "make them required" on the list: PLAN.md N10 + N18. No Team ID
+  needed for now.
 

@@ -30,7 +30,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N7 | Board renderer: motion at 120 Hz | 1 Board | Not started | Run a build on his iPhone, report smoothness | $25-50 |
 | N8 | Touch, haptics, tilt, sound | 1 Board | Not started | Play 10 levels on device, say how it feels | $15-30 |
 | N9 | Level screen: header, pause, win, hints | 2 Screens | Not started | none | $15-30 |
-| N10 | Progress, saves, migration, Game Center | 2 Screens | Not started | none | $10-20 |
+| N10 | Progress, saves, migration, Game Center | 2 Screens | Not started | Paid developer account (to test iCloud + Game Center on device) | $10-20 |
 | N11 | Title, gallery, world picker, zoom transition | 2 Screens | Not started | Try the gallery on device | $20-40 |
 | N12 | The 36 world themes | 2 Screens | Not started | Review the world sheet | $15-30 |
 | N13 | Settings + accessibility | 3 Details | Not started | none | $10-20 |
@@ -130,6 +130,9 @@ Each session: goal, steps, done when, notes. "Done when" items are the checks; d
 - Goal: progress model in SandfallKit; iCloud key-value save using the web keys; first-launch import from the
   wrapper app's iCloud copy; Game Center reporting (reuse `GameCenter.swift`).
 - Done when: unit tests cover migration from real web save samples; a wrapper-app save carries over in a simulator test.
+- Before this session: Game Center + iCloud are Release-only (set in N1 so Dan's free Personal Team can sign Debug
+  builds). Once Dan has the paid account, make them required: add `CODE_SIGN_ENTITLEMENTS` to Debug in
+  `native/project.yml` (see the TODO there), and drop the Personal Team notes from `native/README.md`.
 
 ### N11 Title, gallery, world picker, zoom
 - Goal: the screens outside the level. Title with the world poster and progress shelf; gallery grid (3 columns on
@@ -164,6 +167,8 @@ Each session: goal, steps, done when, notes. "Done when" items are the checks; d
 - Done when: every QUALITY.md box is ticked or has a written reason.
 
 ### N18 TestFlight
+- Prerequisite: Dan's paid Apple Developer account (enrollment looped on Dec 1; he's retrying), and the N10 step
+  above that makes Game Center + iCloud required in every build.
 - Goal: first beta. Dan archives and uploads in Xcode (or CI does it, if Dan sets up an App Store Connect API key
   himself and adds it as a repo secret). Release notes and tester instructions.
 - Done when: the build is on TestFlight and Dan has invited testers (including two or three Apple writers if he wants).
