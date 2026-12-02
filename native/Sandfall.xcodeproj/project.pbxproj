@@ -1,0 +1,698 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9BED8D89497703C8FDF986F9 /* SandfallAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E44EF69D2C569DE2F0FEB807 /* SandfallAppTests.swift */; };
+		9F61397CFCB4052C1038B13E /* SandfallWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 695EE9F46334F9F36288483B /* SandfallWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AE0565CD0CFF378CB9501C21 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0F980171C64F7F4882D80A25 /* Assets.xcassets */; };
+		B2765ACAE32D470BF3378399 /* SandfallWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2E7E3076161B4044A2BADBB /* SandfallWidget.swift */; };
+		CB83E1459AA00A85915DA441 /* SandfallKit in Frameworks */ = {isa = PBXBuildFile; productRef = 097232A770F9FD22C9E73B38 /* SandfallKit */; };
+		CFAEEE55DC86FF06B87F062E /* SandfallApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFF606405C21DF0ACCD3EC65 /* SandfallApp.swift */; };
+		DABFB22A4B1915EB955AEC82 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 07D53C9404F7B374B8E48829 /* PrivacyInfo.xcprivacy */; };
+		FF63FEF9D7E04C9184F66F8C /* ScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 196E84652876A78D71E83880 /* ScreenshotTests.swift */; };
+		FFE1B3E60D4BFB96BAA83AB9 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F3BB9106BC2BFA3840B281C /* HomeView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		30E4568C744383ED7EF83C31 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83EB471041BAA35C26535800 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 63B6D0BE254A17EF9763FEF9;
+			remoteInfo = SandfallWidget;
+		};
+		97189F9A0517346AF7853F58 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83EB471041BAA35C26535800 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B381CF19158E3016DEF9EB08;
+			remoteInfo = Sandfall;
+		};
+		BCF512C1B462F6BA70EBC3EC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83EB471041BAA35C26535800 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B381CF19158E3016DEF9EB08;
+			remoteInfo = Sandfall;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		91C59D4E9050978B609BE7FA /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				9F61397CFCB4052C1038B13E /* SandfallWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		07D53C9404F7B374B8E48829 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		08A89C1712FCE7A9B5ED3D44 /* SandfallUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SandfallUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0F980171C64F7F4882D80A25 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		196E84652876A78D71E83880 /* ScreenshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTests.swift; sourceTree = "<group>"; };
+		22679816CE587D2CABD7E321 /* Sandfall.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Sandfall.entitlements; sourceTree = "<group>"; };
+		52FEE2D3819B146BA00424CF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		695EE9F46334F9F36288483B /* SandfallWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = SandfallWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		6B5267129388289ECC1DFFEC /* Sandfall.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Sandfall.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E4DE94938039182D735C089 /* SandfallTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SandfallTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		76E84E314FC19A70D017DDA6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		9F3BB9106BC2BFA3840B281C /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		C13DB4E6E8B0B5C6DA123669 /* SandfallKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = SandfallKit; path = SandfallKit; sourceTree = SOURCE_ROOT; };
+		CFF606405C21DF0ACCD3EC65 /* SandfallApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandfallApp.swift; sourceTree = "<group>"; };
+		D2E7E3076161B4044A2BADBB /* SandfallWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandfallWidget.swift; sourceTree = "<group>"; };
+		E44EF69D2C569DE2F0FEB807 /* SandfallAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandfallAppTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		31EB2A6E405EAC87171DB1F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CB83E1459AA00A85915DA441 /* SandfallKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0AFFA3973AFAA206AB9D26E6 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				C13DB4E6E8B0B5C6DA123669 /* SandfallKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		312177362C2814D92BA5C75F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0F980171C64F7F4882D80A25 /* Assets.xcassets */,
+				07D53C9404F7B374B8E48829 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		37F901550F5E803186A175D0 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9F3BB9106BC2BFA3840B281C /* HomeView.swift */,
+				CFF606405C21DF0ACCD3EC65 /* SandfallApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		761EFA6C9C17F1152761BF92 /* SandfallUITests */ = {
+			isa = PBXGroup;
+			children = (
+				196E84652876A78D71E83880 /* ScreenshotTests.swift */,
+			);
+			path = SandfallUITests;
+			sourceTree = "<group>";
+		};
+		7F22396CC08885C2D7904739 /* SandfallTests */ = {
+			isa = PBXGroup;
+			children = (
+				E44EF69D2C569DE2F0FEB807 /* SandfallAppTests.swift */,
+			);
+			path = SandfallTests;
+			sourceTree = "<group>";
+		};
+		857433BBCB1B3C9784DA5EBB /* SandfallWidget */ = {
+			isa = PBXGroup;
+			children = (
+				52FEE2D3819B146BA00424CF /* Info.plist */,
+				D2E7E3076161B4044A2BADBB /* SandfallWidget.swift */,
+			);
+			path = SandfallWidget;
+			sourceTree = "<group>";
+		};
+		9169DB704A19A66CDC2FB3F8 = {
+			isa = PBXGroup;
+			children = (
+				0AFFA3973AFAA206AB9D26E6 /* Packages */,
+				B65783B0B57F20A2B07BD4D2 /* Sandfall */,
+				7F22396CC08885C2D7904739 /* SandfallTests */,
+				761EFA6C9C17F1152761BF92 /* SandfallUITests */,
+				857433BBCB1B3C9784DA5EBB /* SandfallWidget */,
+				B385018B5FC94F839F413E07 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B385018B5FC94F839F413E07 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6B5267129388289ECC1DFFEC /* Sandfall.app */,
+				6E4DE94938039182D735C089 /* SandfallTests.xctest */,
+				08A89C1712FCE7A9B5ED3D44 /* SandfallUITests.xctest */,
+				695EE9F46334F9F36288483B /* SandfallWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B65783B0B57F20A2B07BD4D2 /* Sandfall */ = {
+			isa = PBXGroup;
+			children = (
+				76E84E314FC19A70D017DDA6 /* Info.plist */,
+				22679816CE587D2CABD7E321 /* Sandfall.entitlements */,
+				37F901550F5E803186A175D0 /* App */,
+				312177362C2814D92BA5C75F /* Resources */,
+			);
+			path = Sandfall;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		63B6D0BE254A17EF9763FEF9 /* SandfallWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A351A8353B497EC587D563B0 /* Build configuration list for PBXNativeTarget "SandfallWidget" */;
+			buildPhases = (
+				18FE89099906BFB6E9265994 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SandfallWidget;
+			packageProductDependencies = (
+			);
+			productName = SandfallWidget;
+			productReference = 695EE9F46334F9F36288483B /* SandfallWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B381CF19158E3016DEF9EB08 /* Sandfall */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E1D7835E6E9B0F7101E1BE9F /* Build configuration list for PBXNativeTarget "Sandfall" */;
+			buildPhases = (
+				5B22B22FB1B867025FE9189E /* Sources */,
+				3D9FAAC82A0AA7CC2020B25E /* Resources */,
+				31EB2A6E405EAC87171DB1F0 /* Frameworks */,
+				91C59D4E9050978B609BE7FA /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F6E72F99ED190D86CA895EB7 /* PBXTargetDependency */,
+			);
+			name = Sandfall;
+			packageProductDependencies = (
+				097232A770F9FD22C9E73B38 /* SandfallKit */,
+			);
+			productName = Sandfall;
+			productReference = 6B5267129388289ECC1DFFEC /* Sandfall.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D5FA120BA0A7B966765157AD /* SandfallTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 84A16BC9E9E7870E4E010626 /* Build configuration list for PBXNativeTarget "SandfallTests" */;
+			buildPhases = (
+				2AD9BA1D85B7EC0A6457B3C8 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				527595AFAD95A4F2C637029B /* PBXTargetDependency */,
+			);
+			name = SandfallTests;
+			packageProductDependencies = (
+			);
+			productName = SandfallTests;
+			productReference = 6E4DE94938039182D735C089 /* SandfallTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D8AF6B5223463B72B2F67565 /* SandfallUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 168410516E3038BD444C2BD8 /* Build configuration list for PBXNativeTarget "SandfallUITests" */;
+			buildPhases = (
+				ACF320D481C98BB1B84971D0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				015D4F74608DB68129300C34 /* PBXTargetDependency */,
+			);
+			name = SandfallUITests;
+			packageProductDependencies = (
+			);
+			productName = SandfallUITests;
+			productReference = 08A89C1712FCE7A9B5ED3D44 /* SandfallUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83EB471041BAA35C26535800 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					63B6D0BE254A17EF9763FEF9 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					B381CF19158E3016DEF9EB08 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					D5FA120BA0A7B966765157AD = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					D8AF6B5223463B72B2F67565 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+						TestTargetID = B381CF19158E3016DEF9EB08;
+					};
+				};
+			};
+			buildConfigurationList = AA71ED559B0960BC326EED11 /* Build configuration list for PBXProject "Sandfall" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9169DB704A19A66CDC2FB3F8;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1628A1539E4ED6FBF373C284 /* XCLocalSwiftPackageReference "SandfallKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B385018B5FC94F839F413E07 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B381CF19158E3016DEF9EB08 /* Sandfall */,
+				63B6D0BE254A17EF9763FEF9 /* SandfallWidget */,
+				D5FA120BA0A7B966765157AD /* SandfallTests */,
+				D8AF6B5223463B72B2F67565 /* SandfallUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3D9FAAC82A0AA7CC2020B25E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AE0565CD0CFF378CB9501C21 /* Assets.xcassets in Resources */,
+				DABFB22A4B1915EB955AEC82 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		18FE89099906BFB6E9265994 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2765ACAE32D470BF3378399 /* SandfallWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2AD9BA1D85B7EC0A6457B3C8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9BED8D89497703C8FDF986F9 /* SandfallAppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B22B22FB1B867025FE9189E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FFE1B3E60D4BFB96BAA83AB9 /* HomeView.swift in Sources */,
+				CFAEEE55DC86FF06B87F062E /* SandfallApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ACF320D481C98BB1B84971D0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF63FEF9D7E04C9184F66F8C /* ScreenshotTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		015D4F74608DB68129300C34 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B381CF19158E3016DEF9EB08 /* Sandfall */;
+			targetProxy = BCF512C1B462F6BA70EBC3EC /* PBXContainerItemProxy */;
+		};
+		527595AFAD95A4F2C637029B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B381CF19158E3016DEF9EB08 /* Sandfall */;
+			targetProxy = 97189F9A0517346AF7853F58 /* PBXContainerItemProxy */;
+		};
+		F6E72F99ED190D86CA895EB7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 63B6D0BE254A17EF9763FEF9 /* SandfallWidget */;
+			targetProxy = 30E4568C744383ED7EF83C31 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1B0B8769A81C51A2EDFAB63E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = SandfallWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tucker.sandfall.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4DFFE6EEAFD54A90982C525A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 2.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		4FFBDD77326F2B5264D656F8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tucker.SandfallUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Sandfall;
+			};
+			name = Debug;
+		};
+		6B70DCEDC7A8ECADB195BFD1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Sandfall/Sandfall.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Sandfall/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tucker.sandfall;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		889A92E3D2EC26A09D9B6F8C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tucker.SandfallTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Sandfall.app/Sandfall";
+			};
+			name = Release;
+		};
+		9338C9737982AD637B1C40D2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tucker.SandfallTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Sandfall.app/Sandfall";
+			};
+			name = Debug;
+		};
+		A6F9A814F45345DE7414B87F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = SandfallWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tucker.sandfall.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BB0A081DC37636E5F189390F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Sandfall/Sandfall.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Sandfall/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tucker.sandfall;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D616F833C9A763F4FF4D113D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tucker.SandfallUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Sandfall;
+			};
+			name = Release;
+		};
+		E426A8E1D02BA81ED2DE9993 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 2.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		168410516E3038BD444C2BD8 /* Build configuration list for PBXNativeTarget "SandfallUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4FFBDD77326F2B5264D656F8 /* Debug */,
+				D616F833C9A763F4FF4D113D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		84A16BC9E9E7870E4E010626 /* Build configuration list for PBXNativeTarget "SandfallTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9338C9737982AD637B1C40D2 /* Debug */,
+				889A92E3D2EC26A09D9B6F8C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A351A8353B497EC587D563B0 /* Build configuration list for PBXNativeTarget "SandfallWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B0B8769A81C51A2EDFAB63E /* Debug */,
+				A6F9A814F45345DE7414B87F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AA71ED559B0960BC326EED11 /* Build configuration list for PBXProject "Sandfall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E426A8E1D02BA81ED2DE9993 /* Debug */,
+				4DFFE6EEAFD54A90982C525A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E1D7835E6E9B0F7101E1BE9F /* Build configuration list for PBXNativeTarget "Sandfall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB0A081DC37636E5F189390F /* Debug */,
+				6B70DCEDC7A8ECADB195BFD1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		1628A1539E4ED6FBF373C284 /* XCLocalSwiftPackageReference "SandfallKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = SandfallKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		097232A770F9FD22C9E73B38 /* SandfallKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SandfallKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 83EB471041BAA35C26535800 /* Project object */;
+}
