@@ -54,3 +54,19 @@ tools/export/             Node scripts that export levels, pictures, themes and 
   screen size. Pots (blocks) drink across every column they span.
 - Frame rate: the JS sim steps per animation frame (60 Hz). The Swift sim keeps a fixed 60 Hz step; the renderer
   draws at 120 Hz and interpolates falling grains, so replays stay identical.
+
+## Engine API (SandfallKit, N3-N5)
+
+Everything is plain Swift with no UI or timing; one call = one 1/60 s step. Built from exported data
+(docs/DATA.md): `LevelData.engine(at:)`, `LevelData.world(_:at:)`, `PicturePack.world(_:at:)`.
+
+| Type | What |
+| --- | --- |
+| `Board(level:picture:engine:seed:)` | A belt, slide or blocks level. `tick()`; `place(line)` (belt); `pieces`, `startPieces`, `piece(startIndex:)`; `remaining`, `totalGrains`, `won` (finishing); `jarsUsed`, `moves` (par); `snapshot()`, `restore(_:)`, `undo()`, `history` (200). `gridHash`, `jarHash` for tests |
+| `TrayDrag(board:piece:cellW:rowH:)` | One finger drag on a tray: `move(dx:dy:)` in points from the touch-down (returns "held back" for the bump), `end()` snaps (pieces glide at 9 cells/s in `Board.tick`). The first real move pushes undo history and counts a move |
+| `PourBoard(picture:engine:seed:)` | Pour bonus: `select(c)`, `down(x:)`, `move(x:)`, `up()`, `poke(from:to:)`, `finish()`, `step()`; `result` (score, stars) |
+| `TiltBoard(picture:level:par:engine:seed:)` | Tilt bonus: `lean` (-1...1), `swapIn(k)`, `sendBack()`, `step()`; `broke`, `result` (seconds, stars) |
+| `Sand` | The grain grid, used by all of the above: `cell`, `gc` (colour), `gkd` (kind), `wall`, `step(slip:random:)` |
+| `SimRandom` | mulberry32, the sand's dice. Seed per level start; in play use any fresh seed |
+
+Seeds: tests use `n + 1` to match the fixtures. Undo restores the sand but not the dice (as on the web).
