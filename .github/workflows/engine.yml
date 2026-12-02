@@ -2,7 +2,7 @@
 name: engine
 on:
   push:
-    paths: ['native/SandfallKit/**', '.github/workflows/engine.yml']
+    paths: ['native/SandfallKit/**', 'native/Sandfall/Resources/Levels/**', 'native/Sandfall/Resources/Pictures/**', '.github/workflows/engine.yml']
   workflow_dispatch:
 jobs:
   test:
