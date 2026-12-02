@@ -1,0 +1,240 @@
+import Foundation
+
+/// A jar (or pot) in play. A class because the web version moves the same jar between lines, the boarding slot and
+/// the belt, and finds it by identity.
+public final class PlayJar {
+    /// Its place in the level's start order (`Level.jars`); the golden hashes number jars by it.
+    public let index: Int
+    public var c: Int
+    public let cap: Int
+    public let type: String
+    public var got = 0
+    /// Position along the belt, in sand columns.
+    public var x: Double = 0
+    /// Grains taken this trip round the belt.
+    var drank = 0
+    /// The line it came from and goes back to.
+    let home: Int
+    init(index: Int, jar: Jar, home: Int) { self.index = index; c = jar.c; cap = jar.cap; type = jar.type; self.home = home }
+}
+
+/// One level being played: the sand, the jars, and the rules that move sand into jars. Port of the web version's
+/// `startLevel` (from exported data), `tick`, `beltStep`, `drinkSpan`, `retireDeadJars`, `sweepScraps`, `startFinish`.
+/// No drawing, sound or timing here: one `tick()` is one 1/60 s game step.
+public final class Board {
+    public let level: Level
+    public let engine: EngineConstants
+    public private(set) var sand: Sand
+    public private(set) var random: SimRandom
+    public let colours: Int
+
+    public private(set) var queues: [[PlayJar]] = []
+    public private(set) var pending: [PlayJar] = []
+    public private(set) var belt: [PlayJar] = []
+    public let jarCount: Int
+    /// How many jars can ride or wait to board at once.
+    public let slots: Int
+
+    public private(set) var remaining = 0
+    public let totalGrains: Int
+    public private(set) var remC: [Int]
+    let colTotal: [Int]
+    public private(set) var finishing = false
+    var scrapT = 0
+    public private(set) var ticks = 0
+
+    // belt geometry, as the web computes it
+    private let speedStep: Double
+
+    public init(level: Level, picture: Picture, engine e: EngineConstants, seed: UInt32) {
+        precondition(level.mode == .belt, "N3 plays belt levels; trays arrive in N4")
+        self.level = level; engine = e
+        random = SimRandom(seed: seed)
+        let floor = level.mode == .slide || level.mode == .blocks ? (e.floor.tray, e.flow.tray) : (e.floor.belt, e.flow.belt)
+        let s = Sand(width: e.GW, height: e.GH, depth: floor.0, flow: floor.1.map { Int8($0) })
+        let grid = StartGrid(picture: picture, floorDepth: floor.0, width: e.GW, height: e.GH)
+        var counts = Array(repeating: 0, count: picture.palette.count)
+        for y in 0..<e.GH { for x in 0..<e.GW {
+            let v = grid.cells[y * e.GW + x]
+            if v < 0xF0 { s.addGrain(x: x, y: y, colour: Int(v)); counts[Int(v)] += 1 }
+        } }
+        sand = s
+        colours = picture.palette.count
+        remC = counts; colTotal = counts
+        remaining = counts.reduce(0, +); totalGrains = remaining
+        let belt = level.belt!
+        slots = belt.slots
+        var i = 0
+        queues = belt.lines.enumerated().map { qi, line in line.map { defer { i += 1 }; return PlayJar(index: i, jar: $0, home: qi) } }
+        jarCount = i
+        speedStep = e.SPEED * e.STEP
+    }
+
+    // ---- player actions ----
+
+    /// Tap the front jar of line q: it waits to board the belt. Ignored if the line is empty or the belt is full.
+    @discardableResult
+    public func place(_ q: Int) -> Bool {
+        guard q < queues.count, !queues[q].isEmpty else { return false }
+        if belt.count + pending.count >= slots { return false }
+        pending.append(queues[q].removeFirst())
+        return true
+    }
+
+    // ---- the game step ----
+
+    public var won: Bool { finishing }
+
+    public func tick() {
+        ticks += 1
+        let p = beltStep()
+        if p != 0 { remaining -= p }
+        if Double(remaining) > Double(totalGrains) * 0.01 { retireDeadJars(); sweepScraps() }
+        else if !finishing { startFinish() }
+        for _ in 0..<engine.SAND_STEPS { sand.step(slip: engine.SLIP, random: &random) }
+    }
+
+    func beltWidth(_ t: String) -> Double { engine.JC * engine.types[t]!.bw }
+
+    func beltStep() -> Int {
+        let e = engine
+        if let nj = pending.first {
+            let nh = beltWidth(nj.type) / 2
+            let blocked = belt.contains { j in
+                let need = beltWidth(j.type) / 2 + nh + e.GAP
+                let d = jsMod(j.x - e.ENTRY, e.LOOP)
+                return d < need || e.LOOP - d < need
+            }
+            if !blocked { let j = pending.removeFirst(); j.x = e.ENTRY; belt.append(j) }
+        }
+        var pulls = 0
+        var i = 0
+        while i < belt.count {
+            let j = belt[i]
+            j.x += e.SPEED * e.STEP
+            if j.x >= e.ENTRY + e.LOOP {
+                j.x -= e.LOOP
+                // a whole trip that barely found its colour: back to the end of its line
+                if Double(j.drank) < max(20, Double(j.cap) * 0.04) {
+                    belt.remove(at: i)
+                    j.drank = 0
+                    queues[j.home].append(j)
+                    continue
+                }
+                j.drank = 0
+            }
+            let t = e.types[j.type]!, boxW = beltWidth(j.type)
+            for f in t.necks ?? [0] {
+                let cx = j.x + f * boxW, half = t.mouth * boxW / 2
+                let lo = max(0, Int((cx - half - 0.5).rounded(.up))), hi = min(e.GW - 1, Int((cx + half - 0.5).rounded(.down)))
+                if lo <= hi { pulls += drink(j, lo, hi) }
+            }
+            if j.got >= j.cap { belt.remove(at: i); continue }
+            i += 1
+        }
+        return pulls
+    }
+
+    /// The web's `drinkSpan`: up to RATE grains of the jar's colour within reach of an opening over columns lo...hi,
+    /// lowest first, ties broken by the dice; deeper grains come only by chance.
+    func drink(_ j: PlayJar, _ lo: Int, _ hi: Int) -> Int {
+        if j.got >= j.cap { return 0 }
+        let s = sand, reachUp = engine.REACH_UP
+        var found: [(k: Int, r: Double, x: Int, y: Int, order: Int)] = []
+        s.eachInReach(lo, hi, reach: reachUp) { g, x, y, k in
+            if s.gkd[Int(g)] == Sand.Kind.sand.rawValue && Int(s.gc[Int(g)]) == j.c { found.append((k, 0, x, y, found.count)) }
+        }
+        if found.isEmpty { return 0 }
+        for n in found.indices { found[n].r = random.next() }
+        // JS sorts stably by depth, then by the roll
+        found.sort { a, b in a.k != b.k ? a.k < b.k : a.r != b.r ? a.r < b.r : a.order < b.order }
+        var pulls = 0
+        for f in found {
+            if pulls >= engine.RATE || j.got >= j.cap { break }
+            if f.k >= 2 {
+                let q = 1 - Double(f.k) / Double(reachUp)
+                if random.next() > q * q { continue }
+            }
+            s.vacate(f.x, f.y, now: false)
+            j.got += 1; pulls += 1; j.drank += 1
+            remC[j.c] -= 1
+        }
+        return pulls
+    }
+
+    func retireDeadJars() {
+        let dead = { (j: PlayJar) in j.c >= 0 && self.remC[j.c] == 0 }
+        var i = belt.count - 1
+        while i >= 0 { if dead(belt[i]) { belt.remove(at: i) }; i -= 1 }
+        pending.removeAll(where: dead)
+        for q in queues.indices { queues[q].removeAll(where: dead) }
+    }
+
+    /// The last few grains of a colour fly into that colour's jars already riding, if they have room for all of them.
+    func sweepScraps() {
+        scrapT = (scrapT + 1) % 20
+        if scrapT != 0 { return }
+        let live = belt
+        let s = sand, W = s.width
+        for c in 0..<remC.count {
+            let n = remC[c]
+            if n == 0 || Double(n) > max(60, Double(colTotal[c]) * 0.03) { continue }
+            let js = live.filter { $0.c == c }
+            let room = js.reduce(0) { $0 + $1.cap - $1.got }
+            if room < n { continue }
+            var k = 0
+            for i in 0..<s.cell.count {
+                let g = s.cell[i]
+                if g < 0 || s.gkd[Int(g)] != Sand.Kind.sand.rawValue || Int(s.gc[Int(g)]) != c { continue }
+                while k < js.count && js[k].got >= js[k].cap { k += 1 }
+                if k >= js.count { continue }
+                s.vacate(i % W, i / W, now: false)
+                js[k].got += 1; remaining -= 1; remC[c] -= 1
+            }
+        }
+    }
+
+    func startFinish() {
+        finishing = true
+        sand = sand.emptied()
+        belt = []; pending = []
+        queues = queues.map { _ in [] }
+    }
+
+    // ---- state hashes (docs/DATA.md, "Golden fixtures") ----
+
+    public var gridHash: UInt32 {
+        let s = sand
+        var h = FNV.offset
+        for i in 0..<s.cell.count {
+            let g = s.cell[i]
+            let v: UInt8 = s.wall[i] ? 0xFE : g < 0 ? 0xFF : s.gkd[Int(g)] == 0 ? UInt8(s.gc[Int(g)]) : 0xF0 + s.gkd[Int(g)]
+            h = FNV.add(h, v)
+        }
+        return h
+    }
+
+    public var jarHash: UInt32 {
+        var got = Array(repeating: UInt32.max, count: jarCount)
+        for j in queues.joined() { got[j.index] = UInt32(j.got) }
+        for j in pending { got[j.index] = UInt32(j.got) }
+        for j in belt { got[j.index] = UInt32(j.got) }
+        var h = FNV.offset
+        for v in got { for b in 0..<4 { h = FNV.add(h, UInt8(truncatingIfNeeded: v >> (8 * UInt32(b)))) } }
+        for q in queues { h = FNV.add(h, 0xA0); for j in q { h = FNV.add(h, UInt8(truncatingIfNeeded: j.index)) } }
+        h = FNV.add(h, 0xA1); for j in pending { h = FNV.add(h, UInt8(truncatingIfNeeded: j.index)) }
+        h = FNV.add(h, 0xA2)
+        for j in belt {
+            h = FNV.add(h, UInt8(truncatingIfNeeded: j.index))
+            for ch in jsFixed6(j.x).utf8 { h = FNV.add(h, ch) }
+        }
+        h = FNV.add(h, 0xA3)
+        return h
+    }
+}
+
+/// JS `%` (truncated remainder) folded into [0, m), as the web's `mod`.
+@inline(__always) func jsMod(_ a: Double, _ m: Double) -> Double { (a.truncatingRemainder(dividingBy: m) + m).truncatingRemainder(dividingBy: m) }
+
+/// JS `x.toFixed(6)` for the belt positions the hashes use.
+func jsFixed6(_ x: Double) -> String { String(format: "%.6f", x) }

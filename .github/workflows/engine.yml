@@ -14,4 +14,4 @@ jobs:
         run: swift --version
       - name: Test
         working-directory: native/SandfallKit
-        run: swift test 2>&1 | tee test.log
+        run: swift test -c release 2>&1 | tee test.log

@@ -1,6 +1,6 @@
 import Foundation
 import XCTest
-@testable import SandfallKit
+import SandfallKit
 
 /// The golden fixtures decode and line up with the level data. (The replays themselves start in N3.)
 final class GoldenTests: XCTestCase {

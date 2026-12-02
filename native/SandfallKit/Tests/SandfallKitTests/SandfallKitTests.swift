@@ -1,5 +1,5 @@
 import XCTest
-@testable import SandfallKit
+import SandfallKit
 
 final class SandfallKitTests: XCTestCase {
     func testLevelCountMatchesTheWebVersion() {

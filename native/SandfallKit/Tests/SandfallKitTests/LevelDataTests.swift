@@ -1,6 +1,6 @@
 import Foundation
 import XCTest
-@testable import SandfallKit
+import SandfallKit
 
 /// The exported data (native/Sandfall/Resources) decodes, and every level's starting sand, rebuilt here from its
 /// picture and floor, matches the hash the web version recorded.
