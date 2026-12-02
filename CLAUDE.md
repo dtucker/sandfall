@@ -32,6 +32,8 @@ Everything else is yours to plan, decide and do. Dan's usual message is just **"
 2. `docs/PLAN.md`: set the session's status; add new sessions if the work grew.
 3. Update the tracker row in Dan's plan doc (Claude Doc, link in `docs/PLAN.md`) to match.
 4. Message Dan in at most five lines: what's done, what he can try, what's next, and anything you need from him.
+   Then remind him of every open item in `docs/WAITING-ON-DAN.md` (one short line each). Add new items there when a
+   session needs something from him; tick them off when he confirms.
 
 ## Standing rules (from Dan)
 
@@ -48,6 +50,7 @@ Everything else is yours to plan, decide and do. Dan's usual message is just **"
 | --- | --- |
 | `docs/PLAN.md` | Goal, phases, every session with status. Source of truth for what to do next |
 | `docs/LOG.md` | One entry per session: done, decisions, next, needs from Dan |
+| `docs/WAITING-ON-DAN.md` | Everything Dan has put off or only he can do; listed in every closing message |
 | `docs/QUALITY.md` | The polish bar. Every session is checked against it |
 | `docs/ARCHITECTURE.md` | How the native app is built, and what comes from the web version |
 | `docs/LEVEL-QUALITY.md` | Phase 0: how levels are scored for fun and looks, and how weak ones get fixed |
