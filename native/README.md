@@ -14,6 +14,19 @@ With the free Personal Team the app runs for 7 days, then needs another Run from
 switched off in Debug builds until you have the paid account (they're only in Release builds for now).
 
 It shows a placeholder home screen for now; the game arrives session by session (see `docs/PLAN.md`).
+
+### Watch a board play itself (N7 smoothness check)
+
+Product > Scheme > Edit Scheme > Run > Arguments, add these three under "Arguments Passed On Launch":
+
+    -board 389
+    -autoplay
+    -overlay
+
+Run it on the phone. The board plays itself (the moves a bot found), and the strip at the top shows frames per
+second, the slowest frame, frames that missed their slot, and how long the game and the drawing take per frame.
+On an iPhone with ProMotion (Pro models) it should read about 120 fps; others 60. Other boards to try: `1` (slide),
+`2` (blocks), `2555` (a late belt level). Remove the arguments to get the normal home screen back.
 The bundle id is `com.tucker.sandfall`, the same as the wrapper app, so if that is on your phone this replaces the
 wrapper there. Its saves live in iCloud, so nothing is lost; to keep both, change the bundle id locally
 and don't commit it.

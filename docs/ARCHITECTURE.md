@@ -71,6 +71,23 @@ tools/export/             Node scripts that export levels, pictures, themes and 
 Checking: `node tools/export/board.js --shots` (web layout fixture + web board PNGs at 3x), the app CI run's
 `BoardScreenshotTests`, then `python3 tools/compare/sheet.py <run id>` for native | web sheets.
 
+## Motion (N7)
+
+- Clock: the MTKView's display link (`preferredFramesPerSecond = 120`, `CADisableMinimumFrameDurationOnPhone`).
+  Each frame calls `BoardMotion.frame(dt)`: whole 1/60 s game steps (`Board.tick`), then per-frame animation with
+  the real dt (capped at 0.1 s). The sand texture is re-uploaded only after a step. The chrome Canvas sits in a
+  `TimelineView(.animation)` and redraws every frame (it must read `timeline.date`, or SwiftUI may skip redraws).
+- `Board.events` (SandfallKit) tells `BoardMotion` what happened, as the web's `EV` tells its renderer: grains pulled
+  or swept (for particles), jars boarding, lapping, sent back, done, and the finish. Watching changes nothing
+  (`BoardEventsTests`).
+- `BoardMotion` keeps per-jar looks (drawn position, fade, bump, pour wobble, grains in flight, shown fill),
+  particles, completing jars, sparks, the reveal clock and hitstop: the web's visual state, same constants.
+- Jars fill by shape volume (`FillTable`, traced from the jar paths with CGPath at 100 x 132 like the web) with a
+  16 x 16 grainy tile (`SandPattern`). The finish reveal and sheen are in the Metal shader.
+- SandfallKit builds with -O in Debug too (Package.swift), so Xcode runs play at full speed.
+- Debug: `-autoplay` (golden bot moves for the 21 samples, idle waits skipped), `-overlay` (frame stats),
+  `-still` (draw once). `BoardMotionTests` play belt, slide and blocks levels to the finish headless.
+
 ## Engine API (SandfallKit, N3-N5)
 
 Everything is plain Swift with no UI or timing; one call = one 1/60 s step. Built from exported data
