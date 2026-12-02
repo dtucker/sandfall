@@ -276,3 +276,9 @@ Done:
   `fetchgolden.sh`, `--merge`. Run 46806177484.
 - App bundles Levels/Pictures/Themes/Fonts as folders (project.yml); app test reads them from the bundle.
 - `docs/DATA.md`: all schemas, replay rules, hash definitions, randomness order.
+- Quality CI run 46804981310 on the real (Chromium-volume) jar plans: 0 hard fails across all 2,178 main levels;
+  the search bot wins all 807 slide levels, 766/771 belt, 598/600 blocks (the rest won by another bot). So the
+  levels players actually get were fine; now the harness checks the same puzzles they play.
+- GitHub Actions stopped starting new jobs on Dec 2 ~04:25 UTC: "recent account payments have failed or your
+  spending limit needs to be increased" (the private repo's free minutes are used up: two 16-job Linux runs and the
+  macOS app runs at 10x). Jobs already running finished. Needs Dan (see end of entry).
