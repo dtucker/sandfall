@@ -15,7 +15,21 @@ public final class PlayJar {
     var drank = 0
     /// The line it came from and goes back to.
     let home: Int
-    init(index: Int, jar: Jar, home: Int) { self.index = index; c = jar.c; cap = jar.cap; type = jar.type; self.home = home }
+    /// A pot's cells (blocks levels).
+    public let cells: [[Int]]?
+    init(index: Int, jar: Jar, home: Int, cells: [[Int]]? = nil) { self.index = index; c = jar.c; cap = jar.cap; type = jar.type; self.home = home; self.cells = cells }
+}
+
+/// A piece in a tray: a jar (slide), a shaped pot (blocks) or a plain block. Positions are in tray cells and can
+/// be fractional while dragged.
+public final class PlayPiece {
+    /// Its place in the level's start order (`Tray.pieces`).
+    public let index: Int
+    public let cells: [[Int]]
+    public let jar: PlayJar?
+    public var r: Double, c: Double
+    public var isShape: Bool { jar?.type == "shape" }
+    init(index: Int, piece: TrayPiece, jar: PlayJar?) { self.index = index; cells = piece.cells; self.jar = jar; r = piece.r; c = piece.c }
 }
 
 /// One level being played: the sand, the jars, and the rules that move sand into jars. Port of the web version's
@@ -31,6 +45,11 @@ public final class Board {
     public private(set) var queues: [[PlayJar]] = []
     public private(set) var pending: [PlayJar] = []
     public private(set) var belt: [PlayJar] = []
+    /// Tray levels: the pieces still in the tray, and every piece in start order.
+    public private(set) var pieces: [PlayPiece] = []
+    public let startPieces: [PlayPiece]
+    /// Tray levels hold their sand until the player first moves a piece.
+    public private(set) var sandHeld: Bool
     public let jarCount: Int
     /// How many jars can ride or wait to board at once.
     public let slots: Int
@@ -47,7 +66,7 @@ public final class Board {
     private let speedStep: Double
 
     public init(level: Level, picture: Picture, engine e: EngineConstants, seed: UInt32) {
-        precondition(level.mode == .belt, "N3 plays belt levels; trays arrive in N4")
+        precondition(level.mode == .belt || level.mode == .slide || level.mode == .blocks, "pour and tilt are their own scenes (N5)")
         self.level = level; engine = e
         random = SimRandom(seed: seed)
         let floor = level.mode == .slide || level.mode == .blocks ? (e.floor.tray, e.flow.tray) : (e.floor.belt, e.flow.belt)
@@ -62,10 +81,22 @@ public final class Board {
         colours = picture.palette.count
         remC = counts; colTotal = counts
         remaining = counts.reduce(0, +); totalGrains = remaining
-        let belt = level.belt!
-        slots = belt.slots
         var i = 0
-        queues = belt.lines.enumerated().map { qi, line in line.map { defer { i += 1 }; return PlayJar(index: i, jar: $0, home: qi) } }
+        if let belt = level.belt {
+            slots = belt.slots
+            queues = belt.lines.enumerated().map { qi, line in line.map { defer { i += 1 }; return PlayJar(index: i, jar: $0, home: qi) } }
+            startPieces = []
+            sandHeld = false
+        } else {
+            slots = 0
+            startPieces = level.tray!.pieces.enumerated().map { k, p in
+                var jar: PlayJar? = nil
+                if let j = p.jar { jar = PlayJar(index: i, jar: j, home: -1, cells: p.cells); i += 1 }
+                return PlayPiece(index: k, piece: p, jar: jar)
+            }
+            pieces = startPieces
+            sandHeld = true
+        }
         jarCount = i
         speedStep = e.SPEED * e.STEP
     }
@@ -81,13 +112,20 @@ public final class Board {
         return true
     }
 
+    /// Put a tray piece at (r, c), as the end of a drag does; the sand starts flowing. (The drag itself, with its
+    /// pushing and snapping, is `Tray`.)
+    public func setPiece(_ p: PlayPiece, r: Double, c: Double) {
+        p.r = r; p.c = c
+        sandHeld = false
+    }
+
     // ---- the game step ----
 
     public var won: Bool { finishing }
 
     public func tick() {
         ticks += 1
-        let p = beltStep()
+        let p = level.mode == .belt ? beltStep() : sandHeld ? 0 : trayStep()
         if p != 0 { remaining -= p }
         if Double(remaining) > Double(totalGrains) * 0.01 { retireDeadJars(); sweepScraps() }
         else if !finishing { startFinish() }
@@ -135,6 +173,36 @@ public final class Board {
         return pulls
     }
 
+    /// A tray jar pressed against the top edge (r within TOUCH) drinks the sand above its openings.
+    func trayStep() -> Int {
+        var pulls = 0, i = 0
+        while i < pieces.count {
+            let p = pieces[i]
+            guard let j = p.jar, p.r <= engine.TOUCH else { i += 1; continue }
+            for (lo, hi) in spans(p) where lo <= hi { pulls += drink(j, lo, hi) }
+            if j.got >= j.cap { pieces.remove(at: i); continue }
+            i += 1
+        }
+        return pulls
+    }
+
+    /// Sand columns under each of a tray piece's openings, from its exact position (the web's `jarSpans`).
+    public func spans(_ p: PlayPiece) -> [(Int, Int)] {
+        let e = engine, CW = Double(e.GW) / Double(e.GC)
+        guard let j = p.jar else { return [] }
+        if j.type == "shape" {
+            // a pot drinks across every column it spans
+            let w = Double(p.cells.map { $0[1] }.max()! + 1)
+            return [spanOf((p.c + w / 2) * CW, w * CW / 2)]
+        }
+        let cx = (p.c + Double(e.types[j.type]!.cw) / 2) * CW
+        return e.trayOpenings[j.type]!.map { spanOf(cx + $0[0], $0[1]) }
+    }
+
+    func spanOf(_ cx: Double, _ half: Double) -> (Int, Int) {
+        (max(0, Int((cx - half - 0.5).rounded(.up))), min(engine.GW - 1, Int((cx + half - 0.5).rounded(.down))))
+    }
+
     /// The web's `drinkSpan`: up to RATE grains of the jar's colour within reach of an opening over columns lo...hi,
     /// lowest first, ties broken by the dice; deeper grains come only by chance.
     func drink(_ j: PlayJar, _ lo: Int, _ hi: Int) -> Int {
@@ -168,13 +236,15 @@ public final class Board {
         while i >= 0 { if dead(belt[i]) { belt.remove(at: i) }; i -= 1 }
         pending.removeAll(where: dead)
         for q in queues.indices { queues[q].removeAll(where: dead) }
+        i = pieces.count - 1
+        while i >= 0 { if let j = pieces[i].jar, dead(j) { pieces.remove(at: i) }; i -= 1 }
     }
 
     /// The last few grains of a colour fly into that colour's jars already riding, if they have room for all of them.
     func sweepScraps() {
         scrapT = (scrapT + 1) % 20
         if scrapT != 0 { return }
-        let live = belt
+        let live = belt + pieces.filter { $0.jar != nil && ($0.r <= engine.TOUCH || $0.isShape) }.map { $0.jar! }
         let s = sand, W = s.width
         for c in 0..<remC.count {
             let n = remC[c]
@@ -191,6 +261,9 @@ public final class Board {
                 s.vacate(i % W, i / W, now: false)
                 js[k].got += 1; remaining -= 1; remC[c] -= 1
             }
+            // pots that just filled leave the tray
+            var i = pieces.count - 1
+            while i >= 0 { if let j = pieces[i].jar, j.got >= j.cap { pieces.remove(at: i) }; i -= 1 }
         }
     }
 
@@ -199,6 +272,7 @@ public final class Board {
         sand = sand.emptied()
         belt = []; pending = []
         queues = queues.map { _ in [] }
+        pieces = pieces.filter { $0.jar == nil }
     }
 
     // ---- state hashes (docs/DATA.md, "Golden fixtures") ----
@@ -219,6 +293,7 @@ public final class Board {
         for j in queues.joined() { got[j.index] = UInt32(j.got) }
         for j in pending { got[j.index] = UInt32(j.got) }
         for j in belt { got[j.index] = UInt32(j.got) }
+        for p in pieces { if let j = p.jar { got[j.index] = UInt32(j.got) } }
         var h = FNV.offset
         for v in got { for b in 0..<4 { h = FNV.add(h, UInt8(truncatingIfNeeded: v >> (8 * UInt32(b)))) } }
         for q in queues { h = FNV.add(h, 0xA0); for j in q { h = FNV.add(h, UInt8(truncatingIfNeeded: j.index)) } }
@@ -229,6 +304,10 @@ public final class Board {
             for ch in jsFixed6(j.x).utf8 { h = FNV.add(h, ch) }
         }
         h = FNV.add(h, 0xA3)
+        for p in pieces {
+            h = FNV.add(h, UInt8(truncatingIfNeeded: p.index))
+            for ch in (jsFixed6(p.r) + "," + jsFixed6(p.c)).utf8 { h = FNV.add(h, ch) }
+        }
         return h
     }
 }

@@ -15,7 +15,10 @@ final class GoldenReplayTests: XCTestCase {
         var a = 0
         for t in 0...f.end {
             while a < f.actions.count && f.actions[a].t == t {
-                if case .place(_, let line) = f.actions[a] { b.place(line) }
+                switch f.actions[a] {
+                case .place(_, let line): b.place(line)
+                case .set(_, let moves): for m in moves { b.setPiece(b.startPieces[m.piece], r: m.r, c: m.c) }
+                }
                 a += 1
             }
             b.tick()
@@ -55,22 +58,32 @@ final class GoldenReplayTests: XCTestCase {
     }
 
     // Split by worlds so `swift test --parallel` spreads them over the CI machine's cores.
-    func belt(_ worlds: Range<Int>, expect: Int) throws {
-        let (count, misses) = try replayAll(.belt, worlds: worlds)
-        XCTAssertEqual(count, expect)
-        XCTAssertTrue(misses.isEmpty, "\(misses.count) of \(count) belt levels differ; first: \(misses.prefix(10).map(\.description).joined(separator: "\n"))")
+    func check(_ mode: Mode, _ worlds: Range<Int>) throws {
+        let (count, misses) = try replayAll(mode, worlds: worlds)
+        XCTAssertEqual(count, Self.count(mode, worlds))
+        XCTAssertTrue(misses.isEmpty, "\(misses.count) of \(count) \(mode) levels differ; first: \(misses.prefix(10).map(\.description).joined(separator: "\n"))")
     }
-    func testBeltWorlds01to09() throws { try belt(0..<9, expect: Self.beltCount(0..<9)) }
-    func testBeltWorlds10to18() throws { try belt(9..<18, expect: Self.beltCount(9..<18)) }
-    func testBeltWorlds19to27() throws { try belt(18..<27, expect: Self.beltCount(18..<27)) }
-    func testBeltWorlds28to36() throws { try belt(27..<36, expect: Self.beltCount(27..<36)) }
+    func testBeltWorlds01to09() throws { try check(.belt, 0..<9) }
+    func testBeltWorlds10to18() throws { try check(.belt, 9..<18) }
+    func testBeltWorlds19to27() throws { try check(.belt, 18..<27) }
+    func testBeltWorlds28to36() throws { try check(.belt, 27..<36) }
+    func testSlideWorlds01to09() throws { try check(.slide, 0..<9) }
+    func testSlideWorlds10to18() throws { try check(.slide, 9..<18) }
+    func testSlideWorlds19to27() throws { try check(.slide, 18..<27) }
+    func testSlideWorlds28to36() throws { try check(.slide, 27..<36) }
+    func testBlocksWorlds01to09() throws { try check(.blocks, 0..<9) }
+    func testBlocksWorlds10to18() throws { try check(.blocks, 9..<18) }
+    func testBlocksWorlds19to27() throws { try check(.blocks, 18..<27) }
+    func testBlocksWorlds28to36() throws { try check(.blocks, 27..<36) }
 
-    static func beltCount(_ worlds: Range<Int>) -> Int {
+    static func count(_ mode: Mode, _ worlds: Range<Int>) -> Int {
         let dir = LevelDataTests.resources.appendingPathComponent("Levels")
-        return worlds.reduce(0) { n, w in n + ((try? LevelData.world(w, at: dir).levels.filter { $0.mode == .belt }.count) ?? -1) }
+        return worlds.reduce(0) { n, w in n + ((try? LevelData.world(w, at: dir).levels.filter { $0.mode == mode }.count) ?? -1) }
     }
 
-    func testAllBeltLevelsAreCovered() {
-        XCTAssertEqual(Self.beltCount(0..<36), 771)
+    func testEveryPlayableLevelIsCovered() {
+        XCTAssertEqual(Self.count(.belt, 0..<36), 771)
+        XCTAssertEqual(Self.count(.slide, 0..<36), 807)
+        XCTAssertEqual(Self.count(.blocks, 0..<36), 600)
     }
 }

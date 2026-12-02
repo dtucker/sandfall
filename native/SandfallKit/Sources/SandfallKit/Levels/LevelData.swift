@@ -16,6 +16,8 @@ public struct EngineConstants: Codable, Sendable {
     public let REACH_UP: Int, SLIP: Double, SAND_STEPS: Int, TOUCH: Double, EPS: Double
     /// A tray jar's drawing width in grain columns (its openings are a share of this).
     public let trayJarW: Double
+    /// Tray jar openings per type, in grain columns: [offset from the jar's centre, half width] (`jarSpans`).
+    public let trayOpenings: [String: [[Double]]]
     public let perWorld: Int, levelCount: Int
     public let types: [String: JarType]
     /// How many cells the floor is raised in each column (`floorFor`), for belt levels and for tray levels.
