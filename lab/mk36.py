@@ -1,6 +1,6 @@
 import re,sys
 s=open(sys.argv[1] if len(sys.argv)>1 else 'sandfall.html').read();js=max(re.findall(r'<script>(.*?)</script>',s,re.S),key=len)
-inj='''globalThis.T={salt:BLOCK_SALT,get levelGem(){return levelGem},get gemState(){return gemState},allJars,levelMode,isSide,gateOf,LEVEL_COUNT,routeOf,difficultyFor,parentOf,WORLDS,startLevel,tick,render,hideOverlay,place,smashRock,
+inj='''globalThis.T={setSimSeed(v){SIM_SEED=v},salt:BLOCK_SALT,get levelGem(){return levelGem},get gemState(){return gemState},allJars,levelMode,isSide,gateOf,LEVEL_COUNT,routeOf,difficultyFor,parentOf,WORLDS,startLevel,tick,render,hideOverlay,place,smashRock,
  get mode(){return mode},get pieces(){return pieces},get queues(){return queues},get cols(){return cols},get rocks(){return rocks},
  get rem(){return remainingGrains},get GR(){return GR},get N(){return N},get finishing(){return finishing},get gems(){return gems},get overlayOn(){return overlayOn},get remC(){return remC},VOL,
  SD(p,dx,dy){ drag={piece:p,x:0,y:0,id:1,r0:p.r,c0:p.c,axis:null,moved:false,bumped:false}; drag.snap=snapshot(); for(let i=1;i<=8;i++){ (mode==='blocks'?dragFree:dragSlide)({clientX:dx*i/8*L.cellW,clientY:dy*i/8*L.rowH}); } endDrag(); },

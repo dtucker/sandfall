@@ -1786,6 +1786,10 @@ function picArt(pic) {
 }
 
 function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+// The sand's own dice (slips, which grains a jar takes first, pull chances), kept apart from the dice of sparks and
+// particles so a level can be replayed exactly: tests set SIM_SEED; in play every level rolls a fresh seed.
+let SIM_SEED = null, simRand = mulberry32(1);
+const newSimRand = () => { simRand = mulberry32(SIM_SEED !== null ? SIM_SEED : (Math.random() * 4294967296) >>> 0); };
 
 // ---------- state ----------
 let level = 0, art, cols = null, queues = [], belt = [], pending = [], N, QC;
@@ -1919,8 +1923,8 @@ function stepSand(S) {
       if (g.kd === KD_ROCK || g.t === S.tick || g.y !== y || S.g[y * GW + g.x] !== g) continue;
       const x = g.x;
       if (!free((y + 1) * GW + x)) continue;
-      if (Math.random() < SLIP) {
-        const side = Math.random() < 0.5 ? -1 : 1;
+      if (simRand() < SLIP) {
+        const side = simRand() < 0.5 ? -1 : 1;
         let slipped = false;
         for (const dx of [side, -side]) {
           const nx = x + dx;
@@ -2123,13 +2127,13 @@ function drinkSpan(S, j, lo, hi, cx, ev) {
   eachInReach(S, lo, hi, (g, x, y, k) => { if (g.kd === KD_SAND && (j.c < 0 || g.c === j.c)) found.push([k, Math.abs(x + 0.5 - cx), g, x, y]); });
   if (!found.length) return 0;
   // lowest first; among equally low grains, spread across the opening evenly
-  found.forEach(f => f[1] = Math.random());
+  found.forEach(f => f[1] = simRand());
   found.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
   if (j.c < 0) j.c = found[0][2].c;
   for (const [k, , g, x, y] of found) {
     if (pulls >= RATE || j.got >= j.cap) break;
     if (g.c !== j.c) continue;
-    if (k >= 2 && magnetT <= 0 && Math.random() > pullChance(k)) continue;
+    if (k >= 2 && magnetT <= 0 && simRand() > pullChance(k)) continue;
     vacate(S, x, y, false);
     j.got++; pulls++; j.drank = (j.drank || 0) + 1;
     if (ev) ev.pull(g, x, j);
@@ -2266,6 +2270,7 @@ function startLevel(n, opts) {
   if (!custom) applyTheme(worldOf(n));
   levelDone = false;
   level = n;
+  newSimRand(); scrapT = 0;
   if (!custom) try { localStorage.setItem('sandfall-level', String(n)); } catch (e) {}
   const rng = mulberry32(custom ? hashStr(custom.key) : seedId(n) * 7919 + 13 + (LEVEL_SALT[n] || 0) * 104729);
   art = custom ? custom.art : artFor(n);
@@ -4676,6 +4681,7 @@ function openLab(i, def) {
   closeMap();
   const d = def || LAB_LEVELS[i];
   if (d.mapN !== undefined && d.mapN >= 0) { applyTheme(worldOf(d.mapN)); try { localStorage.setItem('sandfall-level', String(d.mapN)); } catch (e) {} }
+  newSimRand();
   lab = { i, d, type: d.type, art: labPictureFor(d), t: 0, done: false, moves: 0, ptr: null, mapN: d.mapN };
   tiltPtr = 0; tiltKeys = 0; magnetT = 0;
   lab.rgb = lab.art.sh.map(sh => sh.map(cssRgb));
@@ -4852,7 +4858,7 @@ const pourMode = {
   tick(L) {
     if (L.pouring && L.left[L.sel] > 0) {
       for (let n = 0; n < 14 && L.left[L.sel] > 0; n++) {
-        const x = Math.max(0, Math.min(GW - 1, Math.round(L.spout + (Math.random() * 7 - 3))));
+        const x = Math.max(0, Math.min(GW - 1, Math.round(L.spout + (simRand() * 7 - 3))));
         if (putGrain(L.S, newGrain(L.sel, x, 0))) { L.left[L.sel]--; } else break;
       }
       // an empty colour stays empty: the player picks the next one (Dan, Q2)

@@ -1,0 +1,43 @@
+# Golden fixtures for the native engine port (N2). Plays every belt/slide/blocks level with a bot, replays its
+# actions with a fixed seed and records state hashes. 16 jobs x 2 processes = 32 shards. Results are printed into
+# the log (Claude's workspace can't reach artifact storage): tools/export/fetchgolden.sh <run id>, then
+# node tools/export/golden.js --merge.
+name: golden
+on:
+  workflow_dispatch:
+    inputs:
+      from: { description: 'first level', default: '0' }
+      to: { description: 'last level + 1', default: '2556' }
+jobs:
+  golden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Build harness
+        working-directory: lab
+        run: |
+          python3 mk36.py sandfall.html t36b.js >/dev/null
+          sed -i "s/^openMap(worldOf(saved), 'world');$//; s/^openTitle();$//" t36b.js
+          python3 quality/mkq.py
+      - name: Record
+        run: |
+          a=$(( ${{ matrix.job }} * 2 )); b=$(( a + 1 ))
+          node tools/export/golden.js $a 32 ${{ inputs.from }} ${{ inputs.to }} > g-$a.log 2>&1 &
+          node tools/export/golden.js $b 32 ${{ inputs.from }} ${{ inputs.to }} > g-$b.log 2>&1 &
+          wait
+          tail -n 2 g-*.log || true
+      - name: Print results
+        if: always()
+        working-directory: tools/export/build/golden
+        run: |
+          echo "=====BEGIN-GOLDEN====="
+          cat golden.*.jsonl | gzip -9 | base64 -w 0
+          echo
+          echo "=====END-GOLDEN====="
