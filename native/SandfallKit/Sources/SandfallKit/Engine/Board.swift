@@ -74,6 +74,10 @@ public final class Board {
     // belt geometry, as the web computes it
     private let speedStep: Double
 
+    /// What the renderer hears about (the web's `EV`). Watching never changes the game: the hooks run after the
+    /// engine has decided, and replays match with or without them.
+    public var events = BoardEvents()
+
     public init(level: Level, picture: Picture, engine e: EngineConstants, seed: UInt32) {
         precondition(level.mode == .belt || level.mode == .slide || level.mode == .blocks, "pour and tilt are their own scenes (N5)")
         self.level = level; engine = e
@@ -182,7 +186,7 @@ public final class Board {
                 let d = jsMod(j.x - e.ENTRY, e.LOOP)
                 return d < need || e.LOOP - d < need
             }
-            if !blocked { let j = pending.removeFirst(); j.x = e.ENTRY; belt.append(j) }
+            if !blocked { let j = pending.removeFirst(); j.x = e.ENTRY; belt.append(j); events.boarded?(j) }
         }
         var pulls = 0
         var i = 0
@@ -199,9 +203,11 @@ public final class Board {
                     if qi < 0 || qi >= queues.count { qi = queues.indices.reduce(0) { queues[$1].count < queues[$0].count ? $1 : $0 } }
                     j.home = qi
                     queues[qi].append(j)
+                    events.sentBack?(j)
                     continue
                 }
                 j.drank = 0
+                events.wrapped?(j)
             }
             let t = e.types[j.type]!, boxW = beltWidth(j.type)
             for f in t.necks ?? [0] {
@@ -209,7 +215,7 @@ public final class Board {
                 let lo = max(0, Int((cx - half - 0.5).rounded(.up))), hi = min(e.GW - 1, Int((cx + half - 0.5).rounded(.down)))
                 if lo <= hi { pulls += drink(j, lo, hi) }
             }
-            if j.got >= j.cap { belt.remove(at: i); continue }
+            if j.got >= j.cap { belt.remove(at: i); events.done?(j); continue }
             i += 1
         }
         return pulls
@@ -222,7 +228,7 @@ public final class Board {
             let p = pieces[i]
             guard let j = p.jar, p.r <= engine.TOUCH else { i += 1; continue }
             for (lo, hi) in spans(p) where lo <= hi { pulls += drink(j, lo, hi) }
-            if j.got >= j.cap { pieces.remove(at: i); continue }
+            if j.got >= j.cap { pieces.remove(at: i); events.done?(j); continue }
             i += 1
         }
         return pulls
@@ -249,22 +255,25 @@ public final class Board {
     /// lowest first, ties broken by the dice; deeper grains come only by chance.
     func drink(_ j: PlayJar, _ lo: Int, _ hi: Int) -> Int {
         var got = j.got
-        let n = sand.drink(colour: j.c, got: &got, cap: j.cap, lo, hi, reachUp: engine.REACH_UP, rate: engine.RATE, random: &random) { _ in
+        var took: [Int32] = []
+        let n = sand.drink(colour: j.c, got: &got, cap: j.cap, lo, hi, reachUp: engine.REACH_UP, rate: engine.RATE, random: &random) { g in
             j.drank += 1
             self.remC[j.c] -= 1
+            if self.events.pulled != nil { took.append(g) }
         }
         j.got = got
+        if let pulled = events.pulled { for g in took { pulled(j, g) } }
         return n
     }
 
     func retireDeadJars() {
         let dead = { (j: PlayJar) in j.c >= 0 && self.remC[j.c] == 0 }
         var i = belt.count - 1
-        while i >= 0 { if dead(belt[i]) { belt.remove(at: i) }; i -= 1 }
+        while i >= 0 { if dead(belt[i]) { events.done?(belt.remove(at: i)) }; i -= 1 }
         pending.removeAll(where: dead)
         for q in queues.indices { queues[q].removeAll(where: dead) }
         i = pieces.count - 1
-        while i >= 0 { if let j = pieces[i].jar, dead(j) { pieces.remove(at: i) }; i -= 1 }
+        while i >= 0 { if let j = pieces[i].jar, dead(j) { pieces.remove(at: i); events.done?(j) }; i -= 1 }
     }
 
     /// The last few grains of a colour fly into that colour's jars already riding, if they have room for all of them.
@@ -285,17 +294,19 @@ public final class Board {
                 if g < 0 || s.gkd[Int(g)] != Sand.Kind.sand.rawValue || Int(s.gc[Int(g)]) != c { continue }
                 while k < js.count && js[k].got >= js[k].cap { k += 1 }
                 if k >= js.count { continue }
+                events.swept?(js[k], g)
                 s.vacate(i % W, i / W, now: false)
                 js[k].got += 1; remaining -= 1; remC[c] -= 1
             }
             // pots that just filled leave the tray
             var i = pieces.count - 1
-            while i >= 0 { if let j = pieces[i].jar, j.got >= j.cap { pieces.remove(at: i) }; i -= 1 }
+            while i >= 0 { if let j = pieces[i].jar, j.got >= j.cap { pieces.remove(at: i); events.done?(j) }; i -= 1 }
         }
     }
 
     func startFinish() {
         finishing = true
+        events.finishing?(belt + pieces.compactMap(\.jar), sand)
         sand = sand.emptied()
         belt = []; pending = []
         queues = queues.map { _ in [] }
@@ -409,3 +420,20 @@ public final class Board {
 
 /// JS `x.toFixed(6)` for the belt positions the hashes use.
 func jsFixed6(_ x: Double) -> String { String(format: "%.6f", x) }
+
+/// The renderer's hooks into a `Board` (the web's `EV`). Grain ids stay valid (place, colour) during the call.
+public struct BoardEvents {
+    /// A jar drank a grain (already counted in `got`).
+    public var pulled: ((PlayJar, Int32) -> Void)?
+    /// One of a colour's last scattered grains flies into a jar (`sweepScraps`), before it leaves the sand.
+    public var swept: ((PlayJar, Int32) -> Void)?
+    /// A waiting jar got onto the belt; one came round the loop; one went back to the end of its line.
+    public var boarded: ((PlayJar) -> Void)?
+    public var wrapped: ((PlayJar) -> Void)?
+    public var sentBack: ((PlayJar) -> Void)?
+    /// A jar or pot left play: full, or its colour is all gone.
+    public var done: ((PlayJar) -> Void)?
+    /// The last 1% is left: the jars still in play, and the sand as it was just before it's cleared.
+    public var finishing: (([PlayJar], Sand) -> Void)?
+    public init() {}
+}
