@@ -368,7 +368,7 @@ Open / next:
 - Next: N6 (board renderer, still), the first session with screens to look at.
 Needs from Dan: nothing.
 
-## 2026-12-02  N6  Board renderer: still  (In progress)
+## 2026-12-02  N6  Board renderer: still  (Done)
 Done:
 - Repo access: the session's first try to attach dtucker/sandfall with push access was refused; Dan re-approved.
 - SandfallKit `Render/`: `BoardLayout` (the web's `dims` + `layout`), `GrainShades` (`shades`, `crispGrains`),
@@ -384,5 +384,17 @@ Decisions:
   (jars, pots, belt, tray) is vector drawing in SwiftUI Canvas, ported from the web's canvas code line for line.
   Crisp at any scale, far less code than vector paths in Metal; revisit in N7 only if Canvas can't hold 120 Hz.
 - The board sits at the bottom of its room, centred, with 62 pt kept clear above it for N9's header (as the web).
+- App CI 46945199448: built first time; all unit and UI tests green on SE, 16, 16 Pro Max, iPad Pro 13".
+  Reviewed native | web sheets for all 21 samples at all four sizes, plus zoomed crops: same layout to the point,
+  same grain texture and bevels, same jars, pots, stones, swatches, spans, pips and "+N MORE". No difference worse
+  than the web. The native "Move a pot" pill uses the world's own font (the web lab shot fell back to a system font).
+- Engine CI (full, 46947509520) still green with the new tests.
 Open / next:
-- (in progress) CI screenshots vs web, comparison sheets (`tools/compare/sheet.py <run>`).
+- Not drawn yet (all moments that don't occur on a still start board): sand inside jars and pots (needs the web's
+  FILL table exported, and `potPattern`), squash/wobble, grains in flight, finish sheen. The pour and tilt bonus
+  boards. All moved into N7 (PLAN.md).
+- UI screenshots take ~40 min of macOS time per app run now (21 launches x 4 devices). Fine while the repo is
+  public (free); if it goes private, cut the samples per device.
+- Next: N7, motion at 120 Hz.
+Needs from Dan: nothing to unblock N7. Optional: open native/Sandfall.xcodeproj, add `-board 389` under
+  Scheme > Run > Arguments, and run it on his phone to see a native board.

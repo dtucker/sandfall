@@ -26,8 +26,8 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N3 | Engine: sand core + belt mode | 1 Board | Done | none | $25-45 |
 | N4 | Engine: slide + blocks modes | 1 Board | Done | none | $25-45 |
 | N5 | Engine: pour + tilt + undo; all 2,556 replay | 1 Board | Done | none | $20-40 |
-| N6 | Board renderer: still picture, jars, pots | 1 Board | In progress | none | $25-50 |
-| N7 | Board renderer: motion at 120 Hz | 1 Board | Not started | Run a build on his iPhone, report smoothness | $25-50 |
+| N6 | Board renderer: still picture, jars, pots | 1 Board | Done | none | $25-50 |
+| N7 | Board renderer: motion at 120 Hz; pour + tilt boards | 1 Board | Not started | Run a build on his iPhone, report smoothness | $35-65 |
 | N8 | Touch, haptics, tilt, sound | 1 Board | Not started | Play 10 levels on device, say how it feels | $15-30 |
 | N9 | Level screen: header, pause, win, hints | 2 Screens | Not started | none | $15-30 |
 | N10 | Progress, saves, migration, Game Center | 2 Screens | Not started | Paid developer account (to test iCloud + Game Center on device) | $10-20 |
@@ -112,6 +112,10 @@ Each session: goal, steps, done when, notes. "Done when" items are the checks; d
 - Goal: falling grains, draining, jars filling, pot movement; 120 Hz with interpolation; per-grain lighting.
 - Steps: fixed 60 Hz sim + interpolated render; debug overlay with frame times (hidden behind a settings switch in
   debug builds); Instruments notes for Dan.
+- Also from N6 (open items): sand inside jars and pots (export the web's `FILL` table so a jar fills to its real
+  volume; grainy `potPattern` sand; the pots' row-by-row fill), the jar landing squash and pour wobble, grains in
+  flight; and the pour and tilt bonus boards (N6 drew belt, slide and blocks only). Screenshot pour/tilt samples
+  against the web with `tools/export/board.js` + `tools/compare/sheet.py` as N6 did.
 - Done when: Dan reports it's smooth on his iPhone, and the debug overlay shows no dropped frames over a full drain.
 
 ### N8 Touch, haptics, tilt, sound

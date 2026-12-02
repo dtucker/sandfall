@@ -35,7 +35,7 @@ tools/export/             Node scripts that export levels, pictures, themes and 
 | --- | --- | --- | --- |
 | Minimum iOS | iOS 26 (iPhone 11 and later) | Liquid Glass and zoom transitions without fallbacks; one design to polish. Dan confirmed 2026-12-01 | N1 |
 | UI | SwiftUI throughout | Native behaviour for free; Marco rebuilt Overcast this way | N1 |
-| Board drawing | Metal via MTKView, `preferredFramesPerSecond = 120` | Full control of grain lighting and 120 Hz; SpriteKit is an alternative if Metal proves slow to build | N6 |
+| Board drawing | Metal (MTKView) for the picture well: the sand texture, one texel per grain, over the striped well. SwiftUI Canvas for the chrome (frame, grate, belt, jars, trays, pots, stones), ported line for line from the web's canvas code. Layout numbers in SandfallKit (`BoardLayout`), tested against the web | The sand is what moves every frame and gets per-grain lighting; the chrome is vector shapes that Canvas draws crisp at any scale with a fraction of the code. If Canvas can't hold 120 Hz in N7, move the jars into Metal | N6 |
 | Level data | Exported from the web lab as JSON + compact picture packs | One source of truth; Swift only plays | N2 |
 | Proof of sameness | Golden fixtures: per level, a solution move list and state hashes from the JS engine; Swift must match | Lets Claude verify the port without playing | N2-N5 |
 | Project file | XcodeGen `project.yml` + committed `.xcodeproj` | Claude edits text; Dan just opens the project | N1 |
@@ -54,6 +54,22 @@ tools/export/             Node scripts that export levels, pictures, themes and 
   screen size. Pots (blocks) drink across every column they span.
 - Frame rate: the JS sim steps per animation frame (60 Hz). The Swift sim keeps a fixed 60 Hz step; the renderer
   draws at 120 Hz and interpolates falling grains, so replays stay identical.
+
+## Board renderer (N6)
+
+| Piece | What |
+| --- | --- |
+| `BoardLayout` (SandfallKit) | The web's `dims` + `layout`: board size, picture, jar boxes, tray cells, belt and line positions. Matches `Golden/layout.json` (21 levels x 4 devices) |
+| `GrainShades` (SandfallKit) | Four shades per colour (`shades`); each grain's shade from `crispGrains`, fixed at the start and kept by grain id |
+| `Board.swatchColour(space:)`, `isDrinking(_:)` | Tray cues: the colour over each space, the glow behind a drinking jar |
+| `Board/GameData.swift` | Bundle data, themes.json (`cv` = the web's `CV`, already merged with the shared jar/tray colours), theme fonts registered at launch |
+| `Board/BoardScene.swift` | One level on screen: Board + theme + shades; paints the 192x192 RGBA sand image |
+| `Board/SandView.swift`, `Sand.metal` | MTKView: crisp sand over the well stripes. Paused (draws on demand) until N7 |
+| `Board/BoardChrome.swift` | Canvas layers under (frame) and over (grate, belt, pips, lines, tray, swatches, spans, stones, pots, jars, pill) the sand |
+| `Board/BoardView.swift` | Composes them; board centred at the bottom of its room, 62 pt kept for N9's header. `-board <n>` launch argument opens one |
+
+Checking: `node tools/export/board.js --shots` (web layout fixture + web board PNGs at 3x), the app CI run's
+`BoardScreenshotTests`, then `python3 tools/compare/sheet.py <run id>` for native | web sheets.
 
 ## Engine API (SandfallKit, N3-N5)
 
