@@ -323,3 +323,25 @@ Open / next:
 - Next: N4 (slide + blocks). Trays need tray jar spans (`trayJarW`, `jarSpans`), shaped pots, sandHeld, and the
   `set` actions. Drag physics (`dragSlide`/`dragFree`) are input, not in the fixtures: port and unit-test them.
 Needs from Dan: nothing.
+
+## 2026-12-02  N4  Engine: slide + blocks  (Done)
+Done:
+- Board plays tray levels: pieces (PlayPiece), trayStep (jars pressed within TOUCH of the top drink), tray jar
+  spans from `engine.json` `trayOpenings` (new: per-type opening offset/half width in grain columns), pot spans
+  across every column a pot covers, sandHeld until the first move, sweepScraps / retireDeadJars / startFinish for
+  pieces, piece positions in the jar hash.
+- Engine CI 46831188408: all 807 slide and 600 blocks levels replay their golden fixtures exactly (with all 771
+  belt: 2,178 levels, ~27 min on 4 cores).
+- `Engine/TrayDrag.swift`: dragSlide (one axis, push trains, turning at grid lines), dragFree (grid-line lanes,
+  corner turns), endDrag snap (slide: nearest row/column, all the way up near the top; blocks: nearest open spot
+  preferring the top row), and the snap glide at 9 cells/s in Board.tick (the web's snapAnim). JS `Math.round`
+  ported as `jsRound` (halves go up). Fixtures: `tools/export/drags.js` (128 tray levels x 12 random finger paths,
+  every step's blocked flag, positions before release and snap spots). CI 46835260856: all 1,536 drags match.
+Decisions:
+- Finger input is in points with the tray cell size, like the web's pixels (the 5 pt start threshold and the
+  axis choice depend on it).
+Open / next:
+- The snap glide affects drinking while pieces move (as on the web) but isn't in the golden fixtures (they teleport).
+  Covered by a unit test only.
+- Next: N5 (pour + tilt + undo).
+Needs from Dan: nothing.
