@@ -24,6 +24,20 @@ targets:
     platform: iOS
     sources:
       - path: Sandfall
+        excludes: [Resources/Levels, Resources/Pictures, Resources/Themes, Resources/Fonts]
+      # exported game data (docs/DATA.md), kept as folders in the bundle so world-01.json etc. don't collide
+      - path: Sandfall/Resources/Levels
+        type: folder
+        buildPhase: resources
+      - path: Sandfall/Resources/Pictures
+        type: folder
+        buildPhase: resources
+      - path: Sandfall/Resources/Themes
+        type: folder
+        buildPhase: resources
+      - path: Sandfall/Resources/Fonts
+        type: folder
+        buildPhase: resources
     dependencies:
       - package: SandfallKit
       - target: SandfallWidget
