@@ -56,8 +56,14 @@ jobs:
       - name: Print screenshots
         if: always()
         run: |
+          # JPEG (quality 85, at most 1400 px tall) keeps the log small enough to fetch
+          mkdir -p shots-log
+          for f in screenshots/*.png; do
+            [ -e "$f" ] || continue
+            sips -s format jpeg -s formatOptions 85 -Z 1400 "$f" --out "shots-log/$(basename "${f%.png}").jpg" >/dev/null
+          done
           echo "=====BEGIN-SHOTS====="
-          tar -czf - screenshots | base64 -b 0
+          tar -czf - shots-log | base64 -b 0
           echo
           echo "=====END-SHOTS====="
       - if: always()

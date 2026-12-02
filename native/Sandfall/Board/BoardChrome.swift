@@ -1,0 +1,302 @@
+import SandfallKit
+import SwiftUI
+
+/// Everything on the board around the sand, drawn as vectors: the frame and drain grate, the belt and the lines of
+/// jars, the trays with their pots, jars and stones. Ports of the web's `render`, `drawBlocks`, `drawJar` and
+/// `drawShapePot`, with the same numbers. Two layers: `under` (behind the Metal sand) and `over` (on top).
+@MainActor
+struct BoardChrome {
+    let scene: BoardScene
+    let L: BoardLayout
+
+    private var t: WorldTheme { scene.theme }
+    private var e: EngineConstants { scene.engine }
+    private var b: Board { scene.board }
+    private func cv(_ k: String) -> Color { t.cv(k).color }
+
+    // MARK: layers
+
+    /// The frame round the picture well (the well and sand are the Metal view).
+    func under(_ g: inout GraphicsContext) {
+        g.fill(Path(CGRect(x: L.picX - 5, y: L.picY - 5, width: L.P + 10, height: L.P + 10)), with: .color(cv("frame")))
+    }
+
+    func over(_ g: inout GraphicsContext) {
+        // drain grate under the picture; its slots close while a tray holds the sand
+        g.fill(rect(L.picX - 5, L.drainY - 2, L.P + 10, 5), with: .color(cv("ink")))
+        if !(b.sandHeld && b.level.mode != .belt) {
+            var x = L.picX + 6
+            var slots = Path()
+            while x < L.picX + L.P - 4 { slots.addRect(CGRect(x: x, y: L.drainY - 1, width: 4, height: 3)); x += 10 }
+            g.fill(slots, with: .color(cv("yellow")))
+        }
+        if b.level.mode == .belt { drawBelt(&g) } else { drawTray(&g); if b.sandHeld { drawHeldPill(&g) } }
+    }
+
+    // MARK: belt
+
+    private func drawBelt(_ g: inout GraphicsContext) {
+        let bx0 = 4.0, bx1 = L.W - 4, by = L.railY, bh = 10.0
+        g.fill(rect(bx0, by, bx1 - bx0, bh), with: .color(cv("belt")))
+        g.drawLayer { l in
+            l.clip(to: rect(bx0 + bh, by, bx1 - bx0 - bh * 2, bh))
+            var treads = Path(), x = bx0 - 12
+            while x < bx1 { treads.addRect(CGRect(x: x, y: by + 3, width: 5, height: bh - 6)); x += 12 }
+            l.fill(treads, with: .color(cv("tread")))
+        }
+        for cx in [bx0 + bh / 2, bx1 - bh / 2] {
+            let r = bh / 2 + 2, c = Path(ellipseIn: CGRect(x: cx - r, y: by + bh / 2 - r, width: r * 2, height: r * 2))
+            g.fill(c, with: .color(cv("roller")))
+            g.stroke(c, with: .color(cv("ink")), lineWidth: 2)
+        }
+        // belt space: one pip per jar the belt can hold
+        let used = b.belt.count + b.pending.count, N = b.slots
+        for i in 0..<N {
+            let cx = L.W / 2 + (Double(i) - Double(N - 1) / 2) * 14, cy = by + bh + 9
+            if i < used { g.fill(rect(cx - 4, cy - 4, 8, 8), with: .color(cv("text"))) }
+            else { g.stroke(rect(cx - 3.5, cy - 3.5, 7, 7), with: .color(cv("text")), lineWidth: 1.5) }
+        }
+        // the lines of waiting jars: the front one full size, the next rows smaller and faded
+        for (qi, q) in b.queues.enumerated() {
+            let QR = L.qRows
+            for r in stride(from: min(q.count, QR) - 1, through: 0, by: -1) {
+                let j = q[r], p = L.queueSpot(line: qi, row: r), sc = L.qScale(p.y)
+                g.drawLayer { l in
+                    if sc < 1 { l.translateBy(x: p.x, y: p.y); l.scaleBy(x: sc, y: sc); l.translateBy(x: -p.x, y: -p.y) }
+                    let box = L.jarBox(j.type, engine: e)
+                    drawJar(&l, j.type, x: p.x, y: p.y, w: box.w, h: box.h, c: j.c, frac: Double(j.got) / Double(j.cap),
+                            alpha: r == 0 ? 1 : 0.72)
+                }
+            }
+            if q.count > QR {
+                let text = Text("+\(q.count - QR) MORE").font(t.body(weight: 600, size: 11)).foregroundStyle(cv("text"))
+                g.draw(text, at: CGPoint(x: L.qX(qi), y: L.qTop + L.qRowY(QR) - 2), anchor: .top)
+            }
+        }
+    }
+
+    // MARK: trays
+
+    private func drawTray(_ g: inout GraphicsContext) {
+        let cw = L.cellW, rh = L.rowH, box = rect(L.picX - 5, L.gridTop - 6, L.P + 10, Double(L.rows) * rh + 6)
+        g.fill(box, with: .color(cv("card")))
+        // the top edge is where jars touch the sand
+        g.fill(rect(L.picX - 5, L.gridTop - 6, L.P + 10, rh + 2), with: .color(cv("tone")))
+        g.stroke(box, with: .color(cv("ink")), lineWidth: 2)
+        // both trays snap to spaces, so show them
+        var dots = Path()
+        for r in 0..<L.rows { for c in 0..<L.cols {
+            dots.addEllipse(in: CGRect(x: L.picX + (Double(c) + 0.5) * cw - 2, y: L.gridTop + (Double(r) + 0.5) * rh - 4, width: 4, height: 4))
+        } }
+        g.fill(dots, with: .color(Color(.sRGB, red: 21 / 255, green: 21 / 255, blue: 21 / 255, opacity: 0.22)))
+        // a swatch over each space shows the colour sitting at its opening right now
+        for k in 0..<L.cols {
+            let top = b.swatchColour(space: k)
+            if top < 0 { continue }
+            let c = Path(ellipseIn: CGRect(x: L.picX + (Double(k) + 0.5) * cw - 5, y: L.drainY + 1 - 5, width: 10, height: 10))
+            g.fill(c, with: .color(scene.colour(top).color))
+            g.stroke(c, with: .color(cv("ink")), lineWidth: 1.5)
+        }
+        // light up the exact stretch of sand each top jar is touching
+        for p in b.pieces where p.jar != nil && p.r <= e.TOUCH {
+            for (lo, hi) in b.spans(p) where hi >= lo {
+                g.fill(rect(L.picX + Double(lo) * L.gs, L.drainY - 2, Double(hi - lo + 1) * L.gs, 5), with: .color(scene.colour(p.jar!.c).color))
+            }
+        }
+        for p in b.pieces where p.jar == nil { drawStone(&g, p) }
+        for p in b.pieces where p.isShape { drawShapePot(&g, p) }
+        for p in b.pieces where p.jar != nil && !p.isShape {
+            let j = p.jar!, spot = L.trayJarSpot(r: p.r, c: p.c, type: j.type, engine: e)
+            if b.isDrinking(p) {
+                let r = L.cellW * 0.48, cy = spot.y + L.jh * 0.55
+                g.fill(Path(ellipseIn: CGRect(x: spot.x - r, y: cy - r, width: r * 2, height: r * 2)),
+                       with: .color(scene.colour(j.c).opacity(0.28).color))
+            }
+            let box = L.jarBox(j.type, engine: e)
+            drawJar(&g, j.type, x: spot.x, y: spot.y, w: box.w, h: box.h, c: j.c, frac: Double(j.got) / Double(j.cap), alpha: 1)
+        }
+    }
+
+    /// A stone: a flat slab joined across its cells, one paper dot per cell.
+    private func drawStone(_ g: inout GraphicsContext, _ p: PlayPiece) {
+        let cw = L.cellW, rh = L.rowH, ins = 3.0, o = L.trayOrigin(r: p.r, c: p.c), oy = o.y - 2
+        let has = { (a: Int, b: Int) in p.cells.contains { $0[0] == a && $0[1] == b } }
+        var slab = Path(), marks = Path()
+        for cell in p.cells {
+            let a = cell[0], bb = cell[1], x = o.x + Double(bb) * cw, y = oy + Double(a) * rh
+            slab.addRect(CGRect(x: x + ins, y: y + ins, width: cw - ins * 2, height: rh - ins * 2))
+            if has(a, bb + 1) { slab.addRect(CGRect(x: x + cw - ins - 1, y: y + ins, width: ins * 2 + 2, height: rh - ins * 2)) }
+            if has(a + 1, bb) { slab.addRect(CGRect(x: x + ins, y: y + rh - ins - 1, width: cw - ins * 2, height: ins * 2 + 2)) }
+            if has(a, bb + 1) && has(a + 1, bb) && has(a + 1, bb + 1) {
+                slab.addRect(CGRect(x: x + cw - ins - 1, y: y + rh - ins - 1, width: ins * 2 + 2, height: ins * 2 + 2))
+            }
+            let r = max(2.5, cw * 0.07)
+            marks.addEllipse(in: CGRect(x: x + cw / 2 - r, y: y + rh / 2 - r, width: r * 2, height: r * 2))
+        }
+        g.fill(slab, with: .color(cv("stone")))
+        g.fill(marks, with: .color(cv("stoneMark")))
+    }
+
+    /// A shaped pot (blocks levels): a rim in its colour round tinted glass, outlined along its outside edges only.
+    private func drawShapePot(_ g: inout GraphicsContext, _ p: PlayPiece) {
+        guard let j = p.jar else { return }
+        let cw = L.cellW, rh = L.rowH, o = L.trayOrigin(r: p.r, c: p.c), ox = o.x, oy = o.y
+        let has = { (a: Int, b: Int) in p.cells.contains { $0[0] == a && $0[1] == b } }
+        let col = scene.colour(j.c), RIM = 2.5, IN = max(6, min(cw, rh) * 0.11)
+        func cellRect(_ a: Int, _ b: Int, _ d: Double) -> CGRect {
+            let x = ox + Double(b) * cw, y = oy + Double(a) * rh
+            let l = has(a, b - 1) ? 0 : d, r = has(a, b + 1) ? 0 : d, tp = has(a - 1, b) ? 0 : d, bt = has(a + 1, b) ? 0 : d
+            return CGRect(x: x + l, y: y + tp, width: cw - l - r, height: rh - tp - bt)
+        }
+        func shape(_ d: Double) -> Path {
+            var s = Path()
+            for c in p.cells { let r = cellRect(c[0], c[1], d); s.addRect(CGRect(x: r.minX, y: r.minY, width: r.width + 0.5, height: r.height + 0.5)) }
+            return s
+        }
+        func outline(_ d: Double) -> Path {
+            var s = Path()
+            for cell in p.cells {
+                let a = cell[0], bb = cell[1], x = ox + Double(bb) * cw, y = oy + Double(a) * rh
+                let ext = { (n: Bool, dg: Bool) -> Double in n ? (dg ? -d : 0) : d }
+                if !has(a - 1, bb) { let l = ext(has(a, bb - 1), has(a - 1, bb - 1)), r = ext(has(a, bb + 1), has(a - 1, bb + 1)); s.move(to: pt(x + l, y + d)); s.addLine(to: pt(x + cw - r, y + d)) }
+                if !has(a + 1, bb) { let l = ext(has(a, bb - 1), has(a + 1, bb - 1)), r = ext(has(a, bb + 1), has(a + 1, bb + 1)); s.move(to: pt(x + l, y + rh - d)); s.addLine(to: pt(x + cw - r, y + rh - d)) }
+                if !has(a, bb - 1) { let tp = ext(has(a - 1, bb), has(a - 1, bb - 1)), bt = ext(has(a + 1, bb), has(a + 1, bb - 1)); s.move(to: pt(x + d, y + tp)); s.addLine(to: pt(x + d, y + rh - bt)) }
+                if !has(a, bb + 1) { let tp = ext(has(a - 1, bb), has(a - 1, bb + 1)), bt = ext(has(a + 1, bb), has(a + 1, bb + 1)); s.move(to: pt(x + cw - d, y + tp)); s.addLine(to: pt(x + cw - d, y + rh - bt)) }
+            }
+            return s
+        }
+        // shadow, a little below
+        g.drawLayer { l in l.translateBy(x: 0, y: 2); l.fill(shape(RIM), with: .color(cv("ink").opacity(0.12))) }
+        // rim in the pot's colour, lit along the top; then the glass
+        g.fill(shape(RIM), with: .color(col.color))
+        g.drawLayer { l in
+            l.clip(to: shape(RIM))
+            l.fill(rect(ox - cw, oy - rh, cw * 9, IN * 0.45 + RIM), with: .color(.white.opacity(0.28)))
+        }
+        g.fill(shape(IN), with: .color(scene.glass(j.c).color))
+        // TODO(N7): sand inside, filling the shape from its lowest row up (drawShapePot's frac block)
+        // glass shading: a highlight down the left inside edge of each cell column that faces out
+        g.drawLayer { l in
+            l.clip(to: shape(IN))
+            var hl = Path()
+            for cell in p.cells where !has(cell[0], cell[1] - 1) {
+                let a = cell[0], bb = cell[1], r = cellRect(a, bb, IN)
+                let top = has(a - 1, bb) ? 0.0 : 4, bot = has(a + 1, bb) ? 0.0 : 6
+                hl.addRect(CGRect(x: r.minX + 3, y: r.minY + top, width: max(2, cw * 0.05), height: r.height - top - bot))
+            }
+            l.fill(hl, with: .color(.white.opacity(0.45)))
+        }
+        // inside corners get filled back in with the rim
+        var notch = Path()
+        for cell in p.cells {
+            let a = cell[0], bb = cell[1], x = ox + Double(bb) * cw, y = oy + Double(a) * rh
+            for (da, db) in [(-1, -1), (-1, 1), (1, -1), (1, 1)] where has(a + da, bb) && has(a, bb + db) && !has(a + da, bb + db) {
+                notch.addRect(CGRect(x: db < 0 ? x : x + cw - IN, y: da < 0 ? y : y + rh - IN, width: IN, height: IN))
+            }
+        }
+        g.fill(notch, with: .color(col.color))
+        let round = StrokeStyle(lineWidth: 1, lineCap: .round, lineJoin: .round)
+        g.stroke(outline(IN), with: .color(.black.opacity(0.13)), style: round)
+        g.stroke(outline(RIM), with: .color(cv("ink")), style: StrokeStyle(lineWidth: 2, lineCap: .round, lineJoin: .round))
+    }
+
+    /// The tray holds its sand until the first move: say so right where the sand would fall.
+    private func drawHeldPill(_ g: inout GraphicsContext) {
+        let text = g.resolve(Text("Move a pot to start the sand").font(t.body(weight: 600, size: 12)).foregroundStyle(.white))
+        let tw = text.measure(in: CGSize(width: 1000, height: 100)).width + 26, th = 26.0
+        let cx = L.picX + L.P / 2, by = L.drainY - th - 10
+        let pill = Path(roundedRect: CGRect(x: cx - tw / 2, y: by, width: tw, height: th), cornerRadius: th / 2)
+        g.fill(pill, with: .color(cv("ink").opacity(0.94)))
+        g.draw(text, at: CGPoint(x: cx, y: by + th / 2 + 0.5), anchor: .center)
+    }
+
+    // MARK: jars
+
+    /// One jar (`drawJar`): x is its centre line, y the top of its drawing box.
+    func drawJar(_ g: inout GraphicsContext, _ type: String, x: Double, y: Double, w: Double, h: Double, c: Int, frac: Double, alpha: Double) {
+        g.drawLayer { g in
+            g.opacity = alpha
+            let col = scene.colour(c), ink = cv("ink")
+            // contact shadow
+            let rx = w * (type == "vial" ? 0.26 : type == "flask" ? 0.36 : 0.44), ry = max(2, h * 0.035)
+            g.fill(Path(ellipseIn: CGRect(x: x - rx, y: y + h + 1 - ry, width: rx * 2, height: ry * 2)), with: .color(ink.opacity(0.14)))
+            let parts = Self.shape(type, x, y, w, h), gfill = scene.glass(c).color
+            g.fill(parts.body, with: .color(gfill))
+            g.drawLayer { l in
+                l.clip(to: parts.body)
+                if frac > 0 {
+                    // TODO(N7): fill to the shape's real volume (`fillHeight` with the exported FILL table) and with
+                    // grainy sand (`potPattern`); a straight fraction for now
+                    let fy = y + h - h * min(1, frac)
+                    l.fill(rect(x - w / 2, fy, w, y + h - fy), with: .color(col.color))
+                    l.fill(rect(x - w / 2, fy, w, max(1.2, h * 0.018)), with: .color(scene.topShade(c).color))
+                }
+                // the far side of the glass is a touch darker, the near side catches the light
+                l.fill(rect(x + w * 0.18, y, w * 0.4, h), with: .color(.black.opacity(0.035)))
+                l.fill(rr(x - w * 0.33, y + h * 0.3, max(2, w * 0.075), h * 0.42, w * 0.04), with: .color(.white.opacity(0.55)))
+            }
+            for nk in parts.necks {
+                let p = Path(nk)
+                g.fill(p, with: .color(gfill))
+                g.stroke(p, with: .color(ink), lineWidth: 1.4)
+            }
+            g.stroke(parts.body, with: .color(ink), style: StrokeStyle(lineWidth: 1.6, lineJoin: .round))
+            for lid in parts.lids {
+                let r = min(lid.height * 0.45, lid.width * 0.3), lh2 = lid.height * 1.15, ly2 = lid.minY - lid.height * 0.1
+                let p = rr(lid.minX, ly2, lid.width, lh2, r)
+                g.fill(p, with: .color(col.color))
+                g.drawLayer { l in
+                    l.clip(to: p)
+                    l.fill(rect(lid.minX, ly2, lid.width, lh2 * 0.38), with: .color(.white.opacity(0.32)))
+                    l.fill(rect(lid.minX, ly2 + lh2 * 0.78, lid.width, lh2 * 0.22), with: .color(.black.opacity(0.14)))
+                }
+                g.stroke(p, with: .color(ink), lineWidth: 1.4)
+            }
+        }
+    }
+
+    /// The inside of a jar shape, and where its necks and lids go (`shapePath`).
+    static func shape(_ t: String, _ x: Double, _ y: Double, _ w: Double, _ h: Double) -> (body: Path, necks: [CGRect], lids: [CGRect]) {
+        var p = Path()
+        switch t {
+        case "vial":
+            let bw = w * 0.56, top = y + h * 0.09
+            p.move(to: pt(x - bw / 2, top)); p.addLine(to: pt(x + bw / 2, top)); p.addLine(to: pt(x + bw / 2, y + h - bw / 2))
+            p.addArc(center: pt(x, y + h - bw / 2), radius: bw / 2, startAngle: .radians(0), endAngle: .radians(.pi), clockwise: false)
+            p.closeSubpath()
+            return (p, [], [CGRect(x: x - bw * 0.42, y: y, width: bw * 0.84, height: h * 0.1)])
+        case "flask":
+            let n = w * 0.17, R = min(w * 0.5, h * 0.36), cy = y + h - R, top = y + h * 0.07
+            let s = (max(0, R * R - n * n)).squareRoot()
+            p.move(to: pt(x - n, top)); p.addLine(to: pt(x - n, cy - s))
+            p.addArc(center: pt(x, cy), radius: R, startAngle: .radians(atan2(-s, -n)), endAngle: .radians(atan2(-s, n)), clockwise: true)
+            p.addLine(to: pt(x + n, top)); p.closeSubpath()
+            return (p, [], [CGRect(x: x - w * 0.22, y: y, width: w * 0.44, height: h * 0.08)])
+        case "bottle":
+            let r = w * 0.2
+            p.move(to: pt(x - w * 0.18, y + h * 0.04)); p.addLine(to: pt(x - w * 0.18, y + h * 0.22))
+            p.addQuadCurve(to: pt(x - w * 0.5, y + h * 0.34), control: pt(x - w * 0.5, y + h * 0.25))
+            p.addLine(to: pt(x - w * 0.5, y + h - r)); p.addQuadCurve(to: pt(x - w * 0.5 + r, y + h), control: pt(x - w * 0.5, y + h))
+            p.addLine(to: pt(x + w * 0.5 - r, y + h)); p.addQuadCurve(to: pt(x + w * 0.5, y + h - r), control: pt(x + w * 0.5, y + h))
+            p.addLine(to: pt(x + w * 0.5, y + h * 0.34)); p.addQuadCurve(to: pt(x + w * 0.18, y + h * 0.22), control: pt(x + w * 0.5, y + h * 0.25))
+            p.addLine(to: pt(x + w * 0.18, y + h * 0.04)); p.closeSubpath()
+            return (p, [], [CGRect(x: x - w * 0.22, y: y, width: w * 0.44, height: h * 0.05)])
+        case "jug":
+            p = rr(x - w / 2, y + h * 0.18, w, h * 0.82, h * 0.2)
+            let nk = w * 0.2
+            return (p, [-0.25, 0.25].map { CGRect(x: x + $0 * w - nk / 2, y: y + h * 0.075, width: nk, height: h * 0.12) },
+                    [-0.25, 0.25].map { CGRect(x: x + $0 * w - nk * 0.62, y: y, width: nk * 1.24, height: h * 0.095) })
+        default:
+            p = rr(x - w / 2, y + h * 0.19, w, h * 0.81, w * 0.26)
+            return (p, [CGRect(x: x - w * 0.3, y: y + h * 0.075, width: w * 0.6, height: h * 0.13)],
+                    [CGRect(x: x - w * 0.37, y: y, width: w * 0.74, height: h * 0.095)])
+        }
+    }
+}
+
+private func pt(_ x: Double, _ y: Double) -> CGPoint { CGPoint(x: x, y: y) }
+private func rect(_ x: Double, _ y: Double, _ w: Double, _ h: Double) -> Path { Path(CGRect(x: x, y: y, width: w, height: h)) }
+/// The web's `rr`/`roundPath`: corners rounded with arcs, the radius capped at half the shorter side.
+private func rr(_ x: Double, _ y: Double, _ w: Double, _ h: Double, _ r: Double) -> Path {
+    Path(roundedRect: CGRect(x: x, y: y, width: w, height: h), cornerRadius: max(0, min(r, w / 2, h / 2)), style: .circular)
+}

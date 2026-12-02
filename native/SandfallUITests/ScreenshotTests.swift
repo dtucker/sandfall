@@ -14,12 +14,14 @@ final class ScreenshotTests: XCTestCase {
     }
 
     @MainActor
-    private func snap(_ name: String) {
-        let shot = XCUIScreen.main.screenshot()
+    private func snap(_ name: String) { Self.save(XCUIScreen.main.screenshot(), name: name, in: self) }
+
+    @MainActor
+    static func save(_ shot: XCUIScreenshot, name: String, in test: XCTestCase) {
         let att = XCTAttachment(screenshot: shot)
         att.name = name
         att.lifetime = .keepAlways
-        add(att)
+        test.add(att)
         let env = ProcessInfo.processInfo.environment
         guard let dir = env["SCREENSHOT_DIR"], !dir.isEmpty else { return }
         let device = env["SCREENSHOT_DEVICE"] ?? "device"

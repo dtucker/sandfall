@@ -14,4 +14,4 @@ if b and e:
     tarfile.open(fileobj=io.BytesIO(base64.b64decode(data)), mode='r:gz').extractall('.', filter='data')
 PY
 done
-ls -R . | grep png || echo "no screenshots"
+ls -R . | grep -E "png|jpg" || echo "no screenshots"
