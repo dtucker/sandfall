@@ -62,6 +62,10 @@ Everything else is yours to plan, decide and do. Dan's usual message is just **"
 ## Checks you must run
 
 - After any change to `lab/sandfall.html`: `lab/finish.sh`. It must print `bad []`.
-- After any change to the native engine: its tests (`swift test` in `native/SandfallKit`, locally if a Swift toolchain
-  is available, otherwise CI on Linux).
+- After any change to the native engine: its tests on CI (`engine.yml` runs `swift test` in `native/SandfallKit` on
+  every push that touches it). No Swift toolchain in Claude's workspace: download.swift.org is blocked.
+- After any change to the app: run `app.yml` (`gh api -X POST repos/dtucker/sandfall/actions/workflows/app.yml/dispatches
+  -f ref=main`), then `native/ci/fetchshots.sh <run id>` and look at the PNGs in `native/build/shots/<run id>/`.
+  Edit `native/project.yml`, never the .xcodeproj: CI regenerates and commits it.
+- `gh` here can't use GraphQL: use `gh api` (REST) for workflow dispatch, runs and logs.
 - Before marking a UI session done: CI simulator screenshots reviewed at all sizes.
