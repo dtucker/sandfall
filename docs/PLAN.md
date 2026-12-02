@@ -25,7 +25,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N2 | Export levels, pictures, themes, golden fixtures | 1 Board | Done | none | $20-40 |
 | N3 | Engine: sand core + belt mode | 1 Board | Done | none | $25-45 |
 | N4 | Engine: slide + blocks modes | 1 Board | Done | none | $25-45 |
-| N5 | Engine: pour + tilt + undo; all 2,556 replay | 1 Board | Not started | none | $20-40 |
+| N5 | Engine: pour + tilt + undo; all 2,556 replay | 1 Board | Done | none | $20-40 |
 | N6 | Board renderer: still picture, jars, pots | 1 Board | Not started | none | $25-50 |
 | N7 | Board renderer: motion at 120 Hz | 1 Board | Not started | Run a build on his iPhone, report smoothness | $25-50 |
 | N8 | Touch, haptics, tilt, sound | 1 Board | Not started | Play 10 levels on device, say how it feels | $15-30 |
