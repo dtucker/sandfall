@@ -21,3 +21,32 @@ final class BoardScreenshotTests: XCTestCase {
         }
     }
 }
+
+/// N7b: the pour and tilt boards (light and dark worlds) at the start, and a pour and a tilt in play.
+final class BonusScreenshotTests: XCTestCase {
+    override func setUp() { continueAfterFailure = true }
+
+    @MainActor
+    func testBonusBoards() {
+        for n in [8, 26, 373, 878] {
+            let app = XCUIApplication()
+            app.launchArguments = ["-board", String(n), "-still"]
+            app.launch()
+            XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 15), "level \(n)")
+            Thread.sleep(forTimeInterval: 0.6)
+            ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "bonus-\(n)", in: self)
+            app.terminate()
+        }
+        for n in [8, 26] {
+            let app = XCUIApplication()
+            app.launchArguments = ["-board", String(n), "-autoplay", "-overlay"]
+            app.launch()
+            XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 15), "level \(n)")
+            for k in 1...2 {
+                Thread.sleep(forTimeInterval: 5)
+                ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "bonusplay-\(n)-\(k)", in: self)
+            }
+            app.terminate()
+        }
+    }
+}

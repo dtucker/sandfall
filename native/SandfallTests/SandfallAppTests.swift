@@ -80,3 +80,28 @@ final class BoardMotionTests: XCTestCase {
         for t in ["jar", "vial", "flask", "jug", "bottle"] { XCTAssertEqual(FillTable.table(t).last ?? 0, 1, accuracy: 1e-9, t) }
     }
 }
+
+/// The bonus boards: the debug scripts play a pour and a tilt level to their end without a screen.
+@MainActor
+final class BonusMotionTests: XCTestCase {
+    func testBonusAutoplayEnds() {
+        for n in [8, 26] {   // pour, tilt
+            let m = BonusMotion(level: n, autoplay: true)
+            var t = 0.0
+            func ended() -> Bool { switch m.kind { case .pour(let b): b.done; case .tilt(let b): b.done } }
+            while t < 200 && !ended() { m.frame(dt: 1.0 / 120); t += 1.0 / 120 }
+            XCTAssertTrue(ended(), "level \(n) ended")
+            m.repaint()
+            XCTAssertEqual(m.pixels.count, 192 * 192 * 4)
+        }
+    }
+
+    func testPourGuideHatchesEveryColour() {
+        let m = BonusMotion(level: 8, autoplay: false)
+        // nothing poured yet: every cell is opaque (headroom or guide), and the guide shows more than one colour
+        XCTAssertTrue(stride(from: 3, to: m.pixels.count, by: 4).allSatisfy { m.pixels[$0] == 255 })
+        var seen = Set<UInt32>()
+        for i in stride(from: 0, to: m.pixels.count, by: 4 * 97) { seen.insert(UInt32(m.pixels[i]) << 16 | UInt32(m.pixels[i + 1]) << 8 | UInt32(m.pixels[i + 2])) }
+        XCTAssertGreaterThan(seen.count, 5)
+    }
+}

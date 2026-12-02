@@ -12,9 +12,14 @@ struct SandfallApp: App {
         return n
     }()
 
+    @MainActor static func isBonus(_ n: Int) -> Bool { [Mode.pour, Mode.tilt].contains(GameData.shared.level(n).mode) }
+
     var body: some Scene {
         WindowGroup {
-            if let n = Self.boardLevel {
+            if let n = Self.boardLevel, Self.isBonus(n) {
+                BonusPreviewScreen(level: n, autoplay: Self.args.contains("-autoplay"),
+                                   still: Self.args.contains("-still"), overlay: Self.args.contains("-overlay"))
+            } else if let n = Self.boardLevel {
                 BoardPreviewScreen(level: n, autoplay: Self.args.contains("-autoplay"),
                                    still: Self.args.contains("-still"), overlay: Self.args.contains("-overlay"))
             } else {

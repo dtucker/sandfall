@@ -4,8 +4,27 @@ import SwiftUI
 /// The picture well in Metal: the sand, one texel per grain, scaled up crisp over the striped empty well, and the
 /// finished picture fading back in. Its display link (120 Hz where the screen allows) is the board's clock: each
 /// frame advances `BoardMotion`, which steps the game at a fixed 60 Hz and animates everything else per frame.
+/// What the Metal well draws: a grid of RGBA sand (one pixel per grain, clear where the well shows) and a clock.
+@MainActor
+protocol SandSource: AnyObject {
+    var gridSize: (w: Int, h: Int) { get }
+    /// The sand now, and as the level started (for the finish's reveal).
+    var pixels: [UInt8] { get }
+    var startPixels: [UInt8] { get }
+    /// Set when the sand changed since the Metal view last uploaded it; `repaint()` rebuilds `pixels`.
+    var sandDirty: Bool { get set }
+    func repaint()
+    /// The empty well's stripes (cells left clear in `pixels`).
+    var well: RGBA { get }
+    var wellLine: RGBA { get }
+    /// Seconds since the finished picture started coming back, if it has.
+    var reveal: Double? { get }
+    var stats: FrameStats { get }
+    func frame(dt: Double)
+}
+
 struct SandView: UIViewRepresentable {
-    let motion: BoardMotion
+    let motion: SandSource
     /// The picture's side in points.
     let side: Double
     /// Debug: draw once and stop (screenshots of the still board).
@@ -46,7 +65,7 @@ final class SandRenderer: NSObject, @preconcurrency MTKViewDelegate {
         return try! device.makeRenderPipelineState(descriptor: d)
     }()
     private var texture: MTLTexture?, startTexture: MTLTexture?
-    private weak var motion: BoardMotion?
+    private weak var motion: SandSource?
     private var side = 1.0
     private var last: CFTimeInterval?
 
@@ -56,18 +75,18 @@ final class SandRenderer: NSObject, @preconcurrency MTKViewDelegate {
         var side: Float; var scale: Float; var reveal: Float; var revealDY: Float; var sheenX: Float
     }
 
-    func attach(motion: BoardMotion, side: Double) {
+    func attach(motion: SandSource, side: Double) {
         let fresh = self.motion !== motion
         self.motion = motion; self.side = side
         guard fresh else { return }
-        let s = motion.scene, W = s.engine.GW, H = s.engine.GH
+        let (W, H) = motion.gridSize
         func make() -> MTLTexture {
             let d = MTLTextureDescriptor.texture2DDescriptor(pixelFormat: .rgba8Unorm, width: W, height: H, mipmapped: false)
             d.usage = .shaderRead
             return device.makeTexture(descriptor: d)!
         }
         texture = make(); startTexture = make()
-        upload(s.startPixels, to: startTexture!, W, H)
+        upload(motion.startPixels, to: startTexture!, W, H)
         motion.sandDirty = true
         last = nil
     }
@@ -86,10 +105,9 @@ final class SandRenderer: NSObject, @preconcurrency MTKViewDelegate {
             motion.frame(dt: last.map { now - $0 } ?? 0)
         }
         last = now
-        let s = motion.scene
         if motion.sandDirty {
-            s.paint()
-            upload(s.pixels, to: texture, s.engine.GW, s.engine.GH)
+            motion.repaint()
+            upload(motion.pixels, to: texture, motion.gridSize.w, motion.gridSize.h)
             motion.sandDirty = false
         }
         guard let pass = view.currentRenderPassDescriptor, let drawable = view.currentDrawable,
@@ -103,7 +121,7 @@ final class SandRenderer: NSObject, @preconcurrency MTKViewDelegate {
             let sw = (t - 0.35) / 0.8
             if sw > 0 && sw < 1 { sheen = Float(-side * 0.5 + sw * side * 2) }
         }
-        var u = Uniforms(well: f(s.theme.cv("well")), wellLine: f(s.theme.cv("wellLine")), side: Float(side),
+        var u = Uniforms(well: f(motion.well), wellLine: f(motion.wellLine), side: Float(side),
                          scale: Float(view.contentScaleFactor), reveal: rv, revealDY: dy, sheenX: sheen)
         enc.setRenderPipelineState(pipeline)
         enc.setFragmentTexture(texture, index: 0)

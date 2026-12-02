@@ -8,7 +8,7 @@ import SandfallKit
 /// from the picture into the jars; full jars crouching, hopping and fading; the finish topping every jar up and
 /// bringing the picture back. Nothing here changes the game.
 @MainActor
-final class BoardMotion {
+final class BoardMotion: SandSource {
     let scene: BoardScene
     var board: Board { scene.board }
     private var e: EngineConstants { scene.engine }
@@ -61,6 +61,15 @@ final class BoardMotion {
         return l
     }
     func drawnPiece(_ p: PlayPiece) -> PieceAt { pieceAt[ObjectIdentifier(p)] ?? PieceAt(r: p.r, c: p.c) }
+
+    // MARK: SandSource
+
+    var gridSize: (w: Int, h: Int) { (e.GW, e.GH) }
+    var pixels: [UInt8] { scene.pixels }
+    var startPixels: [UInt8] { scene.startPixels }
+    func repaint() { scene.paint() }
+    var well: RGBA { scene.theme.cv("well") }
+    var wellLine: RGBA { scene.theme.cv("wellLine") }
 
     // MARK: the clock
 

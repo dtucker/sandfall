@@ -1,0 +1,361 @@
+import QuartzCore
+import SandfallKit
+import SwiftUI
+
+/// The two bonus levels on screen, ports of the web lab's `pourMode.draw` and `tiltMode.draw`:
+/// pour (build the picture by pouring sand into an empty glass, over a hatched guide of where each colour goes) and
+/// tilt (steer one pot at a time along a rail under the picture). The game is `PourBoard` / `TiltBoard`; this
+/// draws them and runs their clock (60 Hz steps on the Metal view's display link, animation per frame).
+@MainActor
+final class BonusMotion: SandSource {
+    enum Kind { case pour(PourBoard), tilt(TiltBoard) }
+    let n: Int
+    let kind: Kind
+    let theme: WorldTheme
+    let engine: EngineConstants
+    /// Palette colours and their four grain shades.
+    let base: [RGBA]
+    let shades: [[RGBA]]
+    private(set) var pixels: [UInt8]
+    private(set) var startPixels: [UInt8] = []
+    var sandDirty = true
+    let stats = FrameStats()
+    var reveal: Double? { nil }
+    /// Pour: what each empty cell shows (the guide), as RGBA.
+    private var guide: [UInt8] = []
+
+    // tilt's visual state
+    struct Shard { var x: Double, y: Double, vx: Double, vy: Double; let r: Double }
+    private(set) var shards: [Shard] = []
+    /// Grains the pot took in the last step (draws the stream from the picture into it).
+    private(set) var pour = 0
+    private var lastGot: (c: Int, got: Int)?
+    private(set) var simT = 0.0
+    /// Set by the view: the picture's side in points.
+    var side = 300.0
+
+    private var acc = 0.0, ticks = 0
+    private var script: [BonusAction] = [], next = 0
+
+    init(level n: Int, autoplay: Bool, data: GameData = .shared) {
+        self.n = n
+        let level = data.level(n), w = Game.place(of: n).world
+        engine = data.engine
+        theme = data.theme(level: n)
+        let pic = try! PicturePack.world(w, at: Bundle.main.resourceURL!.appendingPathComponent("Pictures")).first { $0.level == n && $0.kind == .bonus }!
+        base = pic.palette.map { RGBA(hex: $0) }
+        shades = pic.palette.map { GrainShades.shades($0).map { RGBA(hex: $0) } }
+        if level.mode == .pour { kind = .pour(PourBoard(picture: pic, engine: engine, seed: UInt32(n + 1))) }
+        else { kind = .tilt(TiltBoard(picture: pic, level: n, par: level.bonus?.par ?? 70, engine: engine, seed: UInt32(n + 1))) }
+        pixels = [UInt8](repeating: 0, count: engine.GW * engine.GH * 4)
+        if case .pour(let b) = kind { makeGuide(b) }
+        if autoplay, let url = Bundle.main.url(forResource: "autoplay", withExtension: "json"),
+           let f = try? JSONDecoder().decode(BonusFile.self, from: Data(contentsOf: url)), let s = f.bonus[String(n)] { script = s.actions }
+        repaint()
+        startPixels = pixels
+    }
+
+    var gridSize: (w: Int, h: Int) { (engine.GW, engine.GH) }
+    var well: RGBA { theme.cv("well") }
+    var wellLine: RGBA { theme.cv("wellLine") }
+    var sand: Sand { switch kind { case .pour(let b): b.sand; case .tilt(let b): b.sand } }
+    var isTilt: Bool { switch kind { case .tilt: true; case .pour: false } }
+    func colour(_ c: Int) -> RGBA { c >= 0 && c < base.count ? base[c] : RGBA(hex: 0xffffff) }
+
+    /// The pour guide (`pourMode.start`'s bgT): each spot in its colour, hatched with the page's empty colour, so
+    /// what's still to fill is clear and a pale colour stands apart from the empty headroom above.
+    private func makeGuide(_ b: PourBoard) {
+        let W = engine.GW, empty = theme.cv("empty")
+        guide = [UInt8](repeating: 255, count: b.target.count * 4)
+        for i in b.target.indices {
+            let c = Int(b.target[i]), x = i % W, y = i / W
+            var v: (Double, Double, Double)
+            if c < 0 { v = (empty.r * 255, empty.g * 255, empty.b * 255) }
+            else {
+                let s = shades[c][1], q = (s.r * 255, s.g * 255, s.b * 255)
+                let l = (q.0 * 0.3 + q.1 * 0.59 + q.2 * 0.11) / 255
+                if (x + y) % 6 < 2 { let k = l > 0.82 ? 0.78 : 1; v = (q.0 * k, q.1 * k, q.2 * k) }
+                else { v = (empty.r * 255 * 0.55 + q.0 * 0.45, empty.g * 255 * 0.55 + q.1 * 0.45, empty.b * 255 * 0.55 + q.2 * 0.45) }
+            }
+            guide[i * 4] = UInt8(v.0.rounded(.toNearestOrAwayFromZero))
+            guide[i * 4 + 1] = UInt8(v.1.rounded(.toNearestOrAwayFromZero))
+            guide[i * 4 + 2] = UInt8(v.2.rounded(.toNearestOrAwayFromZero))
+        }
+    }
+
+    /// The web's `drawSandGrid`: grains in their shade (each grain keeps one, as `newGrain` picks it), empty cells
+    /// in the guide (pour) or the tilt well's dark colour, floor cells black.
+    func repaint() {
+        let s = sand, sh8 = shades.map { $0.map(\.rgba8) }
+        let pourGuide = !isTilt
+        pixels.withUnsafeMutableBufferPointer { d in
+            for i in 0..<(s.width * s.height) {
+                let o = i * 4, id = s.cell[i]
+                var c: (UInt8, UInt8, UInt8, UInt8)
+                if id >= 0 { c = sh8[Int(s.gc[Int(id)])][Int(Self.grainShade(id))] }
+                else if s.wall[i] { c = (0, 0, 0, 255) }
+                else if pourGuide { c = (guide[o], guide[o + 1], guide[o + 2], 255) }
+                else { c = (24, 20, 44, 255) }
+                d[o] = c.0; d[o + 1] = c.1; d[o + 2] = c.2; d[o + 3] = c.3
+            }
+        }
+    }
+
+    /// `newGrain`'s shade: 15% darkest, 45% dark, 30% light, 10% lightest, fixed per grain (here from its id).
+    static func grainShade(_ id: Int32) -> UInt8 {
+        var h = UInt32(bitPattern: id) &* 2654435761
+        h ^= h >> 15; h = h &* 2246822519; h ^= h >> 13
+        let r = Double(h) / 4294967296
+        return r < 0.15 ? 0 : r < 0.6 ? 1 : r < 0.9 ? 2 : 3
+    }
+
+    // MARK: the clock
+
+    func frame(dt raw: Double) {
+        let t0 = CACurrentMediaTime()
+        defer { stats.addGame(CACurrentMediaTime() - t0) }
+        stats.add(raw)
+        let dt = min(0.1, raw)
+        simT += dt
+        acc += dt
+        while acc >= engine.STEP {
+            acc -= engine.STEP
+            act()
+            switch kind {
+            case .pour(let b): b.step()
+            case .tilt(let b):
+                let wasBroke = b.broke
+                b.step()
+                if let p = b.pot {
+                    pour = lastGot.map { $0.c == p.c ? max(0, p.got - $0.got) : 0 } ?? 0
+                    lastGot = (p.c, p.got)
+                } else { pour = 0; lastGot = nil }
+                if b.broke && !wasBroke { shatter(b) }
+            }
+            ticks += 1
+            sandDirty = true
+        }
+        for i in shards.indices { shards[i].x += shards[i].vx * dt; shards[i].y += shards[i].vy * dt; shards[i].vy += 900 * dt }
+    }
+
+    private func shatter(_ b: TiltBoard) {
+        let P = side, px = b.x * P / Double(engine.GW), py = P + P * BonusLayout.railH * 0.25
+        shards = (0..<16).map { _ in Shard(x: px, y: py, vx: (Double.random(in: 0..<1) - 0.5) * 420, vy: -150 - Double.random(in: 0..<260), r: Double.random(in: 0..<6)) }
+    }
+
+    /// Debug autoplay: the golden bonus script (tools/export/bonus.js) for the sample levels.
+    private func act() {
+        while next < script.count && script[next].t <= ticks {
+            let e = script[next]; next += 1
+            switch kind {
+            case .pour(let b):
+                if let c = e.sel { b.select(c) }
+                if let x = e.down { b.down(x: x) }
+                if let x = e.move { b.move(x: x) }
+                if e.up != nil { b.up() }
+                if let p = e.poke, p.count == 4 { b.poke(from: (p[0], p[1]), to: (p[2], p[3])) }
+                if e.finish != nil { b.finish() }
+            case .tilt(let b):
+                if let v = e.lean { b.lean = v }
+                if let k = e.swap { b.swapIn(k) }
+                if e.sendBack != nil { b.sendBack() }
+            }
+        }
+    }
+
+    struct BonusAction: Decodable {
+        let t: Int
+        let sel: Int?, down: Double?, move: Double?, up: Int?, poke: [Double]?, finish: Int?
+        let lean: Double?, swap: Int?, sendBack: Int?
+    }
+    struct BonusFile: Decodable { struct Level: Decodable { let actions: [BonusAction] }; let bonus: [String: Level] }
+}
+
+/// The lab's layout (`sizeLab`): a square picture as wide as the room allows (at most 720), with the tilt rail and
+/// the line of pots under it in a band RAIL_H of the picture's height.
+struct BonusLayout: Equatable {
+    static let railH = 0.3
+    let P: Double, W: Double, H: Double
+    init(tilt: Bool, availW: Double, availH: Double) {
+        let tall = tilt ? 1 + Self.railH : 1
+        P = max(200, min(availW, 720, availH / tall).rounded(.down))
+        W = P; H = P * tall
+    }
+}
+
+/// The bonus board's vector parts, over the Metal sand (`pourMode.draw` / `tiltMode.draw`).
+@MainActor
+struct BonusChrome {
+    let m: BonusMotion
+    let L: BonusLayout
+
+    private func cv(_ k: String) -> Color { m.theme.cv(k).color }
+    private var labFont: Font {
+        if let ps = Fonts.postscript(family: "Jost", weight: 600) { return .custom(ps, fixedSize: 11) }
+        return .system(size: 11, weight: .semibold)
+    }
+
+    func draw(_ g: inout GraphicsContext) {
+        switch m.kind {
+        case .pour(let b): drawPour(&g, b)
+        case .tilt(let b): drawTilt(&g, b)
+        }
+    }
+
+    private func drawPour(_ g: inout GraphicsContext, _ b: PourBoard) {
+        let P = L.P, GW = Double(m.engine.GW)
+        // headroom line: the picture starts here
+        var line = Path(), ty = Double(PourBoard.top) / Double(m.engine.GH) * P
+        line.move(to: CGPoint(x: 0, y: ty)); line.addLine(to: CGPoint(x: P, y: ty))
+        g.stroke(line, with: .color(Color(.sRGB, red: 21 / 255, green: 21 / 255, blue: 21 / 255, opacity: 0.35)),
+                 style: StrokeStyle(lineWidth: 1, dash: [4, 6]))
+        let sx = b.spout / GW * P
+        if b.selected < 0 && b.left.contains(where: { $0 > 0 }) {
+            g.draw(Text("PICK A COLOR").font(labFont).foregroundStyle(cv("text")), at: CGPoint(x: sx, y: 32), anchor: .bottom)
+        } else if b.selected >= 0 {
+            var spout = Path()
+            spout.move(to: CGPoint(x: sx - 16, y: 0)); spout.addLine(to: CGPoint(x: sx + 16, y: 0))
+            spout.addLine(to: CGPoint(x: sx + 4, y: 16)); spout.addLine(to: CGPoint(x: sx - 4, y: 16)); spout.closeSubpath()
+            g.fill(spout, with: .color(m.colour(b.selected).color))
+            g.stroke(spout, with: .color(cv("ink")), lineWidth: 2)
+            if !b.pouring { g.draw(Text("HOLD TO POUR").font(labFont).foregroundStyle(cv("text")), at: CGPoint(x: sx, y: 32), anchor: .bottom) }
+        }
+    }
+
+    private func drawTilt(_ g: inout GraphicsContext, _ b: TiltBoard) {
+        let P = L.P, H = L.H, sc = P / Double(m.engine.GW), ry = P + P * BonusLayout.railH * 0.3, ink = cv("ink")
+        // rail with bumpers at the ends
+        g.fill(rr(4, ry + 22, P - 8, 5, 2.5), with: .color(ink))
+        g.fill(rr(0, ry - 6, 7, 34, 3.5), with: .color(ink))
+        g.fill(rr(P - 7, ry - 6, 7, 34, 3.5), with: .color(ink))
+        if let pot = b.pot, !b.broke {
+            let px = b.x * sc, w = TiltBoard.potWidth * sc, h = P * BonusLayout.railH * 0.4, col = m.colour(pot.c)
+            let risk = min(1, abs(b.v) / TiltBoard.breakSpeed)
+            g.drawLayer { l in
+                l.translateBy(x: px, y: ry + 22)
+                let body = Self.jar(-w / 2, -h, w, h)
+                // speed warning: the pot glows red as it gets close to breaking speed
+                if risk > 0.55 {
+                    l.drawLayer { s in
+                        s.addFilter(.shadow(color: Color(.sRGB, red: 1, green: 80 / 255, blue: 80 / 255, opacity: (risk - 0.55) * 2), radius: 9))
+                        s.fill(body, with: .color(self.tint(col)))
+                    }
+                } else { l.fill(body, with: .color(tint(col))) }
+                l.drawLayer { s in
+                    s.clip(to: body)
+                    let f = Double(pot.got) / Double(pot.cap)
+                    s.fill(Path(CGRect(x: -w, y: -h * f, width: w * 2, height: h * f)), with: .color(col.color))
+                    s.fill(rr(-w * 0.36, -h * 0.75, max(2, w * 0.08), h * 0.5, 2), with: .color(.white.opacity(0.5)))
+                }
+                l.stroke(body, with: .color(risk > 0.8 ? Color(.sRGB, red: 0xe0 / 255, green: 0x47 / 255, blue: 0x3a / 255) : ink), lineWidth: 2)
+                let lid = rr(-w * 0.4, -h - 7, w * 0.8, 8, 3)
+                l.fill(lid, with: .color(col.color)); l.stroke(lid, with: .color(ink), lineWidth: 1.6)
+            }
+            // the pour stream from the picture into the pot
+            if m.pour > 0 {
+                var stream = Path()
+                for _ in 0..<10 {
+                    stream.addRect(CGRect(x: px - TiltBoard.potMouth * sc / 2 + Double.random(in: 0..<1) * TiltBoard.potMouth * sc,
+                                          y: P + Double.random(in: 0..<1) * (ry - P - h + 18), width: 2, height: 3))
+                }
+                g.fill(stream, with: .color(col.color))
+            }
+        }
+        for s in m.shards { g.fill(Path(CGRect(x: s.x, y: s.y, width: 4 + s.r, height: 3 + s.r / 2)), with: .color(Color(.sRGB, red: 0xb8 / 255, green: 0x65 / 255, blue: 0x3a / 255))) }
+        // the line of pots still to come; tap one to swap it onto the rail
+        let shown = b.queue.count > 9 ? 8 : 9
+        for (k, p) in b.queue.prefix(shown).enumerated() {
+            let x = 8 + Double(k) * 38, y = H - 30, w = 32.0, hh = 24.0, col = m.colour(p.c)
+            let body = Self.jar(x + 3, y, w - 6, hh)
+            g.fill(body, with: .color(tint(col)))
+            g.drawLayer { s in
+                s.clip(to: body)
+                let f = Double(p.got) / Double(p.cap)
+                s.fill(Path(CGRect(x: x - 2, y: y + hh * (1 - f), width: w + 4, height: hh * f)), with: .color(col.color))
+            }
+            g.stroke(body, with: .color(ink), lineWidth: 1.5)
+            let lid = rr(x + w * 0.16, y - 5, w * 0.68, 6, 2.5)
+            g.fill(lid, with: .color(col.color)); g.stroke(lid, with: .color(ink), lineWidth: 1.2)
+        }
+        if b.queue.count > shown {
+            g.draw(Text("+\(b.queue.count - shown)").font(labFont).foregroundStyle(ink), at: CGPoint(x: 10 + Double(shown) * 38, y: H - 12), anchor: .bottomLeading)
+        }
+    }
+
+    /// `labTint`: the theme's paper with a fifth of the colour.
+    private func tint(_ c: RGBA) -> Color { m.theme.cv("paper").mixed(with: c, 0.2).color }
+
+    /// `labJarShape`: a rounded box with quadratic corners.
+    static func jar(_ x: Double, _ y: Double, _ w: Double, _ h: Double) -> Path {
+        let r = min(w, h) * 0.22
+        var p = Path()
+        p.move(to: CGPoint(x: x + r, y: y)); p.addLine(to: CGPoint(x: x + w - r, y: y))
+        p.addQuadCurve(to: CGPoint(x: x + w, y: y + r), control: CGPoint(x: x + w, y: y))
+        p.addLine(to: CGPoint(x: x + w, y: y + h - r))
+        p.addQuadCurve(to: CGPoint(x: x + w - r, y: y + h), control: CGPoint(x: x + w, y: y + h))
+        p.addLine(to: CGPoint(x: x + r, y: y + h))
+        p.addQuadCurve(to: CGPoint(x: x, y: y + h - r), control: CGPoint(x: x, y: y + h))
+        p.addLine(to: CGPoint(x: x, y: y + r))
+        p.addQuadCurve(to: CGPoint(x: x + r, y: y), control: CGPoint(x: x, y: y))
+        p.closeSubpath()
+        return p
+    }
+    private func rr(_ x: Double, _ y: Double, _ w: Double, _ h: Double, _ r: Double) -> Path {
+        Path(roundedRect: CGRect(x: x, y: y, width: w, height: h), cornerRadius: max(0, min(r, w / 2, h / 2)), style: .circular)
+    }
+}
+
+/// A bonus level's board: the Metal sand (no frame, as the web lab draws it) with the chrome over it, centred in
+/// its room with space kept below for N9's tool bar.
+struct BonusBoardView: View {
+    let motion: BonusMotion
+    var still = false
+    /// Room under the board for the colour jars / Send back buttons N9 adds (the web lab's tool bar).
+    static let toolsHeight = 140.0
+
+    var body: some View {
+        GeometryReader { geo in
+            let L = BonusLayout(tilt: motion.isTilt, availW: geo.size.width - 32, availH: geo.size.height - Self.toolsHeight)
+            let _ = { motion.side = L.P }()
+            let chrome = BonusChrome(m: motion, L: L)
+            ZStack(alignment: .topLeading) {
+                SandView(motion: motion, side: L.P, still: still)
+                    .frame(width: L.P, height: L.P)
+                TimelineView(.animation(paused: still)) { tl in
+                    Canvas { g, _ in
+                        _ = tl.date
+                        let t0 = CACurrentMediaTime()
+                        chrome.draw(&g)
+                        motion.stats.addDraw(CACurrentMediaTime() - t0)
+                    }
+                }
+                .allowsHitTesting(false)
+            }
+            .frame(width: L.W, height: L.H, alignment: .topLeading)
+            .position(x: geo.size.width / 2, y: (geo.size.height - Self.toolsHeight) / 2)
+            .accessibilityElement(children: .ignore)
+            .accessibilityIdentifier("board")
+            .accessibilityLabel("Bonus board")
+        }
+    }
+}
+
+/// Test screen for a bonus level (`-board <n>` on a pour or tilt level), like `BoardPreviewScreen`.
+struct BonusPreviewScreen: View {
+    @State private var motion: BonusMotion
+    let still: Bool, overlay: Bool
+    init(level: Int, autoplay: Bool, still: Bool, overlay: Bool) {
+        _motion = State(initialValue: BonusMotion(level: level, autoplay: autoplay))
+        self.still = still; self.overlay = overlay
+    }
+    var body: some View {
+        ZStack(alignment: .top) {
+            motion.theme.page.color.ignoresSafeArea()
+            BonusBoardView(motion: motion, still: still)
+                .padding(.top, BoardPreviewScreen.headerHeight)
+            #if DEBUG
+            if overlay { FrameOverlay(stats: motion.stats) }
+            #endif
+        }
+    }
+}

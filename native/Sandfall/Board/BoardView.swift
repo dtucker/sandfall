@@ -58,7 +58,7 @@ struct BoardPreviewScreen: View {
             BoardView(motion: motion, still: still)
                 .padding(.top, Self.headerHeight)
             #if DEBUG
-            if overlay { FrameOverlay(motion: motion) }
+            if overlay { FrameOverlay(stats: motion.stats) }
             #endif
         }
     }
@@ -67,10 +67,10 @@ struct BoardPreviewScreen: View {
 #if DEBUG
 /// Frame times over the last second: frames per second, the slowest frame, and frames that missed their slot.
 struct FrameOverlay: View {
-    let motion: BoardMotion
+    let stats: FrameStats
     var body: some View {
         TimelineView(.periodic(from: .now, by: 0.5)) { _ in
-            let s = motion.stats
+            let s = stats
             Text(String(format: "%.0f fps · worst %.1f ms · missed %d (total %d) · game %.1f ms · draw %.1f ms", s.fps, s.worstMs, s.dropped, s.totalDropped, s.gameMs, s.drawMs))
                 .font(.system(size: 11, weight: .semibold, design: .monospaced))
                 .foregroundStyle(.white)
