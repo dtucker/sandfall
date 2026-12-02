@@ -54,6 +54,24 @@ jobs:
               CODE_SIGNING_ALLOWED=NO | tail -30
             echo "::endgroup::"
           done < ../sims.txt
+          # Fallback: screenshots the test runner didn't write itself come out of the result bundles' attachments
+          for r in ../results/*.xcresult; do
+            short=$(basename "$r" .xcresult); out="../att/$short"; mkdir -p "$out"
+            xcrun xcresulttool export attachments --path "$r" --output-path "$out" >/dev/null 2>&1 || continue
+            python3 - "$out" "$short" <<'PY'
+          import json, os, shutil, sys
+          out, short = sys.argv[1], sys.argv[2]
+          try: m = json.load(open(os.path.join(out, 'manifest.json')))
+          except Exception: sys.exit(0)
+          for test in m:
+              for a in test.get('attachments', []):
+                  f, name = a.get('exportedFileName'), a.get('suggestedHumanReadableName', '')
+                  if not f or not f.endswith('.png'): continue
+                  base = os.path.splitext(name)[0].split('_')[0]
+                  dst = os.path.join('../screenshots', f'{short}-{base}.png')
+                  if not os.path.exists(dst): shutil.copy(os.path.join(out, f), dst)
+          PY
+          done
           ls -la ../screenshots
       - name: Print screenshots
         if: always()
