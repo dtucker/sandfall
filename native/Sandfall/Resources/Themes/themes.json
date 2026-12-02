@@ -1,0 +1,4289 @@
+{
+ "version": 1,
+ "posterSizes": [
+  {
+   "name": "se",
+   "W": 375,
+   "H": 667,
+   "posterH": 247
+  },
+  {
+   "name": "phone",
+   "W": 393,
+   "H": 852,
+   "posterH": 425
+  },
+  {
+   "name": "max",
+   "W": 440,
+   "H": 956,
+   "posterH": 513
+  },
+  {
+   "name": "ipad",
+   "W": 1024,
+   "H": 1366,
+   "posterH": 792
+  }
+ ],
+ "fonts": [
+  {
+   "family": "Abril Fatface",
+   "weight": 400,
+   "style": "normal",
+   "file": "abril-fatface-latin-400-normal.ttf",
+   "postscript": "AbrilFatface-Regular"
+  },
+  {
+   "family": "Amatic SC",
+   "weight": 700,
+   "style": "normal",
+   "file": "amatic-sc-latin-700-normal.ttf",
+   "postscript": "AmaticSC-Bold"
+  },
+  {
+   "family": "Archivo",
+   "weight": 400,
+   "style": "normal",
+   "file": "archivo-latin-400-normal.ttf",
+   "postscript": "ArchivoSemiBold-Regular"
+  },
+  {
+   "family": "Archivo",
+   "weight": 600,
+   "style": "normal",
+   "file": "archivo-latin-600-normal.ttf",
+   "postscript": "ArchivoSemiBold-SemiBold"
+  },
+  {
+   "family": "Archivo",
+   "weight": 700,
+   "style": "normal",
+   "file": "archivo-latin-700-normal.ttf",
+   "postscript": "ArchivoSemiBold-Bold"
+  },
+  {
+   "family": "Archivo Black",
+   "weight": 400,
+   "style": "normal",
+   "file": "archivo-black-latin-400-normal.ttf",
+   "postscript": "ArchivoBlack-Regular"
+  },
+  {
+   "family": "Bangers",
+   "weight": 400,
+   "style": "normal",
+   "file": "bangers-latin-400-normal.ttf",
+   "postscript": "Bangers-Regular"
+  },
+  {
+   "family": "Barlow",
+   "weight": 400,
+   "style": "normal",
+   "file": "barlow-latin-400-normal.ttf",
+   "postscript": "Barlow-Regular"
+  },
+  {
+   "family": "Barlow",
+   "weight": 600,
+   "style": "normal",
+   "file": "barlow-latin-600-normal.ttf",
+   "postscript": "Barlow-SemiBold"
+  },
+  {
+   "family": "Barlow",
+   "weight": 700,
+   "style": "normal",
+   "file": "barlow-latin-700-normal.ttf",
+   "postscript": "Barlow-Bold"
+  },
+  {
+   "family": "Big Shoulders Display",
+   "weight": 800,
+   "style": "normal",
+   "file": "big-shoulders-display-latin-800-normal.ttf",
+   "postscript": "BigShouldersDisplayThin-ExtraBold"
+  },
+  {
+   "family": "Big Shoulders Display",
+   "weight": 900,
+   "style": "normal",
+   "file": "big-shoulders-display-latin-900-normal.ttf",
+   "postscript": "BigShouldersDisplayThin-Black"
+  },
+  {
+   "family": "Bodoni Moda",
+   "weight": 500,
+   "style": "italic",
+   "file": "bodoni-moda-latin-500-italic.ttf",
+   "postscript": "BodoniModa11pt-MediumItalic"
+  },
+  {
+   "family": "Bodoni Moda",
+   "weight": 700,
+   "style": "normal",
+   "file": "bodoni-moda-latin-700-normal.ttf",
+   "postscript": "BodoniModa11pt-Bold"
+  },
+  {
+   "family": "Bungee",
+   "weight": 400,
+   "style": "normal",
+   "file": "bungee-latin-400-normal.ttf",
+   "postscript": "Bungee-Regular"
+  },
+  {
+   "family": "Caveat Brush",
+   "weight": 400,
+   "style": "normal",
+   "file": "caveat-brush-latin-400-normal.ttf",
+   "postscript": "CaveatBrush-Regular"
+  },
+  {
+   "family": "Cinzel Decorative",
+   "weight": 700,
+   "style": "normal",
+   "file": "cinzel-decorative-latin-700-normal.ttf",
+   "postscript": "CinzelDecorative-Bold"
+  },
+  {
+   "family": "Cinzel Decorative",
+   "weight": 900,
+   "style": "normal",
+   "file": "cinzel-decorative-latin-900-normal.ttf",
+   "postscript": "CinzelDecorative-Black"
+  },
+  {
+   "family": "Cormorant Garamond",
+   "weight": 500,
+   "style": "normal",
+   "file": "cormorant-garamond-latin-500-normal.ttf",
+   "postscript": "CormorantGaramondLight-Medium"
+  },
+  {
+   "family": "Cormorant Garamond",
+   "weight": 600,
+   "style": "normal",
+   "file": "cormorant-garamond-latin-600-normal.ttf",
+   "postscript": "CormorantGaramondLight-SemiBold"
+  },
+  {
+   "family": "Cormorant Garamond",
+   "weight": 700,
+   "style": "normal",
+   "file": "cormorant-garamond-latin-700-normal.ttf",
+   "postscript": "CormorantGaramondLight-Bold"
+  },
+  {
+   "family": "DM Serif Display",
+   "weight": 400,
+   "style": "normal",
+   "file": "dm-serif-display-latin-400-normal.ttf",
+   "postscript": "DMSerifDisplay-Regular"
+  },
+  {
+   "family": "EB Garamond",
+   "weight": 400,
+   "style": "normal",
+   "file": "eb-garamond-latin-400-normal.ttf",
+   "postscript": "EBGaramond-Regular"
+  },
+  {
+   "family": "EB Garamond",
+   "weight": 600,
+   "style": "normal",
+   "file": "eb-garamond-latin-600-normal.ttf",
+   "postscript": "EBGaramond-SemiBold"
+  },
+  {
+   "family": "EB Garamond",
+   "weight": 700,
+   "style": "normal",
+   "file": "eb-garamond-latin-700-normal.ttf",
+   "postscript": "EBGaramond-Bold"
+  },
+  {
+   "family": "Federo",
+   "weight": 400,
+   "style": "normal",
+   "file": "federo-latin-400-normal.ttf",
+   "postscript": "Federo-Regular"
+  },
+  {
+   "family": "Fraunces",
+   "weight": 600,
+   "style": "italic",
+   "file": "fraunces-latin-600-italic.ttf",
+   "postscript": "Fraunces-SemiBoldItalic"
+  },
+  {
+   "family": "Fraunces",
+   "weight": 800,
+   "style": "italic",
+   "file": "fraunces-latin-800-italic.ttf",
+   "postscript": "Fraunces-ExtraBoldItalic"
+  },
+  {
+   "family": "Fredoka",
+   "weight": 500,
+   "style": "normal",
+   "file": "fredoka-latin-500-normal.ttf",
+   "postscript": "FredokaLight-Medium"
+  },
+  {
+   "family": "Fredoka",
+   "weight": 600,
+   "style": "normal",
+   "file": "fredoka-latin-600-normal.ttf",
+   "postscript": "FredokaLight-SemiBold"
+  },
+  {
+   "family": "Fredoka",
+   "weight": 700,
+   "style": "normal",
+   "file": "fredoka-latin-700-normal.ttf",
+   "postscript": "FredokaLight-Bold"
+  },
+  {
+   "family": "IBM Plex Sans Condensed",
+   "weight": 400,
+   "style": "normal",
+   "file": "ibm-plex-sans-condensed-latin-400-normal.ttf",
+   "postscript": "IBMPlexSansCond-Regular"
+  },
+  {
+   "family": "IBM Plex Sans Condensed",
+   "weight": 600,
+   "style": "normal",
+   "file": "ibm-plex-sans-condensed-latin-600-normal.ttf",
+   "postscript": "IBMPlexSansCond-SemiBold"
+  },
+  {
+   "family": "IBM Plex Sans Condensed",
+   "weight": 700,
+   "style": "normal",
+   "file": "ibm-plex-sans-condensed-latin-700-normal.ttf",
+   "postscript": "IBMPlexSansCond-Bold"
+  },
+  {
+   "family": "IM Fell English",
+   "weight": 400,
+   "style": "normal",
+   "file": "im-fell-english-latin-400-normal.ttf",
+   "postscript": "IM_FELL_English_Roman"
+  },
+  {
+   "family": "Inter",
+   "weight": 400,
+   "style": "normal",
+   "file": "inter-latin-400-normal.ttf",
+   "postscript": "Inter-Regular"
+  },
+  {
+   "family": "Inter",
+   "weight": 600,
+   "style": "normal",
+   "file": "inter-latin-600-normal.ttf",
+   "postscript": "Inter-SemiBold"
+  },
+  {
+   "family": "Inter",
+   "weight": 700,
+   "style": "normal",
+   "file": "inter-latin-700-normal.ttf",
+   "postscript": "Inter-Bold"
+  },
+  {
+   "family": "Inter Tight",
+   "weight": 700,
+   "style": "normal",
+   "file": "inter-tight-latin-700-normal.ttf",
+   "postscript": "InterTight-Bold"
+  },
+  {
+   "family": "Inter Tight",
+   "weight": 800,
+   "style": "normal",
+   "file": "inter-tight-latin-800-normal.ttf",
+   "postscript": "InterTight-ExtraBold"
+  },
+  {
+   "family": "Jost",
+   "weight": 400,
+   "style": "normal",
+   "file": "jost-latin-400-normal.ttf",
+   "postscript": "Jost-Regular"
+  },
+  {
+   "family": "Jost",
+   "weight": 500,
+   "style": "normal",
+   "file": "jost-latin-500-normal.ttf",
+   "postscript": "Jost-Medium"
+  },
+  {
+   "family": "Jost",
+   "weight": 600,
+   "style": "normal",
+   "file": "jost-latin-600-normal.ttf",
+   "postscript": "Jost-SemiBold"
+  },
+  {
+   "family": "Jost",
+   "weight": 700,
+   "style": "normal",
+   "file": "jost-latin-700-normal.ttf",
+   "postscript": "Jost-Bold"
+  },
+  {
+   "family": "Jost",
+   "weight": 800,
+   "style": "normal",
+   "file": "jost-latin-800-normal.ttf",
+   "postscript": "Jost-ExtraBold"
+  },
+  {
+   "family": "Karla",
+   "weight": 400,
+   "style": "normal",
+   "file": "karla-latin-400-normal.ttf",
+   "postscript": "Karla-Regular"
+  },
+  {
+   "family": "Karla",
+   "weight": 600,
+   "style": "normal",
+   "file": "karla-latin-600-normal.ttf",
+   "postscript": "Karla-SemiBold"
+  },
+  {
+   "family": "Karla",
+   "weight": 700,
+   "style": "normal",
+   "file": "karla-latin-700-normal.ttf",
+   "postscript": "Karla-Bold"
+  },
+  {
+   "family": "Karla",
+   "weight": 800,
+   "style": "normal",
+   "file": "karla-latin-800-normal.ttf",
+   "postscript": "Karla-ExtraBold"
+  },
+  {
+   "family": "Libre Franklin",
+   "weight": 400,
+   "style": "normal",
+   "file": "libre-franklin-latin-400-normal.ttf",
+   "postscript": "LibreFranklinThin-Regular"
+  },
+  {
+   "family": "Libre Franklin",
+   "weight": 600,
+   "style": "normal",
+   "file": "libre-franklin-latin-600-normal.ttf",
+   "postscript": "LibreFranklinThin-SemiBold"
+  },
+  {
+   "family": "Libre Franklin",
+   "weight": 700,
+   "style": "normal",
+   "file": "libre-franklin-latin-700-normal.ttf",
+   "postscript": "LibreFranklinThin-Bold"
+  },
+  {
+   "family": "Lora",
+   "weight": 400,
+   "style": "normal",
+   "file": "lora-latin-400-normal.ttf",
+   "postscript": "Lora-Regular"
+  },
+  {
+   "family": "Lora",
+   "weight": 600,
+   "style": "normal",
+   "file": "lora-latin-600-normal.ttf",
+   "postscript": "Lora-SemiBold"
+  },
+  {
+   "family": "Lora",
+   "weight": 700,
+   "style": "normal",
+   "file": "lora-latin-700-normal.ttf",
+   "postscript": "Lora-Bold"
+  },
+  {
+   "family": "Manrope",
+   "weight": 400,
+   "style": "normal",
+   "file": "manrope-latin-400-normal.ttf",
+   "postscript": "ManropeExtraLight-Regular"
+  },
+  {
+   "family": "Manrope",
+   "weight": 600,
+   "style": "normal",
+   "file": "manrope-latin-600-normal.ttf",
+   "postscript": "ManropeExtraLight-SemiBold"
+  },
+  {
+   "family": "Manrope",
+   "weight": 800,
+   "style": "normal",
+   "file": "manrope-latin-800-normal.ttf",
+   "postscript": "ManropeExtraLight-ExtraBold"
+  },
+  {
+   "family": "Marcellus SC",
+   "weight": 400,
+   "style": "normal",
+   "file": "marcellus-sc-latin-400-normal.ttf",
+   "postscript": "MarcellusSC-Regular"
+  },
+  {
+   "family": "Mulish",
+   "weight": 400,
+   "style": "normal",
+   "file": "mulish-latin-400-normal.ttf",
+   "postscript": "MulishExtraLight-Regular"
+  },
+  {
+   "family": "Mulish",
+   "weight": 600,
+   "style": "normal",
+   "file": "mulish-latin-600-normal.ttf",
+   "postscript": "MulishExtraLight-SemiBold"
+  },
+  {
+   "family": "Mulish",
+   "weight": 800,
+   "style": "normal",
+   "file": "mulish-latin-800-normal.ttf",
+   "postscript": "MulishExtraLight-ExtraBold"
+  },
+  {
+   "family": "Nunito",
+   "weight": 400,
+   "style": "normal",
+   "file": "nunito-latin-400-normal.ttf",
+   "postscript": "NunitoExtraLight-Regular"
+  },
+  {
+   "family": "Nunito",
+   "weight": 600,
+   "style": "normal",
+   "file": "nunito-latin-600-normal.ttf",
+   "postscript": "NunitoExtraLight-SemiBold"
+  },
+  {
+   "family": "Nunito",
+   "weight": 800,
+   "style": "normal",
+   "file": "nunito-latin-800-normal.ttf",
+   "postscript": "NunitoExtraLight-ExtraBold"
+  },
+  {
+   "family": "Old Standard TT",
+   "weight": 400,
+   "style": "normal",
+   "file": "old-standard-tt-latin-400-normal.ttf",
+   "postscript": "OldStandardTT-Regular"
+  },
+  {
+   "family": "Old Standard TT",
+   "weight": 700,
+   "style": "normal",
+   "file": "old-standard-tt-latin-700-normal.ttf",
+   "postscript": "OldStandardTT-Bold"
+  },
+  {
+   "family": "Oswald",
+   "weight": 500,
+   "style": "normal",
+   "file": "oswald-latin-500-normal.ttf",
+   "postscript": "Oswald-Medium"
+  },
+  {
+   "family": "Oswald",
+   "weight": 700,
+   "style": "normal",
+   "file": "oswald-latin-700-normal.ttf",
+   "postscript": "Oswald-Bold"
+  },
+  {
+   "family": "Outfit",
+   "weight": 300,
+   "style": "normal",
+   "file": "outfit-latin-300-normal.ttf",
+   "postscript": "OutfitThin-Light"
+  },
+  {
+   "family": "Outfit",
+   "weight": 500,
+   "style": "normal",
+   "file": "outfit-latin-500-normal.ttf",
+   "postscript": "OutfitThin-Medium"
+  },
+  {
+   "family": "Permanent Marker",
+   "weight": 400,
+   "style": "normal",
+   "file": "permanent-marker-latin-400-normal.ttf",
+   "postscript": "PermanentMarker-Regular"
+  },
+  {
+   "family": "Pirata One",
+   "weight": 400,
+   "style": "normal",
+   "file": "pirata-one-latin-400-normal.ttf",
+   "postscript": "PirataOne-Regular"
+  },
+  {
+   "family": "Playfair Display",
+   "weight": 700,
+   "style": "italic",
+   "file": "playfair-display-latin-700-italic.ttf",
+   "postscript": "PlayfairDisplay-BoldItalic"
+  },
+  {
+   "family": "Playfair Display",
+   "weight": 800,
+   "style": "normal",
+   "file": "playfair-display-latin-800-normal.ttf",
+   "postscript": "PlayfairDisplay-ExtraBold"
+  },
+  {
+   "family": "Righteous",
+   "weight": 400,
+   "style": "normal",
+   "file": "righteous-latin-400-normal.ttf",
+   "postscript": "Righteous-Regular"
+  },
+  {
+   "family": "Roboto Condensed",
+   "weight": 400,
+   "style": "normal",
+   "file": "roboto-condensed-latin-400-normal.ttf",
+   "postscript": "RobotoCondensed-Regular"
+  },
+  {
+   "family": "Roboto Condensed",
+   "weight": 600,
+   "style": "normal",
+   "file": "roboto-condensed-latin-600-normal.ttf",
+   "postscript": "RobotoCondensed-SemiBold"
+  },
+  {
+   "family": "Roboto Condensed",
+   "weight": 700,
+   "style": "normal",
+   "file": "roboto-condensed-latin-700-normal.ttf",
+   "postscript": "RobotoCondensed-Bold"
+  },
+  {
+   "family": "Rubik",
+   "weight": 400,
+   "style": "normal",
+   "file": "rubik-latin-400-normal.ttf",
+   "postscript": "RubikLight-Regular"
+  },
+  {
+   "family": "Rubik",
+   "weight": 600,
+   "style": "normal",
+   "file": "rubik-latin-600-normal.ttf",
+   "postscript": "RubikLight-SemiBold"
+  },
+  {
+   "family": "Rubik",
+   "weight": 800,
+   "style": "normal",
+   "file": "rubik-latin-800-normal.ttf",
+   "postscript": "RubikLight-ExtraBold"
+  },
+  {
+   "family": "Rubik Mono One",
+   "weight": 400,
+   "style": "normal",
+   "file": "rubik-mono-one-latin-400-normal.ttf",
+   "postscript": "RubikMonoOne-Regular"
+  },
+  {
+   "family": "Russo One",
+   "weight": 400,
+   "style": "normal",
+   "file": "russo-one-latin-400-normal.ttf",
+   "postscript": "RussoOne-Regular"
+  },
+  {
+   "family": "Shrikhand",
+   "weight": 400,
+   "style": "normal",
+   "file": "shrikhand-latin-400-normal.ttf",
+   "postscript": "Shrikhand-Regular"
+  },
+  {
+   "family": "Source Sans 3",
+   "weight": 400,
+   "style": "normal",
+   "file": "source-sans-3-latin-400-normal.ttf",
+   "postscript": "SourceSans3ExtraLight-Regular"
+  },
+  {
+   "family": "Source Sans 3",
+   "weight": 600,
+   "style": "normal",
+   "file": "source-sans-3-latin-600-normal.ttf",
+   "postscript": "SourceSans3ExtraLight-SemiBold"
+  },
+  {
+   "family": "Source Sans 3",
+   "weight": 700,
+   "style": "normal",
+   "file": "source-sans-3-latin-700-normal.ttf",
+   "postscript": "SourceSans3ExtraLight-Bold"
+  },
+  {
+   "family": "Spectral",
+   "weight": 500,
+   "style": "italic",
+   "file": "spectral-latin-500-italic.ttf",
+   "postscript": "Spectral-MediumItalic"
+  },
+  {
+   "family": "Spectral",
+   "weight": 700,
+   "style": "italic",
+   "file": "spectral-latin-700-italic.ttf",
+   "postscript": "Spectral-BoldItalic"
+  },
+  {
+   "family": "Syncopate",
+   "weight": 700,
+   "style": "normal",
+   "file": "syncopate-latin-700-normal.ttf",
+   "postscript": "Syncopate-Bold"
+  },
+  {
+   "family": "Syne",
+   "weight": 700,
+   "style": "normal",
+   "file": "syne-latin-700-normal.ttf",
+   "postscript": "Syne-Bold"
+  },
+  {
+   "family": "Syne",
+   "weight": 800,
+   "style": "normal",
+   "file": "syne-latin-800-normal.ttf",
+   "postscript": "Syne-ExtraBold"
+  },
+  {
+   "family": "Uncial Antiqua",
+   "weight": 400,
+   "style": "normal",
+   "file": "uncial-antiqua-latin-400-normal.ttf",
+   "postscript": "UncialAntiqua-Regular"
+  },
+  {
+   "family": "UnifrakturMaguntia",
+   "weight": 400,
+   "style": "normal",
+   "file": "unifrakturmaguntia-latin-400-normal.ttf",
+   "postscript": "UnifrakturMaguntia"
+  },
+  {
+   "family": "Work Sans",
+   "weight": 400,
+   "style": "normal",
+   "file": "work-sans-latin-400-normal.ttf",
+   "postscript": "WorkSans-Regular"
+  },
+  {
+   "family": "Work Sans",
+   "weight": 500,
+   "style": "normal",
+   "file": "work-sans-latin-500-normal.ttf",
+   "postscript": "WorkSans-Medium"
+  },
+  {
+   "family": "Work Sans",
+   "weight": 600,
+   "style": "normal",
+   "file": "work-sans-latin-600-normal.ttf",
+   "postscript": "WorkSans-SemiBold"
+  },
+  {
+   "family": "Work Sans",
+   "weight": 800,
+   "style": "normal",
+   "file": "work-sans-latin-800-normal.ttf",
+   "postscript": "WorkSans-ExtraBold"
+  },
+  {
+   "family": "Zen Kaku Gothic New",
+   "weight": 400,
+   "style": "normal",
+   "file": "zen-kaku-gothic-new-latin-400-normal.ttf",
+   "postscript": "ZenKakuGothicNew-Regular"
+  },
+  {
+   "family": "Zen Kaku Gothic New",
+   "weight": 500,
+   "style": "normal",
+   "file": "zen-kaku-gothic-new-latin-500-normal.ttf",
+   "postscript": "ZenKakuGothicNew-Medium"
+  },
+  {
+   "family": "Zen Kaku Gothic New",
+   "weight": 700,
+   "style": "normal",
+   "file": "zen-kaku-gothic-new-latin-700-normal.ttf",
+   "postscript": "ZenKakuGothicNew-Bold"
+  },
+  {
+   "family": "Zen Old Mincho",
+   "weight": 700,
+   "style": "normal",
+   "file": "zen-old-mincho-latin-700-normal.ttf",
+   "postscript": "ZenOldMincho-Bold"
+  },
+  {
+   "family": "Zen Old Mincho",
+   "weight": 900,
+   "style": "normal",
+   "file": "zen-old-mincho-latin-900-normal.ttf",
+   "postscript": "ZenOldMincho-Black"
+  }
+ ],
+ "worlds": [
+  {
+   "world": 0,
+   "name": "Backyard Sandbox",
+   "theme": "bauhaus",
+   "movement": "Bauhaus",
+   "years": "1919–1933",
+   "dark": false,
+   "status": "#151515",
+   "tokens": {
+    "bg": "#efe8da",
+    "surface": "#f8f4ea",
+    "fg": "#151515",
+    "muted": "#6b655a",
+    "rule": "rgba(21,21,21,.18)",
+    "scrim": "rgba(21,21,21,.4)",
+    "accent": "#d6392b",
+    "on-accent": "#fff",
+    "a2": "#1f4f9e",
+    "a3": "#f3b61f",
+    "display": "'Jost',system-ui,sans-serif",
+    "body": "'Jost',system-ui,sans-serif",
+    "label": "'Jost',system-ui,sans-serif",
+    "h-weight": "800",
+    "h-case": "uppercase",
+    "h-track": "-.02em",
+    "l-track": ".18em",
+    "l-weight": "600",
+    "radius": "0px",
+    "btn-radius": "0px",
+    "disc-r": "50%",
+    "side-r": "0px",
+    "ring": "#151515",
+    "ring-w": "3px",
+    "num-bg": "#151515",
+    "num-fg": "#efe8da",
+    "num-r": "0px",
+    "star": "#f3b61f",
+    "star-off": "rgba(21,21,21,.16)",
+    "gem": "#1f4f9e",
+    "road": "#151515",
+    "road-w": "5",
+    "done": "#d6392b",
+    "wc": "#d6392b",
+    "statusbar": "#efe8da"
+   },
+   "cv": {
+    "well": "#5c5a57",
+    "wellLine": "#535150",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#151515",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#151515",
+    "wall": [
+     21,
+     21,
+     21
+    ],
+    "empty": [
+     248,
+     244,
+     234
+    ],
+    "dirt": [
+     [
+      222,
+      212,
+      192
+     ],
+     [
+      216,
+      205,
+      184
+     ],
+     [
+      222,
+      212,
+      192
+     ]
+    ],
+    "rock": [
+     21,
+     21,
+     21
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 1,
+   "name": "Sunny Beach",
+   "theme": "pointillism",
+   "movement": "Pointillism",
+   "years": "1886–1910",
+   "dark": false,
+   "status": "#3d7cc9",
+   "tokens": {
+    "bg": "#f3efe4",
+    "surface": "#faf7f0",
+    "fg": "#2c2a3a",
+    "muted": "#7c7488",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#e8735a",
+    "on-accent": "#fff",
+    "a2": "#3d7cc9",
+    "a3": "#f2c94c",
+    "display": "'Fraunces','Georgia',serif",
+    "body": "'Work Sans',system-ui,sans-serif",
+    "label": "'Work Sans',system-ui,sans-serif",
+    "h-weight": "800",
+    "h-case": "none",
+    "h-track": "-.01em",
+    "l-track": ".16em",
+    "l-weight": "600",
+    "radius": "18px",
+    "btn-radius": "999px",
+    "disc-r": "50%",
+    "side-r": "14px",
+    "ring": "#2c2a3a",
+    "ring-w": "2px",
+    "num-bg": "#3d7cc9",
+    "num-fg": "#fff",
+    "num-r": "999px",
+    "star": "#e8735a",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#3d7cc9",
+    "road": "#2c2a3a",
+    "road-w": "2",
+    "done": "#e8735a",
+    "wc": "#e8735a",
+    "statusbar": "#f3efe4"
+   },
+   "cv": {
+    "well": "#8b8577",
+    "wellLine": "#827c6e",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#2c2a3a",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#2c2a3a",
+    "wall": [
+     44,
+     42,
+     58
+    ],
+    "empty": [
+     250,
+     247,
+     240
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 2,
+   "name": "Desert Canyon",
+   "theme": "wpa",
+   "movement": "WPA park posters",
+   "years": "1935–1943",
+   "dark": false,
+   "status": "#2a5d67",
+   "tokens": {
+    "bg": "#f4e4c1",
+    "surface": "#f8ecd2",
+    "fg": "#3b2a26",
+    "muted": "#8a6f5c",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#c8553d",
+    "on-accent": "#f4e4c1",
+    "a2": "#2a5d67",
+    "a3": "#e88d3a",
+    "display": "'Oswald','Arial Narrow',sans-serif",
+    "body": "'Libre Franklin',system-ui,sans-serif",
+    "label": "'Libre Franklin',system-ui,sans-serif",
+    "h-weight": "700",
+    "h-case": "uppercase",
+    "h-track": ".02em",
+    "l-track": ".2em",
+    "l-weight": "600",
+    "radius": "4px",
+    "btn-radius": "4px",
+    "disc-r": "50%",
+    "side-r": "4px",
+    "ring": "#3b2a26",
+    "ring-w": "3px",
+    "num-bg": "#2a5d67",
+    "num-fg": "#f4e4c1",
+    "num-r": "3px",
+    "star": "#c8553d",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2a5d67",
+    "road": "#3b2a26",
+    "road-w": "4",
+    "done": "#c8553d",
+    "wc": "#c8553d",
+    "statusbar": "#f4e4c1"
+   },
+   "cv": {
+    "well": "#5d5a5f",
+    "wellLine": "#545157",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#3b2a26",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#3b2a26",
+    "wall": [
+     59,
+     42,
+     38
+    ],
+    "empty": [
+     248,
+     236,
+     210
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 3,
+   "name": "Rocky Mountains",
+   "theme": "ukiyoe",
+   "movement": "Ukiyo-e",
+   "years": "1600s–1860s",
+   "dark": false,
+   "status": "#1d3c6e",
+   "tokens": {
+    "bg": "#efe3c8",
+    "surface": "#f7eedb",
+    "fg": "#1f1a17",
+    "muted": "#7a6a55",
+    "rule": "rgba(31,26,23,.16)",
+    "scrim": "rgba(29,60,110,.35)",
+    "accent": "#b8392b",
+    "on-accent": "#f7eedb",
+    "a2": "#1d3c6e",
+    "a3": "#d9a441",
+    "display": "'Shippori Mincho B1','Hiragino Mincho ProN','Times New Roman',serif",
+    "body": "'Zen Kaku Gothic New',system-ui,sans-serif",
+    "label": "'Zen Kaku Gothic New',system-ui,sans-serif",
+    "h-weight": "800",
+    "h-case": "none",
+    "h-track": ".01em",
+    "l-track": ".22em",
+    "l-weight": "700",
+    "radius": "3px",
+    "btn-radius": "3px",
+    "disc-r": "50%",
+    "side-r": "3px",
+    "ring": "#1f1a17",
+    "ring-w": "2px",
+    "num-bg": "#b8392b",
+    "num-fg": "#f7eedb",
+    "num-r": "2px",
+    "star": "#b8392b",
+    "star-off": "rgba(31,26,23,.18)",
+    "gem": "#1d3c6e",
+    "road": "#1f1a17",
+    "road-w": "3",
+    "done": "#b8392b",
+    "wc": "#1d3c6e",
+    "statusbar": "#efe3c8"
+   },
+   "cv": {
+    "well": "#857868",
+    "wellLine": "#7b6f60",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1f1a17",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#1f1a17",
+    "wall": [
+     31,
+     26,
+     23
+    ],
+    "empty": [
+     247,
+     238,
+     219
+    ],
+    "dirt": [
+     [
+      230,
+      211,
+      171
+     ],
+     [
+      224,
+      204,
+      163
+     ],
+     [
+      230,
+      211,
+      171
+     ]
+    ],
+    "rock": [
+     29,
+     60,
+     110
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 4,
+   "name": "Under the Sea",
+   "theme": "cutouts",
+   "movement": "Matisse cut-outs",
+   "years": "1943–1954",
+   "dark": false,
+   "status": "#1f3fbf",
+   "tokens": {
+    "bg": "#f7f2e7",
+    "surface": "#fffdf7",
+    "fg": "#1b1b1f",
+    "muted": "#6f6a76",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#1f3fbf",
+    "on-accent": "#fff",
+    "a2": "#f0798a",
+    "a3": "#f6d23a",
+    "display": "'DM Serif Display','Georgia',serif",
+    "body": "'Karla',system-ui,sans-serif",
+    "label": "'Karla',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": "0",
+    "l-track": ".16em",
+    "l-weight": "600",
+    "radius": "22px 6px 22px 6px",
+    "btn-radius": "999px",
+    "disc-r": "46% 54% 50% 50% / 52% 46% 54% 48%",
+    "side-r": "18px 4px 18px 4px",
+    "ring": "#1f3fbf",
+    "ring-w": "3px",
+    "num-bg": "#f0798a",
+    "num-fg": "#fff",
+    "num-r": "999px",
+    "star": "#f08a24",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#f0798a",
+    "road": "#1f3fbf",
+    "road-w": "3",
+    "done": "#f0798a",
+    "wc": "#1f3fbf",
+    "statusbar": "#f7f2e7"
+   },
+   "cv": {
+    "well": "#6f6a64",
+    "wellLine": "#66615c",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1f3fbf",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#1b1b1f",
+    "wall": [
+     31,
+     63,
+     191
+    ],
+    "empty": [
+     255,
+     253,
+     247
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 5,
+   "name": "Outer Space",
+   "theme": "atomic",
+   "movement": "Atomic Age",
+   "years": "1945–1965",
+   "dark": true,
+   "status": "#1c2b44",
+   "tokens": {
+    "bg": "#1c2b44",
+    "surface": "#25375a",
+    "fg": "#f2ead8",
+    "muted": "#a7b0bf",
+    "rule": "rgba(255,255,255,.16)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#f26b3a",
+    "on-accent": "#fff",
+    "a2": "#3fb5a8",
+    "a3": "#e8b23a",
+    "display": "'Righteous','Futura',sans-serif",
+    "body": "'Nunito',system-ui,sans-serif",
+    "label": "'Nunito',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": "0",
+    "l-track": ".18em",
+    "l-weight": "600",
+    "radius": "20px",
+    "btn-radius": "999px",
+    "disc-r": "50%",
+    "side-r": "14px",
+    "ring": "#3fb5a8",
+    "ring-w": "3px",
+    "num-bg": "#e8b23a",
+    "num-fg": "#1c2b44",
+    "num-r": "999px",
+    "star": "#e8b23a",
+    "star-off": "rgba(255,255,255,.16)",
+    "gem": "#3fb5a8",
+    "road": "#3fb5a8",
+    "road-w": "2",
+    "done": "#f26b3a",
+    "wc": "#f26b3a",
+    "statusbar": "#1c2b44"
+   },
+   "cv": {
+    "well": "#5b6470",
+    "wellLine": "#535b66",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#3fb5a8",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#f2ead8",
+    "wall": [
+     63,
+     181,
+     168
+    ],
+    "empty": [
+     37,
+     55,
+     90
+    ],
+    "dirt": [
+     [
+      46,
+      66,
+      100
+     ],
+     [
+      42,
+      61,
+      94
+     ],
+     [
+      46,
+      66,
+      100
+     ]
+    ],
+    "rock": [
+     63,
+     181,
+     168
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 6,
+   "name": "Farmyard",
+   "theme": "folk",
+   "movement": "American folk art",
+   "years": "1750s–1900s",
+   "dark": false,
+   "status": "#a8322d",
+   "tokens": {
+    "bg": "#efe6d2",
+    "surface": "#fbf6ea",
+    "fg": "#262220",
+    "muted": "#7a6c5c",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#a8322d",
+    "on-accent": "#fbf6ea",
+    "a2": "#2b3d63",
+    "a3": "#d9a441",
+    "display": "'IM Fell English','Georgia',serif",
+    "body": "'Lora','Georgia',serif",
+    "label": "'Lora','Georgia',serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": "0",
+    "l-track": ".18em",
+    "l-weight": "600",
+    "radius": "6px",
+    "btn-radius": "6px",
+    "disc-r": "50%",
+    "side-r": "6px",
+    "ring": "#262220",
+    "ring-w": "2px",
+    "num-bg": "#a8322d",
+    "num-fg": "#fbf6ea",
+    "num-r": "50%",
+    "star": "#a8322d",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2b3d63",
+    "road": "#262220",
+    "road-w": "2",
+    "done": "#a8322d",
+    "wc": "#a8322d",
+    "statusbar": "#efe6d2"
+   },
+   "cv": {
+    "well": "#8a8580",
+    "wellLine": "#817c77",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#262220",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#262220",
+    "wall": [
+     38,
+     34,
+     32
+    ],
+    "empty": [
+     251,
+     246,
+     234
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 7,
+   "name": "Jungle",
+   "theme": "naive",
+   "movement": "Naïve art",
+   "years": "1885–1910",
+   "dark": true,
+   "status": "#1f3d2b",
+   "tokens": {
+    "bg": "#1f3d2b",
+    "surface": "#28492f",
+    "fg": "#f1e4c2",
+    "muted": "#b6bd98",
+    "rule": "rgba(255,255,255,.16)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#e2742d",
+    "on-accent": "#12140e",
+    "a2": "#8fbf5a",
+    "a3": "#c8402e",
+    "display": "'Playfair Display','Georgia',serif",
+    "body": "'Source Sans 3',system-ui,sans-serif",
+    "label": "'Source Sans 3',system-ui,sans-serif",
+    "h-weight": "800",
+    "h-case": "none",
+    "h-track": "0",
+    "l-track": ".16em",
+    "l-weight": "600",
+    "radius": "14px",
+    "btn-radius": "999px",
+    "disc-r": "50%",
+    "side-r": "12px",
+    "ring": "#f1e4c2",
+    "ring-w": "2px",
+    "num-bg": "#e2742d",
+    "num-fg": "#12140e",
+    "num-r": "999px",
+    "star": "#e2742d",
+    "star-off": "rgba(255,255,255,.16)",
+    "gem": "#8fbf5a",
+    "road": "#f1e4c2",
+    "road-w": "2",
+    "done": "#e2742d",
+    "wc": "#e2742d",
+    "statusbar": "#1f3d2b"
+   },
+   "cv": {
+    "well": "#6b6a62",
+    "wellLine": "#62615a",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#12140e",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#f1e4c2",
+    "wall": [
+     18,
+     20,
+     14
+    ],
+    "empty": [
+     40,
+     73,
+     47
+    ],
+    "dirt": [
+     [
+      50,
+      82,
+      56
+     ],
+     [
+      46,
+      77,
+      52
+     ],
+     [
+      50,
+      82,
+      56
+     ]
+    ],
+    "rock": [
+     18,
+     20,
+     14
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 8,
+   "name": "Frozen North",
+   "theme": "scandi",
+   "movement": "Scandinavian Modern",
+   "years": "1950s–1970s",
+   "dark": false,
+   "status": "#1f4e5f",
+   "tokens": {
+    "bg": "#f4f4ef",
+    "surface": "#ffffff",
+    "fg": "#2b2b2b",
+    "muted": "#7a7f84",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#d64545",
+    "on-accent": "#fff",
+    "a2": "#2c5aa0",
+    "a3": "#e8b23a",
+    "display": "'Manrope',system-ui,sans-serif",
+    "body": "'Manrope',system-ui,sans-serif",
+    "label": "'Manrope',system-ui,sans-serif",
+    "h-weight": "800",
+    "h-case": "none",
+    "h-track": "-.02em",
+    "l-track": ".16em",
+    "l-weight": "600",
+    "radius": "24px",
+    "btn-radius": "999px",
+    "disc-r": "50%",
+    "side-r": "16px",
+    "ring": "#1f4e5f",
+    "ring-w": "3px",
+    "num-bg": "#1f4e5f",
+    "num-fg": "#fff",
+    "num-r": "999px",
+    "star": "#d64545",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2c5aa0",
+    "road": "#1f4e5f",
+    "road-w": "3",
+    "done": "#d64545",
+    "wc": "#d64545",
+    "statusbar": "#f4f4ef"
+   },
+   "cv": {
+    "well": "#8c9196",
+    "wellLine": "#83888d",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1f4e5f",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#2b2b2b",
+    "wall": [
+     31,
+     78,
+     95
+    ],
+    "empty": [
+     255,
+     255,
+     255
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 9,
+   "name": "Candy Land",
+   "theme": "memphis",
+   "movement": "Memphis Design",
+   "years": "1981–1988",
+   "dark": false,
+   "status": "#1a1a1a",
+   "tokens": {
+    "bg": "#fffaf2",
+    "surface": "#ffffff",
+    "fg": "#1a1a1a",
+    "muted": "#6c6772",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#ff8fb1",
+    "on-accent": "#1a1a1a",
+    "a2": "#3a5bd9",
+    "a3": "#ffd23f",
+    "display": "'Rubik Mono One','Arial Black',sans-serif",
+    "body": "'Rubik',system-ui,sans-serif",
+    "label": "'Rubik',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "uppercase",
+    "h-track": "-.02em",
+    "l-track": ".14em",
+    "l-weight": "600",
+    "radius": "0px",
+    "btn-radius": "999px",
+    "disc-r": "50%",
+    "side-r": "0px",
+    "ring": "#1a1a1a",
+    "ring-w": "3px",
+    "num-bg": "#3a5bd9",
+    "num-fg": "#fff",
+    "num-r": "0px",
+    "star": "#ff8fb1",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#3a5bd9",
+    "road": "#1a1a1a",
+    "road-w": "3",
+    "done": "#ff8fb1",
+    "wc": "#ff8fb1",
+    "statusbar": "#fffaf2"
+   },
+   "cv": {
+    "well": "#8c8790",
+    "wellLine": "#837e87",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1a1a1a",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#1a1a1a",
+    "wall": [
+     26,
+     26,
+     26
+    ],
+    "empty": [
+     255,
+     255,
+     255
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 10,
+   "name": "Dino Valley",
+   "theme": "cave",
+   "movement": "Cave painting",
+   "years": "35,000–12,000 BCE",
+   "dark": false,
+   "status": "#6b4a32",
+   "tokens": {
+    "bg": "#d9b98a",
+    "surface": "#e6cba0",
+    "fg": "#2b211b",
+    "muted": "#7a5e44",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#a63c22",
+    "on-accent": "#efe0c4",
+    "a2": "#c8803a",
+    "a3": "#c8803a",
+    "display": "'Amatic SC','Marker Felt',sans-serif",
+    "body": "'Mulish',system-ui,sans-serif",
+    "label": "'Mulish',system-ui,sans-serif",
+    "h-weight": "700",
+    "h-case": "none",
+    "h-track": ".02em",
+    "l-track": ".16em",
+    "l-weight": "600",
+    "radius": "16px 10px 18px 8px",
+    "btn-radius": "999px",
+    "disc-r": "48% 52% 46% 54% / 54% 46% 52% 48%",
+    "side-r": "12px 6px 14px 4px",
+    "ring": "#2b211b",
+    "ring-w": "2px",
+    "num-bg": "#a63c22",
+    "num-fg": "#efe0c4",
+    "num-r": "999px",
+    "star": "#a63c22",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#c8803a",
+    "road": "#2b211b",
+    "road-w": "2",
+    "done": "#a63c22",
+    "wc": "#a63c22",
+    "statusbar": "#d9b98a"
+   },
+   "cv": {
+    "well": "#7b7672",
+    "wellLine": "#726d69",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#2b211b",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#2b211b",
+    "wall": [
+     43,
+     33,
+     27
+    ],
+    "empty": [
+     230,
+     203,
+     160
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 11,
+   "name": "Enchanted Forest",
+   "theme": "nouveau",
+   "movement": "Art Nouveau",
+   "years": "1890–1910",
+   "dark": false,
+   "status": "#3a6b6b",
+   "tokens": {
+    "bg": "#efe3c8",
+    "surface": "#f6ecd6",
+    "fg": "#3a2a22",
+    "muted": "#7a6a58",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#3a6b6b",
+    "on-accent": "#efe3c8",
+    "a2": "#6b3a5a",
+    "a3": "#c9a24a",
+    "display": "'Federo','Copperplate',serif",
+    "body": "'Cormorant Garamond','Georgia',serif",
+    "label": "'Cormorant Garamond','Georgia',serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": ".04em",
+    "l-track": ".22em",
+    "l-weight": "600",
+    "radius": "40px 40px 8px 8px",
+    "btn-radius": "999px",
+    "disc-r": "50%",
+    "side-r": "24px 24px 4px 4px",
+    "ring": "#c9a24a",
+    "ring-w": "2px",
+    "num-bg": "#3a6b6b",
+    "num-fg": "#efe3c8",
+    "num-r": "999px",
+    "star": "#c9a24a",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#6b3a5a",
+    "road": "#5a6b3a",
+    "road-w": "2",
+    "done": "#c98a7a",
+    "wc": "#3a6b6b",
+    "statusbar": "#efe3c8"
+   },
+   "cv": {
+    "well": "#8a8680",
+    "wellLine": "#817d77",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#3a2a22",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#3a2a22",
+    "wall": [
+     58,
+     42,
+     34
+    ],
+    "empty": [
+     246,
+     236,
+     214
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 12,
+   "name": "Haunted Hollow",
+   "theme": "woodcut",
+   "movement": "Expressionist woodcut",
+   "years": "1905–1925",
+   "dark": true,
+   "status": "#141414",
+   "tokens": {
+    "bg": "#141414",
+    "surface": "#222120",
+    "fg": "#ece6d8",
+    "muted": "#a39d92",
+    "rule": "rgba(255,255,255,.16)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#e07a2a",
+    "on-accent": "#141414",
+    "a2": "#a8322d",
+    "a3": "#e07a2a",
+    "display": "'UnifrakturMaguntia','Old English Text MT',serif",
+    "body": "'IBM Plex Sans Condensed',system-ui,sans-serif",
+    "label": "'IBM Plex Sans Condensed',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": ".01em",
+    "l-track": ".2em",
+    "l-weight": "600",
+    "radius": "2px",
+    "btn-radius": "2px",
+    "disc-r": "42% 58% 38% 62% / 56% 40% 60% 44%",
+    "side-r": "2px",
+    "ring": "#ece6d8",
+    "ring-w": "3px",
+    "num-bg": "#ece6d8",
+    "num-fg": "#141414",
+    "num-r": "0px",
+    "star": "#e07a2a",
+    "star-off": "rgba(255,255,255,.16)",
+    "gem": "#a8322d",
+    "road": "#ece6d8",
+    "road-w": "2",
+    "done": "#e07a2a",
+    "wc": "#e07a2a",
+    "statusbar": "#141414"
+   },
+   "cv": {
+    "well": "#4a4743",
+    "wellLine": "#423f3b",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#ece6d8",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#ece6d8",
+    "wall": [
+     236,
+     230,
+     216
+    ],
+    "empty": [
+     34,
+     33,
+     32
+    ],
+    "dirt": [
+     [
+      44,
+      42,
+      40
+     ],
+     [
+      40,
+      38,
+      36
+     ],
+     [
+      44,
+      42,
+      40
+     ]
+    ],
+    "rock": [
+     236,
+     230,
+     216
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 13,
+   "name": "Pirate Cove",
+   "theme": "chart",
+   "movement": "Engraved sea charts",
+   "years": "1550–1750",
+   "dark": false,
+   "status": "#4a3424",
+   "tokens": {
+    "bg": "#e9d8b4",
+    "surface": "#f1e4c6",
+    "fg": "#2e2016",
+    "muted": "#7a6248",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#a8402d",
+    "on-accent": "#e9d8b4",
+    "a2": "#4f7a82",
+    "a3": "#c9a24a",
+    "display": "'Pirata One','Old English Text MT',serif",
+    "body": "'Old Standard TT','Georgia',serif",
+    "label": "'Old Standard TT','Georgia',serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": ".02em",
+    "l-track": ".2em",
+    "l-weight": "600",
+    "radius": "4px",
+    "btn-radius": "4px",
+    "disc-r": "50%",
+    "side-r": "3px",
+    "ring": "#4a3424",
+    "ring-w": "2px",
+    "num-bg": "#a8402d",
+    "num-fg": "#e9d8b4",
+    "num-r": "50%",
+    "star": "#a8402d",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#4f7a82",
+    "road": "#4a3424",
+    "road-w": "2",
+    "done": "#a8402d",
+    "wc": "#a8402d",
+    "statusbar": "#e9d8b4"
+   },
+   "cv": {
+    "well": "#7a7670",
+    "wellLine": "#716d67",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#4a3424",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#2e2016",
+    "wall": [
+     74,
+     52,
+     36
+    ],
+    "empty": [
+     241,
+     228,
+     198
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 14,
+   "name": "Toy Box",
+   "theme": "destijl",
+   "movement": "De Stijl",
+   "years": "1917–1931",
+   "dark": false,
+   "status": "#141414",
+   "tokens": {
+    "bg": "#f4f1e8",
+    "surface": "#ffffff",
+    "fg": "#141414",
+    "muted": "#5b5850",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#d42a20",
+    "on-accent": "#ffffff",
+    "a2": "#1f4e9c",
+    "a3": "#f4c21b",
+    "display": "'Bungee','Arial Black',sans-serif",
+    "body": "'Work Sans',system-ui,sans-serif",
+    "label": "'Work Sans',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "uppercase",
+    "h-track": ".02em",
+    "l-track": ".18em",
+    "l-weight": "600",
+    "radius": "0px",
+    "btn-radius": "0px",
+    "disc-r": "0px",
+    "side-r": "0px",
+    "ring": "#141414",
+    "ring-w": "4px",
+    "num-bg": "#f4c21b",
+    "num-fg": "#141414",
+    "num-r": "0px",
+    "star": "#d42a20",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#1f4e9c",
+    "road": "#141414",
+    "road-w": "5",
+    "done": "#1f4e9c",
+    "wc": "#d42a20",
+    "statusbar": "#f4f1e8"
+   },
+   "cv": {
+    "well": "#6e6c68",
+    "wellLine": "#64625e",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#141414",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#141414",
+    "wall": [
+     20,
+     20,
+     20
+    ],
+    "empty": [
+     244,
+     241,
+     232
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 15,
+   "name": "Castle Kingdom",
+   "theme": "manuscript",
+   "movement": "Illuminated manuscript",
+   "years": "1100–1500",
+   "dark": false,
+   "status": "#2a1d14",
+   "tokens": {
+    "bg": "#efe2c2",
+    "surface": "#f6ecd3",
+    "fg": "#2a1d14",
+    "muted": "#7a634a",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#c8371e",
+    "on-accent": "#fbf6ea",
+    "a2": "#2a4a9a",
+    "a3": "#d9a92b",
+    "display": "'Uncial Antiqua','Papyrus',serif",
+    "body": "'EB Garamond','Garamond',serif",
+    "label": "'EB Garamond','Garamond',serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": ".02em",
+    "l-track": ".16em",
+    "l-weight": "600",
+    "radius": "3px",
+    "btn-radius": "3px",
+    "disc-r": "50%",
+    "side-r": "3px",
+    "ring": "#d9a92b",
+    "ring-w": "3px",
+    "num-bg": "#2a4a9a",
+    "num-fg": "#fbf6ea",
+    "num-r": "2px",
+    "star": "#c8371e",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2a4a9a",
+    "road": "#c8371e",
+    "road-w": "2",
+    "done": "#d9a92b",
+    "wc": "#c8371e",
+    "statusbar": "#efe2c2"
+   },
+   "cv": {
+    "well": "#6b5f50",
+    "wellLine": "#625747",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#2a1d14",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#2a1d14",
+    "wall": [
+     42,
+     29,
+     20
+    ],
+    "empty": [
+     239,
+     226,
+     194
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 16,
+   "name": "Volcano Island",
+   "theme": "fauve",
+   "movement": "Fauvism",
+   "years": "1905–1910",
+   "dark": false,
+   "status": "#2b1f3a",
+   "tokens": {
+    "bg": "#f9d9c4",
+    "surface": "#fde9da",
+    "fg": "#2b1f3a",
+    "muted": "#7a4a5a",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#e8457a",
+    "on-accent": "#ffffff",
+    "a2": "#2459c4",
+    "a3": "#1f9e6e",
+    "display": "'Caveat Brush','Marker Felt',cursive",
+    "body": "'Karla',system-ui,sans-serif",
+    "label": "'Karla',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": ".01em",
+    "l-track": ".14em",
+    "l-weight": "600",
+    "radius": "22px 14px 26px 12px",
+    "btn-radius": "18px 10px 20px 8px",
+    "disc-r": "46% 54% 50% 50% / 52% 46% 54% 48%",
+    "side-r": "16px 8px 18px 6px",
+    "ring": "#2459c4",
+    "ring-w": "3px",
+    "num-bg": "#f27b21",
+    "num-fg": "#2b1f3a",
+    "num-r": "40% 60% 50% 50%",
+    "star": "#e8457a",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2459c4",
+    "road": "#6a3fa0",
+    "road-w": "4",
+    "done": "#1f9e6e",
+    "wc": "#e8457a",
+    "statusbar": "#f9d9c4"
+   },
+   "cv": {
+    "well": "#6e6077",
+    "wellLine": "#65576e",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#2b1f3a",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#2b1f3a",
+    "wall": [
+     43,
+     31,
+     58
+    ],
+    "empty": [
+     253,
+     233,
+     218
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 17,
+   "name": "Big City",
+   "theme": "deco",
+   "movement": "Art Deco",
+   "years": "1920s–1930s",
+   "dark": false,
+   "status": "#0f1420",
+   "tokens": {
+    "bg": "#0f1420",
+    "surface": "#182031",
+    "fg": "#efe3c4",
+    "muted": "#a59a80",
+    "rule": "rgba(201,162,74,.3)",
+    "scrim": "rgba(5,7,12,.6)",
+    "accent": "#c9a24a",
+    "on-accent": "#0f1420",
+    "a2": "#2f8f7b",
+    "a3": "#c45a6a",
+    "display": "'Limelight','Didot',serif",
+    "body": "'Josefin Sans',system-ui,sans-serif",
+    "label": "'Josefin Sans',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "uppercase",
+    "h-track": ".05em",
+    "l-track": ".26em",
+    "l-weight": "600",
+    "radius": "0px",
+    "btn-radius": "0px",
+    "disc-r": "50%",
+    "side-r": "0px",
+    "ring": "#c9a24a",
+    "ring-w": "2px",
+    "num-bg": "#c9a24a",
+    "num-fg": "#0f1420",
+    "num-r": "0px",
+    "star": "#c9a24a",
+    "star-off": "rgba(239,227,196,.18)",
+    "gem": "#4fc1a6",
+    "road": "#c9a24a",
+    "road-w": "2",
+    "done": "#efe3c4",
+    "wc": "#c9a24a",
+    "statusbar": "#0f1420"
+   },
+   "cv": {
+    "well": "#4a4a4a",
+    "wellLine": "#414141",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#c9a24a",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#efe3c4",
+    "wall": [
+     201,
+     162,
+     74
+    ],
+    "empty": [
+     24,
+     32,
+     49
+    ],
+    "dirt": [
+     [
+      40,
+      51,
+      74
+     ],
+     [
+      36,
+      46,
+      68
+     ],
+     [
+      40,
+      51,
+      74
+     ]
+    ],
+    "rock": [
+     201,
+     162,
+     74
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 18,
+   "name": "Sports Day",
+   "theme": "swiss",
+   "movement": "Swiss style · Munich 1972",
+   "years": "1950s–1972",
+   "dark": false,
+   "status": "#1d3a73",
+   "tokens": {
+    "bg": "#f2f4f5",
+    "surface": "#ffffff",
+    "fg": "#1d3a73",
+    "muted": "#6a7686",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#f08a24",
+    "on-accent": "#ffffff",
+    "a2": "#5aa9dd",
+    "a3": "#2f9a57",
+    "display": "'Inter Tight','Helvetica Neue',sans-serif",
+    "body": "'Inter',system-ui,sans-serif",
+    "label": "'Inter',system-ui,sans-serif",
+    "h-weight": "800",
+    "h-case": "lowercase",
+    "h-track": "-.035em",
+    "l-track": ".08em",
+    "l-weight": "600",
+    "radius": "0px",
+    "btn-radius": "0px",
+    "disc-r": "0px",
+    "side-r": "0px",
+    "ring": "#1d3a73",
+    "ring-w": "0px",
+    "num-bg": "#1d3a73",
+    "num-fg": "#ffffff",
+    "num-r": "0px",
+    "star": "#f08a24",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#5aa9dd",
+    "road": "#5aa9dd",
+    "road-w": "6",
+    "done": "#2f9a57",
+    "wc": "#f08a24",
+    "statusbar": "#f2f4f5"
+   },
+   "cv": {
+    "well": "#6f7a86",
+    "wellLine": "#66717d",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1d3a73",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#1d3a73",
+    "wall": [
+     29,
+     58,
+     115
+    ],
+    "empty": [
+     242,
+     244,
+     245
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 19,
+   "name": "Music Hall",
+   "theme": "psych",
+   "movement": "Psychedelic poster",
+   "years": "1965–1971",
+   "dark": false,
+   "status": "#2a1035",
+   "tokens": {
+    "bg": "#ffe9b8",
+    "surface": "#fff3d6",
+    "fg": "#2a1035",
+    "muted": "#7b4a6a",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#e6197a",
+    "on-accent": "#ffffff",
+    "a2": "#6b2fa8",
+    "a3": "#9fd62e",
+    "display": "'Shrikhand','Cooper Black',serif",
+    "body": "'Rubik',system-ui,sans-serif",
+    "label": "'Rubik',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": ".01em",
+    "l-track": ".16em",
+    "l-weight": "600",
+    "radius": "26px",
+    "btn-radius": "999px",
+    "disc-r": "50%",
+    "side-r": "40% 60% 50% 50%",
+    "ring": "#2a1035",
+    "ring-w": "4px",
+    "num-bg": "#9fd62e",
+    "num-fg": "#2a1035",
+    "num-r": "50%",
+    "star": "#e6197a",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#6b2fa8",
+    "road": "#6b2fa8",
+    "road-w": "5",
+    "done": "#e6197a",
+    "wc": "#e6197a",
+    "statusbar": "#ffe9b8"
+   },
+   "cv": {
+    "well": "#7a6474",
+    "wellLine": "#715b6b",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#2a1035",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#2a1035",
+    "wall": [
+     42,
+     16,
+     53
+    ],
+    "empty": [
+     255,
+     243,
+     214
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 20,
+   "name": "Bug Garden",
+   "theme": "morris",
+   "movement": "Arts and Crafts",
+   "years": "1860–1910",
+   "dark": true,
+   "status": "#3a2a1e",
+   "tokens": {
+    "bg": "#2e3a4f",
+    "surface": "#37455c",
+    "fg": "#efe4c8",
+    "muted": "#b9b49a",
+    "rule": "rgba(255,255,255,.16)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#c98f3a",
+    "on-accent": "#3a2a1e",
+    "a2": "#a8463a",
+    "a3": "#a9b47a",
+    "display": "'Cormorant Garamond','Garamond',serif",
+    "body": "'Lora',Georgia,serif",
+    "label": "'Lora',Georgia,serif",
+    "h-weight": "700",
+    "h-case": "none",
+    "h-track": ".01em",
+    "l-track": ".18em",
+    "l-weight": "600",
+    "radius": "6px",
+    "btn-radius": "6px",
+    "disc-r": "50%",
+    "side-r": "8px",
+    "ring": "#c98f3a",
+    "ring-w": "3px",
+    "num-bg": "#a8463a",
+    "num-fg": "#efe4c8",
+    "num-r": "50%",
+    "star": "#c98f3a",
+    "star-off": "rgba(255,255,255,.16)",
+    "gem": "#a8463a",
+    "road": "#a9b47a",
+    "road-w": "2",
+    "done": "#c98f3a",
+    "wc": "#c98f3a",
+    "statusbar": "#2e3a4f"
+   },
+   "cv": {
+    "well": "#68645c",
+    "wellLine": "#5f5b53",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#efe4c8",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#efe4c8",
+    "wall": [
+     239,
+     228,
+     200
+    ],
+    "empty": [
+     55,
+     69,
+     92
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 21,
+   "name": "Kitchen",
+   "theme": "pop",
+   "movement": "Pop Art",
+   "years": "1955–1970",
+   "dark": false,
+   "status": "#141414",
+   "tokens": {
+    "bg": "#fff6e0",
+    "surface": "#ffffff",
+    "fg": "#141414",
+    "muted": "#5d5850",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#e8262a",
+    "on-accent": "#ffffff",
+    "a2": "#1e88d8",
+    "a3": "#ffde17",
+    "display": "'Bangers','Impact',sans-serif",
+    "body": "'Rubik',system-ui,sans-serif",
+    "label": "'Rubik',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "uppercase",
+    "h-track": ".04em",
+    "l-track": ".12em",
+    "l-weight": "600",
+    "radius": "4px",
+    "btn-radius": "4px",
+    "disc-r": "50%",
+    "side-r": "4px",
+    "ring": "#141414",
+    "ring-w": "4px",
+    "num-bg": "#ffde17",
+    "num-fg": "#141414",
+    "num-r": "50%",
+    "star": "#e8262a",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#1e88d8",
+    "road": "#141414",
+    "road-w": "4",
+    "done": "#e8262a",
+    "wc": "#e8262a",
+    "statusbar": "#fff6e0"
+   },
+   "cv": {
+    "well": "#76716c",
+    "wellLine": "#6d6863",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#141414",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#141414",
+    "wall": [
+     20,
+     20,
+     20
+    ],
+    "empty": [
+     255,
+     246,
+     224
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 22,
+   "name": "Robot Factory",
+   "theme": "futurism",
+   "movement": "Futurism",
+   "years": "1909–1930",
+   "dark": false,
+   "status": "#1b1b1f",
+   "tokens": {
+    "bg": "#efe6d2",
+    "surface": "#f7f1e3",
+    "fg": "#1b1b1f",
+    "muted": "#625e57",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#c62d1f",
+    "on-accent": "#ffffff",
+    "a2": "#5c6f86",
+    "a3": "#ee7b22",
+    "display": "'Big Shoulders Display','Impact',sans-serif",
+    "body": "'Barlow',system-ui,sans-serif",
+    "label": "'Barlow',system-ui,sans-serif",
+    "h-weight": "900",
+    "h-case": "uppercase",
+    "h-track": ".02em",
+    "l-track": ".2em",
+    "l-weight": "600",
+    "radius": "0px",
+    "btn-radius": "0px",
+    "disc-r": "50%",
+    "side-r": "0px",
+    "ring": "#1b1b1f",
+    "ring-w": "3px",
+    "num-bg": "#c62d1f",
+    "num-fg": "#ffffff",
+    "num-r": "0px",
+    "star": "#ee7b22",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#5c6f86",
+    "road": "#1b1b1f",
+    "road-w": "3",
+    "done": "#c62d1f",
+    "wc": "#c62d1f",
+    "statusbar": "#efe6d2"
+   },
+   "cv": {
+    "well": "#757068",
+    "wellLine": "#6c675f",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1b1b1f",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#1b1b1f",
+    "wall": [
+     27,
+     27,
+     31
+    ],
+    "empty": [
+     239,
+     230,
+     210
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 23,
+   "name": "Big Top Circus",
+   "theme": "belle",
+   "movement": "Belle Époque poster",
+   "years": "1880–1914",
+   "dark": false,
+   "status": "#1d1a17",
+   "tokens": {
+    "bg": "#f3e4c0",
+    "surface": "#f8edd3",
+    "fg": "#1d1a17",
+    "muted": "#6e5f48",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#d0342c",
+    "on-accent": "#f3e4c0",
+    "a2": "#3e5f8a",
+    "a3": "#f1a12d",
+    "display": "'Abril Fatface','Didot',serif",
+    "body": "'Libre Franklin',system-ui,sans-serif",
+    "label": "'Libre Franklin',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": ".01em",
+    "l-track": ".16em",
+    "l-weight": "600",
+    "radius": "10px",
+    "btn-radius": "999px",
+    "disc-r": "50%",
+    "side-r": "10px",
+    "ring": "#1d1a17",
+    "ring-w": "2px",
+    "num-bg": "#d0342c",
+    "num-fg": "#f3e4c0",
+    "num-r": "50%",
+    "star": "#d0342c",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#3e5f8a",
+    "road": "#1d1a17",
+    "road-w": "2",
+    "done": "#d0342c",
+    "wc": "#d0342c",
+    "statusbar": "#f3e4c0"
+   },
+   "cv": {
+    "well": "#76685a",
+    "wellLine": "#6d5f51",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1d1a17",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#1d1a17",
+    "wall": [
+     29,
+     26,
+     23
+    ],
+    "empty": [
+     248,
+     237,
+     211
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 24,
+   "name": "Holiday Village",
+   "theme": "victorian",
+   "movement": "Victorian chromolithograph",
+   "years": "1860–1900",
+   "dark": true,
+   "status": "#1f2a45",
+   "tokens": {
+    "bg": "#9e1b22",
+    "surface": "#87171d",
+    "fg": "#f4e8cf",
+    "muted": "#e2c7a6",
+    "rule": "rgba(255,255,255,.16)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#d4a640",
+    "on-accent": "#1f2a45",
+    "a2": "#2f5a36",
+    "a3": "#1f2a45",
+    "display": "'Cinzel Decorative','Trajan Pro',serif",
+    "body": "'Old Standard TT',Georgia,serif",
+    "label": "'Old Standard TT',Georgia,serif",
+    "h-weight": "700",
+    "h-case": "none",
+    "h-track": ".02em",
+    "l-track": ".18em",
+    "l-weight": "600",
+    "radius": "8px",
+    "btn-radius": "999px",
+    "disc-r": "50% / 58%",
+    "side-r": "8px",
+    "ring": "#d4a640",
+    "ring-w": "3px",
+    "num-bg": "#2f5a36",
+    "num-fg": "#f4e8cf",
+    "num-r": "50%",
+    "star": "#d4a640",
+    "star-off": "rgba(255,255,255,.16)",
+    "gem": "#2f5a36",
+    "road": "#d4a640",
+    "road-w": "2",
+    "done": "#f4e8cf",
+    "wc": "#d4a640",
+    "statusbar": "#9e1b22"
+   },
+   "cv": {
+    "well": "#6a5a50",
+    "wellLine": "#615148",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#d4a640",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#f4e8cf",
+    "wall": [
+     212,
+     166,
+     64
+    ],
+    "empty": [
+     135,
+     23,
+     29
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 25,
+   "name": "Ancient Egypt",
+   "theme": "egypt",
+   "movement": "Egyptian tomb painting",
+   "years": "2600–1100 BCE",
+   "dark": false,
+   "status": "#1c1a18",
+   "tokens": {
+    "bg": "#e2c58f",
+    "surface": "#ead3a4",
+    "fg": "#1c1a18",
+    "muted": "#76603c",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#b5432b",
+    "on-accent": "#f3ead6",
+    "a2": "#2d6fa3",
+    "a3": "#3f8a62",
+    "display": "'Marcellus SC','Trajan Pro',serif",
+    "body": "'Nunito',system-ui,sans-serif",
+    "label": "'Nunito',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": ".06em",
+    "l-track": ".2em",
+    "l-weight": "600",
+    "radius": "2px",
+    "btn-radius": "2px",
+    "disc-r": "50%",
+    "side-r": "2px",
+    "ring": "#1c1a18",
+    "ring-w": "2px",
+    "num-bg": "#2d6fa3",
+    "num-fg": "#f3ead6",
+    "num-r": "2px",
+    "star": "#b5432b",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2d6fa3",
+    "road": "#2d6fa3",
+    "road-w": "3",
+    "done": "#b5432b",
+    "wc": "#b5432b",
+    "statusbar": "#e2c58f"
+   },
+   "cv": {
+    "well": "#7a6a52",
+    "wellLine": "#71614a",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1c1a18",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#1c1a18",
+    "wall": [
+     28,
+     26,
+     24
+    ],
+    "empty": [
+     234,
+     211,
+     164
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 26,
+   "name": "Cherry Blossom Garden",
+   "theme": "rinpa",
+   "movement": "Rinpa",
+   "years": "1600–1800",
+   "dark": false,
+   "status": "#1e1b18",
+   "tokens": {
+    "bg": "#d8b45a",
+    "surface": "#e2c477",
+    "fg": "#1e1b18",
+    "muted": "#6c5626",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#c0392b",
+    "on-accent": "#f5efe2",
+    "a2": "#2c4a8c",
+    "a3": "#2f6b4f",
+    "display": "'Zen Old Mincho','Hiragino Mincho ProN',serif",
+    "body": "'Zen Kaku Gothic New',system-ui,sans-serif",
+    "label": "'Zen Kaku Gothic New',system-ui,sans-serif",
+    "h-weight": "900",
+    "h-case": "none",
+    "h-track": ".02em",
+    "l-track": ".24em",
+    "l-weight": "600",
+    "radius": "2px",
+    "btn-radius": "2px",
+    "disc-r": "50%",
+    "side-r": "2px",
+    "ring": "#1e1b18",
+    "ring-w": "2px",
+    "num-bg": "#c0392b",
+    "num-fg": "#f5efe2",
+    "num-r": "50%",
+    "star": "#c0392b",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2c4a8c",
+    "road": "#1e1b18",
+    "road-w": "2",
+    "done": "#c0392b",
+    "wc": "#c0392b",
+    "statusbar": "#d8b45a"
+   },
+   "cv": {
+    "well": "#7b6a44",
+    "wellLine": "#72613c",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1e1b18",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#1e1b18",
+    "wall": [
+     30,
+     27,
+     24
+    ],
+    "empty": [
+     226,
+     196,
+     119
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 27,
+   "name": "Rainy Day",
+   "theme": "impression",
+   "movement": "Impressionism",
+   "years": "1867–1886",
+   "dark": false,
+   "status": "#4b4e7a",
+   "tokens": {
+    "bg": "#dfe2e6",
+    "surface": "#eceae4",
+    "fg": "#3a3c5a",
+    "muted": "#6e6f86",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#4b4e7a",
+    "on-accent": "#f4f2ec",
+    "a2": "#d98c8c",
+    "a3": "#8fb07a",
+    "display": "'Spectral','Georgia',serif",
+    "body": "'Karla',system-ui,sans-serif",
+    "label": "'Karla',system-ui,sans-serif",
+    "h-weight": "500",
+    "h-case": "none",
+    "h-track": ".005em",
+    "l-track": ".16em",
+    "l-weight": "600",
+    "radius": "18px",
+    "btn-radius": "999px",
+    "disc-r": "50%",
+    "side-r": "16px",
+    "ring": "#a99ccc",
+    "ring-w": "3px",
+    "num-bg": "#d98c8c",
+    "num-fg": "#ffffff",
+    "num-r": "50%",
+    "star": "#d98c8c",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#d98c8c",
+    "road": "#a99ccc",
+    "road-w": "4",
+    "done": "#4b4e7a",
+    "wc": "#4b4e7a",
+    "statusbar": "#dfe2e6"
+   },
+   "cv": {
+    "well": "#7c7a7e",
+    "wellLine": "#737175",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#4b4e7a",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#3a3c5a",
+    "wall": [
+     75,
+     78,
+     122
+    ],
+    "empty": [
+     236,
+     234,
+     228
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 28,
+   "name": "Things That Go",
+   "theme": "streamline",
+   "movement": "Streamline Moderne",
+   "years": "1930–1945",
+   "dark": false,
+   "status": "#1d2b44",
+   "tokens": {
+    "bg": "#efe7d4",
+    "surface": "#f6f0e2",
+    "fg": "#1d2b44",
+    "muted": "#5f6a73",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#d9533c",
+    "on-accent": "#ffffff",
+    "a2": "#1f5c63",
+    "a3": "#e0a93a",
+    "display": "'Syncopate','Futura',sans-serif",
+    "body": "'Jost',system-ui,sans-serif",
+    "label": "'Jost',system-ui,sans-serif",
+    "h-weight": "700",
+    "h-case": "uppercase",
+    "h-track": ".06em",
+    "l-track": ".24em",
+    "l-weight": "600",
+    "radius": "999px",
+    "btn-radius": "999px",
+    "disc-r": "50%",
+    "side-r": "22px",
+    "ring": "#1f5c63",
+    "ring-w": "3px",
+    "num-bg": "#1f5c63",
+    "num-fg": "#efe7d4",
+    "num-r": "999px",
+    "star": "#d9533c",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#1f5c63",
+    "road": "#1f5c63",
+    "road-w": "4",
+    "done": "#d9533c",
+    "wc": "#d9533c",
+    "statusbar": "#efe7d4"
+   },
+   "cv": {
+    "well": "#737a7c",
+    "wellLine": "#6a7173",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1d2b44",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#1d2b44",
+    "wall": [
+     29,
+     43,
+     68
+    ],
+    "empty": [
+     246,
+     240,
+     226
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 29,
+   "name": "Sky Islands",
+   "theme": "surreal",
+   "movement": "Surrealism",
+   "years": "1924–1950",
+   "dark": false,
+   "status": "#2a3550",
+   "tokens": {
+    "bg": "#7fa9d6",
+    "surface": "#eef0f2",
+    "fg": "#2a3550",
+    "muted": "#3e4c6c",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#b8382f",
+    "on-accent": "#ffffff",
+    "a2": "#4f7a45",
+    "a3": "#e9a46a",
+    "display": "'Bodoni Moda','Didot',serif",
+    "body": "'Source Sans 3',system-ui,sans-serif",
+    "label": "'Source Sans 3',system-ui,sans-serif",
+    "h-weight": "700",
+    "h-case": "none",
+    "h-track": "-.01em",
+    "l-track": ".2em",
+    "l-weight": "600",
+    "radius": "4px",
+    "btn-radius": "4px",
+    "disc-r": "50%",
+    "side-r": "4px",
+    "ring": "#f4f2ee",
+    "ring-w": "3px",
+    "num-bg": "#2a3550",
+    "num-fg": "#f4f2ee",
+    "num-r": "50%",
+    "star": "#b8382f",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#4f7a45",
+    "road": "#f4f2ee",
+    "road-w": "3",
+    "done": "#2a3550",
+    "wc": "#b8382f",
+    "statusbar": "#7fa9d6"
+   },
+   "cv": {
+    "well": "#6f7378",
+    "wellLine": "#666a6f",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#2a3550",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#2a3550",
+    "wall": [
+     42,
+     53,
+     80
+    ],
+    "empty": [
+     238,
+     240,
+     242
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 30,
+   "name": "Crystal Caves",
+   "theme": "cubism",
+   "movement": "Cubism",
+   "years": "1907–1921",
+   "dark": true,
+   "status": "#211c18",
+   "tokens": {
+    "bg": "#5e4630",
+    "surface": "#6a5139",
+    "fg": "#e8dcc0",
+    "muted": "#c9b897",
+    "rule": "rgba(255,255,255,.16)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#c9a35a",
+    "on-accent": "#211c18",
+    "a2": "#5f7186",
+    "a3": "#7d8450",
+    "display": "'Archivo Black','Arial Black',sans-serif",
+    "body": "'Archivo',system-ui,sans-serif",
+    "label": "'Archivo',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "uppercase",
+    "h-track": ".01em",
+    "l-track": ".18em",
+    "l-weight": "600",
+    "radius": "0px",
+    "btn-radius": "0px",
+    "disc-r": "0px",
+    "side-r": "0px",
+    "ring": "#211c18",
+    "ring-w": "3px",
+    "num-bg": "#e8dcc0",
+    "num-fg": "#211c18",
+    "num-r": "0px",
+    "star": "#c9a35a",
+    "star-off": "rgba(255,255,255,.16)",
+    "gem": "#5f7186",
+    "road": "#211c18",
+    "road-w": "3",
+    "done": "#c9a35a",
+    "wc": "#c9a35a",
+    "statusbar": "#5e4630"
+   },
+   "cv": {
+    "well": "#6e6660",
+    "wellLine": "#655d57",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#e8dcc0",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#e8dcc0",
+    "wall": [
+     232,
+     220,
+     192
+    ],
+    "empty": [
+     106,
+     81,
+     57
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 31,
+   "name": "Pet Shop",
+   "theme": "picturebook",
+   "movement": "Mid-century picture book",
+   "years": "1940–1965",
+   "dark": false,
+   "status": "#22201e",
+   "tokens": {
+    "bg": "#f3ead8",
+    "surface": "#fbf4e6",
+    "fg": "#22201e",
+    "muted": "#776a58",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#e0533d",
+    "on-accent": "#ffffff",
+    "a2": "#2f8f8a",
+    "a3": "#e8b23a",
+    "display": "'Fredoka','Futura',sans-serif",
+    "body": "'Nunito',system-ui,sans-serif",
+    "label": "'Nunito',system-ui,sans-serif",
+    "h-weight": "600",
+    "h-case": "none",
+    "h-track": ".005em",
+    "l-track": ".14em",
+    "l-weight": "600",
+    "radius": "20px",
+    "btn-radius": "999px",
+    "disc-r": "44% 56% 52% 48% / 52% 46% 54% 48%",
+    "side-r": "18px",
+    "ring": "#22201e",
+    "ring-w": "2px",
+    "num-bg": "#e8b23a",
+    "num-fg": "#22201e",
+    "num-r": "50%",
+    "star": "#e0533d",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2f8f8a",
+    "road": "#2f8f8a",
+    "road-w": "3",
+    "done": "#e0533d",
+    "wc": "#e0533d",
+    "statusbar": "#f3ead8"
+   },
+   "cv": {
+    "well": "#7a7266",
+    "wellLine": "#71695d",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#22201e",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#22201e",
+    "wall": [
+     34,
+     32,
+     30
+    ],
+    "empty": [
+     251,
+     244,
+     230
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 32,
+   "name": "Art Studio",
+   "theme": "abex",
+   "movement": "Abstract Expressionism",
+   "years": "1943–1965",
+   "dark": false,
+   "status": "#1d1b1a",
+   "tokens": {
+    "bg": "#f2efe8",
+    "surface": "#faf7f0",
+    "fg": "#1d1b1a",
+    "muted": "#6c6863",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#c8352b",
+    "on-accent": "#ffffff",
+    "a2": "#2b4a8b",
+    "a3": "#efc23a",
+    "display": "'Permanent Marker','Marker Felt',cursive",
+    "body": "'Inter',system-ui,sans-serif",
+    "label": "'Inter',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": ".01em",
+    "l-track": ".14em",
+    "l-weight": "600",
+    "radius": "6px",
+    "btn-radius": "6px",
+    "disc-r": "48% 52% 44% 56% / 54% 46% 52% 48%",
+    "side-r": "6px",
+    "ring": "#1d1b1a",
+    "ring-w": "3px",
+    "num-bg": "#1d1b1a",
+    "num-fg": "#f2efe8",
+    "num-r": "40%",
+    "star": "#c8352b",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2b4a8b",
+    "road": "#1d1b1a",
+    "road-w": "3",
+    "done": "#c8352b",
+    "wc": "#c8352b",
+    "statusbar": "#f2efe8"
+   },
+   "cv": {
+    "well": "#7a7672",
+    "wellLine": "#716d69",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1d1b1a",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#1d1b1a",
+    "wall": [
+     29,
+     27,
+     26
+    ],
+    "empty": [
+     250,
+     247,
+     240
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 33,
+   "name": "Science Lab",
+   "theme": "constructivism",
+   "movement": "Constructivism",
+   "years": "1915–1932",
+   "dark": false,
+   "status": "#1a1a1a",
+   "tokens": {
+    "bg": "#efe6d0",
+    "surface": "#f6efdd",
+    "fg": "#1a1a1a",
+    "muted": "#625d55",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#d3261e",
+    "on-accent": "#ffffff",
+    "a2": "#1a1a1a",
+    "a3": "#d9a23a",
+    "display": "'Russo One','Arial Black',sans-serif",
+    "body": "'Roboto Condensed',system-ui,sans-serif",
+    "label": "'Roboto Condensed',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "uppercase",
+    "h-track": ".02em",
+    "l-track": ".2em",
+    "l-weight": "600",
+    "radius": "0px",
+    "btn-radius": "0px",
+    "disc-r": "50%",
+    "side-r": "0px",
+    "ring": "#1a1a1a",
+    "ring-w": "3px",
+    "num-bg": "#d3261e",
+    "num-fg": "#ffffff",
+    "num-r": "0px",
+    "star": "#d3261e",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#1a1a1a",
+    "road": "#1a1a1a",
+    "road-w": "4",
+    "done": "#d3261e",
+    "wc": "#d3261e",
+    "statusbar": "#efe6d0"
+   },
+   "cv": {
+    "well": "#76726a",
+    "wellLine": "#6d6961",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1a1a1a",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#1a1a1a",
+    "wall": [
+     26,
+     26,
+     26
+    ],
+    "empty": [
+     246,
+     239,
+     221
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 34,
+   "name": "Outback",
+   "theme": "minimal",
+   "movement": "Minimalism",
+   "years": "1960–1975",
+   "dark": false,
+   "status": "#2b2422",
+   "tokens": {
+    "bg": "#e9c58b",
+    "surface": "#f2dcb4",
+    "fg": "#2b2422",
+    "muted": "#7c6650",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#c4562e",
+    "on-accent": "#f6f1e7",
+    "a2": "#2b2422",
+    "a3": "#9aa77f",
+    "display": "'Outfit','Helvetica Neue',sans-serif",
+    "body": "'Inter',system-ui,sans-serif",
+    "label": "'Inter',system-ui,sans-serif",
+    "h-weight": "300",
+    "h-case": "lowercase",
+    "h-track": "-.01em",
+    "l-track": ".3em",
+    "l-weight": "600",
+    "radius": "0px",
+    "btn-radius": "0px",
+    "disc-r": "50%",
+    "side-r": "0px",
+    "ring": "#2b2422",
+    "ring-w": "1px",
+    "num-bg": "transparent",
+    "num-fg": "#2b2422",
+    "num-r": "0px",
+    "star": "#c4562e",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2b2422",
+    "road": "#2b2422",
+    "road-w": "1",
+    "done": "#c4562e",
+    "wc": "#c4562e",
+    "statusbar": "#e9c58b"
+   },
+   "cv": {
+    "well": "#7e7062",
+    "wellLine": "#75675a",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#2b2422",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#2b2422",
+    "wall": [
+     43,
+     36,
+     34
+    ],
+    "empty": [
+     242,
+     220,
+     180
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 35,
+   "name": "Dreamland",
+   "theme": "opart",
+   "movement": "Op Art",
+   "years": "1960–1970",
+   "dark": false,
+   "status": "#141414",
+   "tokens": {
+    "bg": "#f4f4f0",
+    "surface": "#ffffff",
+    "fg": "#141414",
+    "muted": "#555",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#6a4bc4",
+    "on-accent": "#ffffff",
+    "a2": "#ef6fa6",
+    "a3": "#3cc3d6",
+    "display": "'Syne','Helvetica Neue',sans-serif",
+    "body": "'Inter',system-ui,sans-serif",
+    "label": "'Inter',system-ui,sans-serif",
+    "h-weight": "800",
+    "h-case": "none",
+    "h-track": "-.02em",
+    "l-track": ".2em",
+    "l-weight": "600",
+    "radius": "0px",
+    "btn-radius": "999px",
+    "disc-r": "50%",
+    "side-r": "0px",
+    "ring": "#141414",
+    "ring-w": "4px",
+    "num-bg": "#141414",
+    "num-fg": "#f4f4f0",
+    "num-r": "50%",
+    "star": "#ef6fa6",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#ef6fa6",
+    "road": "#6a4bc4",
+    "road-w": "6",
+    "done": "#ef6fa6",
+    "wc": "#6a4bc4",
+    "statusbar": "#f4f4f0"
+   },
+   "cv": {
+    "well": "#7a7a78",
+    "wellLine": "#71716f",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#141414",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#141414",
+    "wall": [
+     20,
+     20,
+     20
+    ],
+    "empty": [
+     255,
+     255,
+     255
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  }
+ ]
+}
