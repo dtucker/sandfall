@@ -177,7 +177,7 @@ Open items for Q5:
 - Frame-kept pictures shrink some subjects to ~80%; if Dan finds any too small on his phone, redraw those fresh.
 - Dan to play on his phone (Q5).
 
-## 2026-12-01  Q5  Re-score, final checks, ship web build  (In progress)
+## 2026-12-01  Q5  Re-score, final checks, ship web build  (Done)
 Done:
 - finish.sh `bad []` on Q4's head. Bot run 46756148692 (one shard hit the 60 min limit; 3 levels missing).
 - `quality/rescore.py`: richness against the ORIGINAL pictures' percentiles (fixed yardstick), flags, bottom lists.
@@ -199,5 +199,16 @@ Done:
   adds a moon / pumpkins / sun / window+plant / painting, and restores the candle flame and tower window that Q4's
   tiny-colour fold had dropped. All 11 now 25-62. CI run 46781018467 (pre-touch-up art; the 11 touched levels:
   609 2204 635 634 913 915 2326 871 894 905 892 need replaying locally).
-Next: fetch 46781018467, replay the 11 + any hard fails locally (`node quality/run.js 0 1 N N+1`), score.js,
-rescore.py; re-roll what still fails; then hand Dan lab/phone/index.html.
+- Run 46781018467 + local replays of the 9 touched main-mode levels: all win. 2408 and 395 fixed by then.
+- `.github/workflows/reroll.yml`: one CI job per (level, salt); `quality/fetchroll.sh` pulls results. Blocks
+  re-rolls (all three bots finish): BLOCK_SALT 2141:6, 2171:4, 2463:7. Checked on CI (run 46790391610, levels
+  2100-2500): all win, no search fail in that range. (The old salts 2171:5 / 2463:1 do fail in fresh runs too, so
+  the CI fails were real; my earlier "salt 0 wins locally" was a different puzzle, reroll's salt 0 = no table entry.)
+Final re-score (quality/q5-report.txt): 0 hard fails, 0 look-alike jars, 0 non-pour pictures under richness 25
+(median 55 vs originals 47), 14 main-mode levels under fun 35 (17 before Q4; all easy, not friction, which Dan said
+is fine). finish.sh `bad []`, start-pot 0. Pre-existing, left: near-repeat Tugboat/Fire Boat (2017/2044), two
+levels named Queen (1069/1826).
+Open:
+- Dan to play lab/phone/index.html on his phone (sent at session end). Some colours moved slightly so jars differ:
+  a few Outback cliffs redder, a museum window grey; Haunted Hollow got moons and pumpkins.
+Next: N1 (native project skeleton + CI). Needs from Dan: confirm iOS 26 minimum.

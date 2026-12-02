@@ -1,21 +1,18 @@
 levels 2556
 looks: non-pour under 25: 0  median 55.0  (originals median 47.0 )
-fun: main-mode under 35: 17  median 59
-flag hard-fail: 3 [2141, 2171, 2463]
+fun: main-mode under 35: 14  median 59
+flag hard-fail: 0 []
 flag error: 0 []
 flag unplayed: 0 []
 flag same-colour-jars: 0 []
 flag near-repeat: 2 [2017, 2044]
 flag name-repeat: 2 [1069, 1826]
 bottom 15 fun:
-   2141 blocks fun   0 rich   33  Mole                         hard-fail claude-eye
-   2171 blocks fun   0 rich   34  Crystal Pendulum             hard-fail claude-eye
-   2463 blocks fun   0 rich   73  Billabong                    hard-fail
     772 belt   fun  25 rich   70  Microraptor                  trivial
     915 belt   fun  27 rich   44  Lightning Tower              trivial
    1886 belt   fun  27 rich   36  Calligraphy Brush            trivial
+   1806 blocks fun  28 rich   71  Sundial                      
     943 belt   fun  29 rich   67  Rowboat Landing              
-   1806 blocks fun  29 rich   71  Sundial                      
     891 belt   fun  31 rich   39  Haunted Piano                trivial
      21 belt   fun  32 rich   29  Wheelbarrow                  
     990 belt   fun  33 rich   54  Dinghy                       
@@ -23,6 +20,9 @@ bottom 15 fun:
     572 belt   fun  34 rich   64  Seal                         
    1542 belt   fun  34 rich   78  Dish Rack                    trivial
    1791 blocks fun  34 rich   80  Felucca Sail                 
+   1812 blocks fun  34 rich   74  Chariot                      
+   2260 belt   fun  34 rich   37  Cockatiel                    
+     18 belt   fun  35 rich   59  Picnic Basket                
 bottom 10 looks (non-pour):
     896 blocks rich   25  Ghost Pirate
     651 slide  rich   25  Popsicle
