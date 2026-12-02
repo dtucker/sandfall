@@ -8,7 +8,7 @@ s = open(os.path.join(root, 'lab', 'sandfall.html')).read()
 inj = '''window.__X={startLevel,hideOverlay,levelMode,difficultyFor,mapLabDef,artFor,worldOf,indexIn,seedId,levelName,
  WORLDS,THEMES,TYPES,VOL,FILL,LEVEL_COUNT,PER_WORLD,LEVEL_SALT,BLOCK_SALT,GW,GH,GC,G,AW,STEP,SC,RATE,GRAV,JC,SPEED,ENTRY,LOOP,GAP,
  REACH_UP,SLIP,SAND_STEPS,TOUCH,EPS,beltWidth,openings,jarBox,jarSpans,spanOf,floorFor,flowFor,settings,levelFeatures,
- tick,place,snapshot,restore,undo,stepSand,
+ tick,place,snapshot,restore,undo,stepSand,labPictureFor,
  get L(){return L}, get mode(){return mode}, get art(){return art}, get cols(){return cols}, get queues(){return queues},
  get pieces(){return pieces}, get belt(){return belt}, get pending(){return pending}, get N(){return N}, get QC(){return QC},
  get GR(){return GR}, get par3(){return par3}, get par2(){return par2}, get totalGrains(){return totalGrains},

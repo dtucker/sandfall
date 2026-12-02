@@ -244,3 +244,16 @@ Needs from Dan: run the app on his iPhone (native/README.md); his Apple Team ID.
   Personal Team; README updated. Dan asked to keep "make them required" on the list: PLAN.md N10 + N18. No Team ID
   needed for now.
 
+
+## 2026-12-01  N2  Export levels, pictures, themes, golden fixtures  (In progress)
+Done:
+- Found: the Node harness (stub.js fakes `isPointInPath` = always true) measured jar volumes VOL as box areas
+  (vial 1, flask 1, jug 1.7, bottle 2.2) where Chromium measures the real shapes (vial 0.63, flask 0.80, jug 1.76,
+  bottle 2.36). `planJarSet` uses VOL, so every belt and slide level in the harness had a different jar plan from the
+  game players get. Blocks are unaffected (pots are sized by cells). So Q1-Q5's bot checks of slide levels ran on
+  the wrong puzzles. Fix: `lab/vol.json` (Chromium's values) injected by mk36.py; harness level 0 now matches the
+  browser jar for jar. Re-check: quality CI run 46804981310 (all modes).
+- Tray drink spans checked at 375, 393, 440 and 1024 wide: identical in grain columns, so the layout doesn't change
+  the puzzle (the `2*cellW-6` jug term only applies to jugs in trays, and trays have no jugs).
+- `tools/export/hook.py`: builds `tools/export/build/export_hook.html` (the game + `window.__X`); exporters run in
+  Chromium so volumes are the real ones.
