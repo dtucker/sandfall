@@ -2,6 +2,7 @@
 // with the same bots as the scores (search, greedy, random), and score the fun parts that don't depend on the rest
 // of the world (choices, thinking, aha, pace, busywork, colour: weights as score.js). Salt 0 is today's puzzle.
 //   node quality/reroll.js <K> <n> [n ...]   (from lab/, after finish.sh + quality/mkq.py)  -> out/reroll.jsonl
+//   env SALT_FROM=s starts at salt s (CI: .github/workflows/reroll.yml runs one salt per job)
 // A new salt is kept only if search still wins and its fun beats today's by 8+ points (quality/pickroll.py).
 const fs = require('fs'), path = require('path');
 const { play } = require('./play');
@@ -35,7 +36,7 @@ function fun(mode, S, G, R) {
 
 for (const n of levels) {
   const mode = T.levelMode(n), table = mode === 'blocks' ? Q.BLOCK_SALT : Q.LEVEL_SALT, was = table[n];
-  for (let salt = 0; salt <= K; salt++) {
+  for (let salt = +(process.env.SALT_FROM || 0); salt <= K; salt++) {
     if (have.has(n + ':' + salt)) continue;
     if (salt) table[n] = salt; else delete table[n];
     const t0 = Date.now(), rec = { n, mode, salt };

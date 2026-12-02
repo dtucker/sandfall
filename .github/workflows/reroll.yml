@@ -1,0 +1,39 @@
+# Re-roll puzzles (Q3/Q5): every (level, salt) pair in its own job, so slow blocks levels finish in one job's time.
+# Results go into the log between =====BEGIN-ROLL===== / =====END-ROLL===== (gzip + base64), like quality.yml.
+name: reroll
+on:
+  workflow_dispatch:
+    inputs:
+      levels: { description: 'JSON list of levels', default: '[2141, 2171, 2463]' }
+      salts: { description: 'JSON list of salts', default: '[0, 1, 2, 3, 4, 5, 6, 7]' }
+jobs:
+  roll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        n: ${{ fromJSON(inputs.levels) }}
+        salt: ${{ fromJSON(inputs.salts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Build harness
+        working-directory: lab
+        run: |
+          python3 mk36.py sandfall.html t36b.js >/dev/null
+          sed -i "s/^openMap(worldOf(saved), 'world');$//; s/^openTitle();$//" t36b.js
+          python3 quality/mkq.py
+          mkdir -p quality/out
+      - name: Roll
+        working-directory: lab
+        run: SALT_FROM=${{ matrix.salt }} node quality/reroll.js ${{ matrix.salt }} ${{ matrix.n }}
+      - name: Print results
+        if: always()
+        working-directory: lab/quality/out
+        run: |
+          echo "=====BEGIN-ROLL====="
+          cat reroll.jsonl | gzip -9 | base64 -w 0
+          echo
+          echo "=====END-ROLL====="
