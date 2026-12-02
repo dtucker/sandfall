@@ -345,3 +345,25 @@ Open / next:
   Covered by a unit test only.
 - Next: N5 (pour + tilt + undo).
 Needs from Dan: nothing.
+
+## 2026-12-02  N5  Engine: pour + tilt + undo  (Done)
+Done:
+- Undo: `Board.snapshot/restore/undo`, 200-step history pushed by `place` and by a drag's first real move (`moves`,
+  `jarsUsed` restored). Ported quirks kept: restore rebuilds the sand (every grain wakes, tick count resets),
+  recounts grains left, cancels the finish, doesn't rewind the dice, and forgets each jar's home line (a jar sent
+  back after an undo goes to the shortest line).
+- `Engine/Bonus.swift`: `PourBoard` (pouring 14 grains a tick with spout jitter, empty colour deselects, poke stick,
+  settle-then-score, stars at 84/70%) and `TiltBoard` (sloped corners, pots split per colour and shuffled with the
+  level's own mulberry seed, lean physics with the exported `tiltDrag`, bumper bounce and shatter over 250, two
+  drink passes a tick, auto send-back after 3.5 s with under 60 grains, finish at 2.5% left, par stars).
+  `drinkSpan` is now one shared `Sand.drink` used by belt, trays and tilt; `Sand.putGrain` added.
+- Fixtures: `tools/export/undo.js` (168 levels: snapshot a third in, undo two thirds in, replay on) and
+  `tools/export/bonus.js` (126 pour/tilt levels, scripted player; tilt mostly 3 stars, the pour script is random so
+  1 star). Engine CI 46910712791: all 25 tests green, including every undo and bonus replay.
+- Fixed: fixture loops that ended on a tick limit recorded the last hash before that tick; they now hash after it.
+- ARCHITECTURE.md: engine API table.
+Open / next:
+- Bonus fixtures cover every third pour/tilt level (all 378 export and decode; the 126 replay). Enough: the code
+  paths are the same for all.
+- Next: N6 (board renderer, still), the first session with screens to look at.
+Needs from Dan: nothing.
