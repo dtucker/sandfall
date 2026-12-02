@@ -248,28 +248,13 @@ public final class Board {
     /// The web's `drinkSpan`: up to RATE grains of the jar's colour within reach of an opening over columns lo...hi,
     /// lowest first, ties broken by the dice; deeper grains come only by chance.
     func drink(_ j: PlayJar, _ lo: Int, _ hi: Int) -> Int {
-        if j.got >= j.cap { return 0 }
-        let s = sand, reachUp = engine.REACH_UP
-        var found: [(k: Int, r: Double, x: Int, y: Int, order: Int)] = []
-        s.eachInReach(lo, hi, reach: reachUp) { g, x, y, k in
-            if s.gkd[Int(g)] == Sand.Kind.sand.rawValue && Int(s.gc[Int(g)]) == j.c { found.append((k, 0, x, y, found.count)) }
+        var got = j.got
+        let n = sand.drink(colour: j.c, got: &got, cap: j.cap, lo, hi, reachUp: engine.REACH_UP, rate: engine.RATE, random: &random) { _ in
+            j.drank += 1
+            self.remC[j.c] -= 1
         }
-        if found.isEmpty { return 0 }
-        for n in found.indices { found[n].r = random.next() }
-        // JS sorts stably by depth, then by the roll
-        found.sort { a, b in a.k != b.k ? a.k < b.k : a.r != b.r ? a.r < b.r : a.order < b.order }
-        var pulls = 0
-        for f in found {
-            if pulls >= engine.RATE || j.got >= j.cap { break }
-            if f.k >= 2 {
-                let q = 1 - Double(f.k) / Double(reachUp)
-                if random.next() > q * q { continue }
-            }
-            s.vacate(f.x, f.y, now: false)
-            j.got += 1; pulls += 1; j.drank += 1
-            remC[j.c] -= 1
-        }
-        return pulls
+        j.got = got
+        return n
     }
 
     func retireDeadJars() {

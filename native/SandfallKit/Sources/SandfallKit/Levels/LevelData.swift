@@ -18,6 +18,8 @@ public struct EngineConstants: Codable, Sendable {
     public let trayJarW: Double
     /// Tray jar openings per type, in grain columns: [offset from the jar's centre, half width] (`jarSpans`).
     public let trayOpenings: [String: [[Double]]]
+    /// Tilt pots slow by this factor every step (`Math.pow(0.12, STEP)` as the web computes it).
+    public let tiltDrag: Double
     public let perWorld: Int, levelCount: Int
     public let types: [String: JarType]
     /// How many cells the floor is raised in each column (`floorFor`), for belt levels and for tray levels.

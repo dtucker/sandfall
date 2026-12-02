@@ -117,7 +117,7 @@ function packPictures(list) {
     for (const t of ['jar', 'vial', 'flask']) { const w = X.jarBox({ type: t }).w; trayOpenings[t] = X.openings(t, w).map(o => [o.dx / X.L.gs, o.half / X.L.gs]); }
     return { version: 1, GW: X.GW, GH: X.GH, GC: X.GC, G: X.G, AW: X.AW, STEP: X.STEP, SC: X.SC, RATE: X.RATE, GRAV: X.GRAV,
       JC: X.JC, SPEED: X.SPEED, ENTRY: X.ENTRY, LOOP: X.LOOP, GAP: X.GAP, REACH_UP: X.REACH_UP, SLIP: X.SLIP,
-      SAND_STEPS: X.SAND_STEPS, TOUCH: X.TOUCH, trayJarW: X.L.jw / X.L.gs, trayOpenings, EPS: X.EPS, perWorld: X.PER_WORLD, levelCount: X.LEVEL_COUNT, types,
+      SAND_STEPS: X.SAND_STEPS, TOUCH: X.TOUCH, trayJarW: X.L.jw / X.L.gs, trayOpenings, tiltDrag: Math.pow(0.12, X.STEP), EPS: X.EPS, perWorld: X.PER_WORLD, levelCount: X.LEVEL_COUNT, types,
       floor: { belt: X.floorFor('belt'), tray }, flow: { belt: Array.from(X.flowFor(X.floorFor('belt'))), tray: Array.from(X.flowFor(tray)) },
       worlds: X.WORLDS.map(W => W.name) };
   });

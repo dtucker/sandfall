@@ -162,6 +162,47 @@ public final class Sand {
         }
     }
 
+    /// Puts a new grain in an empty cell and lets it fall (the web's `putGrain`). False if the cell is taken.
+    @discardableResult
+    public func putGrain(x: Int, y: Int, colour: Int) -> Bool {
+        let i = y * width + x
+        if cell[i] >= 0 || wall[i] { return false }
+        let g = addGrain(x: x, y: y, colour: colour)
+        nxt[y].append(g); busy += 1
+        return true
+    }
+
+    /// Whether anything moved or was woken in the last step (the web's `S.busy`).
+    public var isBusy: Bool { busy > 0 }
+
+    /// The web's `drinkSpan` for an opening over columns lo...hi: up to `rate` grains of the colour within reach,
+    /// lowest first, ties broken by the dice; grains 2 or more deep come only by chance. `pulled` runs per grain taken.
+    func drink(colour c: Int, got: inout Int, cap: Int, _ lo: Int, _ hi: Int, reachUp: Int, rate: Int,
+               random: inout SimRandom, pulled: (Int32) -> Void) -> Int {
+        if got >= cap { return 0 }
+        var found: [(k: Int, r: Double, x: Int, y: Int, order: Int)] = []
+        eachInReach(lo, hi, reach: reachUp) { g, x, y, k in
+            if gkd[Int(g)] == Kind.sand.rawValue && Int(gc[Int(g)]) == c { found.append((k, 0, x, y, found.count)) }
+        }
+        if found.isEmpty { return 0 }
+        for n in found.indices { found[n].r = random.next() }
+        // JS sorts stably by depth, then by the roll
+        found.sort { a, b in a.k != b.k ? a.k < b.k : a.r != b.r ? a.r < b.r : a.order < b.order }
+        var pulls = 0
+        for f in found {
+            if pulls >= rate || got >= cap { break }
+            if f.k >= 2 {
+                let q = 1 - Double(f.k) / Double(reachUp)
+                if random.next() > q * q { continue }
+            }
+            let g = cell[f.y * width + f.x]
+            vacate(f.x, f.y, now: false)
+            got += 1; pulls += 1
+            pulled(g)
+        }
+        return pulls
+    }
+
     /// Every grain an opening over columns lo...hi can reach, from the bottom up to `reach` cells; a rock stops a column.
     @inline(__always) func eachInReach(_ lo: Int, _ hi: Int, reach: Int, _ fn: (_ g: Int32, _ x: Int, _ y: Int, _ k: Int) -> Void) {
         if lo > hi { return }

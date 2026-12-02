@@ -83,7 +83,7 @@ public struct StartGrid: Sendable {
 public enum FNV {
     public static let offset: UInt32 = 2166136261, prime: UInt32 = 16777619
     @inlinable public static func add(_ h: UInt32, _ byte: UInt8) -> UInt32 { (h ^ UInt32(byte)) &* prime }
-    public static func hash(_ bytes: [UInt8]) -> UInt32 { bytes.reduce(offset, add) }
+    public static func hash(_ bytes: [UInt8]) -> UInt32 { bytes.reduce(offset) { add($0, $1) } }
     public static func hex(_ h: UInt32) -> String {
         let s = String(h, radix: 16); return String(repeating: "0", count: 8 - s.count) + s
     }
