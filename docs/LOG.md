@@ -245,7 +245,7 @@ Needs from Dan: run the app on his iPhone (native/README.md); his Apple Team ID.
   needed for now.
 
 
-## 2026-12-01  N2  Export levels, pictures, themes, golden fixtures  (In progress)
+## 2026-12-01  N2  Export levels, pictures, themes, golden fixtures  (Done, golden decode test waits for CI)
 Done:
 - Found: the Node harness (stub.js fakes `isPointInPath` = always true) measured jar volumes VOL as box areas
   (vial 1, flask 1, jug 1.7, bottle 2.2) where Chromium measures the real shapes (vial 0.63, flask 0.80, jug 1.76,
@@ -282,3 +282,22 @@ Done:
 - GitHub Actions stopped starting new jobs on Dec 2 ~04:25 UTC: "recent account payments have failed or your
   spending limit needs to be increased" (the private repo's free minutes are used up: two 16-job Linux runs and the
   macOS app runs at 10x). Jobs already running finished. Needs Dan (see end of entry).
+- Golden fixtures recorded locally (CI blocked; the CI golden run's tray shards used the slow search bot, level
+  2472 alone takes 35 min). golden.js now tries the greedy bot first (no backtracking, so the bot's own run replays
+  exactly), search only if greedy can't finish. 2,178 fixtures (all belt/slide/blocks), 2,163 win on replay; 15
+  don't (112 124 614 675 708 1234 1260 1283 1414 1521 1542 1816 1859 2328 2446), still valid as replay tests.
+  Hashes thinned at merge to action ticks + every 120 ticks + final: 23 MB in
+  `native/SandfallKit/Tests/SandfallKitTests/Golden/`. `GoldenTests.swift` checks they decode and match the levels.
+Decisions:
+- Native app never builds levels: it reads exported starts. Swift only needs mulberry32 for the sand's dice.
+- Fixtures use SIM_SEED = n + 1; replays must match the JS order of dice rolls (docs/DATA.md).
+Open / next:
+- Engine CI run of GoldenTests (commit eee2356) didn't start: Actions minutes. Re-run engine.yml once CI is back.
+- Theme posters are at web sizes; N11 re-exports at native sizes. Font licences to re-check before release (N20).
+- Web build changed (simRand, scrapT reset): behaviour is the same, so no need to redeploy now; it goes out with the
+  next web change.
+- Next: N3 (engine: sand core + belt mode), replaying the 771 belt fixtures on Linux CI.
+Needs from Dan:
+- GitHub Actions is out of minutes for the private repo ("spending limit needs to be increased"). Options: set a
+  small Actions spending limit (Linux minutes cost ~$0.008/min; macOS 10x), or make the repo public (Actions free),
+  or wait for the monthly reset. N3 needs Linux CI to run Swift at all.
