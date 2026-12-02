@@ -112,6 +112,21 @@ public final class Board {
         return true
     }
 
+    /// Pieces gliding to where a drag let them go (the web's snapAnim): piece -> (row, column).
+    public private(set) var snapping: [(piece: PlayPiece, r: Double, c: Double)] = []
+
+    /// Start pieces gliding to their snap spots (from `TrayDrag.end`); the sand starts flowing.
+    func snap(_ targets: [(PlayPiece, Double, Double)]) {
+        snapping = targets.map { (piece: $0.0, r: $0.1, c: $0.2) }
+        sandHeld = false
+    }
+
+    /// Jump gliding pieces to their spots now (the web's `finishSnap`, used when a new drag starts mid-glide).
+    public func finishSnap() {
+        for s in snapping { s.piece.r = s.r; s.piece.c = s.c }
+        snapping = []
+    }
+
     /// Put a tray piece at (r, c), as the end of a drag does; the sand starts flowing. (The drag itself, with its
     /// pushing and snapping, is `Tray`.)
     public func setPiece(_ p: PlayPiece, r: Double, c: Double) {
@@ -130,6 +145,16 @@ public final class Board {
         if Double(remaining) > Double(totalGrains) * 0.01 { retireDeadJars(); sweepScraps() }
         else if !finishing { startFinish() }
         for _ in 0..<engine.SAND_STEPS { sand.step(slip: engine.SLIP, random: &random) }
+        // pieces glide to their snap spots at 9 cells a second
+        if !snapping.isEmpty {
+            let sp = engine.STEP * 9
+            for s in snapping {
+                let p = s.piece
+                p.r += max(-sp, min(sp, s.r - p.r)); if abs(s.r - p.r) < 1e-4 { p.r = s.r }
+                p.c += max(-sp, min(sp, s.c - p.c)); if abs(s.c - p.c) < 1e-4 { p.c = s.c }
+            }
+            if snapping.allSatisfy({ $0.piece.r == $0.r && $0.piece.c == $0.c }) { snapping = [] }
+        }
     }
 
     func beltWidth(_ t: String) -> Double { engine.JC * engine.types[t]!.bw }
