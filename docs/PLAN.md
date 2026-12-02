@@ -21,7 +21,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | Q3 | Fix fun: Dan's mode changes (belt 3 rows, pour, tilt), start-pot audit, re-roll weak puzzles | 0 Levels | Done | Play the new web build | $25-45 |
 | Q4 | Fix looks: redraw ~530 pictures (richness < 25), drop dirt strips | 0 Levels | Done (517 redrawn) | Review before/after sheets | $150-250 (4-6 sessions) |
 | Q5 | Re-score all, final checks, ship web build | 0 Levels | Done (phone play pending) | Play on phone | $10-20 |
-| N1 | Native project skeleton + CI | 1 Board | In progress | Confirm iOS 26 minimum | $15-30 |
+| N1 | Native project skeleton + CI | 1 Board | Done (phone run pending) | Confirm iOS 26 minimum | $15-30 |
 | N2 | Export levels, pictures, themes, golden fixtures | 1 Board | Not started | none | $20-40 |
 | N3 | Engine: sand core + belt mode | 1 Board | Not started | none | $25-45 |
 | N4 | Engine: slide + blocks modes | 1 Board | Not started | none | $25-45 |

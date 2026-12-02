@@ -213,7 +213,7 @@ Open:
   a few Outback cliffs redder, a museum window grey; Haunted Hollow got moons and pumpkins.
 Next: N1 (native project skeleton + CI). Needs from Dan: confirm iOS 26 minimum.
 
-## 2026-12-01  N1  Native project skeleton + CI  (In progress)
+## 2026-12-01  N1  Native project skeleton + CI  (Done, Dan's phone run pending)
 Done:
 - Dan confirmed iOS 26 minimum (2026-12-01).
 - Swift toolchain in Claude's workspace: not possible (download.swift.org blocked by the proxy). All Swift builds
@@ -228,3 +228,15 @@ Done:
   gen, 16, 16 Pro Max, iPad Pro 13" (M4) (`native/ci/sims.py` creates them on the newest iOS 26 runtime), screenshots
   printed into the log (`native/ci/fetchshots.sh <run>`), regenerated .xcodeproj committed back by CI.
 - First app run: 46798971110.
+- Run 46798971110: build + unit + UI tests passed on all four (iOS 26.5 runtime, Xcode default on macos-26);
+  screenshots reviewed (placeholder home screen correct at SE, 16, Pro Max, iPad). Commit-back lost a push race;
+  fixed with `git pull --rebase`. Run 46800322144 green and committed native/Sandfall.xcodeproj (+ generated
+  Info.plists, entitlements). Each app run takes about 6 minutes (x10 macOS minute multiplier = ~60 quota minutes).
+- `native/README.md`: how Dan runs it on his iPhone.
+Open:
+- Dan setting his Team in Xcode edits the .xcodeproj locally, which the next CI regeneration overwrites. Asked Dan
+  for his Team ID (not a secret) to put in project.yml `DEVELOPMENT_TEAM`, so signing works with no local edits.
+- iPad layout of the placeholder is small-but-fine; real iPad layouts are N15.
+Next: N2 (export levels, pictures, themes, golden fixtures). Start with `tools/export/levels.js` on the Node harness.
+Needs from Dan: run the app on his iPhone (native/README.md); his Apple Team ID.
+
