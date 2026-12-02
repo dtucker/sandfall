@@ -189,5 +189,15 @@ Done:
   (sheets), all clearly better than their originals and not sparse: accepted.
 - Kept-subject sizes checked by eye (smallest 12): none too small. Phone screenshots at 4 sizes fine.
 - 4 hard fails in that run (395, 2141, 2171, 2463); puzzles change with the art, so re-run CI: 46770944056.
-Next: `quality/fetchci.sh 46770944056`, `node quality/score.js`, `python3 quality/rescore.py`; fix any hard fail
-(re-roll salt with `quality/reroll.js`); then hand Dan lab/phone/index.html.
+- Run 46770944056: 0 look-alike jars, but the 16-apart step had moved whole skies (Haunted Hollow sky went pale
+  lavender to clear a 6% fence colour). Now `separate()` prices each fix as share x colour shift (folding = 3x) and
+  takes the cheapest: mean shift vs Q4 is 0.9 dE; biggest moves checked on a sheet (some Outback cliffs redder).
+- Level 395 re-rolled: LEVEL_SALT 395:3 (all three bots finish).
+- Blocks hard fails 2141, 2171, 2408, 2463: CI says no bot wins; locally `reroll.js` salt 0 won 2171, 2408, 2463
+  (seeded, no wall clock, so the difference is unexplained; maybe run order). Settle with the next CI run.
+- On the fixed yardstick 11 pictures sat under 25 once phantom duplicate colours were folded; `art/q5_touchup.py`
+  adds a moon / pumpkins / sun / window+plant / painting, and restores the candle flame and tower window that Q4's
+  tiny-colour fold had dropped. All 11 now 25-62. CI run 46781018467 (pre-touch-up art; the 11 touched levels:
+  609 2204 635 634 913 915 2326 871 894 905 892 need replaying locally).
+Next: fetch 46781018467, replay the 11 + any hard fails locally (`node quality/run.js 0 1 N N+1`), score.js,
+rescore.py; re-roll what still fails; then hand Dan lab/phone/index.html.
