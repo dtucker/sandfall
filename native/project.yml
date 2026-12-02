@@ -1,0 +1,99 @@
+# XcodeGen spec for the native app. Edit this, not the .xcodeproj: CI regenerates the project from it
+# (`xcodegen generate` in native/) and commits the result, so Dan can just open native/Sandfall.xcodeproj.
+name: Sandfall
+options:
+  bundleIdPrefix: com.tucker
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+packages:
+  SandfallKit:
+    path: SandfallKit
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "2.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""          # Dan picks his team once in Xcode (Signing & Capabilities)
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targets:
+  Sandfall:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sandfall
+    dependencies:
+      - package: SandfallKit
+      - target: SandfallWidget
+    entitlements:
+      path: Sandfall/Sandfall.entitlements
+      properties:
+        com.apple.developer.game-center: true
+        com.apple.developer.ubiquity-kvstore-identifier: $(TeamIdentifierPrefix)$(CFBundleIdentifier)
+    info:
+      path: Sandfall/Info.plist
+      properties:
+        CFBundleDisplayName: Sandfall
+        ITSAppUsesNonExemptEncryption: false
+        LSApplicationCategoryType: public.app-category.puzzle-games
+        UILaunchScreen:
+          UIColorName: LaunchBG
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tucker.sandfall
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+  SandfallWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: SandfallWidget
+    info:
+      path: SandfallWidget/Info.plist
+      properties:
+        CFBundleDisplayName: Sandfall
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tucker.sandfall.widget
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SKIP_INSTALL: YES
+  SandfallTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [SandfallTests]
+    dependencies:
+      - target: Sandfall
+  SandfallUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [SandfallUITests]
+    dependencies:
+      - target: Sandfall
+schemes:
+  Sandfall:
+    build:
+      targets:
+        Sandfall: all
+    test:
+      config: Debug
+      gatherCoverageData: false
+      targets:
+        - SandfallTests
+        - SandfallUITests
+    run:
+      config: Debug
+    archive:
+      config: Release

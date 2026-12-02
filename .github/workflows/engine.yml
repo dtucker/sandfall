@@ -1,0 +1,17 @@
+# SandfallKit (levels, engine, progress) on Linux: every push that touches it. Cheap, so it runs always.
+name: engine
+on:
+  push:
+    paths: ['native/SandfallKit/**', '.github/workflows/engine.yml']
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swift version
+        run: swift --version
+      - name: Test
+        working-directory: native/SandfallKit
+        run: swift test 2>&1 | tee test.log

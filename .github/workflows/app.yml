@@ -1,0 +1,74 @@
+# The native app on macOS: generate the Xcode project, build, run unit + UI tests on four simulators, and save the
+# UI tests' screenshots. On demand (Actions tab or API) and on pushes to release/*. macOS minutes cost 10x Linux
+# minutes on a private repo, so this does not run on every push.
+# Claude's workspace can't download artifacts, so screenshots also go into the log (tar.gz + base64 between markers;
+# native/ci/fetchshots.sh unpacks them).
+name: app
+on:
+  workflow_dispatch:
+    inputs:
+      commit_project: { description: 'commit the regenerated Sandfall.xcodeproj back to the branch', type: boolean, default: true }
+  push:
+    branches: ['release/**']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 60
+    env:
+      DEVICES: 'iPhone SE (3rd generation)|iPhone 16|iPhone 16 Pro Max|iPad Pro 13-inch (M4)'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: |
+          xcodebuild -version
+          brew install xcodegen
+      - name: Generate project
+        working-directory: native
+        run: xcodegen generate
+      - name: Simulators
+        run: |
+          IFS='|' read -ra D <<< "$DEVICES"
+          python3 native/ci/sims.py "${D[@]}" | tee sims.txt
+      - name: Build for testing
+        working-directory: native
+        run: |
+          set -o pipefail
+          xcodebuild build-for-testing -project Sandfall.xcodeproj -scheme Sandfall \
+            -destination "id=$(head -1 ../sims.txt | cut -f2)" -derivedDataPath ../build \
+            CODE_SIGNING_ALLOWED=NO | tail -40
+      - name: Test on each device
+        working-directory: native
+        run: |
+          set -o pipefail
+          mkdir -p ../screenshots
+          while IFS=$'\t' read -r name udid; do
+            short=$(echo "$name" | tr -cd 'A-Za-z0-9')
+            echo "::group::$name"
+            TEST_RUNNER_SCREENSHOT_DIR="$PWD/../screenshots" TEST_RUNNER_SCREENSHOT_DEVICE="$short" \
+            xcodebuild test-without-building -project Sandfall.xcodeproj -scheme Sandfall \
+              -destination "id=$udid" -derivedDataPath ../build -resultBundlePath "../results/$short.xcresult" \
+              CODE_SIGNING_ALLOWED=NO | tail -30
+            echo "::endgroup::"
+          done < ../sims.txt
+          ls -la ../screenshots
+      - name: Print screenshots
+        if: always()
+        run: |
+          echo "=====BEGIN-SHOTS====="
+          tar -czf - screenshots | base64 -b 0
+          echo
+          echo "=====END-SHOTS====="
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: screenshots/*.png
+      - name: Commit generated project
+        if: ${{ success() && github.event_name == 'workflow_dispatch' && inputs.commit_project }}
+        run: |
+          git config user.name "sandfall-ci"
+          git config user.email "sandfall-ci@users.noreply.github.com"
+          git add -A native
+          git diff --cached --quiet || { git commit -m "N1: regenerate Sandfall.xcodeproj from project.yml (CI)"; git push; }
