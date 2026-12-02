@@ -65,7 +65,7 @@ for (let n = 0; n < TT.LEVEL_COUNT; n++) {
   let lean = 0, nextLeanT = 0, potT = 0, pourUntil = -1;
   const limit = d.type === 'pour' ? 60 * 120 : 60 * 240;
   let t = 0, after = 0;
-  for (; t < limit; t++) {
+  for (; ; t++) {
     // ---- the scripted player ----
     if (d.type === 'pour' && !L.done) {
       if (!L.pouring && L.left.some(v => v > 0) && t >= pourUntil + 20) {
@@ -105,6 +105,7 @@ for (let n = 0; n < TT.LEVEL_COUNT; n++) {
     for (let k = 0; k < 2; k++) Q.stepSand(L.S);
     if (t % 120 === 119) hashes.push([t, hex(gridHash(L.S)), hex(stateHash(L))]);
     if (L.done && ++after > 60) break;
+    if (t >= limit - 1) break;   // the final hash is after tick t
   }
   hashes.push([t, hex(gridHash(L.S)), hex(stateHash(L))]);
   out.push({ n, mode, seed: n + 1, actions, end: t, result, hashes });

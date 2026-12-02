@@ -52,7 +52,7 @@ final class UndoTests: XCTestCase {
         XCTAssertFalse(b.undo())
         XCTAssertTrue(b.place(0))
         for _ in 0..<300 { b.tick() }
-        XCTAssertNotEqual(b.gridHash, start.0)
+        XCTAssertNotEqual(b.jarHash, start.1)
         XCTAssertEqual(b.jarsUsed, 1)
         XCTAssertTrue(b.undo())
         XCTAssertEqual(b.gridHash, start.0)

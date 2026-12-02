@@ -55,7 +55,7 @@ for (const n of ns) {
   let snap = null, snapOrder = null;
   const hashes = []; let a = 0, t = 0, quiet = 0;
   const lastT = script[script.length - 1].t;
-  for (; t < lastT + 600; t++) {
+  for (; ; t++) {
     let acted = false;
     while (a < script.length && script[a].t === t) {
       const e = script[a++]; acted = true;
@@ -75,6 +75,7 @@ for (const n of ns) {
     TT.tick(1 / 60);
     if (acted || t % 120 === 119) hashes.push([t, hex(gridHash()), hex(jarHash()), Q.rem]);
     if (Q.finishing) { quiet++; if (quiet > 1) break; }
+    if (t >= lastT + 600) break;   // the final hash is after tick t, as everywhere else
   }
   hashes.push([t, hex(gridHash()), hex(jarHash()), Q.rem]);
   out.push({ n, mode: f.mode, seed: n + 1, script, won: !!Q.finishing, end: t, hashes });
