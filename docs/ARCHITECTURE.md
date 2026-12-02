@@ -33,7 +33,7 @@ tools/export/             Node scripts that export levels, pictures, themes and 
 
 | Decision | Choice | Why | Session |
 | --- | --- | --- | --- |
-| Minimum iOS | iOS 26 (iPhone 11 and later) | Liquid Glass and zoom transitions without fallbacks; one design to polish. Dan to confirm | N1 |
+| Minimum iOS | iOS 26 (iPhone 11 and later) | Liquid Glass and zoom transitions without fallbacks; one design to polish. Dan confirmed 2026-12-01 | N1 |
 | UI | SwiftUI throughout | Native behaviour for free; Marco rebuilt Overcast this way | N1 |
 | Board drawing | Metal via MTKView, `preferredFramesPerSecond = 120` | Full control of grain lighting and 120 Hz; SpriteKit is an alternative if Metal proves slow to build | N6 |
 | Level data | Exported from the web lab as JSON + compact picture packs | One source of truth; Swift only plays | N2 |

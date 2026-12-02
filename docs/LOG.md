@@ -212,3 +212,19 @@ Open:
 - Dan to play lab/phone/index.html on his phone (sent at session end). Some colours moved slightly so jars differ:
   a few Outback cliffs redder, a museum window grey; Haunted Hollow got moons and pumpkins.
 Next: N1 (native project skeleton + CI). Needs from Dan: confirm iOS 26 minimum.
+
+## 2026-12-01  N1  Native project skeleton + CI  (In progress)
+Done:
+- Dan confirmed iOS 26 minimum (2026-12-01).
+- Swift toolchain in Claude's workspace: not possible (download.swift.org blocked by the proxy). All Swift builds
+  and tests run on CI.
+- `native/SandfallKit` (Package.swift, `Game` enum: level count, world/index split; 2 tests). Named `Game`, not
+  `Sandfall`, because the app module is called Sandfall.
+- `native/project.yml` (XcodeGen): app (bundle id com.tucker.sandfall, same as the wrapper so it replaces it in the
+  App Store listing), widget placeholder (com.tucker.sandfall.widget), unit + UI tests, Game Center + iCloud KV
+  entitlements as in the wrapper. Assets copied from the wrapper. Placeholder home screen in the web palette.
+- CI: `engine.yml` (Linux, swift test, every push under SandfallKit): green, Swift 6.4.3.
+  `app.yml` (macos-26, on demand + release/*): xcodegen, build-for-testing once, test-without-building on SE 3rd
+  gen, 16, 16 Pro Max, iPad Pro 13" (M4) (`native/ci/sims.py` creates them on the newest iOS 26 runtime), screenshots
+  printed into the log (`native/ci/fetchshots.sh <run>`), regenerated .xcodeproj committed back by CI.
+- First app run: 46798971110.
