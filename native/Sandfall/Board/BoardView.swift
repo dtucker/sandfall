@@ -1,3 +1,4 @@
+import QuartzCore
 import SandfallKit
 import SwiftUI
 
@@ -18,8 +19,14 @@ struct BoardView: View {
                 SandView(motion: motion, side: L.P, still: still)
                     .frame(width: L.P, height: L.P)
                     .offset(x: L.picX, y: L.picY)
-                TimelineView(.animation(paused: still)) { _ in
-                    Canvas { g, _ in chrome.over(&g) }
+                TimelineView(.animation(paused: still)) { tl in
+                    // reading the timeline's date inside the renderer makes SwiftUI redraw the canvas every frame
+                    Canvas { g, _ in
+                        _ = tl.date
+                        let t0 = CACurrentMediaTime()
+                        chrome.over(&g)
+                        motion.stats.addDraw(CACurrentMediaTime() - t0)
+                    }
                 }
                 .allowsHitTesting(false)
             }
@@ -64,7 +71,7 @@ struct FrameOverlay: View {
     var body: some View {
         TimelineView(.periodic(from: .now, by: 0.5)) { _ in
             let s = motion.stats
-            Text(String(format: "%.0f fps · worst %.1f ms · missed %d (total %d)", s.fps, s.worstMs, s.dropped, s.totalDropped))
+            Text(String(format: "%.0f fps · worst %.1f ms · missed %d (total %d) · game %.1f ms · draw %.1f ms", s.fps, s.worstMs, s.dropped, s.totalDropped, s.gameMs, s.drawMs))
                 .font(.system(size: 11, weight: .semibold, design: .monospaced))
                 .foregroundStyle(.white)
                 .padding(.horizontal, 8).padding(.vertical, 4)

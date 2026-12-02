@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       commit_project: { description: 'commit the regenerated Sandfall.xcodeproj back to the branch', type: boolean, default: true }
+      only: { description: 'run only these tests (space-separated xcodebuild -only-testing ids, e.g. SandfallUITests/BoardMotionScreenshotTests); empty runs all', type: string, default: '' }
   push:
     branches: ['release/**']
 permissions:
@@ -47,7 +48,8 @@ jobs:
             short=$(echo "$name" | tr -cd 'A-Za-z0-9')
             echo "::group::$name"
             TEST_RUNNER_SCREENSHOT_DIR="$PWD/../screenshots" TEST_RUNNER_SCREENSHOT_DEVICE="$short" \
-            xcodebuild test-without-building -project Sandfall.xcodeproj -scheme Sandfall \
+            ONLY=""; for t in ${{ inputs.only }}; do ONLY="$ONLY -only-testing:$t"; done
+            xcodebuild test-without-building -project Sandfall.xcodeproj -scheme Sandfall $ONLY \
               -destination "id=$udid" -derivedDataPath ../build -resultBundlePath "../results/$short.xcresult" \
               CODE_SIGNING_ALLOWED=NO | tail -30
             echo "::endgroup::"

@@ -66,6 +66,8 @@ final class BoardMotion {
 
     /// Advance by one display frame of `dt` seconds (from the Metal view's draw).
     func frame(dt raw: Double) {
+        let t0 = CACurrentMediaTime()
+        defer { stats.addGame(CACurrentMediaTime() - t0) }
         stats.add(raw)
         let dt = min(0.1, raw)
         if hitstop > 0 { hitstop -= dt } else { acc += dt }
@@ -255,6 +257,10 @@ final class BoardMotion {
 final class FrameStats {
     private var times: [Double] = []
     private(set) var fps = 0.0, worstMs = 0.0, dropped = 0, totalDropped = 0
+    /// Average time per frame spent stepping the game and animating (`frame`), and drawing the chrome, in ms.
+    private(set) var gameMs = 0.0, drawMs = 0.0
+    func addGame(_ s: Double) { gameMs += (s * 1000 - gameMs) * 0.05 }
+    func addDraw(_ s: Double) { drawMs += (s * 1000 - drawMs) * 0.05 }
     private var target = 1.0 / 120
     func setTarget(fps: Int) { target = 1 / Double(max(30, fps)) }
     func add(_ dt: Double) {
