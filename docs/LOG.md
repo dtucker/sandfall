@@ -303,3 +303,23 @@ Needs from Dan:
   or wait for the monthly reset. N3 needs Linux CI to run Swift at all.
 - Dec 1 late: Dan made the repo public (Actions free; he can make it private again later). Engine run 46822072901:
   all 6 tests green, including GoldenTests (all 2,178 fixtures decode and match the levels).
+
+## 2026-12-02  N3  Engine: sand core + belt mode  (Done)
+Done:
+- `SandfallKit/Engine/SimRandom.swift` (mulberry32, checked against JS values), `Sand.swift` (grid, per-row
+  candidate lists, stepSand phases 1-3 incl. floor creep for trays, wake/vacate, eachInReach), `Board.swift`
+  (belt level: lines, boarding slot with spacing, belt loop and send-back rule, openings/necks, drinkSpan with the
+  dice in JS order and a stable tie sort, retireDeadJars, sweepScraps, startFinish, grid and jar hashes).
+- Engine CI runs 46826051810 and 46828472886 (parallel, ~10 min): all 771 belt levels replay their golden fixtures exactly (every checkpoint's grid
+  hash, jar hash and grains left) on the first attempt.
+- Tests now run in release with `--parallel` (belt replays split into 4 world groups); engine.yml uses pipefail
+  (before, a failing `swift test` piped into tee would still have shown green).
+Decisions:
+- Grains are structure-of-arrays indices, not objects; jars stay classes (JS moves jars by identity).
+- pullChance's `Math.pow(x, 2)` is ported as `x * x` (fdlibm special-cases y = 2); replays confirm.
+Open / next:
+- Speed: about 1.3 s per belt level on the CI runner (~0.5 ms per tick including hashing), fine for 60/120 Hz on a
+  phone, but the full 2,178 replays will want the parallel split. Profile in N7 on device.
+- Next: N4 (slide + blocks). Trays need tray jar spans (`trayJarW`, `jarSpans`), shaped pots, sandHeld, and the
+  `set` actions. Drag physics (`dragSlide`/`dragFree`) are input, not in the fixtures: port and unit-test them.
+Needs from Dan: nothing.
