@@ -79,32 +79,36 @@ MIN_DE = 16   # the original pictures keep every pair of colours >= 16 apart (CI
 
 
 def separate(out, cols):
-    """Q5: make every pair of used colours at least MIN_DE apart. Near-duplicates (< 6, usually a kept subject's
-    colour next to an almost identical scene colour) merge into the more common one when the palette has 7 colours;
-    otherwise one of the pair (the rarer first) moves lighter, darker or straight away from the other, by the
-    smallest step that clears every colour; only if nothing works do they merge."""
+    """Q5: make every pair of used colours at least MIN_DE apart (CIEDE2000). For the closest pair, every fix is
+    priced by how much of the picture changes and by how much (share x colour shift): moving either colour lighter,
+    darker or straight away from the other by the smallest step that clears every colour, or folding one colour into
+    its nearest neighbour (at 3x the price, as it loses a colour). The cheapest fix wins, so a big sky never moves
+    to suit a thin fence. Repeats until no pair is too close."""
     import de
     cols = [tuple(int(v) for v in c) for c in cols]
-    for _ in range(40):
+    N = out.size
+    for _ in range(60):
         cnt = np.bincount(out.flatten(), minlength=len(cols)); live = [i for i in range(len(cols)) if cnt[i]]
         pairs = sorted((de.de2000(cols[i], cols[j]), i, j) for k, i in enumerate(live) for j in live[k + 1:])
-        d, i, j = pairs[0] if pairs else (99, 0, 0)
-        if d >= MIN_DE: break
-        if cnt[i] > cnt[j]: i, j = j, i                       # i: the less common colour, the one that changes
-        others = [cols[k] for k in live if k != i]
-        if d < 6 and len(live) > 6: out[out == i] = j; continue   # a true duplicate only merges in a crowded palette
-        best = None
-        for t in np.arange(0.02, 0.81, 0.02):                    # smallest change first
-            for who, other in ((i, j), (j, i)):                  # move the rarer colour first, else the commoner
-                rest = [cols[k] for k in live if k != who]
-                v0, ov = np.array(cols[who], float), np.array(cols[other], float)
-                for tgt in (np.full(3, 255.), np.zeros(3), v0 + (v0 - ov) * 3):   # lighter, darker, straight away
+        if not pairs or pairs[0][0] >= MIN_DE: break
+        d, i, j = pairs[0]
+        fixes = []                                               # (price, kind, colour index, new colour or target)
+        for who, other in ((i, j), (j, i)):
+            rest = [cols[k] for k in live if k != who]
+            v0, ov = np.array(cols[who], float), np.array(cols[other], float)
+            for tgt in (np.full(3, 255.), np.zeros(3), v0 + (v0 - ov) * 3):   # lighter, darker, straight away
+                for t in np.arange(0.02, 0.81, 0.02):
                     c = tuple(int(v) for v in np.clip(np.round(v0 + (tgt - v0) * t), 0, 255))
-                    if min(de.de2000(c, o) for o in rest) >= MIN_DE: best = (who, c); break
-                if best: break
-            if best: break
-        if best: cols[best[0]] = best[1]; continue
-        out[out == i] = j                                # no room anywhere: merge
+                    if min(de.de2000(c, o) for o in rest) >= MIN_DE:
+                        fixes.append((cnt[who] / N * de.de2000(cols[who], c), 'move', who, c)); break
+            if len(live) > 4:
+                near = min((k for k in live if k != who), key=lambda k: de.de2000(cols[who], cols[k]))
+                fixes.append((3 * cnt[who] / N * de.de2000(cols[who], cols[near]), 'fold', who, near))
+        if not fixes:                                            # nothing works: fold the rarer one into its pair
+            fixes = [(0, 'fold', i if cnt[i] < cnt[j] else j, j if cnt[i] < cnt[j] else i)]
+        _, kind, who, what = min(fixes, key=lambda f: f[0])
+        if kind == 'move': cols[who] = what
+        else: out[out == who] = what
     return out, cols
 
 
