@@ -367,3 +367,22 @@ Open / next:
   paths are the same for all.
 - Next: N6 (board renderer, still), the first session with screens to look at.
 Needs from Dan: nothing.
+
+## 2026-12-02  N6  Board renderer: still  (In progress)
+Done:
+- Repo access: the session's first try to attach dtucker/sandfall with push access was refused; Dan re-approved.
+- SandfallKit `Render/`: `BoardLayout` (the web's `dims` + `layout`), `GrainShades` (`shades`, `crispGrains`),
+  `Board.swatchColour(space:)` and `isDrinking(_:)` (tray cues). `tools/export/board.js` records the web layout
+  for 21 sample levels x 4 device sizes and a hash of every grain's shade; `BoardLayoutTests` match all of it (CI).
+- Engine CI takes a `filter` input (workflow_dispatch) to run one test class in a minute instead of 26.
+- App `Board/`: `GameData` (bundle data, themes.json, theme fonts registered at launch), `BoardScene`, `SandView`
+  (MTKView + Sand.metal: crisp sand texture over the striped well), `BoardChrome` (Canvas: frame, grate, belt,
+  pips, lines of jars, trays, swatches, spans, stones, pots, jars, "Move a pot" pill), `BoardView`.
+  Launch argument `-board <n>` opens a level's board; `BoardScreenshotTests` screenshots the 21 samples.
+Decisions:
+- Board drawing is split: Metal draws the picture well (the part that moves every frame in N7); the chrome
+  (jars, pots, belt, tray) is vector drawing in SwiftUI Canvas, ported from the web's canvas code line for line.
+  Crisp at any scale, far less code than vector paths in Metal; revisit in N7 only if Canvas can't hold 120 Hz.
+- The board sits at the bottom of its room, centred, with 62 pt kept clear above it for N9's header (as the web).
+Open / next:
+- (in progress) CI screenshots vs web, comparison sheets (`tools/compare/sheet.py <run>`).
