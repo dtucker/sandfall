@@ -245,7 +245,7 @@ Needs from Dan: run the app on his iPhone (native/README.md); his Apple Team ID.
   needed for now.
 
 
-## 2026-12-01  N2  Export levels, pictures, themes, golden fixtures  (Done, golden decode test waits for CI)
+## 2026-12-01  N2  Export levels, pictures, themes, golden fixtures  (Done)
 Done:
 - Found: the Node harness (stub.js fakes `isPointInPath` = always true) measured jar volumes VOL as box areas
   (vial 1, flask 1, jug 1.7, bottle 2.2) where Chromium measures the real shapes (vial 0.63, flask 0.80, jug 1.76,
@@ -301,3 +301,5 @@ Needs from Dan:
 - GitHub Actions is out of minutes for the private repo ("spending limit needs to be increased"). Options: set a
   small Actions spending limit (Linux minutes cost ~$0.008/min; macOS 10x), or make the repo public (Actions free),
   or wait for the monthly reset. N3 needs Linux CI to run Swift at all.
+- Dec 1 late: Dan made the repo public (Actions free; he can make it private again later). Engine run 46822072901:
+  all 6 tests green, including GoldenTests (all 2,178 fixtures decode and match the levels).
