@@ -13,11 +13,13 @@ public final class PlayJar {
     public var x: Double = 0
     /// Grains taken this trip round the belt.
     var drank = 0
-    /// The line it came from and goes back to.
-    let home: Int
+    /// The line it came from and goes back to. (An undo forgets it, as on the web: the jar then goes back to the
+    /// shortest line.)
+    var home: Int?
     /// A pot's cells (blocks levels).
     public let cells: [[Int]]?
-    init(index: Int, jar: Jar, home: Int, cells: [[Int]]? = nil) { self.index = index; c = jar.c; cap = jar.cap; type = jar.type; self.home = home; self.cells = cells }
+    init(index: Int, jar: Jar, home: Int?, cells: [[Int]]? = nil) { self.index = index; c = jar.c; cap = jar.cap; type = jar.type; self.home = home; self.cells = cells }
+    init(copy j: PlayJar, keepHome: Bool) { index = j.index; c = j.c; cap = j.cap; type = j.type; got = j.got; x = j.x; cells = j.cells; home = keepHome ? j.home : nil }
 }
 
 /// A piece in a tray: a jar (slide), a shaped pot (blocks) or a plain block. Positions are in tray cells and can
@@ -30,6 +32,7 @@ public final class PlayPiece {
     public var r: Double, c: Double
     public var isShape: Bool { jar?.type == "shape" }
     init(index: Int, piece: TrayPiece, jar: PlayJar?) { self.index = index; cells = piece.cells; self.jar = jar; r = piece.r; c = piece.c }
+    init(index: Int, cells: [[Int]], jar: PlayJar?, r: Double, c: Double) { self.index = index; self.cells = cells; self.jar = jar; self.r = r; self.c = c }
 }
 
 /// One level being played: the sand, the jars, and the rules that move sand into jars. Port of the web version's
@@ -61,6 +64,12 @@ public final class Board {
     public private(set) var finishing = false
     var scrapT = 0
     public private(set) var ticks = 0
+    /// Jars sent (belt) and moves made (trays): what par counts.
+    public private(set) var jarsUsed = 0
+    public private(set) var moves = 0
+    /// Undo history: the 200 most recent states before each jar sent or piece moved.
+    public private(set) var history: [Snapshot] = []
+    public static let historyLimit = 200
 
     // belt geometry, as the web computes it
     private let speedStep: Double
@@ -108,7 +117,9 @@ public final class Board {
     public func place(_ q: Int) -> Bool {
         guard q < queues.count, !queues[q].isEmpty else { return false }
         if belt.count + pending.count >= slots { return false }
+        pushHistory(snapshot())
         pending.append(queues[q].removeFirst())
+        jarsUsed += 1
         return true
     }
 
@@ -126,6 +137,9 @@ public final class Board {
         for s in snapping { s.piece.r = s.r; s.piece.c = s.c }
         snapping = []
     }
+
+    /// Let the tray's sand flow (it's held until the first move).
+    public func releaseSand() { sandHeld = false }
 
     /// Put a tray piece at (r, c), as the end of a drag does; the sand starts flowing. (The drag itself, with its
     /// pushing and snapping, is `Tray`.)
@@ -181,7 +195,10 @@ public final class Board {
                 if Double(j.drank) < max(20, Double(j.cap) * 0.04) {
                     belt.remove(at: i)
                     j.drank = 0
-                    queues[j.home].append(j)
+                    var qi = j.home ?? -1
+                    if qi < 0 || qi >= queues.count { qi = queues.indices.reduce(0) { queues[$1].count < queues[$0].count ? $1 : $0 } }
+                    j.home = qi
+                    queues[qi].append(j)
                     continue
                 }
                 j.drank = 0
@@ -299,6 +316,71 @@ public final class Board {
         queues = queues.map { _ in [] }
         pieces = pieces.filter { $0.jar == nil }
     }
+
+    // ---- undo (the web's snapshot / restore / pushHistory / undo) ----
+
+    /// A packed copy of everything a move can change. Grains keep only their place and colour; jars are copied.
+    public struct Snapshot {
+        let cells: [UInt8]   // 0xFF empty, else kind << 4 | colour
+        let queues: [[PlayJar]], pending: [PlayJar], belt: [PlayJar]
+        let pieces: [(index: Int, cells: [[Int]], r: Double, c: Double, jar: PlayJar?)]
+        let jarsUsed: Int, moves: Int
+    }
+
+    public func snapshot() -> Snapshot {
+        let s = sand
+        var cells = [UInt8](repeating: 0xFF, count: s.cell.count)
+        for i in 0..<s.cell.count { let g = s.cell[i]; if g >= 0 { cells[i] = s.gkd[Int(g)] << 4 | UInt8(s.gc[Int(g)]) } }
+        let copy = { (j: PlayJar) in PlayJar(copy: j, keepHome: false) }
+        return Snapshot(cells: cells, queues: queues.map { $0.map(copy) }, pending: pending.map(copy), belt: belt.map(copy),
+                        pieces: pieces.map { (index: $0.index, cells: $0.cells, r: $0.r, c: $0.c, jar: $0.jar.map(copy)) },
+                        jarsUsed: jarsUsed, moves: moves)
+    }
+
+    func pushHistory(_ sn: Snapshot) {
+        history.append(sn)
+        if history.count > Self.historyLimit { history.removeFirst() }
+    }
+
+    /// Put the state back as it was. As on the web: the sand is rebuilt and every grain may move again, grains
+    /// left are recounted from the sand, the finish is cancelled, and the dice carry on.
+    public func restore(_ sn: Snapshot) {
+        let s = sand.emptied()
+        for i in 0..<sn.cells.count where sn.cells[i] != 0xFF {
+            let v = sn.cells[i]
+            s.addGrain(x: i % s.width, y: i / s.width, colour: Int(v & 15), kind: Sand.Kind(rawValue: v >> 4)!)
+        }
+        s.wakeAll()
+        sand = s
+        let copy = { (j: PlayJar) in PlayJar(copy: j, keepHome: false) }
+        queues = sn.queues.map { $0.map(copy) }; pending = sn.pending.map(copy); belt = sn.belt.map(copy)
+        pieces = sn.pieces.map { PlayPiece(index: $0.index, cells: $0.cells, jar: $0.jar.map(copy), r: $0.r, c: $0.c) }
+        jarsUsed = sn.jarsUsed; moves = sn.moves
+        recount()
+        finishing = false
+        snapping = []
+    }
+
+    /// Undo the last jar sent or piece moved. Returns false if there's nothing to undo.
+    @discardableResult
+    public func undo() -> Bool {
+        guard let sn = history.popLast() else { return false }
+        restore(sn)
+        return true
+    }
+
+    /// A drag moved something: count the move and remember the state from before it (TrayDrag calls this once).
+    func noteMove(before sn: Snapshot) { pushHistory(sn); moves += 1 }
+
+    func recount() {
+        remC = Array(repeating: 0, count: colours)
+        let s = sand
+        for g in s.cell where g >= 0 && s.gkd[Int(g)] == Sand.Kind.sand.rawValue { remC[Int(s.gc[Int(g)])] += 1 }
+        remaining = remC.reduce(0, +)
+    }
+
+    /// The piece standing in for start-piece k now (an undo replaces the piece objects).
+    public func piece(startIndex k: Int) -> PlayPiece? { pieces.first { $0.index == k } }
 
     // ---- state hashes (docs/DATA.md, "Golden fixtures") ----
 

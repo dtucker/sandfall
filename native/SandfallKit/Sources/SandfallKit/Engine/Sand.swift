@@ -68,6 +68,11 @@ public final class Sand {
         }
     }
 
+    /// Every grain may move on the next step (the web's `wakeAll`, after an undo), in cell order.
+    public func wakeAll() {
+        for i in 0..<cell.count { let g = cell[i]; if g >= 0 { nxt[i / width].append(g); busy += 1 } }
+    }
+
     public func vacate(_ x: Int, _ y: Int, now: Bool) { cell[y * width + x] = Sand.empty; wake(x, y, now: now) }
 
     @inline(__always) private func move(_ g: Int32, to nx: Int) {

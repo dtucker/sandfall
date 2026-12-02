@@ -31,7 +31,16 @@ public final class TrayDrag {
     /// The finger is now (dx, dy) points from where the drag began. Returns whether the piece is held back
     /// (for the bump feedback).
     @discardableResult
-    public func move(dx: Double, dy: Double) -> Bool { board.level.mode == .blocks ? dragFree(dx, dy) : dragSlide(dx, dy) }
+    public func move(dx: Double, dy: Double) -> Bool {
+        if before == nil { before = board.snapshot() }
+        let was = pieces.map { ($0.r, $0.c) }
+        let blocked = board.level.mode == .blocks ? dragFree(dx, dy) : dragSlide(dx, dy)
+        // the first time anything moves, it counts as a move and can be undone
+        if !moved && !zip(was, pieces).allSatisfy({ $0.0 == $1.r && $0.1 == $1.c }) { moved = true; board.noteMove(before: before!) }
+        return blocked
+    }
+    var before: Board.Snapshot?
+    public private(set) var moved = false
 
     /// Let go. Returns where pieces snap to (they glide there; `Board` animates it), and starts the sand flowing.
     @discardableResult
