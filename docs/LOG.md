@@ -399,7 +399,7 @@ Open / next:
 Needs from Dan: nothing to unblock N7. Optional: open native/Sandfall.xcodeproj, add `-board 389` under
   Scheme > Run > Arguments, and run it on his phone to see a native board.
 
-## 2026-12-02  N7  Board renderer: motion at 120 Hz  (In progress)
+## 2026-12-02  N7  Board renderer: motion at 120 Hz  (Blocked on Dan: smoothness on his iPhone)
 Done:
 - SandfallKit: `Board.events` (`BoardEvents`: pulled, swept, boarded, wrapped, sentBack, done, finishing), the web's
   `EV`. `BoardEventsTests`: replays still match with hooks on; every grain is drunk, swept or left at the finish.
@@ -416,6 +416,23 @@ Decisions:
 - Sand is redrawn per game step (60 Hz, like the web); jars, grains in flight and the belt move at 120 Hz. Grains
   inside the picture move one cell per step, so there's nothing between steps to interpolate.
 - Pour and tilt boards split out to N7b, to keep this session to the main modes.
+- App CI 46977719376 + 46986710272: everything green. `BoardMotionTests` play levels 0 (belt), 1 (slide) and 2
+  (blocks) to the finish headless: every grain lands, nothing left in flight, the reveal runs. N6's 21 still
+  boards re-checked against the web: unchanged.
+- Motion screenshots (3 levels x 3 moments x 4 devices) reviewed: belt jars ride and fill, grains fly into the
+  openings, tray jars and pots fill with grainy sand by shape, span strips and swatches follow the sand, pots move.
+- Fixed on the way: the chrome canvas sometimes skipped redraws (it now reads the timeline's date); the engine ran
+  unoptimised in Debug builds (game ~50-100 ms a frame in the simulator) and now builds with -O there (~1-2 ms).
+- App CI: `only` input runs chosen tests; screenshots also come out of the result bundles; the log lists every
+  test case. Overlay shows game and draw ms per frame.
 Open / next:
-- (in progress) app CI: unit tests (headless autoplay of belt, slide, blocks to the finish), motion screenshots.
+- Real smoothness can only be judged on a phone: CI simulators render in software (30-40 fps there, draw ~1-2 ms,
+  game ~1-2 ms). Dan's check: native/README.md, "Watch a board play itself".
+- Grains in the picture move a cell per game step (60 Hz), as on the web; only jars and flying grains are drawn at
+  120 Hz. If Dan finds the sand itself steppy at 120 Hz, interpolating grains needs per-grain drawing (a later
+  session; note in QUALITY review).
+- Next: N7b (pour + tilt boards) while waiting on Dan; then N8.
 - Debug autoplay.json ships in the bundle (43 KB); drop it from Release builds in N17.
+Needs from Dan:
+- Run `-board 389 -autoplay -overlay` (and 1, 2) on his iPhone from Xcode; say how smooth it feels and what the
+  overlay's fps / missed numbers read.
