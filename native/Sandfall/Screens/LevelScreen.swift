@@ -270,6 +270,8 @@ struct LevelHeader: View {
         .tint(theme.fg)
         .padding(.horizontal, 12)
         .frame(height: LevelHeader.height)
+        // the HUD row has a fixed height above the board
+        .dynamicTypeSize(...DynamicTypeSize.xLarge)
     }
 }
 

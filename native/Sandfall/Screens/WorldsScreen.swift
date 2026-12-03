@@ -119,7 +119,7 @@ struct WorldCard: View {
                 Text(t.headingUppercase ? t.name.uppercased() : t.name)
                     .font(t.font("display", weight: t.headingWeight, size: 21, relativeTo: .headline))
                     .tracking(t.tracking("h-track", size: 21))
-                    .lineLimit(1).minimumScaleFactor(0.6)
+                    .lineLimit(2).minimumScaleFactor(0.7)
                 Text(t.movement.uppercased())
                     .font(t.label(size: 10)).tracking(t.tracking("l-track", size: 10))
                     .foregroundStyle(t.accent)
@@ -142,6 +142,7 @@ struct WorldCard: View {
         }
         .foregroundStyle(t.fg)
         .padding(14)
+        .dynamicTypeSize(...DynamicTypeSize.accessibility2)
         // each world's card in its own colours, so the list previews the worlds
         .background(RoundedRectangle(cornerRadius: min(t.radius("radius"), 20)).fill(t.page.color))
         .overlay(RoundedRectangle(cornerRadius: min(t.radius("radius"), 20)).stroke(page.fg.opacity(0.12), lineWidth: 1))

@@ -11,6 +11,7 @@ struct GalleryScreen: View {
     @State private var key = false
     @State private var settings = false
     @State private var locked: Int?
+    @Environment(\.dynamicTypeSize) private var dynamicType
 
     var body: some View {
         let theme = GameData.shared.themes[world], p = app.progress
@@ -19,7 +20,7 @@ struct GalleryScreen: View {
         let nextUp = levels.first { p.isOpen($0) && !p.isDone($0) && !GameProgress.isSide($0) }
         let here = Game.place(of: app.lastPlayed).world == world ? app.lastPlayed : (nextUp ?? first)
         GeometryReader { geo in
-            let cols = geo.size.width > 900 ? 6 : geo.size.width > 600 ? 5 : 3
+            let cols = geo.size.width > 900 ? 6 : geo.size.width > 600 ? 5 : dynamicType.isAccessibilitySize ? 2 : 3
             ScrollViewReader { scroll in
                 ScrollView {
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 14, alignment: .top), count: cols), spacing: 18) {
@@ -83,6 +84,8 @@ struct GalleryScreen: View {
             .accessibilityHidden(true)
         }
         .padding(.horizontal, 18).padding(.top, 6).padding(.bottom, 10)
+        // a header pinned over the wall: it grows with the text up to the largest non-accessibility size
+        .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
         .background(theme.page.color.ignoresSafeArea(edges: .top))
     }
 
@@ -115,6 +118,8 @@ struct GalleryScreen: View {
                 }
                 .font(theme.bodyFont(size: 11, weight: 700, relativeTo: .caption2)).monospacedDigit()
                 .foregroundStyle(next ? theme.fg : theme.muted)
+                .lineLimit(1).minimumScaleFactor(0.7)
+                .dynamicTypeSize(...DynamicTypeSize.accessibility1)
             }
         }
         .buttonStyle(PressStyle())
