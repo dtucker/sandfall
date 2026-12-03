@@ -33,12 +33,21 @@ jobs:
           IFS='|' read -ra D <<< "$DEVICES"
           python3 native/ci/sims.py "${D[@]}" | tee sims.txt
       - name: Build for testing
+        id: build
         working-directory: native
         run: |
           set -o pipefail
           xcodebuild build-for-testing -project Sandfall.xcodeproj -scheme Sandfall \
             -destination "id=$(head -1 ../sims.txt | cut -f2)" -derivedDataPath ../build \
             CODE_SIGNING_ALLOWED=NO 2>&1 | tee ../build.log | grep -E "error:|\*\* " | head -80
+      - name: Commit generated project
+        # right after a good build, so Dan's copy stays openable even when a UI test later fails or the run is cut off
+        if: ${{ steps.build.outcome == 'success' && github.event_name == 'workflow_dispatch' && inputs.commit_project }}
+        run: |
+          git config user.name "sandfall-ci"
+          git config user.email "sandfall-ci@users.noreply.github.com"
+          git add native/Sandfall.xcodeproj
+          git diff --cached --quiet || { git commit -m "N1: regenerate Sandfall.xcodeproj from project.yml (CI)"; git pull --rebase; git push; }
       - name: Test on each device
         working-directory: native
         run: |
@@ -93,10 +102,3 @@ jobs:
         with:
           name: screenshots
           path: screenshots/*.png
-      - name: Commit generated project
-        if: ${{ success() && github.event_name == 'workflow_dispatch' && inputs.commit_project }}
-        run: |
-          git config user.name "sandfall-ci"
-          git config user.email "sandfall-ci@users.noreply.github.com"
-          git add -A native
-          git diff --cached --quiet || { git commit -m "N1: regenerate Sandfall.xcodeproj from project.yml (CI)"; git pull --rebase; git push; }
