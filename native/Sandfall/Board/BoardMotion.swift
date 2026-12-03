@@ -65,6 +65,8 @@ final class BoardMotion: SandSource, TouchTarget {
     /// Set when the sand changed since the Metal view last uploaded it.
     var sandDirty = true
     let stats = FrameStats()
+    /// Snapshots of the sand for the keepsake video (N14).
+    let keepsake = KeepsakeRecorder()
 
     static let PW = 8, BUMP = 0.3, HOP_CROUCH = 0.12
 
@@ -72,6 +74,7 @@ final class BoardMotion: SandSource, TouchTarget {
         self.scene = scene
         if autoplay { self.autoplay = Autoplay(level: scene.n) }
         hook()
+        keepsake.record(scene, force: true)
     }
 
     func look(_ j: PlayJar) -> Look {
@@ -108,6 +111,7 @@ final class BoardMotion: SandSource, TouchTarget {
             board.tick()
             acc -= e.STEP
             sandDirty = true
+            if !status.won { keepsake.record(scene) }
             // the pouring hiss and rumble follow the pour (the web's pourAvg)
             pourAvg += (Double(pulls) - pourAvg) * 0.2
             Sound.shared.pour(pourAvg)

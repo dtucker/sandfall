@@ -680,3 +680,19 @@ Done:
   clipped to the frame's shape; the gallery no longer scrolls when a level opens (Next level scrolls it instantly,
   behind the open level); the Metal pipeline is made once at launch (`SandGPU`) instead of per level; on Gentle a
   blocked pot gives a soft tap instead of the warning buzz. Dropped the web-build check from his list.
+
+## 2026-12-03  N14  Keepsake video, Photos, widget  (In progress)
+Done:
+- CI flake: LevelScreenTests no longer waits for autoplay to reach the win card (it polled the UI while sand ran
+  and timed out on the iPad); it opens the win card with `-win`. Playing to the end stays in BoardMotionTests.
+- `Board/Keepsake.swift`: `KeepsakeRecorder` (BoardMotion keeps one-byte-a-cell sand snapshots, at most 160,
+  halving when full); `KeepsakeVideo` (4 s, 1080x1350 H.264, 30 fps: whole picture, drain picked by sand left
+  so undos never refill, a beat empty, the picture fades back; world page colour, well, level name, world).
+- Win card shares the video once made (still picture until then); the share sheet's Save Video puts it in Photos
+  (NSPhotoLibraryAddUsageDescription).
+- Widget: `Shared/WidgetFeed.swift` (snapshot + face, compiled into app and widget), App Group
+  `group.com.tucker.sandfall` (Release-only like iCloud), small/medium/large, tap opens the world
+  (`sandfall://level/N`). App writes it on every main-mode win (`WidgetPublisher`).
+- App and widget versions now come from MARKETING_VERSION / CURRENT_PROJECT_VERSION (were a fixed 1.0).
+Open / next:
+- CI run, review keepsake strips, the video, widget faces.

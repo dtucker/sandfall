@@ -27,6 +27,12 @@ struct SandfallApp: App {
         WindowGroup {
             RootView(app: app, autoplay: Self.args.contains("-autoplay"),
                      still: Self.args.contains("-still"), overlay: Self.args.contains("-overlay"))
+                // the widget's tap: that picture's world
+                .onOpenURL { url in
+                    guard let n = WidgetFeed.level(from: url), (0..<Game.levelCount).contains(n) else { return }
+                    app.playing = nil
+                    app.openGallery(Game.place(of: n).world)
+                }
         }
         .onChange(of: phase, initial: true) { _, p in
             guard p == .active else { return }

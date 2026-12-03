@@ -24,6 +24,8 @@ final class BoardScene {
     var reduceMotion: Bool { Settings.reduceMotion }
     /// The sand as the level started, kept for the finish, when the picture comes back whole (`snapPicture`).
     private(set) var startPixels: [UInt8] = []
+    /// The same, one byte a cell (`codes()`), for the keepsake video's last beat.
+    private(set) var startCodes: [UInt8] = []
 
     init(level n: Int, data: GameData = .shared) {
         self.n = n
@@ -38,6 +40,7 @@ final class BoardScene {
         pixels = [UInt8](repeating: 0, count: engine.GW * engine.GH * 4)
         paint()
         startPixels = pixels
+        startCodes = codes().codes
     }
 
     var mode: Mode { board.level.mode }

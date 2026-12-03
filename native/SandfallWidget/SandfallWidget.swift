@@ -1,32 +1,43 @@
-import WidgetKit
 import SwiftUI
+import WidgetKit
 
-// N1 placeholder so the target, signing and embedding are in place. N14 makes it show the latest finished picture.
-struct Entry: TimelineEntry { let date: Date }
+/// N14: the Home Screen widget. Shows the latest finished picture with its name and how far along its world is;
+/// the app writes both on every win (`WidgetFeed`). Nothing moves and nothing nags: it changes only when a picture
+/// is finished.
+struct Entry: TimelineEntry {
+    let date: Date
+    let snapshot: WidgetSnapshot?
+    let picture: UIImage?
+}
 
 struct Provider: TimelineProvider {
-    func placeholder(in context: Context) -> Entry { Entry(date: .now) }
-    func getSnapshot(in context: Context, completion: @escaping (Entry) -> Void) { completion(Entry(date: .now)) }
+    func placeholder(in context: Context) -> Entry { Entry(date: .now, snapshot: nil, picture: nil) }
+    func getSnapshot(in context: Context, completion: @escaping (Entry) -> Void) { completion(current()) }
     func getTimeline(in context: Context, completion: @escaping (Timeline<Entry>) -> Void) {
-        completion(Timeline(entries: [Entry(date: .now)], policy: .never))
+        // the app reloads the timeline when a picture is finished; no polling
+        completion(Timeline(entries: [current()], policy: .never))
+    }
+    private func current() -> Entry {
+        let latest = WidgetFeed.load()
+        return Entry(date: .now, snapshot: latest?.0, picture: latest?.1)
     }
 }
 
 struct SandfallWidgetView: View {
     var entry: Entry
+    @Environment(\.widgetFamily) private var family
     var body: some View {
-        Text("Sandfall")
-            .font(.system(.headline, design: .serif))
-            .containerBackground(Color(red: 0.957, green: 0.945, blue: 0.918), for: .widget)
+        SandfallWidgetContent(snapshot: entry.snapshot, picture: entry.picture, family: family)
+            .widgetURL(entry.snapshot.map { WidgetFeed.link($0.level) })
     }
 }
 
 @main
 struct SandfallWidget: Widget {
     var body: some WidgetConfiguration {
-        StaticConfiguration(kind: "SandfallWidget", provider: Provider()) { SandfallWidgetView(entry: $0) }
-            .configurationDisplayName("Sandfall")
-            .description("Your latest picture.")
-            .supportedFamilies([.systemSmall])
+        StaticConfiguration(kind: WidgetFeed.kind, provider: Provider()) { SandfallWidgetView(entry: $0) }
+            .configurationDisplayName("Latest picture")
+            .description("The last picture you finished, and how far along its world you are.")
+            .supportedFamilies([.systemSmall, .systemMedium, .systemLarge])
     }
 }

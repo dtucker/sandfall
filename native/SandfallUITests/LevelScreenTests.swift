@@ -1,6 +1,6 @@
 import XCTest
 
-/// N9: the level screen. A first-time level with its tip and hint, the pause sheet, a level played to the win card
+/// N9: the level screen. A first-time level with its tip and hint, the pause sheet, the win card
 /// and on to the next, and a bonus level with its tool bar.
 final class LevelScreenTests: XCTestCase {
     override func setUp() { continueAfterFailure = true }
@@ -20,10 +20,12 @@ final class LevelScreenTests: XCTestCase {
         app.buttons["Resume"].tap()
         app.terminate()
 
-        app.launchArguments = ["-board", "0", "-autoplay", "-fresh"]
+        // The win card, shown straight away (-win). Playing a level to its end is BoardMotionTests' job; waiting
+        // for it here meant polling the UI while the sand ran, which timed out on the bigger simulators.
+        app.launchArguments = ["-board", "0", "-win", "-fresh"]
         app.launch()
         let next = app.buttons["Next level"]
-        XCTAssertTrue(next.waitForExistence(timeout: 150), "win card")
+        XCTAssertTrue(next.waitForExistence(timeout: 20), "win card")
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "win", in: self)
         next.tap()

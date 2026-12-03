@@ -25,6 +25,8 @@ targets:
     sources:
       - path: Sandfall
         excludes: [Resources/Levels, Resources/Pictures, Resources/Themes, Resources/Fonts]
+      # shared with the widget (N14): the latest picture's snapshot and the widget's face
+      - path: Shared
       # exported game data (docs/DATA.md), kept as folders in the bundle so world-01.json etc. don't collide
       - path: Sandfall/Resources/Levels
         type: folder
@@ -45,6 +47,14 @@ targets:
       path: Sandfall/Info.plist
       properties:
         CFBundleDisplayName: Sandfall
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        # the share sheet's Save Video puts the keepsake video in Photos (N14); nothing is ever read from Photos
+        NSPhotoLibraryAddUsageDescription: Sandfall saves your picture's video to Photos when you ask it to.
+        # the widget opens a picture's world (sandfall://level/N)
+        CFBundleURLTypes:
+          - CFBundleURLName: com.tucker.sandfall
+            CFBundleURLSchemes: [sandfall]
         CADisableMinimumFrameDurationOnPhone: true   # lets the board run at 120 Hz on ProMotion iPhones
         ITSAppUsesNonExemptEncryption: false
         LSApplicationCategoryType: public.app-category.puzzle-games
@@ -65,7 +75,7 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
       configs:
-        # Game Center + iCloud need a paid Apple Developer account. Until Dan has one, only Release (TestFlight,
+        # Game Center, iCloud and the App Group (widget) need a paid Apple Developer account. Until Dan has one, only Release (TestFlight,
         # App Store) asks for them, so Debug builds sign with Xcode's free Personal Team. TODO (N10/N18, once the
         # paid account exists): set CODE_SIGN_ENTITLEMENTS for Debug too, so both builds match.
         Release:
@@ -75,10 +85,14 @@ targets:
     platform: iOS
     sources:
       - path: SandfallWidget
+        excludes: [SandfallWidget.entitlements]
+      - path: Shared
     info:
       path: SandfallWidget/Info.plist
       properties:
         CFBundleDisplayName: Sandfall
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         NSExtension:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension
     settings:
@@ -86,6 +100,10 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.tucker.sandfall.widget
         TARGETED_DEVICE_FAMILY: "1,2"
         SKIP_INSTALL: YES
+      configs:
+        # the App Group the app shares the latest picture through; like iCloud, Release-only until the paid account
+        Release:
+          CODE_SIGN_ENTITLEMENTS: SandfallWidget/SandfallWidget.entitlements
   SandfallTests:
     type: bundle.unit-test
     platform: iOS

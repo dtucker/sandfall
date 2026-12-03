@@ -63,6 +63,8 @@ struct MainLevelScreen: View {
     let still: Bool, overlay: Bool
     @State private var pause = false
     @State private var tip: String?
+    /// The keepsake video of this win (N14), once it's made (about a second after the win card shows).
+    @State private var video: URL?
     @Environment(\.scenePhase) private var phase
 
     var body: some View {
@@ -81,6 +83,7 @@ struct MainLevelScreen: View {
             #endif
             if motion.status.won || LevelScreen.showWin {
                 WinCard(theme: theme, title: winTitle, message: winMessage, picture: motion.scene.pictureImage,
+                        video: video, pictureName: level.name,
                         next: { app.next(after: level.n) },
                         gallery: { app.toGallery() }, replay: { restart() })
             }
@@ -91,7 +94,12 @@ struct MainLevelScreen: View {
         .preferredColorScheme(theme.colorScheme)
         .onChange(of: pause) { _, p in motion.paused = p }
         .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
-        .onChange(of: motion.status.won) { _, w in if w { app.won(level.n, stars: stars) } }
+        .onChange(of: motion.status.won) { _, w in
+            guard w else { return }
+            app.won(level.n, stars: stars)
+            WidgetPublisher.publish(motion.scene)
+            makeKeepsake()
+        }
         .onAppear {
             if !still, let t = LevelScreen.tip(for: level.mode), LevelScreen.firstTime(t.key) {
                 tip = t.text
@@ -112,6 +120,13 @@ struct MainLevelScreen: View {
     private var winMessage: String { stars >= 3 ? "Every jar filled, nothing wasted." : "Every jar filled." }
 
     private func restart() { app.restart() }
+
+    private func makeKeepsake() {
+        let theme = motion.scene.theme
+        guard let spec = motion.keepsake.spec(scene: motion.scene, title: motion.board.level.name,
+                                              subtitle: "\(theme.name) · Sandfall") else { return }
+        Task { video = try? await KeepsakeVideo.make(spec) }
+    }
 }
 
 // MARK: - the bonus modes
@@ -410,6 +425,10 @@ struct WinCard: View {
     let theme: WorldTheme
     let title: String, message: String
     let picture: Image?
+    /// The keepsake video (N14): shared in place of the still picture once it's ready. The share sheet's Save
+    /// Video puts it in Photos.
+    var video: URL? = nil
+    var pictureName = ""
     var nextTitle = "Next level"
     let next: () -> Void, gallery: () -> Void
     let replay: (() -> Void)?
@@ -429,10 +448,15 @@ struct WinCard: View {
                     Button(action: gallery) { Text("Gallery").frame(maxWidth: .infinity) }
                     if let replay { Button(action: replay) { Text("Replay").frame(maxWidth: .infinity) } }
                     if let picture {
-                        ShareLink(item: picture, preview: SharePreview(title, image: picture)) {
-                            Image(systemName: "square.and.arrow.up").frame(maxWidth: dynamicType.isAccessibilitySize ? .infinity : 44)
+                        let label = Image(systemName: "square.and.arrow.up").frame(maxWidth: dynamicType.isAccessibilitySize ? .infinity : 44)
+                        let name = pictureName.isEmpty ? title : pictureName
+                        if let video {
+                            ShareLink(item: video, preview: SharePreview(name, image: picture)) { label }
+                                .accessibilityLabel("Share a video of the picture, or save it to Photos")
+                        } else {
+                            ShareLink(item: picture, preview: SharePreview(name, image: picture)) { label }
+                                .accessibilityLabel("Share the picture")
                         }
-                        .accessibilityLabel("Share the picture")
                     }
                 }
                 .buttonStyle(.glass).controlSize(.large)

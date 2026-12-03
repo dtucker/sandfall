@@ -93,6 +93,8 @@ jobs:
             [ -e "$f" ] || continue
             sips -s format jpeg -s formatOptions 85 -Z 1400 "$f" --out "shots-log/$(basename "${f%.png}").jpg" >/dev/null
           done
+          # one keepsake video (N14), from the iPhone 16, to watch
+          cp screenshots/iPhone16-keepsake-0.mp4 shots-log/ 2>/dev/null || true
           echo "=====BEGIN-SHOTS====="
           tar -czf - shots-log | base64 -b 0
           echo
