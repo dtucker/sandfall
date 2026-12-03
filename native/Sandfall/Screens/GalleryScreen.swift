@@ -113,7 +113,8 @@ struct GalleryScreen: View {
                 FrameArt(n: n, theme: theme, open: open, done: done, round: bonus, next: next)
                     // the zoom starts from the frame's own shape (a circle stays a circle) on its mat
                     .matchedTransitionSource(id: n, in: zoom) { src in
-                        src.clipShape(bonus ? AnyShape(Circle()) : AnyShape(RoundedRectangle(cornerRadius: 1)))
+                        // (only rounded rectangles are allowed here: a radius past half the side makes a circle)
+                        src.clipShape(RoundedRectangle(cornerRadius: bonus ? 999 : 1))
                     }
                 HStack(spacing: 5) {
                     Text("\(i + 1)").monospacedDigit()
