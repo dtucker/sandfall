@@ -1,5 +1,6 @@
 import SandfallKit
 import SwiftUI
+import UIKit
 
 /// The world theme's type and colours for screens around the board (the web's CSS tokens: `--display`, `--label`,
 /// `--h-weight`, `--h-case`, `--h-track`, `--l-weight`, `--l-track`, `--fg`, `--muted`, `--accent`).
@@ -186,10 +187,15 @@ struct StyledText: View {
             let sz = size ?? measured
             let shown = st.case == "uppercase" ? text.uppercased() : st.case == "lowercase" ? text.lowercased() : text
             let color = (RGBA(css: st.color) ?? theme.token("fg")).color
-            let fam = st.family.split(separator: ",").first.map { $0.trimmingCharacters(in: CharacterSet(charactersIn: " '\"")) } ?? ""
+            // the first family in the CSS stack that is bundled, else the first one iOS has (Hiragino, Didot...)
+            let stack = st.family.split(separator: ",").map { $0.trimmingCharacters(in: CharacterSet(charactersIn: " '\"")) }
+            let fam = stack.first { Fonts.postscript(family: $0, weight: st.weight) != nil } ?? stack.first ?? ""
+            let system = Fonts.postscript(family: fam, weight: st.weight) == nil
+                ? stack.first { UIFont.familyNames.contains($0) } : nil
             let italic = st.style == "italic"
-            let face = italic ? (Fonts.italicPostscript(family: fam, weight: st.weight) ?? Fonts.postscript(family: fam, weight: st.weight))
-                : Fonts.postscript(family: fam, weight: st.weight)
+            let face = system.flatMap { f in st.weight >= 600 ? UIFont.fontNames(forFamilyName: f).sorted().last : UIFont.fontNames(forFamilyName: f).sorted().first }
+                ?? (italic ? (Fonts.italicPostscript(family: fam, weight: st.weight) ?? Fonts.postscript(family: fam, weight: st.weight))
+                    : Fonts.postscript(family: fam, weight: st.weight))
             let synthItalic = italic && Fonts.italicPostscript(family: fam, weight: st.weight) == nil
             let font: Font = face.map { .custom($0, size: sz, relativeTo: relativeTo) } ?? .system(size: sz, weight: .bold)
             let tracking = st.tracking * sz / max(1, measured)

@@ -8,6 +8,8 @@ import os, sys
 from PIL import Image, ImageDraw
 
 web, native, out = sys.argv[1:4]
+# --app-only: the app's three screens per world, nine worlds a sheet (the sheet Dan reviews)
+app_only = '--app-only' in sys.argv
 os.makedirs(out, exist_ok=True)
 H = 560
 cols = [('web', 'title'), ('app', 'title'), ('web', 'gallery'), ('app', 'gallery'), ('web', 'level'), ('app', 'win')]
@@ -21,16 +23,19 @@ def load(src, w, kind):
         im = im.resize((round(im.width * H / im.height), H))
     return im
 
-for s in range(6):
+per = 9 if app_only else 6
+if app_only:
+    cols = [('app', 'title'), ('app', 'gallery'), ('app', 'win')]
+for s in range(36 // per):
     rows = []
-    for w in range(s * 6, s * 6 + 6):
+    for w in range(s * per, s * per + per):
         ims = [load(src, w, kind) for src, kind in cols]
         row = Image.new('RGB', (sum(i.width for i in ims) + 8 * len(ims) + 50, H), 'white')
         d = ImageDraw.Draw(row)
         d.text((6, 8), f'{w + 1}', fill='black')
         x = 40
         for (src, _), i in zip(cols, ims):
-            row.paste(i, (x, 0)); d.text((x + 4, H - 14), src, fill='magenta'); x += i.width + 8
+            row.paste(i, (x, 0)); d.text((x + 4, H - 14), '' if app_only else src, fill='magenta'); x += i.width + 8
         rows.append(row)
     sheet = Image.new('RGB', (max(r.width for r in rows), sum(r.height + 12 for r in rows)), 'white')
     y = 0
