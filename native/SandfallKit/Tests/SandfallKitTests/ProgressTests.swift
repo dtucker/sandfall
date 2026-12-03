@@ -59,7 +59,7 @@ final class ProgressTests: XCTestCase {
             XCTAssertEqual(p.picksOwed, s.picksOwed, "\(s.name): picksOwed")
             XCTAssertEqual(p.totals.pictures, s.totals.pics, "\(s.name): pictures")
             XCTAssertEqual(p.totals.worlds, s.totals.fin, "\(s.name): worlds")
-            for (n, want) in s.next { XCTAssertEqual(p.next(after: Int(n)!), want, "\(s.name): next after \(n)") }
+            for (n, want) in s.next { XCTAssertEqual(p.webNext(after: Int(n)!), want, "\(s.name): web next after \(n)") }
         }
     }
 
@@ -141,6 +141,22 @@ final class ProgressTests: XCTestCase {
         // an old-layout copy is migrated before merging
         let old: Save = ["sandfall-stars": "{\"L16\":2}"]
         XCTAssertEqual(GameProgress(GameProgress.merge(old, [:])).stars(of: 72), 2, "layout 1 L16 is L72 today")
+    }
+
+    func testNextGoesInPictureOrder() {
+        var p = GameProgress([:])
+        for i in 0...2 { p.recordWin(i, stars: 2) }
+        // picture 4 (index 3) is a side spot off picture 3: the web's road would go to picture 5 first
+        XCTAssertTrue(GameProgress.isSide(3))
+        XCTAssertEqual(p.webNext(after: 2), 4)
+        XCTAssertEqual(p.next(after: 2), 3, "the next picture in number order")
+        p.recordWin(3, stars: 1)
+        XCTAssertEqual(p.next(after: 3), 4)
+        // something earlier left unplayed comes up once the later ones are done
+        var q = GameProgress([:])
+        for i in [0, 1, 2, 4] { q.recordWin(i, stars: 1) }
+        XCTAssertEqual(q.next(after: 4), 5)
+        XCTAssertEqual(q.next(after: 70), 3, "back to the skipped picture 4")
     }
 
     func testParseIntIsJavaScripts() {

@@ -148,10 +148,22 @@ public struct GameProgress: Sendable {
         (order.map(doneCount(inWorld:)).reduce(0, +), order.filter(isWorldDone).count)
     }
 
-    /// Where "Next level" goes after level n: the next stop along the road if it's still to play, then the first
-    /// unplayed open level after this one (main road before side spots), then anything unplayed earlier in the
-    /// world. -1 when the world has nothing left to play (time to pick the next world).
+    /// Where "Next level" goes after level n: the next picture in number order that is open and not finished yet,
+    /// else the first one still to play earlier in the world; -1 when the world has nothing left to play (time to
+    /// pick the next world). The native app's rule (Dan, Dec 2026: the gallery is a plain grid, so following the
+    /// road's main line and skipping side spots looked like pictures being skipped). The web's rule, main road
+    /// before side spots, is `webNext(after:)`.
     public func next(after n: Int) -> Int {
+        let w = n / Self.perWorld
+        let all = (0..<Self.perWorld).map { w * Self.perWorld + $0 }
+        let todo = { (g: Int) in isOpen(g) && !isDone(g) && g != n }
+        if let k = all.first(where: { $0 > n && todo($0) }) { return k }
+        return all.first(where: todo) ?? -1
+    }
+
+    /// The web's `nextLevelAfter`: the next stop along the road if it's still to play, then the first unplayed open
+    /// level after this one (main road before side spots), then anything unplayed earlier in the world.
+    public func webNext(after n: Int) -> Int {
         let w = n / Self.perWorld
         let all = (0..<Self.perWorld).map { w * Self.perWorld + $0 }
         let todo = { (g: Int) in isOpen(g) && !isDone(g) && g != n }

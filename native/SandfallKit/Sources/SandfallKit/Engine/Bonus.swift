@@ -128,6 +128,10 @@ public final class TiltBoard {
     var drunk = 0, finished = 0, win = 0, winT = 0.0
     /// The lean, -1 (full left) to 1 (full right).
     public var lean = 0.0
+    /// The native app's way (Dan, Dec 2026): the player picks every pot. A full pot leaves the rail and the next
+    /// one waits for a tap, and nothing is sent to the back of the line by itself. Off (the web's way, where the next
+    /// pot rolls on by itself) for the golden replays.
+    public var picks = false
     public private(set) var result: (secs: Int, stars: Int)?
 
     public init(picture: Picture, level n: Int, par: Int, engine e: EngineConstants, seed: UInt32) {
@@ -164,14 +168,21 @@ public final class TiltBoard {
     // ---- input ----
     /// Tap the k-th waiting pot: it comes onto the rail and the current one takes its place in line.
     public func swapIn(_ k: Int) {
-        guard let p = pot, !done, k < queue.count else { return }
+        guard !done, k < queue.count else { return }
+        guard let p = pot else {
+            // the rail is empty (picks): the tapped pot comes on in the middle, at rest
+            pot = queue.remove(at: k)
+            x = Double(engine.GW) / 2; v = 0; win = 0; winT = 0
+            return
+        }
         pot = queue[k]; queue[k] = p
         v *= 0.3; win = 0; winT = 0; swaps += 1
     }
     /// A pot that can't find its colour goes to the back of the line.
     public func sendBack() {
         guard let p = pot, !done else { return }
-        queue.append(p); sends += 1; next()
+        queue.append(p); sends += 1
+        if picks { pot = nil; v = 0; win = 0; winT = 0 } else { next() }
     }
 
     /// One 1/60 s step (the web's labFrame: the mode's tick, then the sand).
@@ -182,7 +193,11 @@ public final class TiltBoard {
 
     func tick(_ dt: Double) {
         if broke { return }
-        guard var p = pot else { return }
+        guard var p = pot else {
+            // waiting for a pick: the last scraps still shake loose by themselves
+            if picks && Double(total - drunk) <= Double(total) * 0.025 { finished += queue.count; finish() }
+            return
+        }
         v += lean * 760 * dt
         v *= engine.tiltDrag
         x += v * dt
@@ -202,8 +217,10 @@ public final class TiltBoard {
         if p.got >= p.cap {
             finished += 1
             if queue.isEmpty { finish(); pot = nil; return }
+            if picks { pot = nil; v = 0; return }
             next()
         }
+        if picks { return }
         // a pot that has barely found its colour for a few seconds goes to the back of the line by itself
         win += n; winT += dt
         if winT > 3.5 {

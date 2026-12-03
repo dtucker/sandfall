@@ -51,6 +51,8 @@ final class BonusMotion: SandSource, TouchTarget {
     var tool = Tool.pour
     private var lastPoke: (x: Double, y: Double)?
     private var doneT = 0.0
+    /// Tilt, after the win: 0...1 as the leftover grains dissolve.
+    private var clearT = 0.0
     private var script: [BonusAction] = [], next = 0
 
     init(level n: Int, autoplay: Bool, data: GameData = .shared) {
@@ -67,6 +69,8 @@ final class BonusMotion: SandSource, TouchTarget {
         if case .pour(let b) = kind { makeGuide(b); need = b.left }
         if autoplay, let url = Bundle.main.url(forResource: "autoplay", withExtension: "json"),
            let f = try? JSONDecoder().decode(BonusFile.self, from: Data(contentsOf: url)), let s = f.bonus[String(n)] { script = s.actions }
+        // tilt: the player picks every pot (a scripted autoplay replays the web's moves, so it keeps the web's way)
+        if case .tilt(let b) = kind, script.isEmpty { b.picks = true }
         repaint()
         startPixels = pixels
     }
@@ -103,18 +107,25 @@ final class BonusMotion: SandSource, TouchTarget {
     /// in the guide (pour) or the tilt well's dark colour, floor cells black.
     func repaint() {
         let s = sand, sh8 = shades.map { $0.map(\.rgba8) }
-        let pourGuide = !isTilt
+        let pourGuide = !isTilt, clear = clearT
         pixels.withUnsafeMutableBufferPointer { d in
             for i in 0..<(s.width * s.height) {
                 let o = i * 4, id = s.cell[i]
                 var c: (UInt8, UInt8, UInt8, UInt8)
-                if id >= 0 { c = sh8[Int(s.gc[Int(id)])][Int(Self.grainShade(id))] }
+                if id >= 0 && (clear <= 0 || Self.fade(id) >= clear) { c = sh8[Int(s.gc[Int(id)])][Int(Self.grainShade(id))] }
                 else if s.wall[i] { c = (0, 0, 0, 255) }
                 else if pourGuide { c = (guide[o], guide[o + 1], guide[o + 2], 255) }
                 else { c = (24, 20, 44, 255) }
                 d[o] = c.0; d[o + 1] = c.1; d[o + 2] = c.2; d[o + 3] = c.3
             }
         }
+    }
+
+    /// When a leftover grain dissolves (0...1), fixed per grain.
+    static func fade(_ id: Int32) -> Double {
+        var h = UInt32(bitPattern: id) &* 2246822519
+        h ^= h >> 13; h = h &* 3266489917; h ^= h >> 16
+        return Double(h) / 4294967296
     }
 
     /// `newGrain`'s shade: 15% darkest, 45% dark, 30% light, 10% lightest, fixed per grain (here from its id).
@@ -136,6 +147,8 @@ final class BonusMotion: SandSource, TouchTarget {
         simT += dt
         // the result card comes up once the level ends (after the shards fly, if a pot broke)
         if isDone && !status.won { doneT += dt; if doneT > (isBroke ? 0.7 : 0.3) { status.won = true } }
+        // a finished tilt level: the last scraps of sand dissolve away, so the well ends clean
+        if isTilt && isDone && !isBroke && clearT < 1 { clearT = min(1, clearT + dt / 0.6); sandDirty = true }
         acc += dt
         while acc >= engine.STEP {
             acc -= engine.STEP
@@ -145,6 +158,7 @@ final class BonusMotion: SandSource, TouchTarget {
             case .tilt(let b):
                 let wasBroke = b.broke, v0 = b.v, x0 = b.x, left0 = b.queue.count + (b.pot == nil ? 0 : 1)
                 if script.isEmpty { b.lean = pointerLean != 0 ? pointerLean : sensorLean }
+                if abs(b.lean) > 0.2 && !status.moved { status.moved = true }   // the tip goes once you steer
                 b.step()
                 // feedback as the web lab gives it: a clink off a bumper, a pop for each pot filled, the pour rumble
                 if !b.broke && abs(v0) > 60 && (v0 > 0) != (b.v > 0) && abs(b.x - x0) < abs(v0) * engine.STEP {
@@ -180,12 +194,14 @@ final class BonusMotion: SandSource, TouchTarget {
             return "\(Int((100 * Double(used) / Double(max(1, b.total))).rounded()))% poured · \(Int((100 * b.score).rounded()))% matching so far"
         case .tilt(let b):
             let left = b.queue.count + (b.pot == nil ? 0 : 1)
+            if b.pot == nil && !b.done { return "Tap a pot to bring it onto the rail · \(left) pot\(left == 1 ? "" : "s") to go" }
             return "Lean the phone, or hold left or right, to steer · \(left) pot\(left == 1 ? "" : "s") to go"
         }
     }
 
     func select(_ c: Int) {
         guard case .pour(let b) = kind else { return }
+        status.moved = true
         b.select(c); tool = .pour; Sound.shared.tick(); Haptics.shared.play(.tick)
     }
     func finishPour() { if case .pour(let b) = kind { b.finish() } }
@@ -199,8 +215,8 @@ final class BonusMotion: SandSource, TouchTarget {
             b.down(x: p.x / P * GW)
         case .tilt(let b):
             // the waiting line along the bottom: tap a pot to swap it onto the rail
-            let H = P * (1 + BonusLayout.railH), y0 = H - 30, k = Int(((p.x - 6) / 38).rounded(.down))
-            if p.y >= y0 - 6 && k >= 0 && k < min(b.queue.count > 9 ? 8 : 9, b.queue.count) {
+            let shown = b.queue.count > BonusLayout.perRow ? BonusLayout.perRow - 1 : BonusLayout.perRow
+            if let k = BonusLayout.slotIndex(at: p, P: P), k >= 0, k < min(shown, b.queue.count) {
                 b.swapIn(k); picking = true; Sound.shared.clink(); Haptics.shared.play(.light); return
             }
             picking = false
@@ -261,11 +277,22 @@ final class BonusMotion: SandSource, TouchTarget {
 /// the line of pots under it in a band RAIL_H of the picture's height.
 struct BonusLayout: Equatable {
     static let railH = 0.3
+    /// Tilt: the row of waiting pots under the rail, big enough to tap easily.
+    static let rowH = 0.24, perRow = 6
     let P: Double, W: Double, H: Double
     init(tilt: Bool, availW: Double, availH: Double) {
-        let tall = tilt ? 1 + Self.railH : 1
+        let tall = tilt ? 1 + Self.railH + Self.rowH : 1
         P = max(200, min(availW, 720, availH / tall).rounded(.down))
         W = P; H = P * tall
+    }
+    /// Tilt: where the k-th waiting pot sits (jar body), in a row of `perRow` slots under the rail.
+    static func slot(_ k: Int, P: Double) -> CGRect {
+        let top = P * (1 + railH), sw = P / Double(perRow), w = sw * 0.66, h = P * rowH * 0.58
+        return CGRect(x: Double(k) * sw + (sw - w) / 2, y: top + P * rowH * 0.3, width: w, height: h)
+    }
+    static func slotIndex(at p: CGPoint, P: Double) -> Int? {
+        guard p.y >= P * (1 + railH) - 6 else { return nil }
+        return Int((p.x / (P / Double(perRow))).rounded(.down))
     }
 }
 
@@ -349,23 +376,29 @@ struct BonusChrome {
             }
         }
         for s in m.shards { g.fill(Path(CGRect(x: s.x, y: s.y, width: 4 + s.r, height: 3 + s.r / 2)), with: .color(Color(.sRGB, red: 0xb8 / 255, green: 0x65 / 255, blue: 0x3a / 255))) }
-        // the line of pots still to come; tap one to swap it onto the rail
-        let shown = b.queue.count > 9 ? 8 : 9
+        // the pots still to come, in a row under the rail; tap one to bring it on
+        let shown = b.queue.count > BonusLayout.perRow ? BonusLayout.perRow - 1 : BonusLayout.perRow
+        if b.pot == nil && !b.done && !b.queue.isEmpty {
+            g.draw(Text("TAP A POT TO BRING IT ON").font(labFont).foregroundStyle(cv("text")), at: CGPoint(x: P / 2, y: ry - 14), anchor: .bottom)
+        }
         for (k, p) in b.queue.prefix(shown).enumerated() {
-            let x = 8 + Double(k) * 38, y = H - 30, w = 32.0, hh = 24.0, col = m.colour(p.c)
-            let body = Self.jar(x + 3, y, w - 6, hh)
+            let r = BonusLayout.slot(k, P: P), col = m.colour(p.c)
+            let body = Self.jar(r.minX, r.minY, r.width, r.height)
             g.fill(body, with: .color(tint(col)))
             g.drawLayer { s in
                 s.clip(to: body)
                 let f = Double(p.got) / Double(p.cap)
-                s.fill(Path(CGRect(x: x - 2, y: y + hh * (1 - f), width: w + 4, height: hh * f)), with: .color(col.color))
+                s.fill(Path(CGRect(x: r.minX - 2, y: r.minY + r.height * (1 - f), width: r.width + 4, height: r.height * f)), with: .color(col.color))
             }
-            g.stroke(body, with: .color(ink), lineWidth: 1.5)
-            let lid = rr(x + w * 0.16, y - 5, w * 0.68, 6, 2.5)
-            g.fill(lid, with: .color(col.color)); g.stroke(lid, with: .color(ink), lineWidth: 1.2)
+            // the colour it drinks, as a band across its middle, so an empty pot still shows it
+            g.fill(Path(CGRect(x: r.minX + 3, y: r.midY - r.height * 0.12, width: r.width - 6, height: r.height * 0.24)), with: .color(col.color.opacity(p.got > 0 ? 0 : 0.55)))
+            g.stroke(body, with: .color(ink), lineWidth: 2)
+            let lid = rr(r.minX + r.width * 0.12, r.minY - 8, r.width * 0.76, 9, 3.5)
+            g.fill(lid, with: .color(col.color)); g.stroke(lid, with: .color(ink), lineWidth: 1.5)
         }
         if b.queue.count > shown {
-            g.draw(Text("+\(b.queue.count - shown)").font(labFont).foregroundStyle(ink), at: CGPoint(x: 10 + Double(shown) * 38, y: H - 12), anchor: .bottomLeading)
+            let r = BonusLayout.slot(shown, P: P)
+            g.draw(Text("+\(b.queue.count - shown)").font(.system(size: 17, weight: .semibold)).foregroundStyle(ink), at: CGPoint(x: r.midX, y: r.midY))
         }
     }
 
@@ -402,7 +435,8 @@ struct BonusBoardView: View {
 
     var body: some View {
         GeometryReader { geo in
-            let L = BonusLayout(tilt: motion.isTilt, availW: geo.size.width - 32, availH: geo.size.height - Self.toolsHeight)
+            let tools = motion.isTilt ? 76 : Self.toolsHeight   // tilt: one row of buttons (Send back, Restart)
+            let L = BonusLayout(tilt: motion.isTilt, availW: geo.size.width - 32, availH: geo.size.height - tools)
             let _ = { motion.side = L.P }()
             let chrome = BonusChrome(m: motion, L: L)
             ZStack(alignment: .topLeading) {
@@ -421,7 +455,7 @@ struct BonusBoardView: View {
             .frame(width: L.W, height: L.H, alignment: .topLeading)
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
-            .position(x: geo.size.width / 2, y: (geo.size.height - Self.toolsHeight) / 2)
+            .position(x: geo.size.width / 2, y: (geo.size.height - tools) / 2)
             .onAppear { if motion.isTilt && !still { Motion.shared.start { [weak motion] deg in motion?.sensorLean = Motion.lean(degrees: deg) } } }
             .onDisappear { Motion.shared.stop() }
             .accessibilityElement(children: .ignore)

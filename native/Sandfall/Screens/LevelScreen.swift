@@ -74,7 +74,7 @@ struct MainLevelScreen: View {
             VStack(spacing: 8) {
                 LevelHeader(level: level, theme: theme, canUndo: motion.status.canUndo, showUndo: true,
                             gallery: { app.toGallery() }, undo: { motion.undo() }, pause: { pause = true })
-                if let tip, !motion.status.moved { TipCard(text: tip) { self.tip = nil } }
+                if let tip, !motion.status.moved, !motion.status.won { TipCard(text: tip) { self.tip = nil } }
             }
             #if DEBUG
             if overlay { FrameOverlay(stats: motion.stats).padding(.top, LevelHeader.height) }
@@ -137,7 +137,7 @@ struct BonusLevelScreen: View {
                     Text(motion.statusLine).font(.caption).monospacedDigit().foregroundStyle(theme.muted)
                         .frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 20)
                 }
-                if let tip, !motion.status.moved { TipCard(text: tip) { self.tip = nil } }
+                if let tip, !motion.status.moved, !motion.status.won { TipCard(text: tip) { self.tip = nil } }
             }
             VStack { Spacer(); BonusTools(motion: motion, theme: theme, restart: restart).padding(.bottom, 12) }
             #if DEBUG
