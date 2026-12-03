@@ -20,7 +20,7 @@ final class AccessibilityTests: XCTestCase {
         Thread.sleep(forTimeInterval: 1)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "ax-gallery", in: self)
         app.buttons["Settings"].tap()
-        XCTAssertTrue(any["setting-patterns"].waitForExistence(timeout: 10), "settings form")
+        XCTAssertTrue(any["setting-sound"].waitForExistence(timeout: 10), "settings form")   // the first row: lower ones may be off screen at this size
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "ax-settings", in: self)
         app.buttons["Done"].tap()
