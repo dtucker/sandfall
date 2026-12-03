@@ -294,7 +294,8 @@ struct PauseSheet: View {
     let theme: WorldTheme, mode: Mode
     let restart: () -> Void, gallery: () -> Void
     @Environment(\.dismiss) private var dismiss
-    @State private var howTo = false, settings = false
+    @State private var howTo = false
+    @State private var settings = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -327,7 +328,8 @@ struct PauseSheet: View {
 
 /// Settings for now: sound and haptics (N13 adds colour patterns, reduced motion and Game Center).
 struct SettingsSheet: View {
-    @State private var sound = Settings.sound, haptics = Settings.haptics
+    @State private var sound = Settings.sound
+    @State private var haptics = Settings.haptics
     @Environment(\.dismiss) private var dismiss
     var body: some View {
         NavigationStack {
