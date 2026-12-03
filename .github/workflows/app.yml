@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name "sandfall-ci"
           git config user.email "sandfall-ci@users.noreply.github.com"
-          git add native/Sandfall.xcodeproj
+          git add native/Sandfall.xcodeproj native/Sandfall/Info.plist native/SandfallWidget/Info.plist
           git diff --cached --quiet || { git commit -m "N1: regenerate Sandfall.xcodeproj from project.yml (CI)"; git pull --rebase; git push; }
       - name: Test on each device
         working-directory: native
