@@ -44,7 +44,8 @@ struct BoardChrome {
 
     private func drawBelt(_ g: inout GraphicsContext) {
         let bx0 = 4.0, bx1 = L.W - 4, by = L.railY, bh = 10.0
-        g.fill(rect(bx0, by, bx1 - bx0, bh), with: .color(cv("belt")))
+        let flash = motion.railFlash > 0
+        g.fill(rect(bx0, by, bx1 - bx0, bh), with: .color(flash ? cv("red") : cv("belt")))
         g.drawLayer { l in
             l.clip(to: rect(bx0 + bh, by, bx1 - bx0 - bh * 2, bh))
             let off = (motion.railPhase * e.SPEED * L.gs).truncatingRemainder(dividingBy: 12)
@@ -61,7 +62,7 @@ struct BoardChrome {
         let used = b.belt.count + b.pending.count, N = b.slots
         for i in 0..<N {
             let cx = L.W / 2 + (Double(i) - Double(N - 1) / 2) * 14, cy = by + bh + 9
-            if i < used { g.fill(rect(cx - 4, cy - 4, 8, 8), with: .color(cv("text"))) }
+            if i < used { g.fill(rect(cx - 4, cy - 4, 8, 8), with: .color(flash ? cv("red") : cv("text"))) }
             else { g.stroke(rect(cx - 3.5, cy - 3.5, 7, 7), with: .color(cv("text")), lineWidth: 1.5) }
         }
         // jars riding the belt, and any waiting to board at the left
@@ -116,7 +117,10 @@ struct BoardChrome {
             }
         }
         for p in b.pieces where p.jar == nil { drawStone(&g, p) }
-        for p in b.pieces where p.isShape { let at = motion.drawnPiece(p); drawShapePot(&g, p.cells, p.jar!, r: at.r, c: at.c) }
+        for p in b.pieces where p.isShape {
+            let at = motion.drawnPiece(p)
+            drawShapePot(&g, p.cells, p.jar!, r: at.r, c: at.c + shake(p) / L.cellW, lifted: motion.drag?.piece === p)
+        }
         for p in b.pieces where p.jar != nil && !p.isShape {
             let j = p.jar!, lk = motion.look(j)
             if b.isDrinking(p) {
@@ -124,13 +128,21 @@ struct BoardChrome {
                 g.fill(Path(ellipseIn: CGRect(x: lk.px - r, y: cy - r, width: r * 2, height: r * 2)),
                        with: .color(scene.colour(j.c).opacity(0.28).color))
             }
-            paintJar(&g, j, alpha: 1)
+            let held = motion.drag?.piece === p
+            if held {
+                let box = L.jarBox(j.type, engine: e)
+                g.fill(rect(lk.px - box.w * 0.4, lk.py + box.h + 2, box.w * 0.8, 3), with: .color(cv("ink")))
+            }
+            paintJar(&g, j, alpha: 1, dx: shake(p), dy: held ? 3 : 0)
         }
     }
 
     /// A stone: a flat slab joined across its cells, one paper dot per cell.
     private func drawStone(_ g: inout GraphicsContext, _ p: PlayPiece) {
-        let cw = L.cellW, rh = L.rowH, ins = 3.0, at = motion.drawnPiece(p), o = L.trayOrigin(r: at.r, c: at.c), oy = o.y - 2
+        let cw = L.cellW, rh = L.rowH, ins = 3.0, at = motion.drawnPiece(p), o0 = L.trayOrigin(r: at.r, c: at.c)
+        var oy = o0.y - 2
+        let o = (x: o0.x + shake(p), y: o0.y)
+        if let b = motion.pieceBump[ObjectIdentifier(p)] { let u = 1 - b / BoardMotion.BUMP; oy += sin(u * .pi) * (1 - u) * 3 }
         let has = { (a: Int, b: Int) in p.cells.contains { $0[0] == a && $0[1] == b } }
         var slab = Path(), marks = Path()
         for cell in p.cells {
@@ -144,12 +156,13 @@ struct BoardChrome {
             let r = max(2.5, cw * 0.07)
             marks.addEllipse(in: CGRect(x: x + cw / 2 - r, y: y + rh / 2 - r, width: r * 2, height: r * 2))
         }
+        if motion.drag?.piece === p { g.fill(slab.offsetBy(dx: 4, dy: 4), with: .color(cv("ink"))) }
         g.fill(slab, with: .color(cv("stone")))
         g.fill(marks, with: .color(cv("stoneMark")))
     }
 
     /// A shaped pot (blocks levels): a rim in its colour round tinted glass, outlined along its outside edges only.
-    private func drawShapePot(_ g: inout GraphicsContext, _ cells: [[Int]], _ j: PlayJar, r: Double, c: Double) {
+    private func drawShapePot(_ g: inout GraphicsContext, _ cells: [[Int]], _ j: PlayJar, r: Double, c: Double, lifted: Bool = false) {
         let cw = L.cellW, rh = L.rowH, o = L.trayOrigin(r: r, c: c), ox = o.x, oy = o.y
         let has = { (a: Int, b: Int) in cells.contains { $0[0] == a && $0[1] == b } }
         let col = scene.colour(j.c), RIM = 2.5, IN = max(6, min(cw, rh) * 0.11)
@@ -176,7 +189,10 @@ struct BoardChrome {
             return s
         }
         // shadow, a little below
-        g.drawLayer { l in l.translateBy(x: 0, y: 2); l.fill(shape(RIM), with: .color(cv("ink").opacity(0.12))) }
+        g.drawLayer { l in
+            l.translateBy(x: lifted ? 4 : 0, y: lifted ? 6 : 2)
+            l.fill(shape(RIM), with: .color(cv("ink").opacity(lifted ? 0.2 : 0.12)))
+        }
         // rim in the pot's colour, lit along the top; then the glass
         g.fill(shape(RIM), with: .color(col.color))
         g.drawLayer { l in
@@ -231,6 +247,12 @@ struct BoardChrome {
         g.stroke(outline(RIM), with: .color(cv("ink")), style: StrokeStyle(lineWidth: 2, lineCap: .round, lineJoin: .round))
     }
 
+    /// A held-back piece shakes sideways for a moment (`nudge`).
+    private func shake(_ p: PlayPiece) -> Double {
+        guard let n = motion.nudge, n.piece === p else { return 0 }
+        return sin(n.t * 70) * 3
+    }
+
     /// The tray holds its sand until the first move: say so right where the sand would fall.
     private func drawHeldPill(_ g: inout GraphicsContext) {
         let text = g.resolve(Text("Move a pot to start the sand").font(t.body(weight: 600, size: 12)).foregroundStyle(.white))
@@ -248,8 +270,8 @@ struct BoardChrome {
 
     /// A jar at its drawn place (`paintJar`): a squash when it lands, a wobble while sand pours in. `scale` grows it
     /// about its middle, `sx`/`sy` squash it about its base (the hop away uses both).
-    func paintJar(_ g: inout GraphicsContext, _ j: PlayJar, alpha: Double, dy: Double = 0, scale: Double = 1, sx sx0: Double = 1, sy sy0: Double = 1) {
-        let lk = motion.look(j), box = L.jarBox(j.type, engine: e), x = lk.px, y = lk.py - dy
+    func paintJar(_ g: inout GraphicsContext, _ j: PlayJar, alpha: Double, dx: Double = 0, dy: Double = 0, scale: Double = 1, sx sx0: Double = 1, sy sy0: Double = 1) {
+        let lk = motion.look(j), box = L.jarBox(j.type, engine: e), x = lk.px + dx, y = lk.py - dy
         var sx = sx0, sy = sy0
         if lk.bump > 0 { let u = 1 - lk.bump / BoardMotion.BUMP, d = sin(u * .pi) * (1 - u) * 1.8; sx += 0.09 * d; sy -= 0.11 * d }
         if lk.pourA > 0.02 { let w = sin(motion.simT * 22 + Double(lk.id)) * 0.022 * lk.pourA; sx += w; sy -= w }

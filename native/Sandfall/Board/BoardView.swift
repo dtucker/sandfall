@@ -31,6 +31,8 @@ struct BoardView: View {
                 .allowsHitTesting(false)
             }
             .frame(width: L.W, height: L.H, alignment: .topLeading)
+            .contentShape(Rectangle())
+            .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
             .position(x: geo.size.width / 2, y: geo.size.height - L.H / 2)
             .accessibilityElement(children: .ignore)
             .accessibilityIdentifier("board")
@@ -44,6 +46,7 @@ struct BoardView: View {
 /// the start once and stops; `-overlay` (debug builds) shows frame times.
 struct BoardPreviewScreen: View {
     @State private var motion: BoardMotion
+    @Environment(\.scenePhase) private var phase
     let still: Bool, overlay: Bool
     init(level: Int, autoplay: Bool, still: Bool, overlay: Bool) {
         _motion = State(initialValue: BoardMotion(scene: BoardScene(level: level), autoplay: autoplay))
@@ -61,6 +64,29 @@ struct BoardPreviewScreen: View {
             if overlay { FrameOverlay(stats: motion.stats) }
             #endif
         }
+        .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
+    }
+}
+
+/// One finger on the board: down (the first change), moves, up. Positions are in the board's own points.
+@MainActor
+protocol TouchTarget: AnyObject, Sendable {
+    var touching: Bool { get set }
+    func touchDown(_ p: CGPoint)
+    func touchMoved(_ p: CGPoint)
+    func touchUp()
+}
+
+enum BoardTouch {
+    @MainActor static func gesture(_ t: TouchTarget) -> some Gesture {
+        DragGesture(minimumDistance: 0, coordinateSpace: .local)
+            .onChanged { v in
+                MainActor.assumeIsolated {
+                    if !t.touching { t.touching = true; t.touchDown(v.startLocation) }
+                    t.touchMoved(v.location)
+                }
+            }
+            .onEnded { _ in MainActor.assumeIsolated { t.touching = false; t.touchUp() } }
     }
 }
 

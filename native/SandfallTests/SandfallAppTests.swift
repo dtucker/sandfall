@@ -105,3 +105,53 @@ final class BonusMotionTests: XCTestCase {
         XCTAssertGreaterThan(seen.count, 5)
     }
 }
+
+/// Touch on the boards, without a screen: the same calls the gesture makes, at points worked out from the layout.
+@MainActor
+final class TouchTests: XCTestCase {
+    func testTapTheFrontOfALinePutsAJarOnTheBelt() {
+        let m = BoardMotion(scene: BoardScene(level: 0))
+        let L = m.scene.layout(width: 393, height: 697); m.use(L)
+        let slots = m.board.slots
+        for k in 0..<(slots + 1) {
+            let q = k % m.board.queues.count
+            m.touchDown(CGPoint(x: L.qX(q), y: L.qTop + L.jh / 2)); m.touchUp()
+        }
+        XCTAssertEqual(m.board.pending.count + m.board.belt.count, slots, "the belt holds \(slots)")
+        XCTAssertGreaterThan(m.railFlash, 0, "one more is refused")
+    }
+
+    func testDragAJarUpTheTray() {
+        let m = BoardMotion(scene: BoardScene(level: 1))
+        let L = m.scene.layout(width: 393, height: 697); m.use(L)
+        // find a jar with an empty space straight above it
+        let b = m.board
+        func at(_ r: Int, _ c: Int) -> PlayPiece? { b.pieces.first { p in p.cells.contains { Int(p.r) + $0[0] == r && Int(p.c) + $0[1] == c } } }
+        var found: (PlayPiece, Int, Int)?
+        for r in 1..<L.rows { for c in 0..<L.cols where found == nil { if let p = at(r, c), p.jar != nil, at(r - 1, c) == nil { found = (p, r, c) } } }
+        guard let (p, r, c) = found else { return XCTFail("no jar with a space above it") }
+        let start = CGPoint(x: L.picX + (Double(c) + 0.5) * L.cellW, y: L.gridTop + (Double(r) + 0.5) * L.rowH)
+        m.touchDown(start)
+        XCTAssertNotNil(m.drag)
+        for k in 1...10 { m.touchMoved(CGPoint(x: start.x, y: start.y - L.rowH * Double(k) / 10)) }
+        m.touchUp()
+        for _ in 0..<120 { m.frame(dt: 1.0 / 60) }
+        XCTAssertEqual(p.r, Double(r - 1), "the jar moved up a row")
+        XCTAssertFalse(b.sandHeld, "the sand flows after the first move")
+    }
+
+    func testPourAndTiltTouch() {
+        let pour = BonusMotion(level: 8, autoplay: false); pour.side = 361
+        pour.touchDown(CGPoint(x: 100, y: 50))
+        if case .pour(let b) = pour.kind { XCTAssertTrue(b.pouring); XCTAssertEqual(b.spout, 100.0 / 361 * 192, accuracy: 1e-9) }
+        for _ in 0..<30 { pour.frame(dt: 1.0 / 60) }
+        pour.touchUp()
+        if case .pour(let b) = pour.kind { XCTAssertFalse(b.pouring); XCTAssertLessThan(b.left.reduce(0, +), b.total) }
+
+        let tilt = BonusMotion(level: 26, autoplay: false); tilt.side = 361
+        tilt.touchDown(CGPoint(x: 20, y: 100))   // well left of centre: lean left
+        for _ in 0..<20 { tilt.frame(dt: 1.0 / 60) }
+        if case .tilt(let b) = tilt.kind { XCTAssertLessThan(b.v, 0); XCTAssertLessThan(b.x, 96) }
+        tilt.touchUp()
+    }
+}

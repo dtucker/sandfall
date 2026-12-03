@@ -7,7 +7,7 @@ import SwiftUI
 /// tilt (steer one pot at a time along a rail under the picture). The game is `PourBoard` / `TiltBoard`; this
 /// draws them and runs their clock (60 Hz steps on the Metal view's display link, animation per frame).
 @MainActor
-final class BonusMotion: SandSource {
+final class BonusMotion: SandSource, TouchTarget {
     enum Kind { case pour(PourBoard), tilt(TiltBoard) }
     let n: Int
     let kind: Kind
@@ -35,6 +35,12 @@ final class BonusMotion: SandSource {
     var side = 300.0
 
     private var acc = 0.0, ticks = 0
+    // touch and feedback (N8)
+    var touching = false
+    /// Tilt: the lean from a finger held left or right of centre (-1...1, 0 = none) and from the phone's sensor.
+    private var pointerLean = 0.0
+    var sensorLean = 0.0
+    private var picking = false, flowAvg = 0.0, finished = 0
     private var script: [BonusAction] = [], next = 0
 
     init(level n: Int, autoplay: Bool, data: GameData = .shared) {
@@ -124,19 +130,60 @@ final class BonusMotion: SandSource {
             switch kind {
             case .pour(let b): b.step()
             case .tilt(let b):
-                let wasBroke = b.broke
+                let wasBroke = b.broke, v0 = b.v, x0 = b.x, left0 = b.queue.count + (b.pot == nil ? 0 : 1)
+                if script.isEmpty { b.lean = pointerLean != 0 ? pointerLean : sensorLean }
                 b.step()
+                // feedback as the web lab gives it: a clink off a bumper, a pop for each pot filled, the pour rumble
+                if !b.broke && abs(v0) > 60 && (v0 > 0) != (b.v > 0) && abs(b.x - x0) < abs(v0) * engine.STEP {
+                    Sound.shared.clink(); Haptics.shared.play(abs(v0) > TiltBoard.breakSpeed * 0.6 ? .medium : .light)
+                }
+                let left = b.queue.count + (b.pot == nil ? 0 : 1)
+                if left < left0 { finished += left0 - left; Sound.shared.pop(min(7, finished)); Haptics.shared.play(.light) }
+                if b.broke && !wasBroke { Sound.shared.blocked(); Haptics.shared.play(.warn); Haptics.shared.flow(0) }
                 if let p = b.pot {
                     pour = lastGot.map { $0.c == p.c ? max(0, p.got - $0.got) : 0 } ?? 0
                     lastGot = (p.c, p.got)
                 } else { pour = 0; lastGot = nil }
                 if b.broke && !wasBroke { shatter(b) }
+                flowAvg += (Double(pour) - flowAvg) * 0.12
+                if !b.broke { Haptics.shared.flow(flowAvg > 0.15 ? min(1, 0.25 + flowAvg / 6) : 0) }
             }
             ticks += 1
             sandDirty = true
         }
         for i in shards.indices { shards[i].x += shards[i].vx * dt; shards[i].y += shards[i].vy * dt; shards[i].vy += 900 * dt }
     }
+
+    // MARK: touch (the lab's pointer handlers)
+
+    func touchDown(_ p: CGPoint) {
+        let P = side, GW = Double(engine.GW)
+        switch kind {
+        case .pour(let b): b.down(x: p.x / P * GW)
+        case .tilt(let b):
+            // the waiting line along the bottom: tap a pot to swap it onto the rail
+            let H = P * (1 + BonusLayout.railH), y0 = H - 30, k = Int(((p.x - 6) / 38).rounded(.down))
+            if p.y >= y0 - 6 && k >= 0 && k < min(b.queue.count > 9 ? 8 : 9, b.queue.count) {
+                b.swapIn(k); picking = true; Sound.shared.clink(); Haptics.shared.play(.light); return
+            }
+            picking = false
+            pointerLean = max(-1, min(1, (p.x - P / 2) / (P * 0.35)))
+        }
+    }
+    func touchMoved(_ p: CGPoint) {
+        let P = side
+        switch kind {
+        case .pour(let b): b.move(x: p.x / P * Double(engine.GW))
+        case .tilt: if !picking { pointerLean = max(-1, min(1, (p.x - P / 2) / (P * 0.35))) }
+        }
+    }
+    func touchUp() {
+        switch kind {
+        case .pour(let b): b.up()
+        case .tilt: pointerLean = 0; picking = false
+        }
+    }
+    func quiet() { Haptics.shared.flow(0) }
 
     private func shatter(_ b: TiltBoard) {
         let P = side, px = b.x * P / Double(engine.GW), py = P + P * BonusLayout.railH * 0.25
@@ -332,7 +379,11 @@ struct BonusBoardView: View {
                 .allowsHitTesting(false)
             }
             .frame(width: L.W, height: L.H, alignment: .topLeading)
+            .contentShape(Rectangle())
+            .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
             .position(x: geo.size.width / 2, y: (geo.size.height - Self.toolsHeight) / 2)
+            .onAppear { if motion.isTilt && !still { Motion.shared.start { [weak motion] deg in motion?.sensorLean = Motion.lean(degrees: deg) } } }
+            .onDisappear { Motion.shared.stop() }
             .accessibilityElement(children: .ignore)
             .accessibilityIdentifier("board")
             .accessibilityLabel("Bonus board")
@@ -343,6 +394,7 @@ struct BonusBoardView: View {
 /// Test screen for a bonus level (`-board <n>` on a pour or tilt level), like `BoardPreviewScreen`.
 struct BonusPreviewScreen: View {
     @State private var motion: BonusMotion
+    @Environment(\.scenePhase) private var phase
     let still: Bool, overlay: Bool
     init(level: Int, autoplay: Bool, still: Bool, overlay: Bool) {
         _motion = State(initialValue: BonusMotion(level: level, autoplay: autoplay))
@@ -357,5 +409,6 @@ struct BonusPreviewScreen: View {
             if overlay { FrameOverlay(stats: motion.stats) }
             #endif
         }
+        .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
     }
 }

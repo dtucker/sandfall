@@ -1,3 +1,4 @@
+import CoreGraphics
 import Foundation
 import QuartzCore
 import SandfallKit
@@ -8,7 +9,7 @@ import SandfallKit
 /// from the picture into the jars; full jars crouching, hopping and fading; the finish topping every jar up and
 /// bringing the picture back. Nothing here changes the game.
 @MainActor
-final class BoardMotion: SandSource {
+final class BoardMotion: SandSource, TouchTarget {
     let scene: BoardScene
     var board: Board { scene.board }
     private var e: EngineConstants { scene.engine }
@@ -41,6 +42,16 @@ final class BoardMotion: SandSource {
     /// The finished picture fading back in: seconds since it started.
     private(set) var reveal: Double?
     private var endTimer = 0.0, hitstop = 0.0, acc = 0.0
+    // touch and feedback (N8)
+    private(set) var drag: TrayDrag?
+    private var dragStart = CGPoint.zero, dragCell: (Int, Int)?, bumped = false
+    /// A piece that was let go: it squashes and clinks when it lands.
+    private var landing: PlayPiece?
+    /// A held-back piece shakes for 0.2 s; the belt flashes red for 0.45 s when it's full.
+    private(set) var nudge: (piece: PlayPiece, t: Double)?
+    private(set) var railFlash = 0.0
+    private(set) var pieceBump: [ObjectIdentifier: Double] = [:]
+    private var pulls = 0, pourAvg = 0.0, streak = 0, lastPopT = -10.0
     private var autoplay: Autoplay?
     /// Set when the sand changed since the Metal view last uploaded it.
     var sandDirty = true
@@ -82,9 +93,23 @@ final class BoardMotion: SandSource {
         if hitstop > 0 { hitstop -= dt } else { acc += dt }
         while acc >= e.STEP {
             autoplay?.act(on: board)
+            let wasSnapping = !board.snapping.isEmpty
+            pulls = 0
             board.tick()
             acc -= e.STEP
             sandDirty = true
+            // the pouring hiss and rumble follow the pour (the web's pourAvg)
+            pourAvg += (Double(pulls) - pourAvg) * 0.2
+            Sound.shared.pour(pourAvg)
+            Haptics.shared.flow(min(1, pourAvg / 70))
+            // the piece you let go of lands: a squash, a clink and a tap
+            if wasSnapping && board.snapping.isEmpty, let p = landing {
+                if board.pieces.contains(where: { $0 === p }) {
+                    if let j = p.jar { look(j).bump = Self.BUMP } else { pieceBump[ObjectIdentifier(p)] = Self.BUMP }
+                    Sound.shared.clink(); Haptics.shared.play(.light)
+                }
+                landing = nil
+            }
             if let a = autoplay, a.fastForward(board, idle: particles.isEmpty && completing.isEmpty) { sandDirty = true }
         }
         visuals(dt)
@@ -93,7 +118,7 @@ final class BoardMotion: SandSource {
     // MARK: the web's EV handlers
 
     private func hook() {
-        board.events.pulled = { [unowned self] j, g in onPull(j, g) }
+        board.events.pulled = { [unowned self] j, g in pulls += 1; onPull(j, g) }
         board.events.swept = { [unowned self] j, g in
             guard let L else { return }
             let s = board.sand, lk = look(j)
@@ -173,6 +198,9 @@ final class BoardMotion: SandSource {
     private func visuals(_ dt: Double) {
         guard let L else { return }
         simT += dt; railPhase += dt
+        railFlash = max(0, railFlash - dt)
+        if let n = nudge { nudge = n.t - dt > 0 ? (n.piece, n.t - dt) : nil }
+        for (k, v) in pieceBump { pieceBump[k] = v - dt > 0 ? v - dt : nil }
         if let r = reveal { reveal = r + dt }
         for (_, l) in looks {
             if l.bump > 0 { l.bump = max(0, l.bump - dt) }
@@ -193,8 +221,8 @@ final class BoardMotion: SandSource {
             l.fade = min(1, l.fade + dt * 3.5)
         }
         // tray pieces: the drawn position trails the real one a little (and so animates any jump)
-        let sn = min(1, dt * 20)
         for p in board.pieces {
+            let sn = drag != nil ? 1 : min(1, dt * 20)
             let key = ObjectIdentifier(p)
             var at = pieceAt[key] ?? PieceAt(r: p.r, c: p.c)
             at.r += (p.r - at.r) * sn; at.c += (p.c - at.c) * sn
@@ -223,7 +251,12 @@ final class BoardMotion: SandSource {
                     sparks.append(Spark(x: mx, y: my, vx: cos(a) * v, vy: sin(a) * v - 70, life: 0.4 + Double.random(in: 0..<0.3), max: 0.7,
                                         col: k % 3 != 0 ? scene.topShade(c.jar.c) : RGBA(hex: 0xffe9a8)))
                 }
-                if !board.finishing { hitstop = 0.035 }
+                if !board.finishing {
+                    hitstop = 0.035
+                    streak = simT - lastPopT < 2.5 ? streak + 1 : 0
+                    lastPopT = simT
+                    Sound.shared.pop(streak); Haptics.shared.play(.medium)
+                }
             }
             if c.t > Self.HOP_CROUCH + 0.5 { completing.remove(at: i) } else { completing[i] = c }
         }
@@ -234,7 +267,7 @@ final class BoardMotion: SandSource {
         // the finished picture fades back in whole once everything has landed
         if board.finishing && completing.isEmpty && particles.isEmpty {
             endTimer += dt
-            if reveal == nil && endTimer > 0.15 { reveal = 0 }
+            if reveal == nil && endTimer > 0.15 { reveal = 0; Sound.shared.win(); Haptics.shared.play(.success) }
         }
     }
 
@@ -244,6 +277,65 @@ final class BoardMotion: SandSource {
         if p.isShape { l.px = L.picX + (at.c + 0.5) * L.cellW; l.py = L.gridTop + at.r * L.rowH + 4 }
         else { let s = L.trayJarSpot(r: at.r, c: at.c, type: j.type, engine: e); l.px = s.x; l.py = s.y }
     }
+
+    // MARK: touch (the web's pointer handlers)
+
+    var touching = false
+
+    /// A finger came down at p (board points).
+    func touchDown(_ p: CGPoint) {
+        guard let L, !board.finishing else { return }
+        if board.level.mode == .belt {
+            for q in board.queues.indices where !board.queues[q].isEmpty {
+                let j = board.queues[q][0], w = L.jarBox(j.type, engine: e).w
+                if abs(p.x - L.qX(q)) <= max(L.jw * 0.65, w / 2 + 4) && p.y >= L.qTop - 8 && p.y <= L.qTop + L.jh + 8 {
+                    if board.place(q) { Sound.shared.clink(); Haptics.shared.play(.light) }
+                    else { railFlash = 0.45; Sound.shared.blocked(); Haptics.shared.play(.warn) }
+                    return
+                }
+            }
+            return
+        }
+        if p.y < L.picY + L.P + 4 { return }
+        guard let piece = pieceAt(p, L) else { return }
+        if !board.snapping.isEmpty { board.finishSnap() }
+        board.releaseSand()
+        drag = TrayDrag(board: board, piece: piece, cellW: L.cellW, rowH: L.rowH)
+        dragStart = p; dragCell = nil; bumped = false
+    }
+
+    func touchMoved(_ p: CGPoint) {
+        guard let d = drag else { return }
+        if !board.pieces.contains(where: { $0 === d.piece }) { drag = nil; return }
+        let blocked = d.move(dx: p.x - dragStart.x, dy: p.y - dragStart.y)
+        let cell = (Int(d.piece.r.rounded()), Int(d.piece.c.rounded()))
+        if let c = dragCell, c != cell { Haptics.shared.play(.tick) }
+        dragCell = cell
+        if blocked && !bumped { bumped = true; nudge = (d.piece, 0.2); Sound.shared.blocked(); Haptics.shared.play(.warn) }
+        if !blocked { bumped = false }
+    }
+
+    func touchUp() {
+        guard let d = drag else { return }
+        if d.moved && board.pieces.contains(where: { $0 === d.piece }) { landing = d.piece }
+        d.end()
+        drag = nil
+    }
+
+    /// The piece under a point, or the nearest one within a third of a cell (`pieceAt`).
+    private func pieceAt(_ p: CGPoint, _ L: BoardLayout) -> PlayPiece? {
+        let fx = (p.x - L.picX) / L.cellW, fy = (p.y - L.gridTop) / L.rowH
+        var best: PlayPiece?, bd = 0.34
+        for q in board.pieces { for cell in q.cells {
+            let c0 = q.c + Double(cell[1]), r0 = q.r + Double(cell[0])
+            let d = max(max(c0 - fx, 0, fx - (c0 + 1)), max(r0 - fy, 0, fy - (r0 + 1)))
+            if d < bd { bd = d; best = q }
+        } }
+        return best
+    }
+
+    /// Going to the background: the hiss and rumble stop.
+    func quiet() { Sound.shared.pour(0); Haptics.shared.flow(0) }
 
     /// Everything jumps to where it belongs (a new layout, or the start).
     private func snapAll() {
