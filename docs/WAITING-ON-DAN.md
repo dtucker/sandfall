@@ -17,3 +17,4 @@ session's closing message (Dan asked for this on 2026-12-02). Tick items off her
 
 Apple Developer Program (paid): paid on 2026-12-03, enrollment showing "Pending" (Apple says up to 48 h). The Team ID
 and the iCloud + Game Center check wait for it to go active.
+| Send his Team ID | So pulls stop resetting the Team in Xcode (project.yml DEVELOPMENT_TEAM) | Xcode > Sandfall target > Build Settings > search "development team" > the 10-character ID | 2026-12-03 |
