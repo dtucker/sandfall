@@ -480,7 +480,7 @@ Needs from Dan:
 - Play about 10 levels on his phone (Xcode, `-board <n>`: 0 belt, 1 slide, 2 blocks, 8 pour, 26 tilt, or any level
   number) and say how it feels against the wrapper app: touch, taps, sounds, the sand rumble.
 
-## 2026-12-03  N9  Level screen  (In progress)
+## 2026-12-03  N9  Level screen  (Done)
 Done:
 - SandfallKit `Board.hint()` (the web's `computeHint`) + `BoardHintTests`.
 - `Screens/LevelScreen.swift`: `AppModel` (home or level, restart by rebuilding the level view), `LevelScreen`
@@ -500,4 +500,14 @@ Decisions:
 - Stars aren't shown on the win card (Dan doesn't care about them); "Perfect" says a level was played on par.
 - Idle hints (after 20 s without progress) are not ported: GAME.md says hints only on the first level of each kind.
 Open / next:
-- (in progress) CI: LevelScreenTests screenshots (tip, pause, win -> next, bonus tools), undo/pause unit tests.
+- App CI 47007339822: all unit tests (undo puts the jar back, a paused board doesn't step) and `LevelScreenTests`
+  (tip + hint on a first slide level, pause sheet, belt level autoplayed to the win card and Next to level 2, pour
+  level with tools) green on all four devices; screenshots reviewed at all sizes.
+- Fixed after review: on the SE the kicker wrapped and the name clipped; both now stay on one line and shrink
+  (47012016018). Container accessibility identifiers overrode the buttons' (removed). App CI now runs every device
+  and exports screenshots even when one fails.
+- Last run 47016104624: three devices green; the iPad timed out taking a screenshot in the simulator (CI flake;
+  the same test passed on the iPad in 47007339822). If it recurs, give the iPad UI tests a longer screenshot wait.
+- Open: the poke stick works but has no cursor; tips cover the top of the picture as on the web.
+- Next: N10 (progress, saves, migration, Game Center). Its device check needs the paid developer account.
+Needs from Dan: nothing new (see WAITING-ON-DAN.md).
