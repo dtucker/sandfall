@@ -91,7 +91,7 @@ struct RootView: View {
                 .navigationDestination(for: AppModel.Route.self) { r in
                     switch r {
                     case .worlds: WorldsScreen(app: app)
-                    case .gallery(let w): GalleryScreen(app: app, world: w, zoom: zoom)
+                    case .gallery(let w): GalleryScreen(app: app, world: w, zoom: zoom).id(w)   // a new wall per world: its own scroll
                     case .choose: ChooseScreen(app: app)
                     }
                 }

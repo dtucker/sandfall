@@ -86,7 +86,7 @@ struct GalleryScreen: View {
             .accessibilityHidden(true)
         }
         .padding(.horizontal, 18).padding(.top, 6).padding(.bottom, 10)
-        .background(theme.page.color.opacity(0.96).ignoresSafeArea(edges: .top))
+        .background(theme.page.color.ignoresSafeArea(edges: .top))
     }
 
     /// Worlds are numbered in the order this player found them.
