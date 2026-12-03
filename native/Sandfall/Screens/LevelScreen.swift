@@ -10,6 +10,19 @@ final class AppModel {
     private(set) var generation = 0
     init(screen: Screen) { self.screen = screen }
     func restart() { generation += 1 }
+
+    /// A level finished: keep its best stars (SaveStore) and tell Game Center the new totals.
+    func won(_ n: Int, stars: Int) {
+        SaveStore.shared.update { $0.recordWin(n, stars: stars) }
+        let t = SaveStore.shared.progress.totals
+        GameCenter.shared.report(pictures: t.pictures, worlds: t.worlds)
+    }
+    /// "Next level": the next stop on the road (GameProgress.next). At a world's end, home for now (N11 adds picking
+    /// the next world).
+    func next(after n: Int) {
+        let k = SaveStore.shared.progress.next(after: n)
+        screen = k >= 0 ? .level(k) : .home
+    }
 }
 
 /// A level: the header pinned to the top (gallery, world and level, undo, pause), the board anchored to the bottom,
@@ -49,11 +62,8 @@ struct LevelScreen: View {
     }
     /// Marks a tip seen; true if it hadn't been.
     static func firstTime(_ key: String) -> Bool {
-        let d = UserDefaults.standard
-        var seen = (try? JSONSerialization.jsonObject(with: Data((d.string(forKey: "sandfall-seen") ?? "{}").utf8))) as? [String: Any] ?? [:]
-        if seen[key] != nil { return false }
-        seen[key] = true
-        if let data = try? JSONSerialization.data(withJSONObject: seen), let s = String(data: data, encoding: .utf8) { d.set(s, forKey: "sandfall-seen") }
+        if SaveStore.shared.progress.hasSeen(key) { return false }
+        SaveStore.shared.update { $0.markSeen(key) }
         return true
     }
 
@@ -92,7 +102,7 @@ struct MainLevelScreen: View {
             #endif
             if motion.status.won {
                 WinCard(theme: theme, title: winTitle, message: winMessage, picture: motion.scene.pictureImage,
-                        next: { app.screen = .level(min(Game.levelCount - 1, level.n + 1)) },
+                        next: { app.next(after: level.n) },
                         gallery: { app.screen = .home }, replay: { restart() })
             }
         }
@@ -101,6 +111,7 @@ struct MainLevelScreen: View {
         }
         .onChange(of: pause) { _, p in motion.paused = p }
         .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
+        .onChange(of: motion.status.won) { _, w in if w { app.won(level.n, stars: stars) } }
         .onAppear {
             if !still, let t = LevelScreen.tip(for: level.mode), LevelScreen.firstTime(t.key) {
                 tip = t.text
@@ -159,7 +170,16 @@ struct BonusLevelScreen: View {
         }
         .onChange(of: pause) { _, p in motion.paused = p }
         .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
+        .onChange(of: motion.status.won) { _, w in if w, let s = bonusStars { app.won(motion.n, stars: s) } }
         .onAppear { if !still, let t = LevelScreen.tip(for: level.mode), LevelScreen.firstTime(t.key) { tip = t.text } }
+    }
+
+    /// Stars for a finished bonus level (nil for a broken tilt pot: that's not a finish).
+    private var bonusStars: Int? {
+        switch motion.kind {
+        case .pour(let b): return b.result?.stars ?? 1
+        case .tilt(let b): return b.broke ? nil : (b.result?.stars ?? 1)
+        }
     }
 
     @ViewBuilder private func bonusResult(_ theme: WorldTheme) -> some View {
@@ -168,14 +188,14 @@ struct BonusLevelScreen: View {
         case .pour(let b):
             let pct = Int(((b.result?.score ?? b.score) * 100).rounded())
             WinCard(theme: theme, title: pct >= 84 ? "Perfect" : "Done", message: "\(pct)% of the picture matches.", picture: nil,
-                    next: { app.screen = .level(min(Game.levelCount - 1, n + 1)) }, gallery: { app.screen = .home }, replay: restart)
+                    next: { app.next(after: n) }, gallery: { app.screen = .home }, replay: restart)
         case .tilt(let b):
             if b.broke {
                 WinCard(theme: theme, title: "Crash!", message: "The pot hit the end of the rail too fast and broke. Tilt more gently near the ends.",
                         picture: nil, nextTitle: "Start over", next: restart, gallery: { app.screen = .home }, replay: nil)
             } else {
                 WinCard(theme: theme, title: "Done", message: "Every pot filled.", picture: nil,
-                        next: { app.screen = .level(min(Game.levelCount - 1, n + 1)) }, gallery: { app.screen = .home }, replay: restart)
+                        next: { app.next(after: n) }, gallery: { app.screen = .home }, replay: restart)
             }
         }
     }
@@ -336,6 +356,13 @@ struct SettingsSheet: View {
             Form {
                 Toggle("Sound", isOn: $sound).onChange(of: sound) { _, v in Settings.sound = v; if !v { Sound.shared.pour(0) } }
                 Toggle("Haptics", isOn: $haptics).onChange(of: haptics) { _, v in Settings.haptics = v; if v { Haptics.shared.play(.medium) } else { Haptics.shared.flow(0) } }
+                if GameCenter.available {
+                    Section {
+                        Button("Game Center") { GameCenter.shared.showDashboard() }
+                    } footer: {
+                        Text("Your progress is saved on this device and in iCloud.")
+                    }
+                }
             }
             .navigationTitle("Settings")
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }

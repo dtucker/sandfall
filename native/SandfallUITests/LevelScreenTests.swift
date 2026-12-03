@@ -8,7 +8,7 @@ final class LevelScreenTests: XCTestCase {
     @MainActor
     func testLevelScreen() {
         let app = XCUIApplication()
-        app.launchArguments = ["-board", "1"]
+        app.launchArguments = ["-board", "1", "-fresh"]
         app.launch()
         XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 15))
         Thread.sleep(forTimeInterval: 1.5)
@@ -20,7 +20,7 @@ final class LevelScreenTests: XCTestCase {
         app.buttons["Resume"].tap()
         app.terminate()
 
-        app.launchArguments = ["-board", "0", "-autoplay"]
+        app.launchArguments = ["-board", "0", "-autoplay", "-fresh"]
         app.launch()
         let next = app.buttons["Next level"]
         XCTAssertTrue(next.waitForExistence(timeout: 150), "win card")
@@ -30,7 +30,7 @@ final class LevelScreenTests: XCTestCase {
         XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] 'Level 2'")).firstMatch.waitForExistence(timeout: 15), "next level")
         app.terminate()
 
-        app.launchArguments = ["-board", "8"]
+        app.launchArguments = ["-board", "8", "-fresh"]
         app.launch()
         XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 15))
         Thread.sleep(forTimeInterval: 1.0)

@@ -2,7 +2,7 @@ import Foundation
 import XCTest
 @testable import SandfallKit
 
-/// Progress loads every save sample exactly as the web game does (Saves/saves.json, from tools/export/saves.js):
+/// GameProgress loads every save sample exactly as the web game does (Saves/saves.json, from tools/export/saves.js):
 /// the same keys written by the migrations, the same open levels, finished worlds, picks owed, totals and
 /// "Next level" stops. Plus the native-only parts: recording wins, the world offer, and merging two copies.
 final class ProgressTests: XCTestCase {
@@ -31,15 +31,15 @@ final class ProgressTests: XCTestCase {
     func testRoutesMatchTheWeb() {
         XCTAssertEqual(Self.fixture.routes.count, Game.worldCount)
         for (w, r) in Self.fixture.routes.enumerated() {
-            XCTAssertEqual(Progress.routes[w].parents, r.parents, "world \(w) parents")
-            XCTAssertEqual(Progress.routes[w].side, r.side, "world \(w) side")
+            XCTAssertEqual(GameProgress.routes[w].parents, r.parents, "world \(w) parents")
+            XCTAssertEqual(GameProgress.routes[w].side, r.side, "world \(w) side")
         }
     }
 
     func testEverySampleLoadsAsTheWebLoadsIt() {
         XCTAssertGreaterThanOrEqual(Self.fixture.samples.count, 14)
         for s in Self.fixture.samples {
-            let p = Progress(s.input)
+            let p = GameProgress(s.input)
             XCTAssertEqual(Set(p.save.keys), Set(s.stored.keys), "\(s.name): keys")
             for (k, want) in s.stored {
                 let got = p.save[k]
@@ -65,13 +65,13 @@ final class ProgressTests: XCTestCase {
 
     func testLoadingTwiceChangesNothing() {
         for s in Self.fixture.samples {
-            let once = Progress(s.input).save
-            XCTAssertEqual(Progress(once).save, once, s.name)
+            let once = GameProgress(s.input).save
+            XCTAssertEqual(GameProgress(once).save, once, s.name)
         }
     }
 
     func testRecordWinKeepsTheBestAndOpensTheRoad() {
-        var p = Progress([:])
+        var p = GameProgress([:])
         XCTAssertTrue(p.isOpen(0))
         XCTAssertFalse(p.isOpen(1))
         XCTAssertTrue(p.recordWin(0, stars: 2))
@@ -82,12 +82,12 @@ final class ProgressTests: XCTestCase {
         XCTAssertEqual(JSONValue.parse(p.save["sandfall-stars"]), .object(["L0": .number(3)]))
         XCTAssertEqual(p.next(after: 0), 1)
         p.setLevel(1)
-        XCTAssertEqual(Progress(p.save).level, 1)
-        XCTAssertEqual(Progress(p.save).stars(of: 0), 3)
+        XCTAssertEqual(GameProgress(p.save).level, 1)
+        XCTAssertEqual(GameProgress(p.save).stars(of: 0), 3)
     }
 
     func testFinishingAWorldOffersTwoOrThreeLockedWorldsAndPickingOneOpensIt() {
-        var p = Progress([:])
+        var p = GameProgress([:])
         for i in 0..<Game.levelsPerWorld { p.recordWin(i, stars: 1) }
         XCTAssertEqual(p.next(after: 70), -1, "nothing left in Bauhaus")
         XCTAssertEqual(p.picksOwed, 1)
@@ -95,7 +95,7 @@ final class ProgressTests: XCTestCase {
         let offer = p.currentOffer(random: { k in calls += 1; return k - 1 })
         XCTAssertEqual(offer, [35, 34, 33])
         XCTAssertEqual(p.currentOffer(random: { _ in XCTFail("the stored offer is reused"); return 0 }), offer)
-        XCTAssertEqual(Progress(p.save).currentOfferStored, offer, "the offer survives a reload")
+        XCTAssertEqual(GameProgress(p.save).currentOfferStored, offer, "the offer survives a reload")
         p.choose(world: 34)
         XCTAssertEqual(p.order, [0, 34])
         XCTAssertEqual(p.picksOwed, 0)
@@ -108,12 +108,12 @@ final class ProgressTests: XCTestCase {
     }
 
     func testSeenAndSwitches() {
-        var p = Progress(["sandfall-seen-slide": "1", "sandfall-seen": "{\"belt\":true}", "sandfall-sound": "0"])
+        var p = GameProgress(["sandfall-seen-slide": "1", "sandfall-seen": "{\"belt\":true}", "sandfall-sound": "0"])
         XCTAssertTrue(p.hasSeen("slide"))
         XCTAssertTrue(p.hasSeen("belt"))
         XCTAssertFalse(p.hasSeen("blocks"))
         p.markSeen("blocks")
-        XCTAssertTrue(Progress(p.save).hasSeen("blocks"))
+        XCTAssertTrue(GameProgress(p.save).hasSeen("blocks"))
         XCTAssertFalse(p.flag("sound", default: true))
         XCTAssertTrue(p.flag("haptics", default: true))
         p.setFlag("sound", true)
@@ -125,7 +125,7 @@ final class ProgressTests: XCTestCase {
                            "sandfall-level": "1", "sandfall-savedAt": "200", "sandfall-seen": "{\"belt\":true}"]
         let cloud: Save = ["sandfall-stars": "{\"L0\":1,\"L2\":2}", "sandfall-order": "[0,4]", "sandfall-layout": "3",
                            "sandfall-level": "2", "sandfall-savedAt": "100", "sandfall-seen-slide": "1", "sandfall-gems": "5"]
-        let m = Progress(Progress.merge(cloud, phone))
+        let m = GameProgress(GameProgress.merge(cloud, phone))
         XCTAssertEqual(m.stars(of: 0), 3)
         XCTAssertEqual(m.stars(of: 1), 1)
         XCTAssertEqual(m.stars(of: 2), 2)
@@ -133,23 +133,23 @@ final class ProgressTests: XCTestCase {
         XCTAssertEqual(m.level, 1, "the newer copy's level")
         XCTAssertTrue(m.hasSeen("belt"))
         XCTAssertTrue(m.hasSeen("slide"))
-        XCTAssertEqual(Progress.merge(phone, cloud), Progress.merge(cloud, phone), "order of arguments doesn't matter")
+        XCTAssertEqual(GameProgress.merge(phone, cloud), GameProgress.merge(cloud, phone), "order of arguments doesn't matter")
         // an old-layout copy is migrated before merging
         let old: Save = ["sandfall-stars": "{\"L16\":2}"]
-        XCTAssertEqual(Progress(Progress.merge(old, [:])).stars(of: 72), 2, "layout 1 L16 is L72 today")
+        XCTAssertEqual(GameProgress(GameProgress.merge(old, [:])).stars(of: 72), 2, "layout 1 L16 is L72 today")
     }
 
     func testParseIntIsJavaScripts() {
-        XCTAssertEqual(Progress.parseInt("12"), 12)
-        XCTAssertEqual(Progress.parseInt(" 7abc"), 7)
-        XCTAssertEqual(Progress.parseInt("-3"), -3)
-        XCTAssertNil(Progress.parseInt("abc"))
-        XCTAssertNil(Progress.parseInt(""))
-        XCTAssertNil(Progress.parseInt(nil))
+        XCTAssertEqual(GameProgress.parseInt("12"), 12)
+        XCTAssertEqual(GameProgress.parseInt(" 7abc"), 7)
+        XCTAssertEqual(GameProgress.parseInt("-3"), -3)
+        XCTAssertNil(GameProgress.parseInt("abc"))
+        XCTAssertNil(GameProgress.parseInt(""))
+        XCTAssertNil(GameProgress.parseInt(nil))
     }
 }
 
-extension Progress {
+extension GameProgress {
     /// The offer as loaded from the save (filtered to locked worlds), without making a new one.
     var currentOfferStored: [Int] { offer }
 }

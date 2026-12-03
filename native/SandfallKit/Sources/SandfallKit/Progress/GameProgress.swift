@@ -12,7 +12,7 @@ public typealias Save = [String: String]
 ///
 /// Every change is written back into `save` as the web would write it; keys this model doesn't use (gems, owned
 /// glass, my pictures and other legacy keys) are kept untouched.
-public struct Progress: Sendable {
+public struct GameProgress: Sendable {
     public private(set) var save: Save
     /// Stars per finished level, keyed `L<n>` (plus `lab<i>` and `c-<key>` from the web's lab and custom levels).
     public private(set) var stars: [String: Int]
@@ -237,7 +237,7 @@ public struct Progress: Sendable {
     /// base's order first), and tutorials seen on either stay seen. Both copies are migrated first.
     public static func merge(_ a: Save, _ b: Save) -> Save {
         let stampOf = { (s: Save) in Double(s["sandfall-savedAt"] ?? "") ?? 0 }
-        let (newer, older) = stampOf(b) > stampOf(a) ? (Progress(b), Progress(a)) : (Progress(a), Progress(b))
+        let (newer, older) = stampOf(b) > stampOf(a) ? (GameProgress(b), GameProgress(a)) : (GameProgress(a), GameProgress(b))
         var m = newer
         var better = false
         for (k, v) in older.stars where v > (m.stars[k] ?? 0) { m.stars[k] = v; better = true }
