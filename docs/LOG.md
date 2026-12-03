@@ -654,4 +654,5 @@ Open / next:
   built and committed it).
 - Dan had first opened ios-wrapper/Sandfall.xcodeproj (needs iCloud in every build, so it can't sign with a
   Personal Team); pointed him to native/Sandfall.xcodeproj. His Apple Developer enrollment is pending with Apple.
-- Open: DEVELOPMENT_TEAM is empty in project.yml, so each pull resets his team; asked for his Team ID to fill in.
+- Dan sent his Personal Team ID (3P957J84L7); now DEVELOPMENT_TEAM in project.yml, so pulls keep it. Replace it
+  with the paid team's ID once Apple approves the account. Signing on his iPhone works (profile created).

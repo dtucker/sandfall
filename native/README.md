@@ -5,9 +5,9 @@
 1. Get the code: `git clone https://github.com/dtucker/sandfall.git` the first time (later: `git pull` inside it),
    or download it from the repo page (Code > Download ZIP). Open `native/Sandfall.xcodeproj` in Xcode 26.
 2. Xcode > Settings > Accounts: add your Apple Account if it isn't there. A free account is fine for now.
-3. Click the **Sandfall** project in the sidebar, then for each of the targets **Sandfall** and **SandfallWidget**:
-   Signing & Capabilities, Team = "Your Name (Personal Team)". If Xcode says the bundle id is taken, add `.dev` to the
-   end of both bundle ids locally (`com.tucker.sandfall.dev`, `com.tucker.sandfall.dev.widget`).
+3. The Team is already set to your Personal Team (3P957J84L7, in `project.yml`), so pulls no longer reset it. If Xcode
+   says the bundle id is taken, add `.dev` to the end of both bundle ids locally (`com.tucker.sandfall.dev`,
+   `com.tucker.sandfall.dev.widget`).
 4. Plug in your iPhone (or pick it from the device menu at the top), press Run (Cmd-R). The first time, the phone
    asks you to trust the developer: Settings > General > VPN & Device Management.
 

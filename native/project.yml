@@ -16,7 +16,7 @@ settings:
     MARKETING_VERSION: "2.0"
     CURRENT_PROJECT_VERSION: "1"
     CODE_SIGN_STYLE: Automatic
-    DEVELOPMENT_TEAM: ""          # Dan picks his team once in Xcode (Signing & Capabilities)
+    DEVELOPMENT_TEAM: 3P957J84L7  # Dan's Personal Team (free). When the paid account is approved, its team ID replaces this
     ENABLE_USER_SCRIPT_SANDBOXING: YES
 targets:
   Sandfall:
