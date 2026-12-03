@@ -7,6 +7,8 @@ import SwiftUI
 struct TitleScreen: View {
     let app: AppModel
     @Environment(\.displayScale) private var scale
+    @State private var wordsH: Double = 360
+    @Environment(\.dynamicTypeSize) private var dynamicType
 
     static var subtitle: String { "\(Game.levelCount.formatted()) pictures in sand, \(Game.worldCount) worlds" }
 
@@ -16,25 +18,30 @@ struct TitleScreen: View {
         GeometryReader { geo in
             let wide = geo.size.width > 600
             let colW = min(geo.size.width, wide ? 520 : 600)
-            ZStack(alignment: .bottom) {
-                theme.page.color.ignoresSafeArea()
+            // the poster takes whatever the words leave, at least a third of the screen; with very large text the
+            // whole screen scrolls instead of squeezing anything
+            let top = geo.safeAreaInsets.top
+            let posterH = max(geo.size.height * 0.33, geo.size.height - wordsH)
+            ScrollView {
                 VStack(spacing: 0) {
-                    // the poster: everything above the words, under the status bar too
-                    GeometryReader { pg in
-                        if let img = Thumbs.poster(world: w, width: pg.size.width, height: pg.size.height + geo.safeAreaInsets.top, scale: scale) {
-                            img.resizable().frame(width: pg.size.width, height: pg.size.height + geo.safeAreaInsets.top)
-                                .offset(y: -geo.safeAreaInsets.top)
-                        }
+                    Group {
+                        if let img = Thumbs.poster(world: w, width: geo.size.width, height: posterH + top, scale: scale) {
+                            img.resizable()
+                        } else { Color.clear }
                     }
+                    .frame(width: geo.size.width, height: posterH + top)
+                    .padding(.top, -top)
                     .accessibilityHidden(true)
                     words(theme: theme, progress: p, started: started, width: geo.size.width)
-                        .fixedSize(horizontal: false, vertical: true)
-                        .layoutPriority(1)
                         .frame(maxWidth: colW, alignment: .leading)
                         .padding(.horizontal, wide ? 0 : 30)
                         .padding(.bottom, 18)
+                        .onGeometryChange(for: Double.self) { $0.size.height } action: { wordsH = $0 }
                 }
             }
+            .scrollBounceBehavior(.basedOnSize)
+            .scrollIndicators(.hidden)
+            .background(theme.page.color.ignoresSafeArea())
         }
         .toolbar(.hidden, for: .navigationBar)
         .preferredColorScheme(theme.colorScheme)
@@ -50,6 +57,7 @@ struct TitleScreen: View {
                 StyledText(text: "fall", part: "logo", theme: theme, width: width, relativeTo: .largeTitle)
             }
             .fixedSize(horizontal: false, vertical: true)
+            .dynamicTypeSize(...DynamicTypeSize.xxLarge)
             .accessibilityElement(children: .ignore)
             .accessibilityLabel("Sandfall")
             .accessibilityAddTraits(.isHeader)
@@ -64,11 +72,12 @@ struct TitleScreen: View {
                 .font(theme.bodyFont(size: 13, relativeTo: .footnote))
                 .foregroundStyle(theme.muted)
                 .padding(.top, 8)
-            HStack(spacing: 12) {
+            let layout = dynamicType.isAccessibilitySize ? AnyLayout(VStackLayout(spacing: 12)) : AnyLayout(HStackLayout(spacing: 12))
+            layout {
                 ThemeButton(title: started ? "Continue" : "Play", theme: theme, primary: true) { app.continueGame() }
                     .accessibilityIdentifier("play")
                 ThemeButton(title: "Worlds", theme: theme) { app.openWorlds() }
-                    .frame(maxWidth: 150)
+                    .frame(maxWidth: dynamicType.isAccessibilitySize ? .infinity : 150)
                     .accessibilityIdentifier("worlds")
             }
             .padding(.top, 22)

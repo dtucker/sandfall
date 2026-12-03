@@ -300,7 +300,7 @@ struct PauseSheet: View {
     @State private var settings = false
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 12) {
+        ScrollView { VStack(alignment: .leading, spacing: 12) {
             ThemeHeading(text: "Paused", theme: theme, size: 30).padding(.bottom, 4)
             Button { dismiss() } label: { Text("Resume").frame(maxWidth: .infinity) }
                 .buttonStyle(.glassProminent).tint(theme.accent)
@@ -313,7 +313,8 @@ struct PauseSheet: View {
             .buttonStyle(.glass)
         }
         .controlSize(.large)
-        .padding(24)
+        .padding(24) }
+        .scrollBounceBehavior(.basedOnSize)
         .presentationDetents([.medium, .large])
         .sheet(isPresented: $howTo) {
             let h = LevelScreen.howTo[mode]!
@@ -402,21 +403,23 @@ struct WinCard: View {
     var nextTitle = "Next level"
     let next: () -> Void, gallery: () -> Void
     let replay: (() -> Void)?
+    @Environment(\.dynamicTypeSize) private var dynamicType
 
     var body: some View {
         VStack { Spacer()
             VStack(alignment: .leading, spacing: 14) {
-                ThemeHeading(text: title, theme: theme, size: 34)
+                ThemeHeading(text: title, theme: theme, size: 34).dynamicTypeSize(...DynamicTypeSize.accessibility1)
                 Text(message).font(.body.weight(.semibold)).foregroundStyle(theme.fg)
                 Button(action: next) { Text(nextTitle).frame(maxWidth: .infinity) }
                     .buttonStyle(.glassProminent).tint(theme.accent).controlSize(.large)
                     .accessibilityIdentifier("next")
-                HStack(spacing: 10) {
+                // side by side, or one under another at the accessibility text sizes
+                (dynamicType.isAccessibilitySize ? AnyLayout(VStackLayout(spacing: 10)) : AnyLayout(HStackLayout(spacing: 10))) {
                     Button(action: gallery) { Text("Gallery").frame(maxWidth: .infinity) }
                     if let replay { Button(action: replay) { Text("Replay").frame(maxWidth: .infinity) } }
                     if let picture {
                         ShareLink(item: picture, preview: SharePreview(title, image: picture)) {
-                            Image(systemName: "square.and.arrow.up").frame(maxWidth: 44)
+                            Image(systemName: "square.and.arrow.up").frame(maxWidth: dynamicType.isAccessibilitySize ? .infinity : 44)
                         }
                         .accessibilityLabel("Share the picture")
                     }
