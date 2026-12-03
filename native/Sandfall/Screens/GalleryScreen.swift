@@ -36,7 +36,13 @@ struct GalleryScreen: View {
                 }
                 .scrollIndicators(.hidden)
                 .onAppear { Task { @MainActor in scroll.scrollTo(here, anchor: UnitPoint(x: 0.5, y: 0.45)) } }   // after the grid has laid out
-                .onChange(of: app.lastPlayed) { _, n in scroll.scrollTo(n, anchor: UnitPoint(x: 0.5, y: 0.45)) }
+                // Next level inside the open level: move the wall behind it, at once, so closing zooms back into the
+                // right frame without the gallery sliding during the zoom
+                .onChange(of: app.scrollTarget) { _, n in
+                    guard let n else { return }
+                    var t = Transaction(); t.disablesAnimations = true
+                    withTransaction(t) { scroll.scrollTo(n, anchor: UnitPoint(x: 0.5, y: 0.45)) }
+                }
             }
             .safeAreaInset(edge: .top, spacing: 0) { header(theme: theme, progress: p, width: geo.size.width) }
             .safeAreaInset(edge: .bottom, spacing: 0) { footer(theme: theme) }
@@ -105,7 +111,10 @@ struct GalleryScreen: View {
         } label: {
             VStack(spacing: 6) {
                 FrameArt(n: n, theme: theme, open: open, done: done, round: bonus, next: next)
-                    .matchedTransitionSource(id: n, in: zoom)
+                    // the zoom starts from the frame's own shape (a circle stays a circle) on its mat
+                    .matchedTransitionSource(id: n, in: zoom) { src in
+                        src.clipShape(bonus ? AnyShape(Circle()) : AnyShape(RoundedRectangle(cornerRadius: 1)))
+                    }
                 HStack(spacing: 5) {
                     Text("\(i + 1)").monospacedDigit()
                     if bonus {

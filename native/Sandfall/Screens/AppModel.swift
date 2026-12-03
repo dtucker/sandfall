@@ -11,6 +11,8 @@ final class AppModel {
     var playing: Int?
     /// The level last played: where the cover zooms back to after it closes, and where the gallery scrolls.
     private(set) var lastPlayed: Int
+    /// Set when Next level moves to another picture while a level is open: the gallery scrolls to it behind the cover.
+    var scrollTarget: Int?
     /// Bumped by Restart, so the level view (and its game) is rebuilt from scratch.
     private(set) var generation = 0
 
@@ -65,6 +67,7 @@ final class AppModel {
         let k = progress.next(after: n)
         if k >= 0 {
             lastPlayed = k
+            scrollTarget = k
             SaveStore.shared.update { $0.setLevel(k) }
             playing = k
         } else {

@@ -675,3 +675,8 @@ Done:
   Off / Gentle / Strong (`sandfall-hapticLevel`; Gentle the default: rumble about half as strong and rounder, taps
   at 60%); audio session `.playback` + mixWithOthers, so sound plays in Silent mode at the phone's volume, and the
   Sound switch turns it off. (The phone has one vibration motor, so the rumble can't follow the jar.)
+- Dan on the zoom (works; sometimes jittery, the gallery shifts during it, the black frame snaps back late, round
+  frames start square) and Gentle haptics (good, but the blocked-pot buzz is too strong). Done: the zoom source is
+  clipped to the frame's shape; the gallery no longer scrolls when a level opens (Next level scrolls it instantly,
+  behind the open level); the Metal pipeline is made once at launch (`SandGPU`) instead of per level; on Gentle a
+  blocked pot gives a soft tap instead of the warning buzz. Dropped the web-build check from his list.

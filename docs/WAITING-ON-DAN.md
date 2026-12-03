@@ -9,7 +9,6 @@ session's closing message (Dan asked for this on 2026-12-02). Tick items off her
 | iCloud + Game Center on his iPhone | N10's device check: progress saves to iCloud, Game Center signs in | After the Team ID change: run from Xcode, finish a level, check Settings > Game Center | 2026-12-03 |
 | Smoothness check on his iPhone | N7 can't be marked done without it | `native/README.md`, "Watch a board play itself": run `-board 389 -autoplay -overlay` (also `1`, `2`), report feel + overlay numbers | 2026-12-02 |
 | Play ~10 levels on his iPhone | N8 can't be marked done without it: how touch, sounds and the sand rumble feel against the wrapper app | Same Xcode setup; Arguments `-board 0` (belt), `1` (slide), `2` (blocks), `8` (pour), `26` (tilt), or any level number, without `-autoplay` | 2026-12-02 |
-| Play the latest web build on his phone | Q5's last check (level quality) | Drag `lab/phone/index.html` onto Netlify Drop, play a few levels | 2026-12-01 |
 | Support email for the App Store pages | Needed before any App Store submission | Tell Claude which address to use (replaces `YOUR-EMAIL-HERE` in `ios-wrapper/site/`) | 2026-11-30 |
 | Try the gallery and the zoom on his iPhone | N11's last check: the zoom from a picture into its level and back, and whether tapping straight into a level (no level card) feels right | Same Xcode run as the checks above, without `-board`: Continue, tap a picture, Gallery | 2026-12-03 |
 | Review the 36-world sheets | N12's last check: every world's title, gallery and win in the native app | Look over the four "Sandfall worlds" images from the N12 message; name any world that looks off | 2026-12-03 |
@@ -18,3 +17,4 @@ Apple Developer Program (paid): paid on 2026-12-03, enrollment showing "Pending"
 and the iCloud + Game Center check wait for it to go active.
 
 Done: first run of the native app on his iPhone (2026-12-03; free Personal Team 3P957J84L7, set in project.yml).
+Dropped: playing the latest web build (Dan, 2026-12-03: focus on the native app).

@@ -52,11 +52,14 @@ struct SandView: UIViewRepresentable {
     }
 }
 
+/// The GPU objects every board shares, made once (`warmUp()` at launch), so opening a level doesn't compile the
+/// shader in the middle of the zoom into it.
 @MainActor
-final class SandRenderer: NSObject, @preconcurrency MTKViewDelegate {
+final class SandGPU {
+    static let shared = SandGPU()
     let device = MTLCreateSystemDefaultDevice()!
-    private lazy var queue = device.makeCommandQueue()!
-    private lazy var pipeline: MTLRenderPipelineState = {
+    lazy var queue = device.makeCommandQueue()!
+    lazy var pipeline: MTLRenderPipelineState = {
         let lib = device.makeDefaultLibrary()!
         let d = MTLRenderPipelineDescriptor()
         d.vertexFunction = lib.makeFunction(name: "sandVertex")
@@ -64,6 +67,14 @@ final class SandRenderer: NSObject, @preconcurrency MTKViewDelegate {
         d.colorAttachments[0].pixelFormat = .bgra8Unorm
         return try! device.makeRenderPipelineState(descriptor: d)
     }()
+    func warmUp() { _ = queue; _ = pipeline }
+}
+
+@MainActor
+final class SandRenderer: NSObject, @preconcurrency MTKViewDelegate {
+    let device = SandGPU.shared.device
+    private var queue: MTLCommandQueue { SandGPU.shared.queue }
+    private var pipeline: MTLRenderPipelineState { SandGPU.shared.pipeline }
     private var texture: MTLTexture?, startTexture: MTLTexture?
     private weak var motion: SandSource?
     private var side = 1.0

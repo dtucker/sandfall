@@ -30,7 +30,9 @@ final class Haptics {
         case "tick":    selection.selectionChanged()            // a pot crossing into a new cell, a button
         case "medium":  medium.impactOccurred(intensity: gentle ? 0.6 : 1)   // a jar filled
         case "success": notice.notificationOccurred(.success)   // a picture finished
-        case "warn":    notice.notificationOccurred(.warning)   // blocked, or a pot broke
+        case "warn":                                            // blocked, or a pot broke
+            // Gentle: a soft single tap (Dan: the warning buzz on a blocked pot felt really strong)
+            if gentle { medium.impactOccurred(intensity: 0.45) } else { notice.notificationOccurred(.warning) }
         default:        light.impactOccurred(intensity: gentle ? 0.6 : 1)
         }
     }

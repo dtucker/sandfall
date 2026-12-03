@@ -18,6 +18,7 @@ struct SandfallApp: App {
     }
     @State private var app: AppModel = {
         _ = A11y.shared   // starts following the iPhone's accessibility settings
+        SandGPU.shared.warmUp()
         SandfallApp.seedDemoProgress()
         return AppModel(level: SandfallApp.boardLevel)
     }()
