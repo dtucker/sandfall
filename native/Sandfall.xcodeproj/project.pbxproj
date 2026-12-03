@@ -45,6 +45,7 @@
 		DFECDA5005A5AFEB1C5AB49B /* GameData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE72AA98214A92E600BDA506 /* GameData.swift */; };
 		E737866BC19A2C4340BE8F0D /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4A7C14F563A696E4F445FFB /* Sound.swift */; };
 		EB290AE8E5648CBABDF9709C /* BoardMotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F83E92DF8968533095725EF /* BoardMotion.swift */; };
+		EC749F44A03A26A464E8F84B /* ThemeSheetTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6BEAE672CB3ED72F171234B /* ThemeSheetTests.swift */; };
 		EE922F5E204AC851191575D6 /* GameCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6028C1836BA16F0E4C62C74E /* GameCenter.swift */; };
 		FF63FEF9D7E04C9184F66F8C /* ScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 196E84652876A78D71E83880 /* ScreenshotTests.swift */; };
 /* End PBXBuildFile section */
@@ -132,6 +133,7 @@
 		D2E7E3076161B4044A2BADBB /* SandfallWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandfallWidget.swift; sourceTree = "<group>"; };
 		E1DB2F64A10290BEBAAF0E53 /* TitleScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitleScreen.swift; sourceTree = "<group>"; };
 		E44EF69D2C569DE2F0FEB807 /* SandfallAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandfallAppTests.swift; sourceTree = "<group>"; };
+		E6BEAE672CB3ED72F171234B /* ThemeSheetTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeSheetTests.swift; sourceTree = "<group>"; };
 		F23AB09AC180864097B53DC9 /* ScreensTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreensTests.swift; sourceTree = "<group>"; };
 		FD5F6DD11714965AB6C3628F /* ThemeStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeStyle.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -201,6 +203,7 @@
 				C2851A64BFB22954623BE8C9 /* LevelScreenTests.swift */,
 				196E84652876A78D71E83880 /* ScreenshotTests.swift */,
 				F23AB09AC180864097B53DC9 /* ScreensTests.swift */,
+				E6BEAE672CB3ED72F171234B /* ThemeSheetTests.swift */,
 				181B3ECBB0BA8537C3FE174E /* TouchScreenshotTests.swift */,
 			);
 			path = SandfallUITests;
@@ -500,6 +503,7 @@
 				05B7220B2B8C95EAE4F4439D /* LevelScreenTests.swift in Sources */,
 				9B2716E4F887A34DE3CDDC3B /* ScreensTests.swift in Sources */,
 				FF63FEF9D7E04C9184F66F8C /* ScreenshotTests.swift in Sources */,
+				EC749F44A03A26A464E8F84B /* ThemeSheetTests.swift in Sources */,
 				D73DC0C9630CBC494771E2C2 /* TouchScreenshotTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
