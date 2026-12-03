@@ -4,7 +4,7 @@ import UIKit
 
 /// The game's taps, the iPhone's own feedback patterns for each (from the wrapper app, ios-wrapper/), and how much
 /// sand is flowing (0...1) as a soft continuous rumble through Core Haptics, so you can feel the sand pour.
-/// Off when the player turns haptics off (`Settings.haptics`).
+/// Off, gentle (the default) or strong (`Settings.hapticStrength`).
 @MainActor
 final class Haptics {
     static let shared = Haptics()
@@ -12,7 +12,7 @@ final class Haptics {
     private var lastTick = 0.0
 
     func play(_ kind: Kind) {
-        guard Settings.haptics else { return }
+        guard Settings.hapticStrength != .off else { return }
         // ticks (a pot crossing a cell) come at most every 45 ms, as on the web
         if kind == .tick { let t = CACurrentMediaTime(); if t - lastTick < 0.045 { return }; lastTick = t }
         play(kind.rawValue)
@@ -23,13 +23,15 @@ final class Haptics {
     private let medium = UIImpactFeedbackGenerator(style: .medium)
     private let notice = UINotificationFeedbackGenerator()
 
+    private var gentle: Bool { Settings.hapticStrength == .gentle }
+
     private func play(_ kind: String) {
         switch kind {
         case "tick":    selection.selectionChanged()            // a pot crossing into a new cell, a button
-        case "medium":  medium.impactOccurred()                 // a jar filled
+        case "medium":  medium.impactOccurred(intensity: gentle ? 0.6 : 1)   // a jar filled
         case "success": notice.notificationOccurred(.success)   // a picture finished
         case "warn":    notice.notificationOccurred(.warning)   // blocked, or a pot broke
-        default:        light.impactOccurred()
+        default:        light.impactOccurred(intensity: gentle ? 0.6 : 1)
         }
     }
 
@@ -45,16 +47,20 @@ final class Haptics {
     func flow(_ amount: Double) {
         guard supported else { return }
         // steps of 5%, at most every 90 ms, as the web sends them
-        let v = Settings.haptics ? (max(0, min(1, amount)) * 20).rounded() / 20 : 0
+        let strength = Settings.hapticStrength
+        let v = strength != .off ? (max(0, min(1, amount)) * 20).rounded() / 20 : 0
         let t = CACurrentMediaTime()
         if v == flowLast || (v > 0 && flowLast > 0 && t - flowT < 0.09) { return }
         flowLast = v; flowT = t
         if v < 0.02 { stopFlow(); return }
         do {
             try startFlowIfNeeded()
-            // a gentle, slightly gritty texture: never strong enough to be annoying
-            let intensity = CHHapticDynamicParameter(parameterID: .hapticIntensityControl, value: Float(0.18 + 0.42 * v), relativeTime: 0)
-            let sharpness = CHHapticDynamicParameter(parameterID: .hapticSharpnessControl, value: Float(0.25 + 0.25 * v), relativeTime: 0)
+            // Strong: a slightly gritty texture. Gentle (the default): about half as strong and rounder, a soft hum
+            let gentle = strength == .gentle
+            let intensity = CHHapticDynamicParameter(parameterID: .hapticIntensityControl,
+                                                     value: Float(gentle ? 0.1 + 0.2 * v : 0.18 + 0.42 * v), relativeTime: 0)
+            let sharpness = CHHapticDynamicParameter(parameterID: .hapticSharpnessControl,
+                                                     value: Float(gentle ? 0.08 + 0.1 * v : 0.25 + 0.25 * v), relativeTime: 0)
             try player?.sendParameters([intensity, sharpness], atTime: CHHapticTimeImmediate)
         } catch {
             stopFlow()

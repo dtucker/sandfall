@@ -243,6 +243,8 @@ public struct GameProgress: Sendable {
         return v != "0"
     }
     public mutating func setFlag(_ name: String, _ on: Bool) { save["sandfall-\(name)"] = on ? "1" : "0" }
+    /// A plain string setting under `sandfall-<name>` (the app's own keys, such as `hapticLevel`).
+    public mutating func setValue(_ name: String, _ value: String) { save["sandfall-\(name)"] = value }
     /// Stamps the save with the time of this change (ms since 1970, as the wrapper's `sandfall-savedAt`).
     public mutating func stamp(_ date: Date = Date()) {
         save["sandfall-savedAt"] = String(Int64(date.timeIntervalSince1970 * 1000))

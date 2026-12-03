@@ -671,3 +671,7 @@ Done:
 - Next level: picture order (`GameProgress.next`); the web's road order is `webNext` (still checked against the web).
 - Sound: his phone was in Silent mode; the app follows the Silent switch (`.ambient`). Asked whether he wants sound
   in Silent mode.
+- Dan: haptics "very cool" but a touch aggressive; sound should ignore Silent mode. Done: Haptics setting is now
+  Off / Gentle / Strong (`sandfall-hapticLevel`; Gentle the default: rumble about half as strong and rounder, taps
+  at 60%); audio session `.playback` + mixWithOthers, so sound plays in Silent mode at the phone's volume, and the
+  Sound switch turns it off. (The phone has one vibration motor, so the rumble can't follow the jar.)

@@ -335,7 +335,7 @@ struct PauseSheet: View {
 /// own accessibility settings); tips; Game Center; where progress is kept.
 struct SettingsSheet: View {
     @State private var sound = Settings.sound
-    @State private var haptics = Settings.haptics
+    @State private var haptics = Settings.hapticStrength
     @State private var patterns = Settings.patterns
     @State private var reduceMotion = Settings.reduceMotion
     @State private var tipsReset = false
@@ -350,12 +350,20 @@ struct SettingsSheet: View {
         NavigationStack {
             Form {
                 Section {
-                    Toggle("Sound", isOn: $sound)
+                    Toggle(isOn: $sound) {
+                        Text("Sound")
+                        Text("Plays at your phone's volume, even in Silent mode.")
+                    }
                         .onChange(of: sound) { _, v in Settings.sound = v; if !v { Sound.shared.pour(0) } }
                         .accessibilityIdentifier("setting-sound")
-                    Toggle("Haptics", isOn: $haptics)
-                        .onChange(of: haptics) { _, v in Settings.haptics = v; if v { Haptics.shared.play(.medium) } else { Haptics.shared.flow(0) } }
-                        .accessibilityIdentifier("setting-haptics")
+                    Picker("Haptics", selection: $haptics) {
+                        ForEach(Settings.HapticStrength.allCases, id: \.self) { Text($0.name).tag($0) }
+                    }
+                    .onChange(of: haptics) { _, v in
+                        Settings.hapticStrength = v
+                        if v == .off { Haptics.shared.flow(0) } else { Haptics.shared.play(.medium) }
+                    }
+                    .accessibilityIdentifier("setting-haptics")
                 }
                 Section {
                     Toggle(isOn: $patterns) {

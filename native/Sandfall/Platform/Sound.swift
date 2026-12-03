@@ -14,7 +14,9 @@ final class Sound {
     private func start() {
         guard !started, Settings.sound else { return }
         started = true
-        try? AVAudioSession.sharedInstance().setCategory(.ambient, options: [.mixWithOthers])
+        // plays with the phone in Silent mode, at the phone's volume, mixing with other audio (Dan, Dec 2026);
+        // the Sound switch in Settings turns it off
+        try? AVAudioSession.sharedInstance().setCategory(.playback, options: [.mixWithOthers])
         try? AVAudioSession.sharedInstance().setActive(true)
         let fmt = AVAudioFormat(standardFormatWithSampleRate: engine.outputNode.outputFormat(forBus: 0).sampleRate, channels: 1)!
         synth.rate = fmt.sampleRate
