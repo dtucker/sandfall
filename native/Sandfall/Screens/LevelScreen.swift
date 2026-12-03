@@ -129,7 +129,7 @@ struct BonusLevelScreen: View {
         ZStack(alignment: .top) {
             theme.page.color.ignoresSafeArea()
             BonusBoardView(motion: motion, still: still)
-                .padding(.top, LevelHeader.height)
+                .padding(.top, LevelHeader.height + 24)   // under the header and the status line
             VStack(spacing: 8) {
                 LevelHeader(level: level, theme: theme, canUndo: false, showUndo: false,
                             gallery: { app.toGallery() }, undo: {}, pause: { pause = true })
