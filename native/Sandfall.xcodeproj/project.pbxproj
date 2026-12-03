@@ -396,19 +396,19 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					63B6D0BE254A17EF9763FEF9 = {
-						DevelopmentTeam = "";
+						DevelopmentTeam = 3P957J84L7;
 						ProvisioningStyle = Automatic;
 					};
 					B381CF19158E3016DEF9EB08 = {
-						DevelopmentTeam = "";
+						DevelopmentTeam = 3P957J84L7;
 						ProvisioningStyle = Automatic;
 					};
 					D5FA120BA0A7B966765157AD = {
-						DevelopmentTeam = "";
+						DevelopmentTeam = 3P957J84L7;
 						ProvisioningStyle = Automatic;
 					};
 					D8AF6B5223463B72B2F67565 = {
-						DevelopmentTeam = "";
+						DevelopmentTeam = 3P957J84L7;
 						ProvisioningStyle = Automatic;
 						TestTargetID = B381CF19158E3016DEF9EB08;
 					};
