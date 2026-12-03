@@ -512,7 +512,7 @@ Open / next:
 - Next: N10 (progress, saves, migration, Game Center). Its device check needs the paid developer account.
 Needs from Dan: nothing new (see WAITING-ON-DAN.md).
 
-## 2026-12-03  N10  Progress, saves, migration, Game Center  (in progress)
+## 2026-12-03  N10  Progress, saves, migration, Game Center  (Done)
 Done:
 - `tools/export/saves.js`: loads 14 save samples into the web game in Chromium (new player; layout 1, 2, 3; no order
   key; order without Bauhaus first; stale offer; legacy keys; unlockAll; level out of range; broken JSON; a wrapper
@@ -535,3 +535,19 @@ Decisions:
   save without an order key keeps only Bauhaus open). Matched as is; only very old web saves are affected.
 - `Progress` was renamed `GameProgress` (clashed with Foundation's `Progress`).
 Open / next:
+- Engine CI 47028883405 green: all 8 `ProgressTests` match the web on the first try.
+- App CI 47028880489 (full suite): SE and Pro Max all green incl. `SaveStoreTests`; iPhone 16's first UI test
+  failed to launch the simulator (Xcode "signal 19" flake); the run then hit the 60-minute limit on the iPad. The
+  full suite now takes ~65 min on four devices: app.yml timeout raised to 90.
+- App CI 47036856020 (SandfallTests + LevelScreenTests + ScreenshotTests): all unit tests incl. `SaveStoreTests`
+  green on all four devices; LevelScreenTests green on the three iPhones (win -> Next follows the road to level 2).
+  On the iPad the UI query timed out while waiting for the win card (the iPad flake N9 saw). Screenshots reviewed
+  at all sizes: unchanged from N9, tips show on `-fresh` launches.
+- Open: iPad UI tests time out on accessibility snapshots while a board animates; if it keeps happening, poll less
+  often (sleep, then one check) or pause the board's accessibility updates in UI tests.
+- Open: the belt tip stays up on an autoplayed win (autoplay doesn't count as "moved"); only in debug autoplay.
+- Open (blocked on the paid account): make Game Center + iCloud required in Debug too (`project.yml` TODO), flip
+  `GameCenter.available` to always true, drop the Personal Team notes from native/README.md. Folded into N18's
+  prerequisite.
+- Next: N11 (title, gallery, world picker, zoom). The world picker uses `GameProgress.currentOffer`/`choose`.
+Needs from Dan: nothing new (on-device iCloud + Game Center checks wait for the paid account; see WAITING-ON-DAN.md).
