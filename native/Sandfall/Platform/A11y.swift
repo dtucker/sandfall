@@ -13,7 +13,14 @@ final class A11y {
     private(set) var withoutColor = UIAccessibility.shouldDifferentiateWithoutColor
     private(set) var voiceOver = UIAccessibility.isVoiceOverRunning
 
+    /// Copies of Bold Text and Increase Contrast for code that isn't on the main actor (theme fonts and colours);
+    /// written only by `refresh()`, on the main actor.
+    nonisolated(unsafe) static var bold = false
+    nonisolated(unsafe) static var contrast = false
+
     private init() {
+        A11y.bold = boldText
+        A11y.contrast = moreContrast
         let nc = NotificationCenter.default
         for name in [UIAccessibility.boldTextStatusDidChangeNotification, UIAccessibility.darkerSystemColorsStatusDidChangeNotification,
                      UIAccessibility.reduceMotionStatusDidChangeNotification, UIAccessibility.differentiateWithoutColorDidChangeNotification,
@@ -28,5 +35,7 @@ final class A11y {
         reduceMotion = UIAccessibility.isReduceMotionEnabled
         withoutColor = UIAccessibility.shouldDifferentiateWithoutColor
         voiceOver = UIAccessibility.isVoiceOverRunning
+        A11y.bold = boldText
+        A11y.contrast = moreContrast
     }
 }

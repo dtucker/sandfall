@@ -17,6 +17,7 @@ struct SandfallApp: App {
         return args[i + 1]
     }
     @State private var app: AppModel = {
+        _ = A11y.shared   // starts following the iPhone's accessibility settings
         SandfallApp.seedDemoProgress()
         return AppModel(level: SandfallApp.boardLevel)
     }()

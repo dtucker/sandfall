@@ -618,3 +618,19 @@ Open / next:
   natively; fine for now, revisit in N17 polish if Dan misses them.
 - Next: N13 (settings + accessibility).
 Needs from Dan: look over the four world sheets; say which worlds look off.
+
+## 2026-12-03  N13  Settings + accessibility  (in progress)
+Done:
+- `Platform/A11y.swift`: Bold Text, Increase Contrast, Reduce Motion, Differentiate Without Color, VoiceOver, kept
+  current from UIAccessibility notifications. Themed fonts go one weight heavier with Bold Text; muted text nearly
+  full contrast with Increase Contrast.
+- `Settings`: colour patterns (`sandfall-cb`) and reduce motion (`sandfall-rmotion`), web keys, defaulting to the
+  iPhone's Differentiate Without Color / Reduce Motion until set in the game.
+- Colour patterns on the board (the web's `cbMark`/`cbInk`): picture sand, jar sand (42-grain tile at grain size),
+  lids and pot rims; switching mid-level shows on the next repaint.
+- Reduce Motion: no zoom into levels (plain cover), no pulsing next frame, hint box holds still, no shake.
+- Settings form: Sound, Haptics; Seeing (Colour patterns, Reduce motion, with explanations); Show tips again
+  (`GameProgress.forget`); Game Center (Release); privacy line; version.
+- VoiceOver on the board (`BoardAccessibility`, only while VoiceOver runs): the picture (% drained), every jar and
+  pot by colour name and fill ("Red jar, half full, line 2, next"); double-tap sends a line's front jar.
+- `AccessibilityTests`: screens at the largest accessibility text size, settings, colour patterns on belt and blocks.
