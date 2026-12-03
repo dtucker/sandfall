@@ -30,7 +30,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N7 | Board renderer: motion at 120 Hz | 1 Board | Blocked on Dan | Run a build on his iPhone, report smoothness | $25-50 |
 | N7b | Pour + tilt bonus boards (drawing, motion) | 1 Board | Done | none | $15-30 |
 | N8 | Touch, haptics, tilt, sound | 1 Board | Blocked on Dan | Play 10 levels on device, say how it feels | $15-30 |
-| N9 | Level screen: header, pause, win, hints | 2 Screens | Not started | none | $15-30 |
+| N9 | Level screen: header, pause, win, hints | 2 Screens | In progress | none | $15-30 |
 | N10 | Progress, saves, migration, Game Center | 2 Screens | Not started | Paid developer account (to test iCloud + Game Center on device) | $10-20 |
 | N11 | Title, gallery, world picker, zoom transition | 2 Screens | Not started | Try the gallery on device | $20-40 |
 | N12 | The 36 world themes | 2 Screens | Not started | Review the world sheet | $15-30 |

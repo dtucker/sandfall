@@ -479,3 +479,25 @@ Open / next:
 Needs from Dan:
 - Play about 10 levels on his phone (Xcode, `-board <n>`: 0 belt, 1 slide, 2 blocks, 8 pour, 26 tilt, or any level
   number) and say how it feels against the wrapper app: touch, taps, sounds, the sand rumble.
+
+## 2026-12-03  N9  Level screen  (In progress)
+Done:
+- SandfallKit `Board.hint()` (the web's `computeHint`) + `BoardHintTests`.
+- `Screens/LevelScreen.swift`: `AppModel` (home or level, restart by rebuilding the level view), `LevelScreen`
+  (builds the game once per level), `MainLevelScreen` / `BonusLevelScreen`, `LevelHeader` (Liquid Glass gallery,
+  undo, pause buttons; kicker + heading in the world's type, 62 pt, same place on every level), `TipCard` (first
+  time per kind, under the header until the first move), hints drawn on the board (first level of each kind and
+  level 0), `PauseSheet` (Resume, Restart level, How to play, Settings, Back to gallery; swipe down resumes),
+  `SettingsSheet` (sound, haptics for now), `WinCard` (Perfect/Done as the web; Next level primary, Gallery,
+  Replay, Share the picture), `BonusTools` (colour jars with what's left, Poke stick, Done; Send back, Restart) and
+  the bonus status line. `Screens/ThemeStyle.swift`: the world's display/label type from its tokens.
+- Undo in `BoardMotion` (snaps everything to the restored state), pause freezes the game, `LevelStatus`
+  (@Observable: canUndo, moved, won) so SwiftUI only watches what the screen shows.
+- Home screen has a Play button (to the last level played) until N11's title and gallery.
+Decisions:
+- The tilt status line drops the seconds counter the web showed: no timers (standing rule). The par still decides
+  stars, which stay quiet.
+- Stars aren't shown on the win card (Dan doesn't care about them); "Perfect" says a level was played on par.
+- Idle hints (after 20 s without progress) are not ported: GAME.md says hints only on the first level of each kind.
+Open / next:
+- (in progress) CI: LevelScreenTests screenshots (tip, pause, win -> next, bonus tools), undo/pause unit tests.
