@@ -36,3 +36,44 @@ extension Board {
         return found
     }
 }
+
+/// A pointer at a good next move (`computeHint`): on the first level of each kind, until the player moves.
+public enum BoardHint: Equatable {
+    /// Send the front jar of this belt line.
+    case line(Int)
+    /// Move this tray piece (its start index) up against the top edge at space `space`.
+    case piece(Int, space: Int)
+}
+
+extension Board {
+    /// Colours an opening could drink right now somewhere along the bottom (`exposedSet`).
+    func exposedColours() -> Set<Int> {
+        var s = Set<Int>()
+        sand.eachInReach(0, engine.GW - 1, reach: engine.REACH_UP) { g, _, _, _ in
+            if sand.gkd[Int(g)] == Sand.Kind.sand.rawValue { s.insert(Int(sand.gc[Int(g)])) }
+        }
+        return s
+    }
+
+    public func hint() -> BoardHint? {
+        if level.mode == .belt {
+            if belt.count + pending.count >= slots { return nil }
+            let ex = exposedColours()
+            if let q = queues.firstIndex(where: { !$0.isEmpty && ex.contains($0[0].c) }) { return .line(q) }
+            if let q = queues.firstIndex(where: { !$0.isEmpty }) { return .line(q) }
+            return nil
+        }
+        let GC = engine.GC
+        for k in 0..<GC {
+            let w = swatchColour(space: k)
+            if w < 0 { continue }
+            let top = pieces.first { p in p.cells.contains { abs(p.r + Double($0[0])) < 0.5 && abs(p.c + Double($0[1]) - Double(k)) < 0.5 } }
+            if let t = top, let j = t.jar, j.c == w { continue }
+            if let want = pieces.first(where: { p in p.jar?.c == w && p !== top && !(p.r < 0.5) }) {
+                let width = want.isShape ? (want.cells.map { $0[1] }.max()! + 1) : engine.types[want.jar!.type]!.cw
+                return .piece(want.index, space: min(k, GC - width))
+            }
+        }
+        return nil
+    }
+}

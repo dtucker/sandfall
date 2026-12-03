@@ -71,3 +71,19 @@ final class BoardLayoutTests: XCTestCase {
         for p in b.pieces where p.r > engine.TOUCH { XCTAssertFalse(b.isDrinking(p)) }
     }
 }
+
+final class BoardHintTests: XCTestCase {
+    func testFirstLevelsPointAtAMove() throws {
+        // level 0 (belt): a line whose front jar can drink; level 1 (slide): a jar to push up under its colour
+        let (l0, p0, e) = try BoardLayoutTests.level(0)
+        let b0 = Board(level: l0, picture: p0, engine: e, seed: 1)
+        guard case .line(let q)? = b0.hint() else { return XCTFail("belt hint") }
+        XCTAssert(b0.queues.indices.contains(q))
+        let (l1, p1, _) = try BoardLayoutTests.level(1)
+        let b1 = Board(level: l1, picture: p1, engine: e, seed: 2)
+        guard case .piece(let k, let space)? = b1.hint() else { return XCTFail("tray hint") }
+        let p = b1.piece(startIndex: k)!
+        XCTAssertGreaterThan(p.r, 0.5, "the hinted jar isn't already at the top")
+        XCTAssertEqual(b1.swatchColour(space: space), p.jar!.c, "it goes under its own colour")
+    }
+}
