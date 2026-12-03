@@ -38,7 +38,7 @@ jobs:
           set -o pipefail
           xcodebuild build-for-testing -project Sandfall.xcodeproj -scheme Sandfall \
             -destination "id=$(head -1 ../sims.txt | cut -f2)" -derivedDataPath ../build \
-            CODE_SIGNING_ALLOWED=NO | tail -40
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee ../build.log | grep -E "error:|\*\* " | head -80
       - name: Test on each device
         working-directory: native
         run: |
