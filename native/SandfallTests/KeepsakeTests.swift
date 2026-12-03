@@ -41,7 +41,8 @@ final class KeepsakeTests: XCTestCase {
             let asset = AVURLAsset(url: url)
             let duration = try await asset.load(.duration).seconds
             XCTAssertEqual(duration, KeepsakeVideo.duration, accuracy: 0.1, "level \(n) length")
-            let track = try XCTUnwrap(try await asset.loadTracks(withMediaType: .video).first)
+            let tracks = try await asset.loadTracks(withMediaType: .video)
+            let track = try XCTUnwrap(tracks.first)
             let size = try await track.load(.naturalSize)
             XCTAssertEqual(size, KeepsakeVideo.size)
             let bytes = (try FileManager.default.attributesOfItem(atPath: url.path)[.size] as? Int) ?? 0
