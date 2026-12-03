@@ -266,7 +266,6 @@ struct LevelHeader: View {
         .tint(theme.fg)
         .padding(.horizontal, 12)
         .frame(height: LevelHeader.height)
-        .accessibilityIdentifier("header")
     }
 }
 
@@ -285,7 +284,6 @@ struct TipCard: View {
         .padding(14)
         .glassEffect(in: RoundedRectangle(cornerRadius: 18))
         .padding(.horizontal, 12)
-        .accessibilityIdentifier("tip")
     }
 }
 
@@ -375,7 +373,6 @@ struct WinCard: View {
             .padding(22)
             .glassEffect(in: RoundedRectangle(cornerRadius: 30))
             .padding(.horizontal, 12).padding(.bottom, 8)
-            .accessibilityIdentifier("win")
         }
         .transition(.move(edge: .bottom).combined(with: .opacity))
     }

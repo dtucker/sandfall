@@ -44,6 +44,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p ../screenshots
+          fail=0
           while IFS=$'\t' read -r name udid; do
             short=$(echo "$name" | tr -cd 'A-Za-z0-9')
             echo "::group::$name"
@@ -51,7 +52,7 @@ jobs:
             ONLY=""; for t in ${{ inputs.only }}; do ONLY="$ONLY -only-testing:$t"; done
             xcodebuild test-without-building -project Sandfall.xcodeproj -scheme Sandfall $ONLY \
               -destination "id=$udid" -derivedDataPath ../build -resultBundlePath "../results/$short.xcresult" \
-              CODE_SIGNING_ALLOWED=NO | grep -E "Test (Case|case|Suite)|Executed|error:|failed|passed" | tail -300
+              CODE_SIGNING_ALLOWED=NO | grep -E "Test (Case|case|Suite)|Executed|error:|failed|passed" | tail -300 || fail=1
             echo "::endgroup::"
           done < ../sims.txt
           # Fallback: screenshots the test runner didn't write itself come out of the result bundles' attachments
@@ -73,6 +74,7 @@ jobs:
           PY
           done
           ls -la ../screenshots
+          exit $fail
       - name: Print screenshots
         if: always()
         run: |

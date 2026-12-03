@@ -22,7 +22,7 @@ final class LevelScreenTests: XCTestCase {
 
         app.launchArguments = ["-board", "0", "-autoplay"]
         app.launch()
-        let next = app.buttons["next"]
+        let next = app.buttons["Next level"]
         XCTAssertTrue(next.waitForExistence(timeout: 150), "win card")
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "win", in: self)
