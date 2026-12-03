@@ -11,3 +11,4 @@ session's closing message (Dan asked for this on 2026-12-02). Tick items off her
 | First run of the native app on his iPhone | N1's last check (same Xcode setup as above; doing the smoothness check covers it) | `native/README.md`, "Run it on your iPhone" | 2026-12-01 |
 | Play the latest web build on his phone | Q5's last check (level quality) | Drag `lab/phone/index.html` onto Netlify Drop, play a few levels | 2026-12-01 |
 | Support email for the App Store pages | Needed before any App Store submission | Tell Claude which address to use (replaces `YOUR-EMAIL-HERE` in `ios-wrapper/site/`) | 2026-11-30 |
+| Try the gallery and the zoom on his iPhone | N11's last check: the zoom from a picture into its level and back, and whether tapping straight into a level (no level card) feels right | Same Xcode run as the checks above, without `-board`: Continue, tap a picture, Gallery | 2026-12-03 |

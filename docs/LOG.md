@@ -551,3 +551,37 @@ Open / next:
   prerequisite.
 - Next: N11 (title, gallery, world picker, zoom). The world picker uses `GameProgress.currentOffer`/`choose`.
 Needs from Dan: nothing new (on-device iCloud + Game Center checks wait for the paid account; see WAITING-ON-DAN.md).
+
+## 2026-12-03  N11  Title, gallery, world picker, zoom  (Done; zoom feel on device pending)
+Done:
+- Web reference screenshots (title, gallery top/end, world end with the pick gate) taken with Playwright from
+  `lab/sf_hook.html` at iPhone 16 size to port from.
+- `Screens/AppModel.swift`: navigation stack (title → worlds → gallery → choose) + the level as a full-screen cover
+  that zooms out of its gallery frame (`navigationTransition(.zoom)`, `matchedTransitionSource` on each frame;
+  interactive dismissal off so board drags never close it). Next level swaps the level inside the cover; at a
+  world's end it closes back into the gallery, whose gate offers the next world.
+- `TitleScreen` (poster PDF for the nearest exported size, cover-scaled, bottom edge on the words; SAND/FALL in the
+  world's display type; tagline; world · movement; `ProgressShelf`; Continue/Play + Worlds), `GalleryScreen`
+  (header with back, kicker, name, movement · years, count, bar; 3/5/6-column wall; finished in colour, open as a
+  faint grey study, locked empty with a lock, bonus round with POUR/TILT; next one glows; gate card; Key legend and
+  Settings), `WorldsScreen` (cards in each world's own colours and type), `ChooseScreen` (the offer),
+  `LockedSheet`, `Thumbs` (crisp thumbnails, posters).
+- Debug args: `-done 0-13,71` and `-order 0,9` seed a `-fresh` save for screenshots.
+Decisions:
+- Tapping an open picture plays it straight away (zooming in), instead of the web's level card with a Play button:
+  one tap fewer and the zoom is the feedback. Locked pictures still explain why in a small sheet.
+- `ScreensTests` (UI): title → Continue → gallery → tap picture 15 (zooms into the level) → Gallery (zooms back)
+  → Worlds list; and a finished world → the gate → the picker → a picked world opens on its gallery.
+- App CI 47042970905: everything green on all four devices (incl. LevelScreenTests on the iPad this time) except
+  the picker test on SE and 16: SwiftUI reused the previous world's gallery (same stack slot) with its scroll
+  position, so the new world showed its end. Fixed with an identity per world (`.id(w)`); rerun 47048230526 green on all four devices; the picked world opens at picture 1 with it glowing.
+- Screenshots reviewed at all four sizes (title, gallery, level from the gallery, worlds, gallery end, picker,
+  new world): match the web's layout and each world's type and colours; iPad gallery 6 columns.
+- CI: build-for-testing errors now reach the log (stderr was lost behind `tail`).
+Open / next:
+- On device (Dan): does the zoom into a picture and back feel smooth? Is tapping straight into a level right, or
+  does he want the web's level card first?
+- Later polish (N17): the gallery's back swipe (hidden nav bar turns off the edge swipe; the back button works);
+  the tilt badge symbol ("level") reads as a small bar; title column on iPad could be larger.
+- Next: N12 (the 36 world themes).
+Needs from Dan: try the gallery and the zoom on his iPhone with the next Xcode run (added to WAITING-ON-DAN.md).
