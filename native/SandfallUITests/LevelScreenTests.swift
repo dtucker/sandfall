@@ -1,0 +1,40 @@
+import XCTest
+
+/// N9: the level screen. A first-time level with its tip and hint, the pause sheet, a level played to the win card
+/// and on to the next, and a bonus level with its tool bar.
+final class LevelScreenTests: XCTestCase {
+    override func setUp() { continueAfterFailure = true }
+
+    @MainActor
+    func testLevelScreen() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-board", "1"]
+        app.launch()
+        XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 15))
+        Thread.sleep(forTimeInterval: 1.5)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "level-tip", in: self)
+        app.buttons["Pause"].tap()
+        XCTAssertTrue(app.buttons["Resume"].waitForExistence(timeout: 5))
+        Thread.sleep(forTimeInterval: 0.8)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "pause", in: self)
+        app.buttons["Resume"].tap()
+        app.terminate()
+
+        app.launchArguments = ["-board", "0", "-autoplay"]
+        app.launch()
+        let next = app.buttons["next"]
+        XCTAssertTrue(next.waitForExistence(timeout: 150), "win card")
+        Thread.sleep(forTimeInterval: 0.8)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "win", in: self)
+        next.tap()
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label CONTAINS[c] 'Level 2'")).firstMatch.waitForExistence(timeout: 10), "next level")
+        app.terminate()
+
+        app.launchArguments = ["-board", "8"]
+        app.launch()
+        XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 15))
+        Thread.sleep(forTimeInterval: 1.0)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "bonus-level", in: self)
+        app.terminate()
+    }
+}

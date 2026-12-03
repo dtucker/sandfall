@@ -37,7 +37,38 @@ struct BoardChrome {
         for s in motion.sparks {
             g.fill(rect(s.x - 1.5, s.y - 1.5, 3, 3), with: .color(s.col.opacity(max(0, s.life / s.max)).color))
         }
+        drawHint(&g)
         if b.level.mode == .belt { drawLines(&g) }
+    }
+
+    /// The hint (`drawHint`): a pulsing red box round the jar to move; on a belt an arrow up to the belt, in a tray a
+    /// dashed ghost where it should go and a dotted line there.
+    private func drawHint(_ g: inout GraphicsContext) {
+        guard let h = motion.hint else { return }
+        let pulse = 0.5 + 0.5 * sin(motion.simT * 5), red = cv("red"), st = StrokeStyle(lineWidth: 3, lineJoin: .miter)
+        switch h {
+        case .line(let q):
+            guard q < b.queues.count, let j = b.queues[q].first else { return }
+            let lk = motion.look(j), box = L.jarBox(j.type, engine: e), pad = 5 + 3 * pulse
+            g.stroke(Path(CGRect(x: lk.px - box.w / 2 - pad, y: lk.py - pad, width: box.w + pad * 2, height: box.h + pad * 2)), with: .color(red), style: st)
+            let ay = lk.py - 14 - 4 * pulse
+            var arrow = Path()
+            arrow.move(to: CGPoint(x: lk.px, y: ay - 8)); arrow.addLine(to: CGPoint(x: lk.px - 7, y: ay)); arrow.addLine(to: CGPoint(x: lk.px + 7, y: ay)); arrow.closeSubpath()
+            g.fill(arrow, with: .color(red))
+        case .piece(let k, let space):
+            guard let p = b.piece(startIndex: k), let j = p.jar else { return }
+            let lk = motion.look(j), box = L.jarBox(j.type, engine: e), pad = 4 + 3 * pulse
+            g.stroke(Path(CGRect(x: lk.px - box.w / 2 - pad, y: lk.py - pad, width: box.w + pad * 2, height: box.h + pad * 2)), with: .color(red), style: st)
+            let cw = Double(e.types[j.type]!.cw), tx = L.picX + (Double(space) + cw / 2) * L.cellW, ty = L.gridTop + (L.rowH - L.jh) / 2
+            g.drawLayer { l in
+                l.opacity = 0.5 + 0.4 * pulse
+                l.stroke(Path(CGRect(x: tx - box.w / 2 - 2, y: ty - 2, width: box.w + 4, height: min(box.h, L.rowH - 4) + 4)),
+                         with: .color(red), style: StrokeStyle(lineWidth: 3, dash: [5, 5]))
+                var line = Path()
+                line.move(to: CGPoint(x: lk.px, y: lk.py + box.h / 2)); line.addLine(to: CGPoint(x: tx, y: ty + L.jh / 2))
+                l.stroke(line, with: .color(red), style: StrokeStyle(lineWidth: 2, dash: [2, 6]))
+            }
+        }
     }
 
     // MARK: belt

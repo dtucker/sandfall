@@ -1,5 +1,6 @@
 import CoreGraphics
 import Foundation
+import Observation
 import QuartzCore
 import SandfallKit
 
@@ -52,6 +53,14 @@ final class BoardMotion: SandSource, TouchTarget {
     private(set) var railFlash = 0.0
     private(set) var pieceBump: [ObjectIdentifier: Double] = [:]
     private var pulls = 0, pourAvg = 0.0, streak = 0, lastPopT = -10.0
+    // the level screen (N9)
+    let status = LevelStatus()
+    /// While the pause sheet (or anything over the board) is up, nothing moves.
+    var paused = false { didSet { if paused { quiet() } } }
+    /// First level of its kind: point at a good move (`computeHint`) until the player makes one.
+    var hintOn = false
+    private(set) var hint: BoardHint?
+    private var hintIdle = 0.0, hintRecalc = 0.0
     private var autoplay: Autoplay?
     /// Set when the sand changed since the Metal view last uploaded it.
     var sandDirty = true
@@ -89,6 +98,7 @@ final class BoardMotion: SandSource, TouchTarget {
         let t0 = CACurrentMediaTime()
         defer { stats.addGame(CACurrentMediaTime() - t0) }
         stats.add(raw)
+        if paused { return }
         let dt = min(0.1, raw)
         if hitstop > 0 { hitstop -= dt } else { acc += dt }
         while acc >= e.STEP {
@@ -113,6 +123,32 @@ final class BoardMotion: SandSource, TouchTarget {
             if let a = autoplay, a.fastForward(board, idle: particles.isEmpty && completing.isEmpty) { sandDirty = true }
         }
         visuals(dt)
+        // hints, and what the screen around the board shows
+        if hintOn && drag == nil && !board.finishing {
+            hintIdle += dt
+            if hintIdle >= 0.8 { hintRecalc -= dt; if hint == nil || hintRecalc <= 0 { hint = board.hint(); hintRecalc = 2 } }
+        } else { hint = nil }
+        let undo = !board.history.isEmpty && !board.finishing
+        if status.canUndo != undo { status.canUndo = undo }
+        if !status.won, let r = reveal, r > 1.2 { status.won = true }
+    }
+
+    /// The player did something: hints and tips step aside.
+    private func noteAction() {
+        hintOn = false; hint = nil
+        if !status.moved { status.moved = true }
+    }
+
+    /// Undo the last jar sent or piece moved (the web's `undo`): everything drawn snaps to the restored state.
+    func undo() {
+        guard board.undo() else { return }
+        drag = nil; landing = nil; nudge = nil
+        particles = []; completing = []; sparks = []
+        for (_, l) in looks { l.inflight = 0; l.acc = 0; l.shownGot = nil; l.bump = 0; l.pourA = 0 }
+        pieceAt = [:]
+        snapAll()
+        sandDirty = true
+        Sound.shared.tick(); Haptics.shared.play(.light)
     }
 
     // MARK: the web's EV handlers
@@ -289,7 +325,7 @@ final class BoardMotion: SandSource, TouchTarget {
             for q in board.queues.indices where !board.queues[q].isEmpty {
                 let j = board.queues[q][0], w = L.jarBox(j.type, engine: e).w
                 if abs(p.x - L.qX(q)) <= max(L.jw * 0.65, w / 2 + 4) && p.y >= L.qTop - 8 && p.y <= L.qTop + L.jh + 8 {
-                    if board.place(q) { Sound.shared.clink(); Haptics.shared.play(.light) }
+                    if board.place(q) { Sound.shared.clink(); Haptics.shared.play(.light); noteAction() }
                     else { railFlash = 0.45; Sound.shared.blocked(); Haptics.shared.play(.warn) }
                     return
                 }
@@ -308,6 +344,7 @@ final class BoardMotion: SandSource, TouchTarget {
         guard let d = drag else { return }
         if !board.pieces.contains(where: { $0 === d.piece }) { drag = nil; return }
         let blocked = d.move(dx: p.x - dragStart.x, dy: p.y - dragStart.y)
+        if d.moved { noteAction() }
         let cell = (Int(d.piece.r.rounded()), Int(d.piece.c.rounded()))
         if let c = dragCell, c != cell { Haptics.shared.play(.tick) }
         dragCell = cell
@@ -351,6 +388,16 @@ final class BoardMotion: SandSource, TouchTarget {
         let l = look(j)
         return max(0, min(1, ((l.shownGot ?? Double(j.got)) - Double(l.inflight)) / Double(j.cap)))
     }
+}
+
+/// What the screen around a board needs to know, observed by SwiftUI (the board itself redraws on its own clock).
+@MainActor @Observable
+final class LevelStatus {
+    var canUndo = false
+    /// The player has made a first move (tips go away).
+    var moved = false
+    /// The finished picture has come back: time for the win card.
+    var won = false
 }
 
 /// Frame times for the debug overlay: frames per second and the frames that missed their slot over the last second.

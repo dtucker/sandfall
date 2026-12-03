@@ -18,6 +18,8 @@ final class BonusMotion: SandSource, TouchTarget {
     let shades: [[RGBA]]
     private(set) var pixels: [UInt8]
     private(set) var startPixels: [UInt8] = []
+    /// Pour: grains of each colour the picture needs (the colour jars show what's left of it).
+    private(set) var need: [Int] = []
     var sandDirty = true
     let stats = FrameStats()
     var reveal: Double? { nil }
@@ -41,6 +43,14 @@ final class BonusMotion: SandSource, TouchTarget {
     private var pointerLean = 0.0
     var sensorLean = 0.0
     private var picking = false, flowAvg = 0.0, finished = 0
+    // the level screen (N9)
+    let status = LevelStatus()
+    var paused = false { didSet { if paused { quiet() } } }
+    /// Pour: pouring sand, or the poke stick that drags sand down into points.
+    enum Tool { case pour, poke }
+    var tool = Tool.pour
+    private var lastPoke: (x: Double, y: Double)?
+    private var doneT = 0.0
     private var script: [BonusAction] = [], next = 0
 
     init(level n: Int, autoplay: Bool, data: GameData = .shared) {
@@ -54,7 +64,7 @@ final class BonusMotion: SandSource, TouchTarget {
         if level.mode == .pour { kind = .pour(PourBoard(picture: pic, engine: engine, seed: UInt32(n + 1))) }
         else { kind = .tilt(TiltBoard(picture: pic, level: n, par: level.bonus?.par ?? 70, engine: engine, seed: UInt32(n + 1))) }
         pixels = [UInt8](repeating: 0, count: engine.GW * engine.GH * 4)
-        if case .pour(let b) = kind { makeGuide(b) }
+        if case .pour(let b) = kind { makeGuide(b); need = b.left }
         if autoplay, let url = Bundle.main.url(forResource: "autoplay", withExtension: "json"),
            let f = try? JSONDecoder().decode(BonusFile.self, from: Data(contentsOf: url)), let s = f.bonus[String(n)] { script = s.actions }
         repaint()
@@ -121,8 +131,11 @@ final class BonusMotion: SandSource, TouchTarget {
         let t0 = CACurrentMediaTime()
         defer { stats.addGame(CACurrentMediaTime() - t0) }
         stats.add(raw)
+        if paused { return }
         let dt = min(0.1, raw)
         simT += dt
+        // the result card comes up once the level ends (after the shards fly, if a pot broke)
+        if isDone && !status.won { doneT += dt; if doneT > (isBroke ? 0.7 : 0.3) { status.won = true } }
         acc += dt
         while acc >= engine.STEP {
             acc -= engine.STEP
@@ -156,10 +169,34 @@ final class BonusMotion: SandSource, TouchTarget {
 
     // MARK: touch (the lab's pointer handlers)
 
+    var isDone: Bool { switch kind { case .pour(let b): b.done; case .tilt(let b): b.done } }
+    var isBroke: Bool { if case .tilt(let b) = kind { return b.broke } else { return false } }
+
+    /// The line under the board (`status`), without the clock: the game stays calm.
+    var statusLine: String {
+        switch kind {
+        case .pour(let b):
+            let used = b.total - b.left.reduce(0, +)
+            return "\(Int((100 * Double(used) / Double(max(1, b.total))).rounded()))% poured · \(Int((100 * b.score).rounded()))% matching so far"
+        case .tilt(let b):
+            let left = b.queue.count + (b.pot == nil ? 0 : 1)
+            return "Lean the phone, or hold left or right, to steer · \(left) pot\(left == 1 ? "" : "s") to go"
+        }
+    }
+
+    func select(_ c: Int) {
+        guard case .pour(let b) = kind else { return }
+        b.select(c); tool = .pour; Sound.shared.tick(); Haptics.shared.play(.tick)
+    }
+    func finishPour() { if case .pour(let b) = kind { b.finish() } }
+    func sendBack() { if case .tilt(let b) = kind { b.sendBack(); Sound.shared.blocked() } }
+
     func touchDown(_ p: CGPoint) {
         let P = side, GW = Double(engine.GW)
         switch kind {
-        case .pour(let b): b.down(x: p.x / P * GW)
+        case .pour(let b):
+            if tool == .poke { let q = (x: p.x / P * GW, y: p.y / P * Double(engine.GH)); b.poke(from: q, to: q); lastPoke = q; return }
+            b.down(x: p.x / P * GW)
         case .tilt(let b):
             // the waiting line along the bottom: tap a pot to swap it onto the rail
             let H = P * (1 + BonusLayout.railH), y0 = H - 30, k = Int(((p.x - 6) / 38).rounded(.down))
@@ -173,13 +210,15 @@ final class BonusMotion: SandSource, TouchTarget {
     func touchMoved(_ p: CGPoint) {
         let P = side
         switch kind {
-        case .pour(let b): b.move(x: p.x / P * Double(engine.GW))
+        case .pour(let b):
+            if tool == .poke, let a = lastPoke { let q = (x: p.x / P * Double(engine.GW), y: p.y / P * Double(engine.GH)); b.poke(from: a, to: q); lastPoke = q; return }
+            b.move(x: p.x / P * Double(engine.GW))
         case .tilt: if !picking { pointerLean = max(-1, min(1, (p.x - P / 2) / (P * 0.35))) }
         }
     }
     func touchUp() {
         switch kind {
-        case .pour(let b): b.up()
+        case .pour(let b): b.up(); lastPoke = nil
         case .tilt: pointerLean = 0; picking = false
         }
     }
@@ -257,6 +296,7 @@ struct BonusChrome {
         g.stroke(line, with: .color(Color(.sRGB, red: 21 / 255, green: 21 / 255, blue: 21 / 255, opacity: 0.35)),
                  style: StrokeStyle(lineWidth: 1, dash: [4, 6]))
         let sx = b.spout / GW * P
+        if m.tool == .poke { return }
         if b.selected < 0 && b.left.contains(where: { $0 > 0 }) {
             g.draw(Text("PICK A COLOR").font(labFont).foregroundStyle(cv("text")), at: CGPoint(x: sx, y: 32), anchor: .bottom)
         } else if b.selected >= 0 {
@@ -391,24 +431,3 @@ struct BonusBoardView: View {
     }
 }
 
-/// Test screen for a bonus level (`-board <n>` on a pour or tilt level), like `BoardPreviewScreen`.
-struct BonusPreviewScreen: View {
-    @State private var motion: BonusMotion
-    @Environment(\.scenePhase) private var phase
-    let still: Bool, overlay: Bool
-    init(level: Int, autoplay: Bool, still: Bool, overlay: Bool) {
-        _motion = State(initialValue: BonusMotion(level: level, autoplay: autoplay))
-        self.still = still; self.overlay = overlay
-    }
-    var body: some View {
-        ZStack(alignment: .top) {
-            motion.theme.page.color.ignoresSafeArea()
-            BonusBoardView(motion: motion, still: still)
-                .padding(.top, BoardPreviewScreen.headerHeight)
-            #if DEBUG
-            if overlay { FrameOverlay(stats: motion.stats) }
-            #endif
-        }
-        .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
-    }
-}

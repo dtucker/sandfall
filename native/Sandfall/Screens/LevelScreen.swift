@@ -1,0 +1,380 @@
+import SandfallKit
+import SwiftUI
+
+/// Where the app is: the home screen (title and gallery arrive in N11) or a level.
+@MainActor @Observable
+final class AppModel {
+    enum Screen: Equatable { case home, level(Int) }
+    var screen: Screen
+    /// Bumped by Restart, so the level view (and its game) is rebuilt from scratch.
+    private(set) var generation = 0
+    init(screen: Screen) { self.screen = screen }
+    func restart() { generation += 1 }
+}
+
+/// A level: the header pinned to the top (gallery, world and level, undo, pause), the board anchored to the bottom,
+/// the pause sheet, first-time tips, and the win card. Bonus levels add the lab's tool bar under the board.
+struct LevelScreen: View {
+    let n: Int
+    let app: AppModel
+    var autoplay = false, still = false, overlay = false
+
+    @State private var main: BoardMotion?
+    @State private var bonus: BonusMotion?
+
+    var body: some View {
+        // the game is built once per level (and per restart: the parent gives each its own identity)
+        ZStack {
+            if let main { MainLevelScreen(motion: main, app: app, still: still, overlay: overlay) }
+            else if let bonus { BonusLevelScreen(motion: bonus, app: app, still: still, overlay: overlay) }
+            else { GameData.shared.theme(level: n).page.color.ignoresSafeArea() }
+        }
+        .onAppear {
+            guard main == nil && bonus == nil else { return }
+            let mode = GameData.shared.level(n).mode
+            if mode == .pour || mode == .tilt { bonus = BonusMotion(level: n, autoplay: autoplay) }
+            else { main = BoardMotion(scene: BoardScene(level: n), autoplay: autoplay) }
+        }
+    }
+
+    /// The tip shown once per kind of level (`INTROS`), keyed as the web's `sandfall-seen`.
+    static func tip(for mode: Mode) -> (key: String, text: String)? {
+        switch mode {
+        case .belt: ("belt", "Tap a jar to send it onto the belt. It drinks its own color from above.")
+        case .slide: ("slide", "Drag a jar to slide it. Jars on the top edge drink the sand above.")
+        case .blocks: ("pots", "Drag a pot up to the top edge, under its own color.")
+        case .pour: ("pour", "Pick a color, then hold on the glass to pour it in.")
+        case .tilt: ("tilt", "Tilt your phone to roll the pot under its colour. Go easy near the ends.")
+        }
+    }
+    /// Marks a tip seen; true if it hadn't been.
+    static func firstTime(_ key: String) -> Bool {
+        let d = UserDefaults.standard
+        var seen = (try? JSONSerialization.jsonObject(with: Data((d.string(forKey: "sandfall-seen") ?? "{}").utf8))) as? [String: Any] ?? [:]
+        if seen[key] != nil { return false }
+        seen[key] = true
+        if let data = try? JSONSerialization.data(withJSONObject: seen), let s = String(data: data, encoding: .utf8) { d.set(s, forKey: "sandfall-seen") }
+        return true
+    }
+
+    static let howTo: [Mode: (title: String, text: String)] = [
+        .belt: ("Conveyor belt", "Tap the front jar in a line to put it on the belt. Jars ride left to right and drink sand of their color from the picture right above them, looping around until they're full. A jar that makes a whole trip without finding much of its color goes back to the end of its line. The dots show how much room is left on the belt."),
+        .slide: ("Slide puzzle", "Drag a jar along a row or column; it pushes any jars in its way and settles into the nearest space when you let go. A jar pressed against the top edge drinks the sand right above its glass, even while you slide it along. The lit strip under the picture shows exactly where each one is drinking. An opening can also pull its own color from a little way up through other colors; the higher it is, the slower it comes."),
+        .blocks: ("Shaped pots", "Every shape is a pot of one color. Drag it anywhere; it slides along whatever it bumps and settles into the nearest space when you let go. Push a pot up against the top edge and it fills through every cell that touches the picture. A full pot lifts away and frees its space."),
+        .pour: ("Pour the picture", "Pick a color, then hold on the glass to pour from the spout. Build up from the bottom. The poke stick drags sand down into points."),
+        .tilt: ("Tilt the pot", "Tilt your phone to roll the pot along the rail; it drinks its own colour from the picture above. Hit an end too fast and it breaks. No tilt? Hold the left or right side of the screen."),
+    ]
+}
+
+// MARK: - the main modes
+
+struct MainLevelScreen: View {
+    let motion: BoardMotion
+    let app: AppModel
+    let still: Bool, overlay: Bool
+    @State private var pause = false
+    @State private var tip: String?
+    @Environment(\.scenePhase) private var phase
+
+    var body: some View {
+        let theme = motion.scene.theme, level = motion.board.level
+        ZStack(alignment: .top) {
+            theme.page.color.ignoresSafeArea()
+            BoardView(motion: motion, still: still)
+                .padding(.top, LevelHeader.height)
+            VStack(spacing: 8) {
+                LevelHeader(level: level, theme: theme, canUndo: motion.status.canUndo, showUndo: true,
+                            gallery: { app.screen = .home }, undo: { motion.undo() }, pause: { pause = true })
+                if let tip, !motion.status.moved { TipCard(text: tip) { self.tip = nil } }
+            }
+            #if DEBUG
+            if overlay { FrameOverlay(stats: motion.stats).padding(.top, LevelHeader.height) }
+            #endif
+            if motion.status.won {
+                WinCard(theme: theme, title: winTitle, message: winMessage, picture: motion.scene.pictureImage,
+                        next: { app.screen = .level(min(Game.levelCount - 1, level.n + 1)) },
+                        gallery: { app.screen = .home }, replay: { restart() })
+            }
+        }
+        .sheet(isPresented: $pause) {
+            PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.screen = .home })
+        }
+        .onChange(of: pause) { _, p in motion.paused = p }
+        .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
+        .onAppear {
+            if !still, let t = LevelScreen.tip(for: level.mode), LevelScreen.firstTime(t.key) {
+                tip = t.text
+                // first level of each tray type, and the very first level: point at a move until one is made
+                motion.hintOn = true
+            }
+            if level.n == 0 && !still { motion.hintOn = true }
+        }
+    }
+
+    /// Stars stay quiet (Dan doesn't care about them), but the card says when a level was played perfectly.
+    private var stars: Int {
+        let used = motion.board.level.mode == .belt ? motion.board.jarsUsed : motion.board.moves
+        let par = motion.board.level.par ?? [Int.max, Int.max]
+        return used <= par[0] ? 3 : used <= par[1] ? 2 : 1
+    }
+    private var winTitle: String { stars >= 3 ? "Perfect" : "Done" }
+    private var winMessage: String { stars >= 3 ? "Every jar filled, nothing wasted." : "Every jar filled." }
+
+    private func restart() { app.restart() }
+}
+
+// MARK: - the bonus modes
+
+struct BonusLevelScreen: View {
+    let motion: BonusMotion
+    let app: AppModel
+    let still: Bool, overlay: Bool
+    @State private var pause = false
+    @State private var tip: String?
+    @Environment(\.scenePhase) private var phase
+
+    var body: some View {
+        let theme = motion.theme, level = GameData.shared.level(motion.n)
+        ZStack(alignment: .top) {
+            theme.page.color.ignoresSafeArea()
+            BonusBoardView(motion: motion, still: still)
+                .padding(.top, LevelHeader.height)
+            VStack(spacing: 8) {
+                LevelHeader(level: level, theme: theme, canUndo: false, showUndo: false,
+                            gallery: { app.screen = .home }, undo: {}, pause: { pause = true })
+                TimelineView(.periodic(from: .now, by: 0.25)) { _ in
+                    Text(motion.statusLine).font(.caption).monospacedDigit().foregroundStyle(theme.muted)
+                        .frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 20)
+                }
+                if let tip, !motion.status.moved { TipCard(text: tip) { self.tip = nil } }
+            }
+            VStack { Spacer(); BonusTools(motion: motion, theme: theme, restart: restart).padding(.bottom, 12) }
+            #if DEBUG
+            if overlay { FrameOverlay(stats: motion.stats).padding(.top, LevelHeader.height) }
+            #endif
+            if motion.status.won { bonusResult(theme) }
+        }
+        .sheet(isPresented: $pause) {
+            PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.screen = .home })
+        }
+        .onChange(of: pause) { _, p in motion.paused = p }
+        .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
+        .onAppear { if !still, let t = LevelScreen.tip(for: level.mode), LevelScreen.firstTime(t.key) { tip = t.text } }
+    }
+
+    @ViewBuilder private func bonusResult(_ theme: WorldTheme) -> some View {
+        let n = motion.n
+        switch motion.kind {
+        case .pour(let b):
+            let pct = Int(((b.result?.score ?? b.score) * 100).rounded())
+            WinCard(theme: theme, title: pct >= 84 ? "Perfect" : "Done", message: "\(pct)% of the picture matches.", picture: nil,
+                    next: { app.screen = .level(min(Game.levelCount - 1, n + 1)) }, gallery: { app.screen = .home }, replay: restart)
+        case .tilt(let b):
+            if b.broke {
+                WinCard(theme: theme, title: "Crash!", message: "The pot hit the end of the rail too fast and broke. Tilt more gently near the ends.",
+                        picture: nil, nextTitle: "Start over", next: restart, gallery: { app.screen = .home }, replay: nil)
+            } else {
+                WinCard(theme: theme, title: "Done", message: "Every pot filled.", picture: nil,
+                        next: { app.screen = .level(min(Game.levelCount - 1, n + 1)) }, gallery: { app.screen = .home }, replay: restart)
+            }
+        }
+    }
+
+    private func restart() { app.restart() }
+}
+
+/// The lab's tool bar: colour jars (fill shows what's left), Poke stick and Done for pour; Send back and Restart
+/// for tilt.
+struct BonusTools: View {
+    let motion: BonusMotion
+    let theme: WorldTheme
+    let restart: () -> Void
+
+    var body: some View {
+        TimelineView(.periodic(from: .now, by: 0.2)) { _ in
+            switch motion.kind {
+            case .pour(let b): pourTools(b)
+            case .tilt: HStack(spacing: 12) {
+                Button("Send back") { motion.sendBack() }
+                Button("Restart", action: restart)
+            }
+            .buttonStyle(.glass).controlSize(.large)
+            }
+        }
+    }
+
+    @ViewBuilder private func pourTools(_ b: PourBoard) -> some View {
+        VStack(spacing: 10) {
+            HStack(spacing: 10) {
+                ForEach(0..<b.left.count, id: \.self) { c in
+                    let need = max(1, motion.need[c]), left = b.left[c]
+                    Button { motion.select(c) } label: {
+                        ZStack(alignment: .bottom) {
+                            RoundedRectangle(cornerRadius: 8).fill(theme.fg.opacity(0.07))
+                            Rectangle().fill(motion.colour(c).color).frame(height: 58 * Double(left) / Double(need))
+                        }
+                        .frame(width: 46, height: 58)
+                        .clipShape(RoundedRectangle(cornerRadius: 8))
+                        .overlay(RoundedRectangle(cornerRadius: 8).stroke(theme.fg.opacity(0.45), lineWidth: 1.5))
+                        .overlay(RoundedRectangle(cornerRadius: 10).stroke(theme.accent, lineWidth: b.selected == c && motion.tool == .pour ? 3 : 0).padding(-3))
+                    }
+                    .buttonStyle(.plain)
+                    .disabled(left <= 0)
+                    .accessibilityLabel("Pour this color")
+                }
+            }
+            HStack(spacing: 12) {
+                Button(motion.tool == .poke ? "Pour" : "Poke stick") { motion.tool = motion.tool == .poke ? .pour : .poke; Sound.shared.tick() }
+                Button("Done") { motion.finishPour() }
+            }
+            .buttonStyle(.glass).controlSize(.large)
+        }
+    }
+}
+
+// MARK: - pieces
+
+/// The header: gallery button, world and level, undo, pause. Pinned to the top in the same place on every level.
+struct LevelHeader: View {
+    /// Room the header takes above the board (the web's HUD row).
+    static let height = 62.0
+    let level: Level, theme: WorldTheme
+    let canUndo: Bool, showUndo: Bool
+    let gallery: () -> Void, undo: () -> Void, pause: () -> Void
+
+    var body: some View {
+        HStack(spacing: 12) {
+            Button(action: gallery) { Image(systemName: "square.grid.2x2").font(.title3) }
+                .accessibilityLabel("Gallery")
+                .buttonStyle(.glass).buttonBorderShape(.circle).controlSize(.large)
+            VStack(alignment: .leading, spacing: 1) {
+                ThemeKicker(text: "World \(Game.place(of: level.n).world + 1) · Level \(Game.place(of: level.n).index + 1)", theme: theme)
+                ThemeHeading(text: level.name, theme: theme, size: 24).lineLimit(1).minimumScaleFactor(0.6)
+            }
+            .accessibilityElement(children: .combine)
+            Spacer(minLength: 4)
+            if showUndo {
+                Button(action: undo) { Image(systemName: "arrow.uturn.backward").font(.title3) }
+                    .disabled(!canUndo)
+                    .accessibilityLabel("Undo")
+                    .buttonStyle(.glass).buttonBorderShape(.circle).controlSize(.large)
+            }
+            Button(action: pause) { Image(systemName: "pause.fill").font(.title3) }
+                .accessibilityLabel("Pause")
+                .buttonStyle(.glass).buttonBorderShape(.circle).controlSize(.large)
+        }
+        .tint(theme.fg)
+        .padding(.horizontal, 12)
+        .frame(height: LevelHeader.height)
+        .accessibilityIdentifier("header")
+    }
+}
+
+/// A first-time tip, floating under the header until the first move (or a tap on the cross).
+struct TipCard: View {
+    let text: String
+    let dismiss: () -> Void
+    var body: some View {
+        HStack(alignment: .top, spacing: 10) {
+            Image(systemName: "hand.point.up.left.fill").foregroundStyle(.orange)
+            Text(text).font(.subheadline).fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 0)
+            Button(action: dismiss) { Image(systemName: "xmark").font(.footnote.weight(.bold)) }
+                .accessibilityLabel("Dismiss tip").buttonStyle(.plain)
+        }
+        .padding(14)
+        .glassEffect(in: RoundedRectangle(cornerRadius: 18))
+        .padding(.horizontal, 12)
+        .accessibilityIdentifier("tip")
+    }
+}
+
+/// Paused: Resume, Restart level, How to play, Settings, Back to gallery. A sheet: swipe down to resume.
+struct PauseSheet: View {
+    let theme: WorldTheme, mode: Mode
+    let restart: () -> Void, gallery: () -> Void
+    @Environment(\.dismiss) private var dismiss
+    @State private var howTo = false, settings = false
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            ThemeHeading(text: "Paused", theme: theme, size: 30).padding(.bottom, 4)
+            Button { dismiss() } label: { Text("Resume").frame(maxWidth: .infinity) }
+                .buttonStyle(.glassProminent).tint(theme.accent)
+            Group {
+                Button { restart() } label: { Text("Restart level").frame(maxWidth: .infinity) }
+                Button { howTo = true } label: { Text("How to play").frame(maxWidth: .infinity) }
+                Button { settings = true } label: { Text("Settings").frame(maxWidth: .infinity) }
+                Button { gallery() } label: { Text("Back to gallery").frame(maxWidth: .infinity) }
+            }
+            .buttonStyle(.glass)
+        }
+        .controlSize(.large)
+        .padding(24)
+        .presentationDetents([.medium, .large])
+        .sheet(isPresented: $howTo) {
+            let h = LevelScreen.howTo[mode]!
+            VStack(alignment: .leading, spacing: 14) {
+                ThemeHeading(text: h.title, theme: theme, size: 26)
+                Text(h.text).font(.body)
+                Button { howTo = false } label: { Text("Got it").frame(maxWidth: .infinity) }.buttonStyle(.glassProminent).tint(theme.accent)
+            }
+            .padding(24).presentationDetents([.medium, .large])
+        }
+        .sheet(isPresented: $settings) { SettingsSheet().presentationDetents([.medium]) }
+    }
+}
+
+/// Settings for now: sound and haptics (N13 adds colour patterns, reduced motion and Game Center).
+struct SettingsSheet: View {
+    @State private var sound = Settings.sound, haptics = Settings.haptics
+    @Environment(\.dismiss) private var dismiss
+    var body: some View {
+        NavigationStack {
+            Form {
+                Toggle("Sound", isOn: $sound).onChange(of: sound) { _, v in Settings.sound = v; if !v { Sound.shared.pour(0) } }
+                Toggle("Haptics", isOn: $haptics).onChange(of: haptics) { _, v in Settings.haptics = v; if v { Haptics.shared.play(.medium) } else { Haptics.shared.flow(0) } }
+            }
+            .navigationTitle("Settings")
+            .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { dismiss() } } }
+        }
+    }
+}
+
+/// The card after a win: Next level first, then the gallery and replay, and sharing the picture.
+struct WinCard: View {
+    let theme: WorldTheme
+    let title: String, message: String
+    let picture: Image?
+    var nextTitle = "Next level"
+    let next: () -> Void, gallery: () -> Void
+    let replay: (() -> Void)?
+
+    var body: some View {
+        VStack { Spacer()
+            VStack(alignment: .leading, spacing: 14) {
+                ThemeHeading(text: title, theme: theme, size: 34)
+                Text(message).font(.body.weight(.semibold)).foregroundStyle(theme.fg)
+                Button(action: next) { Text(nextTitle).frame(maxWidth: .infinity) }
+                    .buttonStyle(.glassProminent).tint(theme.accent).controlSize(.large)
+                    .accessibilityIdentifier("next")
+                HStack(spacing: 10) {
+                    Button(action: gallery) { Text("Gallery").frame(maxWidth: .infinity) }
+                    if let replay { Button(action: replay) { Text("Replay").frame(maxWidth: .infinity) } }
+                    if let picture {
+                        ShareLink(item: picture, preview: SharePreview(title, image: picture)) {
+                            Image(systemName: "square.and.arrow.up").frame(maxWidth: 44)
+                        }
+                        .accessibilityLabel("Share the picture")
+                    }
+                }
+                .buttonStyle(.glass).controlSize(.large)
+            }
+            .padding(22)
+            .glassEffect(in: RoundedRectangle(cornerRadius: 30))
+            .padding(.horizontal, 12).padding(.bottom, 8)
+            .accessibilityIdentifier("win")
+        }
+        .transition(.move(edge: .bottom).combined(with: .opacity))
+    }
+}

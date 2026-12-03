@@ -1,5 +1,6 @@
 import Foundation
 import SandfallKit
+import SwiftUI
 
 /// One level on screen: the engine's board plus what drawing it needs (the world's theme, each colour's four
 /// shades, each grain's shade). The renderer reads it; it never changes the game.
@@ -55,6 +56,21 @@ final class BoardScene {
                 d[o] = c.0; d[o + 1] = c.1; d[o + 2] = c.2; d[o + 3] = c.3
             }
         }
+    }
+
+    /// The picture as the level started, for sharing: 4 screen pixels per grain, crisp.
+    var pictureImage: Image {
+        let W = engine.GW, H = engine.GH, k = 4
+        var big = [UInt8](repeating: 0, count: W * k * H * k * 4)
+        for y in 0..<(H * k) { for x in 0..<(W * k) {
+            let s = ((y / k) * W + x / k) * 4, d = (y * W * k + x) * 4
+            big[d] = startPixels[s]; big[d + 1] = startPixels[s + 1]; big[d + 2] = startPixels[s + 2]
+            big[d + 3] = startPixels[s + 3] == 0 ? 255 : startPixels[s + 3]
+        } }
+        let cg = CGImage(width: W * k, height: H * k, bitsPerComponent: 8, bitsPerPixel: 32, bytesPerRow: W * k * 4,
+                         space: CGColorSpace(name: CGColorSpace.sRGB)!, bitmapInfo: CGBitmapInfo(rawValue: CGImageAlphaInfo.premultipliedLast.rawValue),
+                         provider: CGDataProvider(data: Data(big) as CFData)!, decode: nil, shouldInterpolate: false, intent: .defaultIntent)!
+        return Image(decorative: cg, scale: 1)
     }
 
     /// The jar glass: the theme's jar colour with a fifth of the jar's own colour (`tintOf(col, 0.2)`).

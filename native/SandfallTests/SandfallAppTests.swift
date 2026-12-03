@@ -155,3 +155,29 @@ final class TouchTests: XCTestCase {
         tilt.touchUp()
     }
 }
+
+@MainActor
+final class LevelScreenLogicTests: XCTestCase {
+    func testUndoPutsTheJarBack() {
+        let m = BoardMotion(scene: BoardScene(level: 0))
+        let L = m.scene.layout(width: 393, height: 697); m.use(L)
+        let before = m.board.queues.map(\.count)
+        m.touchDown(CGPoint(x: L.qX(0), y: L.qTop + L.jh / 2)); m.touchUp()
+        for _ in 0..<30 { m.frame(dt: 1.0 / 60) }
+        XCTAssertTrue(m.status.canUndo)
+        m.undo()
+        XCTAssertEqual(m.board.queues.map(\.count), before)
+        XCTAssertTrue(m.board.belt.isEmpty && m.board.pending.isEmpty)
+    }
+
+    func testPausedBoardStandsStill() {
+        let m = BoardMotion(scene: BoardScene(level: 0), autoplay: true)
+        m.use(m.scene.layout(width: 393, height: 697))
+        m.paused = true
+        for _ in 0..<120 { m.frame(dt: 1.0 / 60) }
+        XCTAssertEqual(m.board.ticks, 0)
+        m.paused = false
+        for _ in 0..<120 { m.frame(dt: 1.0 / 60) }
+        XCTAssertGreaterThan(m.board.ticks, 100)
+    }
+}

@@ -41,33 +41,6 @@ struct BoardView: View {
     }
 }
 
-/// Test screen: one level's board on its world's page colour, with room left at the top for the header N9 adds.
-/// Launch arguments: `-board <level>` opens it; `-autoplay` plays it by the golden bot's moves; `-still` draws
-/// the start once and stops; `-overlay` (debug builds) shows frame times.
-struct BoardPreviewScreen: View {
-    @State private var motion: BoardMotion
-    @Environment(\.scenePhase) private var phase
-    let still: Bool, overlay: Bool
-    init(level: Int, autoplay: Bool, still: Bool, overlay: Bool) {
-        _motion = State(initialValue: BoardMotion(scene: BoardScene(level: level), autoplay: autoplay))
-        self.still = still; self.overlay = overlay
-    }
-    /// The header N9 puts above the board (the web's HUD row), kept clear so layouts match the web's.
-    static let headerHeight = 62.0
-
-    var body: some View {
-        ZStack(alignment: .top) {
-            motion.scene.theme.page.color.ignoresSafeArea()
-            BoardView(motion: motion, still: still)
-                .padding(.top, Self.headerHeight)
-            #if DEBUG
-            if overlay { FrameOverlay(stats: motion.stats) }
-            #endif
-        }
-        .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
-    }
-}
-
 /// One finger on the board: down (the first change), moves, up. Positions are in the board's own points.
 @MainActor
 protocol TouchTarget: AnyObject, Sendable {
