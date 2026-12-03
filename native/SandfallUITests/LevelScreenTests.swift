@@ -22,7 +22,7 @@ final class LevelScreenTests: XCTestCase {
 
         // The win card, shown straight away (-win). Playing a level to its end is BoardMotionTests' job; waiting
         // for it here meant polling the UI while the sand ran, which timed out on the bigger simulators.
-        app.launchArguments = ["-board", "0", "-win", "-fresh"]
+        app.launchArguments = ["-board", "0", "-win", "-fresh", "-done", "0"]   // level 0 counted, so Next opens level 1
         app.launch()
         let next = app.buttons["Next level"]
         XCTAssertTrue(next.waitForExistence(timeout: 20), "win card")

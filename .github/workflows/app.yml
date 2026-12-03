@@ -76,9 +76,9 @@ jobs:
           for test in m:
               for a in test.get('attachments', []):
                   f, name = a.get('exportedFileName'), a.get('suggestedHumanReadableName', '')
-                  if not f or not f.endswith('.png'): continue
+                  if not f or not f.endswith(('.png', '.mp4')): continue
                   base = os.path.splitext(name)[0].split('_')[0]
-                  dst = os.path.join('../screenshots', f'{short}-{base}.png')
+                  dst = os.path.join('../screenshots', f'{short}-{base}{os.path.splitext(f)[1]}')
                   if not os.path.exists(dst): shutil.copy(os.path.join(out, f), dst)
           PY
           done

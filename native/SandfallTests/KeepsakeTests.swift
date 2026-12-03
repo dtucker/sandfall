@@ -9,14 +9,6 @@ import SandfallKit
 /// length and size, and writes a strip of frames from each (and the widget in every size) for review.
 @MainActor
 final class KeepsakeTests: XCTestCase {
-    /// A main-mode level in an Outer Space (dark) world, found from the data.
-    var darkLevel: Int {
-        let data = GameData.shared
-        return (0..<Game.levelCount).first { n in
-            data.theme(level: n).dark && [.belt, .slide, .blocks].contains(data.level(n).mode)
-        } ?? 0
-    }
-
     func play(_ n: Int) -> BoardMotion {
         let m = BoardMotion(scene: BoardScene(level: n), autoplay: true)
         m.use(m.scene.layout(width: 393, height: 697))
@@ -26,7 +18,7 @@ final class KeepsakeTests: XCTestCase {
     }
 
     func testKeepsakeVideos() async throws {
-        for n in [0, 2, darkLevel] {
+        for n in [0, 2, 389] {   // belt, blocks, and a dark world (Outer Space) that has an autoplay script
             let m = play(n)
             XCTAssertTrue(m.status.won, "level \(n) won")
             XCTAssertGreaterThan(m.keepsake.frames.count, 10, "level \(n) snapshots")
@@ -56,8 +48,8 @@ final class KeepsakeTests: XCTestCase {
             for s in [0.2, 1.1, 1.8, 2.5, 3.2, 3.5, 3.9] {
                 shots.append(try await gen.image(at: CMTime(seconds: s, preferredTimescale: 600)).image)
             }
-            Self.save(strip(shots), name: "keepsake-\(n)")
-            Self.copy(url, name: "keepsake-\(n).mp4")
+            save(strip(shots), name: "keepsake-\(n)")
+            copy(url, name: "keepsake-\(n)")
         }
     }
 
@@ -92,7 +84,7 @@ final class KeepsakeTests: XCTestCase {
         ]
         var p = GameProgress([String: String]())
         for k in 0..<15 { p.recordWin(k, stars: 2) }
-        for n in [14, darkLevel] {
+        for n in [14, 389] {
             let scene = BoardScene(level: n)
             let snap = WidgetPublisher.snapshot(for: scene, progress: p)
             let img = try XCTUnwrap(WidgetPublisher.png(scene).flatMap(UIImage.init(data:)))
@@ -102,11 +94,11 @@ final class KeepsakeTests: XCTestCase {
                 for f in [WidgetFamily.systemSmall, .systemMedium, .systemLarge] {
                     row.append(try render(SandfallWidgetContent(snapshot: snap, picture: img, family: f, inWidget: false), set[f]!))
                 }
-                Self.save(strip(row, scale: 1), name: "widget-\(n)-\(tag)")
+                save(strip(row, scale: 1), name: "widget-\(n)-\(tag)")
             }
         }
         let empty = try render(SandfallWidgetContent(snapshot: nil, picture: nil, family: .systemSmall, inWidget: false), CGSize(width: 170, height: 170))
-        Self.save(empty, name: "widget-empty")
+        save(empty, name: "widget-empty")
     }
 
     // MARK: - helpers
@@ -142,13 +134,17 @@ final class KeepsakeTests: XCTestCase {
     }
     static var device: String { ProcessInfo.processInfo.environment["SCREENSHOT_DEVICE"] ?? "device" }
 
-    static func save(_ img: CGImage, name: String) {
-        guard let dir, let png = UIImage(cgImage: img).pngData() else { return }
-        try? png.write(to: dir.appendingPathComponent("\(device)-\(name).png"))
+    /// Kept in the result bundle (CI pulls the PNGs and the video out of it) and, when set, in SCREENSHOT_DIR.
+    func save(_ img: CGImage, name: String) {
+        let att = XCTAttachment(image: UIImage(cgImage: img)); att.name = name; att.lifetime = .keepAlways; add(att)
+        guard let dir = Self.dir, let png = UIImage(cgImage: img).pngData() else { return }
+        try? png.write(to: dir.appendingPathComponent("\(Self.device)-\(name).png"))
     }
-    static func copy(_ url: URL, name: String) {
-        guard let dir else { return }
-        let to = dir.appendingPathComponent("\(device)-\(name)")
+    func copy(_ url: URL, name: String) {
+        let att = XCTAttachment(contentsOfFile: url, uniformTypeIdentifier: "public.mpeg-4")
+        att.name = name; att.lifetime = .keepAlways; add(att)
+        guard let dir = Self.dir else { return }
+        let to = dir.appendingPathComponent("\(Self.device)-\(name)")
         try? FileManager.default.removeItem(at: to)
         try? FileManager.default.copyItem(at: url, to: to)
     }
