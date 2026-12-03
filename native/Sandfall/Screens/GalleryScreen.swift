@@ -111,11 +111,12 @@ struct GalleryScreen: View {
                     if bonus {
                         Image(systemName: level.mode == .pour ? "line.3.horizontal.decrease" : "level")
                             .imageScale(.small)
-                        Text(level.mode == .pour ? "POUR" : "TILT").tracking(1)
+                        Text(level.mode == .pour ? "POUR" : "TILT")
+                            .font(theme.label(size: 9, relativeTo: .caption2)).tracking(theme.tracking("l-track", size: 9))
                     }
                     if done { Circle().fill(theme.fg).frame(width: 5, height: 5) }
                 }
-                .font(theme.label(size: 12, relativeTo: .caption))
+                .font(theme.bodyFont(size: 11, weight: 700, relativeTo: .caption2)).monospacedDigit()
                 .foregroundStyle(next ? theme.fg : theme.muted)
             }
         }
@@ -185,41 +186,55 @@ struct GalleryScreen: View {
     }
 }
 
-/// A picture in its frame: finished in colour, open as a faint grey study, locked as an empty frame with a lock.
+/// A picture in its frame, as the web gallery hangs it (`#mapBoard.gal .node .disc`): a pale mat (the surface mixed
+/// with white) inside a 3-point ink frame with a soft shadow, the picture inset by a tenth. Finished pictures in
+/// colour, open ones as faint grey studies, locked frames empty with a lock. Bonus levels hang in round frames. The
+/// next one has an accent frame and a ring that pulses outwards.
 struct FrameArt: View {
     let n: Int, theme: WorldTheme
     let open: Bool, done: Bool, round: Bool, next: Bool
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @State private var glow = false
+    @State private var pulse = false
 
     var body: some View {
-        let r = round ? 0 : min(theme.radius("side-r"), 14)
-        let shape = round ? AnyShape(Circle()) : AnyShape(RoundedRectangle(cornerRadius: r))
-        let inner = round ? AnyShape(Circle()) : AnyShape(RoundedRectangle(cornerRadius: max(0, r - 4)))
-        ZStack {
-            if open || done {
-                shape.fill(theme.surface)
-                Thumbs.image(n).interpolation(.none).resizable()
-                    .saturation(done ? 1 : 0).opacity(done ? 1 : 0.45)
-                    .clipShape(inner)
-                    .padding(round ? 9 : 8)
-                shape.stroke(next ? theme.accent : theme.ring, lineWidth: done || next ? max(2, theme.ringWidth) : 1)
-            } else {
-                shape.fill(theme.fg.opacity(0.05))
-                shape.stroke(theme.fg.opacity(0.18), lineWidth: 1.5)
-                Image(systemName: "lock").font(.footnote).foregroundStyle(theme.fg.opacity(0.35))
+        let shape = round ? AnyShape(Circle()) : AnyShape(RoundedRectangle(cornerRadius: 1))
+        GeometryReader { g in
+            let side = g.size.width
+            ZStack {
+                if open || done {
+                    shape.fill(mat)
+                    Thumbs.image(n).interpolation(.none).resizable()
+                        .saturation(done ? 1 : 0).opacity(done ? 1 : 0.3)
+                        .clipShape(shape)
+                        .padding(side * 0.1)
+                } else {
+                    shape.fill(theme.fg.opacity(0.05))
+                    shape.stroke(theme.fg.opacity(0.18), lineWidth: 2).padding(1)
+                    Image(systemName: "lock").font(.footnote).foregroundStyle(theme.fg.opacity(0.3))
+                }
             }
+            .overlay {
+                if open || done { shape.stroke(next ? theme.accent : theme.fg, lineWidth: 3).padding(-1.5) }
+            }
+            .background {
+                if next && !reduceMotion {
+                    shape.stroke(theme.accent.opacity(pulse ? 0 : 0.8), lineWidth: pulse ? 1 : 3)
+                        .padding(pulse ? -14 : -3)
+                }
+            }
+            .shadow(color: open || done ? .black.opacity(0.25) : .clear, radius: 5, y: 5)
         }
         .aspectRatio(1, contentMode: .fit)
-        .background {
-            if next {
-                shape.fill(theme.accent.opacity(glow ? 0.28 : 0.1)).padding(-7)
-            }
-        }
         .onAppear {
             guard next, !reduceMotion else { return }
-            withAnimation(.easeInOut(duration: 1.1).repeatForever(autoreverses: true)) { glow = true }
+            withAnimation(.easeOut(duration: 1.8).repeatForever(autoreverses: false)) { pulse = true }
         }
+    }
+
+    /// `color-mix(in srgb, var(--surface) 80%, #fff)`
+    private var mat: Color {
+        let s = RGBA(css: theme.tokens["surface"] ?? "") ?? theme.page
+        return s.mixed(with: RGBA(hex: 0xffffff), 0.2).color
     }
 }
 

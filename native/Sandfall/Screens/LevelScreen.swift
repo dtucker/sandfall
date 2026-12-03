@@ -26,6 +26,9 @@ struct LevelScreen: View {
         }
     }
 
+    /// Debug `-win`: show the win card over the level as it starts (theme screenshots, N12).
+    static let showWin = SandfallApp.args.contains("-win")
+
     /// The tip shown once per kind of level (`INTROS`), keyed as the web's `sandfall-seen`.
     static func tip(for mode: Mode) -> (key: String, text: String)? {
         switch mode {
@@ -76,7 +79,7 @@ struct MainLevelScreen: View {
             #if DEBUG
             if overlay { FrameOverlay(stats: motion.stats).padding(.top, LevelHeader.height) }
             #endif
-            if motion.status.won {
+            if motion.status.won || LevelScreen.showWin {
                 WinCard(theme: theme, title: winTitle, message: winMessage, picture: motion.scene.pictureImage,
                         next: { app.next(after: level.n) },
                         gallery: { app.toGallery() }, replay: { restart() })
@@ -85,6 +88,7 @@ struct MainLevelScreen: View {
         .sheet(isPresented: $pause) {
             PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.toGallery() })
         }
+        .preferredColorScheme(theme.colorScheme)
         .onChange(of: pause) { _, p in motion.paused = p }
         .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
         .onChange(of: motion.status.won) { _, w in if w { app.won(level.n, stars: stars) } }
@@ -144,6 +148,7 @@ struct BonusLevelScreen: View {
         .sheet(isPresented: $pause) {
             PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.toGallery() })
         }
+        .preferredColorScheme(theme.colorScheme)
         .onChange(of: pause) { _, p in motion.paused = p }
         .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
         .onChange(of: motion.status.won) { _, w in if w, let s = bonusStars { app.won(motion.n, stars: s) } }
