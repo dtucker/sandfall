@@ -6,7 +6,7 @@ struct SandfallApp: App {
     /// Debug launch arguments: `-board <level>` opens that level; with `-autoplay` it plays itself, with `-still` it
     /// draws the start once and stops (no header tips), with `-overlay` it shows frame times. `-fresh` starts as a
     /// new player and keeps nothing (SaveStore). With `-fresh`, `-done 0-13,71` marks those levels finished and
-    /// `-order 0,9` sets the worlds found (UI tests and screenshots of the gallery, worlds and picker).
+    /// `-order 0,9` sets the worlds found, `-patterns` turns colour patterns on (UI tests and screenshots).
     static let args = ProcessInfo.processInfo.arguments
     static let boardLevel: Int? = {
         guard let n = arg("-board").flatMap(Int.init), (0..<Game.levelCount).contains(n) else { return nil }
@@ -45,8 +45,10 @@ struct SandfallApp: App {
             guard let a = ends.first else { return [] }
             return Array(a...(ends.last ?? a))
         }
-        guard !order.isEmpty || !done.isEmpty else { return }
+        let patterns = args.contains("-patterns")
+        guard !order.isEmpty || !done.isEmpty || patterns else { return }
         SaveStore.shared.update { p in
+            if patterns { p.setFlag("cb", true) }
             for w in order { p.choose(world: w) }
             for n in done { p.recordWin(n, stars: 2) }
             if let last = done.last { p.setLevel(last) }

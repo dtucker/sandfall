@@ -15,7 +15,9 @@ extension WorldTheme {
         Double((tokens[token] ?? "").replacingOccurrences(of: "em", with: "").trimmingCharacters(in: .whitespaces)) ?? d
     }
     /// A font from a token's family at a CSS weight, scaling with Dynamic Type relative to `style`.
-    func font(_ token: String, weight: Int, size: Double, relativeTo style: Font.TextStyle) -> Font {
+    func font(_ token: String, weight w0: Int, size: Double, relativeTo style: Font.TextStyle) -> Font {
+        // Bold Text: the next heavier face the family has
+        let weight = A11y.shared.boldText ? min(900, w0 + 200) : w0
         if let fam = family(token), let ps = Fonts.postscript(family: fam, weight: weight) { return .custom(ps, size: size, relativeTo: style) }
         return .system(style, weight: weight >= 700 ? .bold : weight >= 600 ? .semibold : .regular)
     }
@@ -25,7 +27,8 @@ extension WorldTheme {
     func tracking(_ token: String, size: Double) -> Double { number(token, 0) * size }
 
     var fg: Color { token("fg").color }
-    var muted: Color { token("muted").color }
+    /// Quiet text; with Increase Contrast, nearly the full text colour.
+    var muted: Color { A11y.shared.moreContrast ? token("fg").color.opacity(0.88) : token("muted").color }
     var accent: Color { token("accent").color }
     var onAccent: Color { token("on-accent").color }
 }
@@ -184,19 +187,20 @@ struct StyledText: View {
     var body: some View {
         if let found = WorldStyles.shared.style(part, world: theme.world, width: width) {
             let st = found.0, measured = found.1
+            let weight = A11y.shared.boldText ? min(900, st.weight + 200) : st.weight
             let sz = size ?? measured
             let shown = st.case == "uppercase" ? text.uppercased() : st.case == "lowercase" ? text.lowercased() : text
             let color = (RGBA(css: st.color) ?? theme.token("fg")).color
             // the first family in the CSS stack that is bundled, else the first one iOS has (Hiragino, Didot...)
             let stack = st.family.split(separator: ",").map { $0.trimmingCharacters(in: CharacterSet(charactersIn: " '\"")) }
-            let fam = stack.first { Fonts.postscript(family: $0, weight: st.weight) != nil } ?? stack.first ?? ""
-            let system = Fonts.postscript(family: fam, weight: st.weight) == nil
+            let fam = stack.first { Fonts.postscript(family: $0, weight: weight) != nil } ?? stack.first ?? ""
+            let system = Fonts.postscript(family: fam, weight: weight) == nil
                 ? stack.first { UIFont.familyNames.contains($0) } : nil
             let italic = st.style == "italic"
-            let face = system.flatMap { f in st.weight >= 600 ? UIFont.fontNames(forFamilyName: f).sorted().last : UIFont.fontNames(forFamilyName: f).sorted().first }
-                ?? (italic ? (Fonts.italicPostscript(family: fam, weight: st.weight) ?? Fonts.postscript(family: fam, weight: st.weight))
-                    : Fonts.postscript(family: fam, weight: st.weight))
-            let synthItalic = italic && Fonts.italicPostscript(family: fam, weight: st.weight) == nil
+            let face = system.flatMap { f in weight >= 600 ? UIFont.fontNames(forFamilyName: f).sorted().last : UIFont.fontNames(forFamilyName: f).sorted().first }
+                ?? (italic ? (Fonts.italicPostscript(family: fam, weight: weight) ?? Fonts.postscript(family: fam, weight: weight))
+                    : Fonts.postscript(family: fam, weight: weight))
+            let synthItalic = italic && Fonts.italicPostscript(family: fam, weight: weight) == nil
             let font: Font = face.map { .custom($0, size: sz, relativeTo: relativeTo) } ?? .system(size: sz, weight: .bold)
             let tracking = st.tracking * sz / max(1, measured)
             let label = first(shown, st: st, base: color)

@@ -328,22 +328,64 @@ struct PauseSheet: View {
     }
 }
 
-/// Settings for now: sound and haptics (N13 adds colour patterns, reduced motion and Game Center).
+/// Settings, a native form: sound and haptics; colour patterns and reduce motion (which start from the iPhone's
+/// own accessibility settings); tips; Game Center; where progress is kept.
 struct SettingsSheet: View {
     @State private var sound = Settings.sound
     @State private var haptics = Settings.haptics
+    @State private var patterns = Settings.patterns
+    @State private var reduceMotion = Settings.reduceMotion
+    @State private var tipsReset = false
     @Environment(\.dismiss) private var dismiss
+
+    static var version: String {
+        let i = Bundle.main.infoDictionary
+        return "\(i?["CFBundleShortVersionString"] as? String ?? "1.0") (\(i?["CFBundleVersion"] as? String ?? "1"))"
+    }
+
     var body: some View {
         NavigationStack {
             Form {
-                Toggle("Sound", isOn: $sound).onChange(of: sound) { _, v in Settings.sound = v; if !v { Sound.shared.pour(0) } }
-                Toggle("Haptics", isOn: $haptics).onChange(of: haptics) { _, v in Settings.haptics = v; if v { Haptics.shared.play(.medium) } else { Haptics.shared.flow(0) } }
-                if GameCenter.available {
-                    Section {
-                        Button("Game Center") { GameCenter.shared.showDashboard() }
-                    } footer: {
-                        Text("Your progress is saved on this device and in iCloud.")
+                Section {
+                    Toggle("Sound", isOn: $sound)
+                        .onChange(of: sound) { _, v in Settings.sound = v; if !v { Sound.shared.pour(0) } }
+                        .accessibilityIdentifier("setting-sound")
+                    Toggle("Haptics", isOn: $haptics)
+                        .onChange(of: haptics) { _, v in Settings.haptics = v; if v { Haptics.shared.play(.medium) } else { Haptics.shared.flow(0) } }
+                        .accessibilityIdentifier("setting-haptics")
+                }
+                Section {
+                    Toggle(isOn: $patterns) {
+                        Text("Colour patterns")
+                        Text("Adds a texture to each colour of sand, for telling colours apart.")
                     }
+                    .onChange(of: patterns) { _, v in Settings.patterns = v }
+                    .accessibilityIdentifier("setting-patterns")
+                    Toggle(isOn: $reduceMotion) {
+                        Text("Reduce motion")
+                        Text("No zooms, pulses or shakes. The sand still falls.")
+                    }
+                    .onChange(of: reduceMotion) { _, v in Settings.reduceMotion = v }
+                    .accessibilityIdentifier("setting-motion")
+                } header: {
+                    Text("Seeing")
+                } footer: {
+                    Text("These start out matching Differentiate Without Color and Reduce Motion in the iPhone's Accessibility settings.")
+                }
+                Section {
+                    Button(tipsReset ? "Tips will show again" : "Show tips again") {
+                        SaveStore.shared.update { p in for k in ["belt", "slide", "pots", "pour", "tilt"] { p.forget(k) } }
+                        tipsReset = true
+                    }
+                    .disabled(tipsReset)
+                    if GameCenter.available {
+                        Button("Game Center") { GameCenter.shared.showDashboard() }
+                    }
+                } footer: {
+                    Text("Your progress is saved on this device and in iCloud. Sandfall has no ads, no tracking and no accounts.")
+                }
+                Section {
+                    LabeledContent("Version", value: Self.version)
                 }
             }
             .navigationTitle("Settings")

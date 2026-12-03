@@ -190,7 +190,7 @@ struct GalleryScreen: View {
 struct FrameArt: View {
     let n: Int, theme: WorldTheme
     let open: Bool, done: Bool, round: Bool, next: Bool
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    private var reduceMotion: Bool { Settings.reduceMotion }
     @State private var pulse = false
 
     var body: some View {

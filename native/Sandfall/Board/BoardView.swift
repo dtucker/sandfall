@@ -33,10 +33,12 @@ struct BoardView: View {
             .frame(width: L.W, height: L.H, alignment: .topLeading)
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
-            .position(x: geo.size.width / 2, y: geo.size.height - L.H / 2)
             .accessibilityElement(children: .ignore)
             .accessibilityIdentifier("board")
             .accessibilityLabel("Level board")
+            .accessibilityHidden(A11y.shared.voiceOver)
+            .overlay(alignment: .topLeading) { BoardAccessibility(motion: motion, L: L) }
+            .position(x: geo.size.width / 2, y: geo.size.height - L.H / 2)
         }
     }
 }

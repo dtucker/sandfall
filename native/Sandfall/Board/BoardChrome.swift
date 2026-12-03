@@ -45,7 +45,7 @@ struct BoardChrome {
     /// dashed ghost where it should go and a dotted line there.
     private func drawHint(_ g: inout GraphicsContext) {
         guard let h = motion.hint else { return }
-        let pulse = 0.5 + 0.5 * sin(motion.simT * 5), red = cv("red"), st = StrokeStyle(lineWidth: 3, lineJoin: .miter)
+        let pulse = scene.reduceMotion ? 0.6 : 0.5 + 0.5 * sin(motion.simT * 5), red = cv("red"), st = StrokeStyle(lineWidth: 3, lineJoin: .miter)
         switch h {
         case .line(let q):
             guard q < b.queues.count, let j = b.queues[q].first else { return }
@@ -225,7 +225,7 @@ struct BoardChrome {
             l.fill(shape(RIM), with: .color(cv("ink").opacity(lifted ? 0.2 : 0.12)))
         }
         // rim in the pot's colour, lit along the top; then the glass
-        g.fill(shape(RIM), with: .color(col.color))
+        if scene.patterns && j.c >= 0 { g.fill(shape(RIM), with: SandPattern.shading(scene, j.c, gs: L.gs)) } else { g.fill(shape(RIM), with: .color(col.color)) }
         g.drawLayer { l in
             l.clip(to: shape(RIM))
             l.fill(rect(ox - cw, oy - rh, cw * 9, IN * 0.45 + RIM), with: .color(.white.opacity(0.28)))
@@ -249,7 +249,7 @@ struct BoardChrome {
                         if f < 1 { tops.addRect(CGRect(x: x, y: y0, width: cw + 4, height: 1.5)) }
                     }
                 }
-                l.fill(sand, with: SandPattern.shading(scene, j.c))
+                l.fill(sand, with: SandPattern.shading(scene, j.c, gs: L.gs))
                 l.fill(tops, with: .color(scene.topShade(j.c).color))
             }
         }
@@ -280,7 +280,7 @@ struct BoardChrome {
 
     /// A held-back piece shakes sideways for a moment (`nudge`).
     private func shake(_ p: PlayPiece) -> Double {
-        guard let n = motion.nudge, n.piece === p else { return 0 }
+        guard let n = motion.nudge, n.piece === p, !scene.reduceMotion else { return 0 }
         return sin(n.t * 70) * 3
     }
 
@@ -376,7 +376,7 @@ struct BoardChrome {
                 if frac > 0 {
                     // the sand level follows the shape's real volume, so a round flask fills its belly first
                     let fy = y + h - h * FillTable.height(type, min(1, frac))
-                    l.fill(rect(x - w / 2, fy, w, y + h - fy), with: SandPattern.shading(scene, c))
+                    l.fill(rect(x - w / 2, fy, w, y + h - fy), with: SandPattern.shading(scene, c, gs: L.gs))
                     l.fill(rect(x - w / 2, fy, w, max(1.2, h * 0.018)), with: .color(scene.topShade(c).color))
                 }
                 // the far side of the glass is a touch darker, the near side catches the light
@@ -392,7 +392,8 @@ struct BoardChrome {
             for lid in parts.lids {
                 let r = min(lid.height * 0.45, lid.width * 0.3), lh2 = lid.height * 1.15, ly2 = lid.minY - lid.height * 0.1
                 let p = rr(lid.minX, ly2, lid.width, lh2, r)
-                g.fill(p, with: .color(col.color))
+                // with colour patterns on, the lid carries the colour's marks too
+                if scene.patterns && c >= 0 { g.fill(p, with: SandPattern.shading(scene, c, gs: L.gs)) } else { g.fill(p, with: .color(col.color)) }
                 g.drawLayer { l in
                     l.clip(to: p)
                     l.fill(rect(lid.minX, ly2, lid.width, lh2 * 0.38), with: .color(.white.opacity(0.32)))
@@ -478,20 +479,29 @@ enum FillTable {
 @MainActor
 enum SandPattern {
     private static var tiles: [String: Image] = [:]
-    static func shading(_ scene: BoardScene, _ c: Int) -> GraphicsContext.Shading {
-        let key = "\(scene.n):\(c)"
+    /// Jar sand (`potPattern`): a 16-grain tile of the colour's four shades at random. With colour patterns on, a
+    /// 42-grain tile drawn at the picture's grain size `gs`, carrying the colour's marks, so jars match the picture.
+    static func shading(_ scene: BoardScene, _ c: Int, gs: Double) -> GraphicsContext.Shading {
+        let cb = scene.patterns && c >= 0
+        let N = cb ? 42 : 16, px = cb ? max(1, Int(gs.rounded())) : 1
+        let key = "\(scene.n):\(c):\(cb ? px : 0)"
         if tiles[key] == nil {
-            let N = 16, sh = c >= 0 && c < scene.shades.count ? scene.shades[c] : [RGBA(hex: 0xcfcbe0), RGBA(hex: 0xe4e0f2), RGBA(hex: 0xf4f1ff), RGBA(hex: 0xffffff)]
-            var px = [UInt8](repeating: 255, count: N * N * 4)
+            let sh = c >= 0 && c < scene.shades.count ? scene.shades[c] : [RGBA(hex: 0xcfcbe0), RGBA(hex: 0xe4e0f2), RGBA(hex: 0xf4f1ff), RGBA(hex: 0xffffff)]
+            let ink = cb ? scene.inks[c].rgba8 : (0, 0, 0, 0)
+            let S = N * px
+            var out = [UInt8](repeating: 255, count: S * S * 4)
             var rng = SystemRandomNumberGenerator()
-            for i in 0..<(N * N) {
+            for gy in 0..<N { for gx in 0..<N {
                 let r = Double.random(in: 0..<1, using: &rng)
-                let s = sh[r < 0.15 ? 0 : r < 0.6 ? 1 : r < 0.9 ? 2 : 3].rgba8
-                px[i * 4] = s.0; px[i * 4 + 1] = s.1; px[i * 4 + 2] = s.2
-            }
-            let cg = CGImage(width: N, height: N, bitsPerComponent: 8, bitsPerPixel: 32, bytesPerRow: N * 4,
+                let col = cb && ColourPatterns.mark(c, gx, gy) ? ink : sh[r < 0.15 ? 0 : r < 0.6 ? 1 : r < 0.9 ? 2 : 3].rgba8
+                for dy in 0..<px { for dx in 0..<px {
+                    let o = ((gy * px + dy) * S + gx * px + dx) * 4
+                    out[o] = col.0; out[o + 1] = col.1; out[o + 2] = col.2
+                } }
+            } }
+            let cg = CGImage(width: S, height: S, bitsPerComponent: 8, bitsPerPixel: 32, bytesPerRow: S * 4,
                              space: CGColorSpace(name: CGColorSpace.sRGB)!, bitmapInfo: CGBitmapInfo(rawValue: CGImageAlphaInfo.noneSkipLast.rawValue),
-                             provider: CGDataProvider(data: Data(px) as CFData)!, decode: nil, shouldInterpolate: false, intent: .defaultIntent)!
+                             provider: CGDataProvider(data: Data(out) as CFData)!, decode: nil, shouldInterpolate: false, intent: .defaultIntent)!
             tiles[key] = Image(decorative: cg, scale: 1).interpolation(.none)
         }
         return .tiledImage(tiles[key]!, origin: .zero, sourceRect: CGRect(x: 0, y: 0, width: 1, height: 1), scale: 1)

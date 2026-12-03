@@ -219,6 +219,12 @@ public struct GameProgress: Sendable {
         seen[key] = .bool(true)
         save["sandfall-seen"] = JSONValue.object(seen).text
     }
+    /// Shows a tutorial again (Settings, "Show tips again").
+    public mutating func forget(_ key: String) {
+        var seen = JSONValue.parse(save["sandfall-seen"])?.object ?? [:]
+        if seen.removeValue(forKey: key) != nil { save["sandfall-seen"] = JSONValue.object(seen).text }
+        save["sandfall-seen-\(key)"] = nil
+    }
     /// A switch stored as "1"/"0" under `sandfall-<name>`; missing means `default`.
     public func flag(_ name: String, default d: Bool) -> Bool {
         guard let v = save["sandfall-\(name)"] else { return d }

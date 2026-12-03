@@ -105,9 +105,18 @@ struct RootView: View {
                 }
             }
             .animation(.easeInOut(duration: 0.3), value: app.playing)
-            .navigationTransition(.zoom(sourceID: app.lastPlayed, in: zoom))
+            .modifier(ZoomUnlessReduced(id: app.lastPlayed, zoom: zoom))
             // drags on the board are moves, never a dismissal
             .interactiveDismissDisabled()
         }
+    }
+}
+
+/// The level zooms out of its gallery frame, unless Reduce Motion is on (the game's switch or the iPhone's): then it
+/// comes up the plain way.
+struct ZoomUnlessReduced: ViewModifier {
+    let id: Int, zoom: Namespace.ID
+    func body(content: Content) -> some View {
+        if Settings.reduceMotion { content } else { content.navigationTransition(.zoom(sourceID: id, in: zoom)) }
     }
 }
