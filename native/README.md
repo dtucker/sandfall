@@ -2,7 +2,8 @@
 
 ## Run it on your iPhone (Dan)
 
-1. `git pull` in your clone (or download the repo zip), then open `native/Sandfall.xcodeproj` in Xcode 26.
+1. Get the code: `git clone https://github.com/dtucker/sandfall.git` the first time (later: `git pull` inside it),
+   or download it from the repo page (Code > Download ZIP). Open `native/Sandfall.xcodeproj` in Xcode 26.
 2. Xcode > Settings > Accounts: add your Apple Account if it isn't there. A free account is fine for now.
 3. Click the **Sandfall** project in the sidebar, then for each of the targets **Sandfall** and **SandfallWidget**:
    Signing & Capabilities, Team = "Your Name (Personal Team)". If Xcode says the bundle id is taken, add `.dev` to the
@@ -13,7 +14,7 @@
 With the free Personal Team the app runs for 7 days, then needs another Run from Xcode. Game Center and iCloud are
 switched off in Debug builds until you have the paid account (they're only in Release builds for now).
 
-It shows a placeholder home screen for now; the game arrives session by session (see `docs/PLAN.md`).
+Without arguments it opens on the title screen: Continue goes to the gallery and your next picture.
 
 ### Watch a board play itself (N7 smoothness check)
 
@@ -32,7 +33,7 @@ On an iPhone with ProMotion (Pro models) it should read about 120 fps; others 60
 
 Same place, just `-board <level>` (no `-autoplay`): `0` belt, `1` slide, `2` blocks, `8` pour, `26` tilt, or any
 level number 0-2555. Tap a line's front jar; drag jars and pots; on pour, hold to pour; on tilt, lean the phone or
-hold left/right. There's no header, pause or win card yet (N9): to change level, change the argument.
+hold left/right. The win card's Next level, or the gallery, takes you on from there.
 The bundle id is `com.tucker.sandfall`, the same as the wrapper app, so if that is on your phone this replaces the
 wrapper there. Its saves live in iCloud, so nothing is lost; to keep both, change the bundle id locally
 and don't commit it.
