@@ -511,3 +511,27 @@ Open / next:
 - Open: the poke stick works but has no cursor; tips cover the top of the picture as on the web.
 - Next: N10 (progress, saves, migration, Game Center). Its device check needs the paid developer account.
 Needs from Dan: nothing new (see WAITING-ON-DAN.md).
+
+## 2026-12-03  N10  Progress, saves, migration, Game Center  (in progress)
+Done:
+- `tools/export/saves.js`: loads 14 save samples into the web game in Chromium (new player; layout 1, 2, 3; no order
+  key; order without Bauhaus first; stale offer; legacy keys; unlockAll; level out of range; broken JSON; a wrapper
+  iCloud copy with everything done) and records every stored key after load, the open levels, finished worlds,
+  picks owed, totals and Next-level stops, plus every world's road -> `Tests/SandfallKitTests/Saves/saves.json`.
+- SandfallKit `GameProgress` (+ `JSONValue`): the web's load/migrations/progression, `merge` for two copies.
+  `ProgressTests` check every sample key by key and every level's open state against the web.
+- App: `SaveStore` (the wrapper's `sandfall-save` in UserDefaults + iCloud KVS; merge on launch and on iCloud change;
+  stamp and write both on every change; folds in the loose keys earlier native builds wrote), `Settings` and tips
+  read/write through it, `GameCenter` (wrapper's, Release only for now), wins recorded with stars (bonus too; a
+  broken tilt pot isn't a finish), Next follows the road (`next(after:)`; at a world's end, home until N11's picker),
+  Game Center row in Settings (Release). `-fresh` launch argument for UI tests.
+- `SaveStoreTests` (simulator): a wrapper-app save (layout 2) on the phone carries over and is written back
+  migrated; iCloud-only copy carries over; two devices merge; changes stamped and kept; loose keys folded.
+Decisions:
+- Save format stays the web's, byte for byte in meaning: the native app, wrapper and web can all read each other.
+- Two copies merge rather than newest-wins (the wrapper's rule): newer copy is the base, but best stars and worlds
+  found on either survive. Nothing finished can be lost by a stale device.
+- The web derives a missing world order from stars *before* the old-layout migrations move them (so a layout 1/2
+  save without an order key keeps only Bauhaus open). Matched as is; only very old web saves are affected.
+- `Progress` was renamed `GameProgress` (clashed with Foundation's `Progress`).
+Open / next:

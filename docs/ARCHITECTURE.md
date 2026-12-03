@@ -39,7 +39,7 @@ tools/export/             Node scripts that export levels, pictures, themes and 
 | Level data | Exported from the web lab as JSON + compact picture packs | One source of truth; Swift only plays | N2 |
 | Proof of sameness | Golden fixtures: per level, a solution move list and state hashes from the JS engine; Swift must match | Lets Claude verify the port without playing | N2-N5 |
 | Project file | XcodeGen `project.yml` + committed `.xcodeproj` | Claude edits text; Dan just opens the project | N1 |
-| Saves | Same keys as the web version, in iCloud key-value storage | Migration is a read, not a conversion | N10 |
+| Saves | The web's save as is (`[String: String]` of `sandfall-*` keys) under `sandfall-save` in UserDefaults and iCloud key-value storage, exactly where the wrapper app kept it. `GameProgress` (SandfallKit) ports the web's load, migrations and progression and is checked against the web on 14 save samples (`tools/export/saves.js`). `SaveStore` (app) merges the two copies: newer is the base, best stars and found worlds from both | Migration is a read, not a conversion; same bundle id, so updating from the wrapper keeps the save with no import step | N10 |
 | Builds without a Mac | GitHub Actions: Linux runs `swift test` on SandfallKit every push; macOS builds the app, runs UI tests and saves simulator screenshots as artifacts, on demand | Claude can't run Xcode; CI is its Mac | N1 |
 
 ## Engine notes for the port (fill in during N3-N5)
@@ -113,3 +113,13 @@ Everything is plain Swift with no UI or timing; one call = one 1/60 s step. Buil
 | `SimRandom` | mulberry32, the sand's dice. Seed per level start; in play use any fresh seed |
 
 Seeds: tests use `n + 1` to match the fixtures. Undo restores the sand but not the dice (as on the web).
+
+## Progress and saves (N10)
+
+| Piece | What |
+| --- | --- |
+| `SandfallKit/Progress/GameProgress.swift` | The save's meaning: stars, world order, offer, last level, tutorials seen, switches. `init` runs the web's `loadSaves` + `migrate15` + `migrate71` and writes their results back like the web. `isOpen`, `next(after:)`, `picksOwed`, `currentOffer`, `choose(world:)`, `totals` (Game Center), `merge` |
+| `SandfallKit/Progress/JSONValue.swift` | `JSON.parse` / `JSON.stringify` for save values, the same on Apple platforms and Linux |
+| `Tests/SandfallKitTests/Saves/saves.json` | 14 web saves (new player, layouts 1-3, missing or odd keys, a wrapper iCloud copy) and what the web makes of each; `ProgressTests` must match every key and every open level |
+| `Sandfall/Platform/SaveStore.swift` | Local + iCloud copies, merge on launch and on `didChangeExternallyNotification`, stamp (`sandfall-savedAt`) and write both on every change. `-fresh` launch argument: a new player, nothing kept (UI tests) |
+| `Sandfall/Platform/GameCenter.swift` | The wrapper's Game Center, for SwiftUI. Release builds only until the paid account (Debug would show a sign-in sheet over UI tests and has no entitlement) |
