@@ -24,7 +24,7 @@ no lives, no pressure. Dan finds it peaceful, and that's the point.
 | slide | 807 | Pots sit in a tray under the picture; slide them into place |
 | blocks | 600 | Tray with blocks in the way, like a sliding-block puzzle; each has a verified "salt" in `BLOCK_SALT` |
 | pour | 189 | Bonus level: pour colours into jars |
-| tilt | 189 | Bonus level: lean the phone to roll a jar under its colour (motion sensor in the app) |
+| tilt | 189 | Bonus level: lean the phone to roll a jar under its colour (motion sensor in the app). Native: the player picks every pot (a full pot leaves the rail; nothing comes on or goes back by itself), Dan, Dec 2026 |
 
 Dig and sort bonus levels were removed (Nov 30): Dan found them not fun. Their spots became ordinary belt or slide
 levels with the same pictures, so the total stays 2,556 and nobody's progress changed.
@@ -43,7 +43,10 @@ by the bots in `lab/bots/`, to be unified in session Q1):
 - Inside a world, the gallery shows 71 frames in order. Bonus levels open early beside the level they used to
   branch from. Dan may later want one-at-a-time opening; ask before changing it.
 - A shelf of jars on the title screen shows overall progress (pictures and worlds finished).
-- After a win: **Next level** is the primary button, then back to the gallery, then replay.
+- After a win: **Next level** is the primary button, then back to the gallery, then replay. In the native app
+  Next level goes to the next picture in number order that's open and unplayed (Dan, Dec 2026: following the
+  road's main line skipped side spots, which looked like skipped pictures in the grid gallery). The web keeps the
+  road order (`GameProgress.webNext`).
 
 ## Screens (web version, Nov 30)
 

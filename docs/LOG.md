@@ -656,3 +656,18 @@ Open / next:
   Personal Team); pointed him to native/Sandfall.xcodeproj. His Apple Developer enrollment is pending with Apple.
 - Dan sent his Personal Team ID (3P957J84L7); now DEVELOPMENT_TEAM in project.yml, so pulls keep it. Replace it
   with the paid team's ID once Apple approves the account. Signing on his iPhone works (profile created).
+
+## 2026-12-03  Fix  Dan's first play on his iPhone
+Dan's notes: a tilt win left sand behind; tilt shouldn't switch pots by itself; the waiting pots could be bigger;
+Next level seemed to skip pictures; no sound.
+Done:
+- Tilt (`TiltBoard.picks`, on in the app, off for the web-golden replays): a full pot leaves the rail and the next
+  waits for a tap; Send back empties the rail; no automatic send-back. "TAP A POT TO BRING IT ON" over the rail,
+  status line says so too.
+- Waiting pots: a row of six big slots under the rail (`BonusLayout.rowH`, `slot`), with the colour shown on empty
+  pots; tilt keeps a 76-pt row for Send back / Restart.
+- A tilt win dissolves the last scraps of sand over 0.6 s (they were the 2.5% the game lets go); the tip card goes
+  once you steer, and never shows over the win card.
+- Next level: picture order (`GameProgress.next`); the web's road order is `webNext` (still checked against the web).
+- Sound: his phone was in Silent mode; the app follows the Silent switch (`.ambient`). Asked whether he wants sound
+  in Silent mode.
