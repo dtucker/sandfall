@@ -15,4 +15,5 @@ session's closing message (Dan asked for this on 2026-12-02). Tick items off her
 | Try the gallery and the zoom on his iPhone | N11's last check: the zoom from a picture into its level and back, and whether tapping straight into a level (no level card) feels right | Same Xcode run as the checks above, without `-board`: Continue, tap a picture, Gallery | 2026-12-03 |
 | Review the 36-world sheets | N12's last check: every world's title, gallery and win in the native app | Look over the four "Sandfall worlds" images from the N12 message; name any world that looks off | 2026-12-03 |
 
-Done: Apple Developer Program (paid), Dan confirmed 2026-12-03.
+Apple Developer Program (paid): paid on 2026-12-03, enrollment showing "Pending" (Apple says up to 48 h). The Team ID
+and the iCloud + Game Center check wait for it to go active.
