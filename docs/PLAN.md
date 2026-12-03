@@ -38,7 +38,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N14 | Keepsake video, Photos, widget | 3 Details | Not started | none | $15-25 |
 | N15 | iPad layout, keyboard, pointer | 3 Details | Not started | Try on iPad if he has one | $10-20 |
 | N16 | Glass app icon, launch, App Store art | 3 Details | Not started | 15 min in Icon Composer on his Mac | $5-10 |
-| N16b | Rating prompt + Send feedback | 3 Details | Not started | Pick the support email; choose the ask style (see N16b) | $5-10 |
+| N16b | Rating prompt + Send feedback | 3 Details | Not started | Pick the support email | $5-10 |
 | N17 | Polish pass 1: full review, performance, bugs | 3 Details | Not started | Play for a week, send notes | $15-30 |
 | N18 | TestFlight beta | 4 Launch | Not started | Archive + upload in Xcode, invite testers | $5-10 |
 | N19 | Beta fixes + polish pass 2 | 4 Launch | Not started | Forward tester feedback | $15-30 |
@@ -174,18 +174,13 @@ Each session: goal, steps, done when, notes. "Done when" items are the checks; d
 - Done when: icon in the app with dark and tinted versions; screenshots in `appstore/`.
 
 ### N16b Rating prompt + Send feedback (added by Dan, 2026-12-03)
-- Goal: the usual rating ask, done calmly. After the player has finished a few pictures (around 8, and only on a
-  win card, never mid-level), ask once: "Enjoying Sandfall?" Yes: Apple's own review prompt
-  (`AppStore.requestReview`; iOS shows it at most 3 times a year). Not really: offer "Send feedback". Either
-  answer, or closing it, and it never asks again in that version.
-- Send feedback: a "Send feedback" row in Settings (and from "Not really") that opens a Mail draft to the support
-  email, with the app version, iOS version and device model filled in. Falls back to a mailto link or copying the
-  address when Mail isn't set up. Also a "Rate Sandfall" row in Settings that opens the App Store review page.
-- Decision for Dan before building: Apple's guideline 5.6.1 says to use its review API and not custom review
-  prompts, and only sending happy players to the review prompt ("review gating") is a known rejection risk. Options:
-  (a) Dan's pattern as above, wording the first question as feedback rather than rating; (b) the safest: call
-  Apple's prompt directly after a few wins, with Send feedback always in Settings. Claude recommends (b) or a soft
-  (a); Dan picks.
+- Goal: the rating ask, done calmly. Decided by Dan (2026-12-03): option (b). After the player has finished a few
+  pictures (around 8), on a win card and never mid-level, call Apple's own review prompt (`AppStore.requestReview`)
+  directly, with no "Enjoying Sandfall?" question first. iOS decides whether to show it and shows it at most
+  3 times a year; the app asks at most once per version.
+- Send feedback: a "Send feedback" row in Settings that opens a Mail draft to the support email, with the app
+  version, iOS version and device model filled in. Falls back to a mailto link or copying the address when Mail
+  isn't set up. Also a "Rate Sandfall" row in Settings that opens the App Store review page.
 - Fits the calm rule: no repeat nagging, no badges, nothing during play.
 - Needs: the support email (already on the waiting list).
 - Done when: the ask appears once after the threshold in a UI test, Mail draft opens with the details, screenshots
