@@ -454,3 +454,19 @@ Open / next:
 - Touch for pour (spout, poke) and tilt (lean, tap a pot) comes with N8, with the main modes' touch.
 - Next: N8 (touch, haptics, tilt, sound). N7 still waits on Dan's phone check.
 Needs from Dan: nothing new (see WAITING-ON-DAN.md).
+
+## 2026-12-02  N8  Touch, haptics, tilt, sound  (In progress)
+Done:
+- `Platform/`: `Haptics` (the wrapper's, plus the web's tick throttle and flow steps; off with `Settings.haptics`),
+  `Motion` (the wrapper's; lean = degrees / 28 as the web), `Sound` (AVAudioEngine synth of the web's `Snd`: tones
+  with 8 ms attack and exponential fades, glides, the filtered-noise pour hiss following the pour; ambient session),
+  `Settings` (web keys `sandfall-sound`, `sandfall-haptics`).
+- Touch (`BoardTouch` gesture -> `TouchTarget`): belt taps on a line's front jar (place; full belt flashes red,
+  blocked sound, warn tap); tray drags through `TrayDrag` (tick per cell crossed, held-back shake + blocked sound,
+  let go -> glide, land squash + clink + tap), lifted shadows while held. Pour: finger sets the spout and pours.
+  Tilt: finger left/right of centre leans (else the phone's lean), tap a waiting pot to swap it in.
+- Feedback from play: pops climbing with a streak, hitstop, win chord + success tap at the reveal, pour hiss and
+  rumble from the smoothed pull count; tilt bumper clinks, pot pops, shatter.
+Open / next:
+- (in progress) CI: TouchTests (headless taps/drags/pour/tilt) and real gesture screenshots.
+- Smoothed haptics and sound need Dan's phone to judge (simulators play neither).
