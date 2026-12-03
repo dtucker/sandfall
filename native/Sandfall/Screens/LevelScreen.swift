@@ -412,6 +412,7 @@ struct WinCard: View {
             VStack(alignment: .leading, spacing: 14) {
                 ThemeHeading(text: title, theme: theme, size: 34).dynamicTypeSize(...DynamicTypeSize.accessibility1)
                 Text(message).font(.body.weight(.semibold)).foregroundStyle(theme.fg)
+                    .fixedSize(horizontal: false, vertical: true)
                 Button(action: next) { Text(nextTitle).frame(maxWidth: .infinity) }
                     .buttonStyle(.glassProminent).tint(theme.accent).controlSize(.large)
                     .accessibilityIdentifier("next")

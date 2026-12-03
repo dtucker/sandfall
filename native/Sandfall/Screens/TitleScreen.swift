@@ -54,7 +54,9 @@ struct TitleScreen: View {
             let sz = logo?.1 ?? 76, lh = logo.map { $0.0.lineHeight / max(1, $0.0.size) } ?? 0.84
             VStack(alignment: .leading, spacing: sz * (lh - 1.17)) {
                 StyledText(text: "Sand", part: "logo", theme: theme, width: width, relativeTo: .largeTitle)
+                    .lineLimit(1).minimumScaleFactor(0.4)
                 StyledText(text: "fall", part: "logo", theme: theme, width: width, relativeTo: .largeTitle)
+                    .lineLimit(1).minimumScaleFactor(0.4)
             }
             .fixedSize(horizontal: false, vertical: true)
             .dynamicTypeSize(...DynamicTypeSize.xxLarge)
