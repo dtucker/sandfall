@@ -455,7 +455,7 @@ Open / next:
 - Next: N8 (touch, haptics, tilt, sound). N7 still waits on Dan's phone check.
 Needs from Dan: nothing new (see WAITING-ON-DAN.md).
 
-## 2026-12-02  N8  Touch, haptics, tilt, sound  (In progress)
+## 2026-12-02  N8  Touch, haptics, tilt, sound  (Blocked on Dan: play on his phone)
 Done:
 - `Platform/`: `Haptics` (the wrapper's, plus the web's tick throttle and flow steps; off with `Settings.haptics`),
   `Motion` (the wrapper's; lean = degrees / 28 as the web), `Sound` (AVAudioEngine synth of the web's `Snd`: tones
@@ -468,5 +468,14 @@ Done:
 - Feedback from play: pops climbing with a streak, hitstop, win chord + success tap at the reveal, pour hiss and
   rumble from the smoothed pull count; tilt bumper clinks, pot pops, shatter.
 Open / next:
-- (in progress) CI: TouchTests (headless taps/drags/pour/tilt) and real gesture screenshots.
+- App CI 47000725154: `TouchTests` (taps fill the belt and the next is refused; a jar dragged up a row lands there
+  and releases the sand; pour pours under the finger; tilt leans left) and `TouchScreenshotTests` (real XCUITest
+  taps and a drag through the SwiftUI gesture) green on all four devices; screenshots reviewed.
+- On the SE run only one of the three quick belt taps showed on the belt after 3 s (the others did on every other
+  device, and the headless test covers placing). Recheck when Dan plays; if taps are dropped on a busy frame, move
+  belt taps to the touch-down of a UIKit gesture recognizer.
+- Next: N9 (level screen). N7 and N8 both wait on Dan's phone.
 - Smoothed haptics and sound need Dan's phone to judge (simulators play neither).
+Needs from Dan:
+- Play about 10 levels on his phone (Xcode, `-board <n>`: 0 belt, 1 slide, 2 blocks, 8 pour, 26 tilt, or any level
+  number) and say how it feels against the wrapper app: touch, taps, sounds, the sand rumble.

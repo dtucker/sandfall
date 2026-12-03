@@ -27,6 +27,12 @@ Run it on the phone. The board plays itself (the moves a bot found), and the str
 second, the slowest frame, frames that missed their slot, and how long the game and the drawing take per frame.
 On an iPhone with ProMotion (Pro models) it should read about 120 fps; others 60. Other boards to try: `1` (slide),
 `2` (blocks), `2555` (a late belt level). Remove the arguments to get the normal home screen back.
+
+### Play a level (N8 feel check)
+
+Same place, just `-board <level>` (no `-autoplay`): `0` belt, `1` slide, `2` blocks, `8` pour, `26` tilt, or any
+level number 0-2555. Tap a line's front jar; drag jars and pots; on pour, hold to pour; on tilt, lean the phone or
+hold left/right. There's no header, pause or win card yet (N9): to change level, change the argument.
 The bundle id is `com.tucker.sandfall`, the same as the wrapper app, so if that is on your phone this replaces the
 wrapper there. Its saves live in iCloud, so nothing is lost; to keep both, change the bundle id locally
 and don't commit it.
