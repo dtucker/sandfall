@@ -122,8 +122,8 @@ struct SandfallWidgetContent: View {
 
     /// The picture as the gallery hangs it: crisp grains, a thin frame.
     private func frame(_ img: UIImage, _ s: WidgetSnapshot) -> some View {
-        Image(uiImage: img).resizable().interpolation(.none).aspectRatio(1, contentMode: .fit)
-            .widgetAccentedRenderingMode(.fullColor)
+        Image(uiImage: img).widgetAccentedRenderingMode(.fullColor)
+            .resizable().interpolation(.none).aspectRatio(1, contentMode: .fit)
             .clipShape(RoundedRectangle(cornerRadius: 6))
             .overlay(RoundedRectangle(cornerRadius: 6).stroke(Color(argb: s.ink).opacity(0.18), lineWidth: 1))
             .accessibilityLabel(s.name)
