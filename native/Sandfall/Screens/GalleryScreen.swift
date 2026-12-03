@@ -34,10 +34,10 @@ struct GalleryScreen: View {
                         .padding(.horizontal, 18).padding(.top, 26).padding(.bottom, 24)
                 }
                 .scrollIndicators(.hidden)
-                .onAppear { scroll.scrollTo(here, anchor: UnitPoint(x: 0.5, y: 0.45)) }
+                .onAppear { Task { @MainActor in scroll.scrollTo(here, anchor: UnitPoint(x: 0.5, y: 0.45)) } }   // after the grid has laid out
                 .onChange(of: app.lastPlayed) { _, n in scroll.scrollTo(n, anchor: UnitPoint(x: 0.5, y: 0.45)) }
             }
-            .safeAreaInset(edge: .top, spacing: 0) { header(theme: theme, progress: p) }
+            .safeAreaInset(edge: .top, spacing: 0) { header(theme: theme, progress: p, width: geo.size.width) }
             .safeAreaInset(edge: .bottom, spacing: 0) { footer(theme: theme) }
         }
         .background(theme.page.color.ignoresSafeArea())
@@ -51,7 +51,7 @@ struct GalleryScreen: View {
 
     // MARK: - header
 
-    private func header(theme: WorldTheme, progress p: GameProgress) -> some View {
+    private func header(theme: WorldTheme, progress p: GameProgress, width: Double) -> some View {
         let done = p.doneCount(inWorld: world)
         return VStack(alignment: .leading, spacing: 8) {
             HStack(alignment: .center, spacing: 12) {
@@ -60,14 +60,11 @@ struct GalleryScreen: View {
                     .buttonStyle(.glass).buttonBorderShape(.circle).controlSize(.large)
                     .tint(theme.fg)
                 VStack(alignment: .leading, spacing: 2) {
-                    ThemeKicker(text: "World \(worldNumber(p))", theme: theme)
-                    ThemeHeading(text: theme.name, theme: theme, size: 30)
+                    StyledText(text: "World \(worldNumber(p))", part: "kicker", theme: theme, width: width, relativeTo: .caption)
+                    StyledText(text: theme.name, part: "galleryName", theme: theme, width: width)
                         .lineLimit(2).minimumScaleFactor(0.6)
                         .accessibilityAddTraits(.isHeader)
-                    Text("\(theme.movement) · \(theme.years)".uppercased())
-                        .font(theme.label(size: 11))
-                        .tracking(theme.tracking("l-track", size: 11))
-                        .foregroundStyle(theme.accent)
+                    StyledText(text: "\(theme.movement) · \(theme.years)", part: "galleryMovement", theme: theme, width: width, relativeTo: .caption)
                         .lineLimit(1).minimumScaleFactor(0.7)
                 }
                 Spacer(minLength: 6)

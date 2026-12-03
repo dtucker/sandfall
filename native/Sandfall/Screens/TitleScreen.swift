@@ -27,7 +27,9 @@ struct TitleScreen: View {
                         }
                     }
                     .accessibilityHidden(true)
-                    words(theme: theme, progress: p, started: started)
+                    words(theme: theme, progress: p, started: started, width: geo.size.width)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .layoutPriority(1)
                         .frame(maxWidth: colW, alignment: .leading)
                         .padding(.horizontal, wide ? 0 : 30)
                         .padding(.bottom, 18)
@@ -39,30 +41,23 @@ struct TitleScreen: View {
     }
 
     @ViewBuilder
-    private func words(theme: WorldTheme, progress p: GameProgress, started: Bool) -> some View {
+    private func words(theme: WorldTheme, progress p: GameProgress, started: Bool, width: Double) -> some View {
         VStack(alignment: .leading, spacing: 0) {
-            VStack(alignment: .leading, spacing: -14) {
-                ForEach(theme.headingUppercase ? ["SAND", "FALL"] : ["Sand", "fall"], id: \.self) { word in
-                    Text(word)
-                        .font(theme.font("display", weight: theme.headingWeight, size: 76, relativeTo: .largeTitle))
-                        .tracking(theme.tracking("h-track", size: 76))
-                        .lineLimit(1).minimumScaleFactor(0.5)
-                        .foregroundStyle(theme.fg)
-                }
+            let logo = WorldStyles.shared.style("logo", world: theme.world, width: width)
+            let sz = logo?.1 ?? 76, lh = logo.map { $0.0.lineHeight / max(1, $0.0.size) } ?? 0.84
+            VStack(alignment: .leading, spacing: sz * (lh - 1.17)) {
+                StyledText(text: "Sand", part: "logo", theme: theme, width: width, relativeTo: .largeTitle)
+                StyledText(text: "fall", part: "logo", theme: theme, width: width, relativeTo: .largeTitle)
             }
+            .fixedSize(horizontal: false, vertical: true)
             .accessibilityElement(children: .ignore)
             .accessibilityLabel("Sandfall")
-                .accessibilityAddTraits(.isHeader)
-                .accessibilityIdentifier("title")
+            .accessibilityAddTraits(.isHeader)
+            .accessibilityIdentifier("title")
             Rectangle().fill(theme.fg).frame(height: 3).padding(.top, 10).accessibilityHidden(true)
-            Text("Drain the picture.\nFill the jars.".uppercased())
-                .font(theme.label(size: 13, relativeTo: .footnote))
-                .tracking(theme.tracking("l-track", size: 13))
-                .foregroundStyle(theme.fg)
+            StyledText(text: "Drain the picture.\nFill the jars.", part: "tag", theme: theme, width: width, relativeTo: .footnote)
                 .padding(.top, 16)
-            Text("\(theme.name) · \(theme.movement)")
-                .font(theme.bodyFont(size: 15))
-                .foregroundStyle(theme.muted)
+            StyledText(text: "\(theme.name) · \(theme.movement)", part: "movement", theme: theme, width: width, relativeTo: .body)
                 .padding(.top, 14)
             ProgressShelf(progress: p, theme: theme).padding(.top, 22)
             Text("\(p.totals.pictures.formatted()) of \(Game.levelCount.formatted()) pictures · \(p.totals.worlds) of \(Game.worldCount) worlds finished")

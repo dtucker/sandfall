@@ -250,9 +250,10 @@ struct LevelHeader: View {
                 .buttonStyle(.glass).buttonBorderShape(.circle).controlSize(.large)
             VStack(alignment: .leading, spacing: 1) {
                 // one line each at any width: the name shrinks before it would wrap or clip (QUALITY 4)
-                ThemeKicker(text: "World \(Game.place(of: level.n).world + 1) · Level \(Game.place(of: level.n).index + 1)", theme: theme)
+                StyledText(text: "World \(Game.place(of: level.n).world + 1) · Level \(Game.place(of: level.n).index + 1)",
+                           part: "levelKicker", theme: theme, size: 11, relativeTo: .caption)
                     .lineLimit(1).minimumScaleFactor(0.7)
-                ThemeHeading(text: level.name, theme: theme, size: 24).lineLimit(1).minimumScaleFactor(0.5)
+                StyledText(text: level.name, part: "levelName", theme: theme, size: 24).lineLimit(1).minimumScaleFactor(0.5)
             }
             .accessibilityElement(children: .combine)
             Spacer(minLength: 4)

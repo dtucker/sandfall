@@ -139,3 +139,92 @@ struct ProgressShelf: View {
         .accessibilityLabel("\(progress.totals.pictures) of \(Game.levelCount) pictures, \(progress.totals.worlds) of \(Game.worldCount) worlds finished")
     }
 }
+
+// MARK: - per-world type styles from the web's theme CSS (Themes/styles.json, tools/export/styles.js)
+
+/// One text style as the web computes it for a world, at a phone width (393) and an iPad width (1024).
+struct WebTextStyle: Decodable {
+    let color: String, size: Double, style: String, weight: Int, family: String
+    let tracking: Double, lineHeight: Double
+    let `case`: String
+    /// The CSS transform's a, b, c, d (turns and slants).
+    let transform: [Double]
+    let stroke: Double, strokeColor: String
+    let firstLetter: String?
+}
+
+struct WorldStyles: Decodable {
+    struct World: Decodable { let world: Int; let phone: [String: WebTextStyle]; let ipad: [String: WebTextStyle] }
+    let worlds: [World]
+
+    @MainActor static let shared: WorldStyles = {
+        let url = Bundle.main.resourceURL!.appendingPathComponent("Themes/styles.json")
+        return (try? JSONDecoder().decode(WorldStyles.self, from: Data(contentsOf: url))) ?? WorldStyles(worlds: [])
+    }()
+
+    /// A part's style for a world at a screen width: the size interpolated between the phone and iPad measures.
+    func style(_ part: String, world w: Int, width: Double) -> (WebTextStyle, Double)? {
+        guard w < worlds.count, let p = worlds[w].phone[part] else { return nil }
+        let i = worlds[w].ipad[part] ?? p
+        let t = max(0, min(1, (width - 393) / (1024 - 393)))
+        return (p, p.size + (i.size - p.size) * t)
+    }
+}
+
+/// Text in a world's own style for one part of a screen (the title logo, the gallery heading...), as its web theme
+/// draws it: face, weight, slant, colour, case, tracking, a turn or slant, an outline, a coloured first letter.
+struct StyledText: View {
+    let text: String, part: String, theme: WorldTheme
+    var width: Double = 393
+    /// Overrides the measured size (the level header keeps its fixed size).
+    var size: Double?
+    var relativeTo: Font.TextStyle = .title
+
+    var body: some View {
+        if let found = WorldStyles.shared.style(part, world: theme.world, width: width) {
+            let st = found.0, measured = found.1
+            let sz = size ?? measured
+            let shown = st.case == "uppercase" ? text.uppercased() : st.case == "lowercase" ? text.lowercased() : text
+            let color = (RGBA(css: st.color) ?? theme.token("fg")).color
+            let fam = st.family.split(separator: ",").first.map { $0.trimmingCharacters(in: CharacterSet(charactersIn: " '\"")) } ?? ""
+            let italic = st.style == "italic"
+            let face = italic ? (Fonts.italicPostscript(family: fam, weight: st.weight) ?? Fonts.postscript(family: fam, weight: st.weight))
+                : Fonts.postscript(family: fam, weight: st.weight)
+            let synthItalic = italic && Fonts.italicPostscript(family: fam, weight: st.weight) == nil
+            let font: Font = face.map { .custom($0, size: sz, relativeTo: relativeTo) } ?? .system(size: sz, weight: .bold)
+            let tracking = st.tracking * sz / max(1, measured)
+            let label = first(shown, st: st, base: color)
+            let glyphs = Text(label).font(font).italic(synthItalic).tracking(tracking)
+            ZStack {
+                if st.stroke > 0, let sc = RGBA(css: st.strokeColor) {
+                    // the web's -webkit-text-stroke, drawn as copies around the letters
+                    let k = st.stroke * sz / max(1, measured)
+                    ForEach(0..<8, id: \.self) { i in
+                        let a = Double(i) * .pi / 4
+                        Text(shown).font(font).italic(synthItalic).tracking(tracking).foregroundStyle(sc.color)
+                            .offset(x: cos(a) * k, y: sin(a) * k)
+                    }
+                }
+                glyphs.foregroundStyle(color)
+            }
+            .transformEffect(transform(st.transform))
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(text)
+        } else {
+            Text(text).foregroundStyle(theme.fg)
+        }
+    }
+
+    private func first(_ s: String, st: WebTextStyle, base: Color) -> AttributedString {
+        var a = AttributedString(s)
+        if let fl = st.firstLetter, let c = RGBA(css: fl), let r = a.characters.indices.first {
+            a[r..<a.characters.index(after: r)].foregroundColor = c.color
+        }
+        return a
+    }
+
+    private func transform(_ m: [Double]) -> CGAffineTransform {
+        guard m.count == 4, m != [1, 0, 0, 1] else { return .identity }
+        return CGAffineTransform(a: m[0], b: m[1], c: m[2], d: m[3], tx: 0, ty: 0)
+    }
+}

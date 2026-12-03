@@ -157,4 +157,8 @@ enum Fonts {
         let pool = c.filter { $0.style == "normal" }.isEmpty ? c : c.filter { $0.style == "normal" }
         return pool.min { abs($0.weight - weight) < abs($1.weight - weight) }?.postscript
     }
+    /// The italic face of a family nearest to a weight, if the family has one.
+    static func italicPostscript(family: String, weight: Int) -> String? {
+        faces.filter { $0.family == family && $0.style == "italic" }.min { abs($0.weight - weight) < abs($1.weight - weight) }?.postscript
+    }
 }
