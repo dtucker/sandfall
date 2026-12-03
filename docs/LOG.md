@@ -585,3 +585,36 @@ Open / next:
   the tilt badge symbol ("level") reads as a small bar; title column on iPad could be larger.
 - Next: N12 (the 36 world themes).
 Needs from Dan: try the gallery and the zoom on his iPhone with the next Xcode run (added to WAITING-ON-DAN.md).
+
+## 2026-12-03  N12  The 36 world themes  (Done on Claude's side; Dan's review of the sheets pending)
+Done:
+- Review sheet pipeline: `ThemeSheetTests` (UI, iPhone 16 only, told by the app window's size) shoots every world's
+  title, gallery and a level with the win card (`-win` debug arg); web screenshots of the same three screens by
+  Playwright (script in the log of this session: /tmp/websheet.js pattern, lab/sf_hook.html, 393x852, insets 59/34);
+  `tools/compare/worlds.py` puts web and app side by side, six worlds per sheet.
+- First sheet (run 47060998810): colours, fonts, posters and frames match; gaps: the SAND/FALL logo much smaller than
+  the web's (squeezed by the poster), and each theme's own title CSS (colour, size, italic, slant, turn, outline,
+  first letter, lowercase) missing; gallery opened at the top instead of at the next picture.
+- Gallery frames now as the web hangs them (`#mapBoard.gal`): pale mat, 3-pt ink frame, shadow, 10% inset, todo
+  at 30% grey, locked inset outline, accent frame + outward pulse for the next one.
+- `tools/export/styles.js` → `Themes/styles.json`: computed styles of the logo, tagline, movement line, gallery
+  kicker/name/movement, level kicker/name for every world at 393 and 1024 wide. `StyledText` draws them.
+- Level screens follow the world's light/dark (status bar on dark worlds).
+- Second sheet (run 47067707003): logo size, colour, outline, slant and case now follow each world. Note: the web
+  reference shots fall back to system fonts (Google Fonts can't load in Claude's workspace), so where faces differ
+  the app (bundled fonts) is the faithful one. Gallery now opens around the next picture.
+- CSS font stacks fall back to families iOS has (Hiragino Mincho for Ukiyo-e, Didot for Art Deco) when the first
+  isn't bundled.
+- Final run 47075717407: ThemeSheetTests, ScreensTests, LevelScreenTests and unit tests green on SE and iPhone 16;
+  Pro Max hit the known "UI query timed out" while the sand animates (tapping Next), iPad failed to launch the
+  simulator (CI flakes, not N12). Four app-only review sheets made (`worlds.py --app-only`, nine worlds each) and
+  sent to Dan.
+- Fixed after the review: the win card's glass took the bright picture's colour under it, so a dark world's light
+  words faded (Big City); it is now tinted with the world's surface.
+Open / next:
+- UI-test flake: snapshot queries time out while a board animates on the bigger simulators. Next session that
+  touches UI tests: pause the board (or stop accessibility updates) while XCUITest queries, or wait without queries.
+- The web's per-theme decorations around headings (Ukiyo-e's boxed name, Art Deco's double rules) are not drawn
+  natively; fine for now, revisit in N17 polish if Dan misses them.
+- Next: N13 (settings + accessibility).
+Needs from Dan: look over the four world sheets; say which worlds look off.

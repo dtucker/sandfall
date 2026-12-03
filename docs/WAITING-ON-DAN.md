@@ -12,3 +12,4 @@ session's closing message (Dan asked for this on 2026-12-02). Tick items off her
 | Play the latest web build on his phone | Q5's last check (level quality) | Drag `lab/phone/index.html` onto Netlify Drop, play a few levels | 2026-12-01 |
 | Support email for the App Store pages | Needed before any App Store submission | Tell Claude which address to use (replaces `YOUR-EMAIL-HERE` in `ios-wrapper/site/`) | 2026-11-30 |
 | Try the gallery and the zoom on his iPhone | N11's last check: the zoom from a picture into its level and back, and whether tapping straight into a level (no level card) feels right | Same Xcode run as the checks above, without `-board`: Continue, tap a picture, Gallery | 2026-12-03 |
+| Review the 36-world sheets | N12's last check: every world's title, gallery and win in the native app | Look over the four "Sandfall worlds" images from the N12 message; name any world that looks off | 2026-12-03 |

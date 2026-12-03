@@ -37,6 +37,14 @@ for s in range(36 // per):
         for (src, _), i in zip(cols, ims):
             row.paste(i, (x, 0)); d.text((x + 4, H - 14), '' if app_only else src, fill='magenta'); x += i.width + 8
         rows.append(row)
+    if app_only:   # three worlds side by side per line
+        rows = [rows[i:i + 3] for i in range(0, len(rows), 3)]
+        lines = []
+        for grp in rows:
+            ln = Image.new('RGB', (sum(r.width + 24 for r in grp), H), 'white'); x = 0
+            for r in grp: ln.paste(r, (x, 0)); x += r.width + 24
+            lines.append(ln)
+        rows = lines
     sheet = Image.new('RGB', (max(r.width for r in rows), sum(r.height + 12 for r in rows)), 'white')
     y = 0
     for r in rows:

@@ -382,7 +382,8 @@ struct WinCard: View {
                 .buttonStyle(.glass).controlSize(.large)
             }
             .padding(22)
-            .glassEffect(in: RoundedRectangle(cornerRadius: 30))
+            // tinted with the world's surface, so its words read on any picture (dark worlds over bright sand too)
+            .glassEffect(.regular.tint(theme.surface.opacity(0.85)), in: RoundedRectangle(cornerRadius: 30))
             .padding(.horizontal, 12).padding(.bottom, 8)
         }
         .transition(.move(edge: .bottom).combined(with: .opacity))
