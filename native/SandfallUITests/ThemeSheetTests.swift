@@ -1,3 +1,4 @@
+import UIKit
 import XCTest
 
 /// N12: every world's title, gallery, a level and its win card, for the 36-world review sheet
@@ -12,8 +13,11 @@ final class ThemeSheetTests: XCTestCase {
 
     @MainActor
     func testEveryWorld() throws {
-        let env = ProcessInfo.processInfo.environment
-        guard env["SCREENSHOT_DEVICE"] == "iPhone16" || env["SHEET_ALL"] == "1" else { throw XCTSkip("sheet runs on iPhone 16") }
+        // the runner doesn't see CI's environment, so the device is told by its screen (iPhone 16: 393 x 852)
+        let size = UIScreen.main.bounds.size
+        guard size == CGSize(width: 393, height: 852) || ProcessInfo.processInfo.environment["SHEET_ALL"] == "1" else {
+            throw XCTSkip("sheet runs on iPhone 16")
+        }
         let app = XCUIApplication()
         for w in 0..<36 {
             let first = w * 71
