@@ -34,7 +34,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N10 | Progress, saves, migration, Game Center | 2 Screens | Done (device check waits for paid account) | Paid developer account (to test iCloud + Game Center on device) | $10-20 |
 | N11 | Title, gallery, world picker, zoom transition | 2 Screens | Done (zoom feel on device pending) | Try the gallery on device | $20-40 |
 | N12 | The 36 world themes | 2 Screens | Done (Dan's review of the sheets pending) | Review the world sheet | $15-30 |
-| N13 | Settings + accessibility | 3 Details | Not started | none | $10-20 |
+| N13 | Settings + accessibility | 3 Details | Done | none | $10-20 |
 | N14 | Keepsake video, Photos, widget | 3 Details | Not started | none | $15-25 |
 | N15 | iPad layout, keyboard, pointer | 3 Details | Not started | Try on iPad if he has one | $10-20 |
 | N16 | Glass app icon, launch, App Store art | 3 Details | Not started | 15 min in Icon Composer on his Mac | $5-10 |

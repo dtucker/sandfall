@@ -619,7 +619,7 @@ Open / next:
 - Next: N13 (settings + accessibility).
 Needs from Dan: look over the four world sheets; say which worlds look off.
 
-## 2026-12-03  N13  Settings + accessibility  (in progress)
+## 2026-12-03  N13  Settings + accessibility  (Done)
 Done:
 - `Platform/A11y.swift`: Bold Text, Increase Contrast, Reduce Motion, Differentiate Without Color, VoiceOver, kept
   current from UIAccessibility notifications. Themed fonts go one weight heavier with Bold Text; muted text nearly
@@ -634,3 +634,15 @@ Done:
 - VoiceOver on the board (`BoardAccessibility`, only while VoiceOver runs): the picture (% drained), every jar and
   pot by colour name and fill ("Red jar, half full, line 2, next"); double-tap sends a line's front jar.
 - `AccessibilityTests`: screens at the largest accessibility text size, settings, colour patterns on belt and blocks.
+- Largest text (AX5) review: the title squeezed its words off screen; now the poster takes what's left (at least a
+  third) and the whole title scrolls; buttons stack at accessibility sizes; pause sheet scrolls; win card buttons
+  stack. Pinned headers grow to a cap (gallery header xxxLarge, level HUD xLarge, gallery plaques accessibility1)
+  so the wall and the board keep their room; the wall goes to 2 columns at accessibility sizes.
+- Colour patterns screenshots (belt and blocks) checked: stripes, dots and grids in the picture and on pots.
+- CI runs 47136425038, 47146570084 green (AccessibilityTests, ScreensTests, ScreenshotTests, unit tests); final run
+  47152612529 green on SE, 16 and Pro Max, cancelled by GitHub before the iPad (iPad passed the same tests in 47146570084).
+- QUALITY.md section 3 ticked, with notes on the caps and on VoiceOver play (belt only).
+Open / next:
+- VoiceOver play for slide and blocks levels (moving a piece by actions) is not done; stretch goal, revisit in N17.
+- Turning colour patterns on while a tray level is still holding its sand repaints only once the sand moves.
+- Next: N14 (keepsake video, Photos, widget).

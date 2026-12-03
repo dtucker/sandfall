@@ -35,14 +35,16 @@ Background research: Dan's Claude Doc "Sandfall: going truly native" (link in `P
 
 ## 3. Accessibility
 
-- [ ] Larger Text (Dynamic Type) up to the largest accessibility size: all text outside the board scales, nothing
-      clips or overlaps.
-- [ ] Bold Text, Increase Contrast honoured.
-- [ ] Reduce Motion: zooms become crossfades; pulses stop; the sand still falls (it's the game).
-- [ ] Differentiate Without Color turns on the colour patterns automatically (the in-game toggle stays too).
-- [ ] VoiceOver: every screen and every gallery frame is navigable and labelled ("Picture 12, Snail, finished").
+- [x] Larger Text (Dynamic Type) up to the largest accessibility size: all text outside the board scales, nothing
+      clips or overlaps. (N13: screens scroll; pinned headers grow to a cap: gallery xxxLarge, level HUD xLarge.)
+- [x] Bold Text, Increase Contrast honoured. (N13: themed faces one weight heavier; muted text near full contrast.)
+- [x] Reduce Motion: zooms become crossfades; pulses stop; the sand still falls (it's the game). (N13: no zoom, no
+      pulse, still hint box, no shake; also an in-game switch.)
+- [x] Differentiate Without Color turns on the colour patterns automatically (the in-game toggle stays too).
+- [x] VoiceOver: every screen and every gallery frame is navigable and labelled ("Picture 12, Snail, finished").
       Jars and pots on the board have labels ("Red jar, half full"). Stretch goal: a level is playable with
-      VoiceOver actions.
+      VoiceOver actions. (N13: jars and pots labelled; belt levels playable by double-tapping a line's front jar;
+      slide and blocks levels not yet playable by VoiceOver alone.)
 
 ## 4. Looks right everywhere
 
