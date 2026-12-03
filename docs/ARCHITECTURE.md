@@ -88,6 +88,16 @@ Checking: `node tools/export/board.js --shots` (web layout fixture + web board P
 - Debug: `-autoplay` (golden bot moves for the 21 samples, idle waits skipped), `-overlay` (frame stats),
   `-still` (draw once). `BoardMotionTests` play belt, slide and blocks levels to the finish headless.
 
+## Bonus boards (N7b)
+
+- `Board/BonusBoard.swift`: `BonusMotion` (runs `PourBoard` / `TiltBoard` at 60 Hz, paints the sand: grains keep a
+  `newGrain`-style shade from a hash of their id; pour's empty cells show the hatched guide, tilt's the dark well),
+  `BonusLayout` (the lab's `sizeLab`: a square picture, tilt adds a 0.3 band for the rail and pot line),
+  `BonusChrome` (Canvas port of `pourMode.draw` / `tiltMode.draw`: headroom line, spout, PICK A COLOR / HOLD TO POUR,
+  rail and bumpers, pot with speed glow, pour stream, shards, the pot line), `BonusBoardView`.
+- The Metal view takes any `SandSource` (BoardMotion and BonusMotion both are).
+- 140 pt under the board is kept for N9's tool bar (colour jars, Poke stick, Done; Try tilt, Send back, Restart).
+
 ## Engine API (SandfallKit, N3-N5)
 
 Everything is plain Swift with no UI or timing; one call = one 1/60 s step. Built from exported data

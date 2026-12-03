@@ -436,3 +436,21 @@ Open / next:
 Needs from Dan:
 - Run `-board 389 -autoplay -overlay` (and 1, 2) on his iPhone from Xcode; say how smooth it feels and what the
   overlay's fps / missed numbers read.
+
+## 2026-12-02  N7b  Pour + tilt bonus boards  (Done)
+Done:
+- Dan (Dec 2): keep going while he can't test until tomorrow; remind him of everything put off after each step.
+  New `docs/WAITING-ON-DAN.md`, listed in every closing message (rule in CLAUDE.md).
+- `SandSource` protocol for the Metal view; `BonusMotion`, `BonusLayout`, `BonusChrome`, `BonusBoardView`,
+  `BonusPreviewScreen` (`-board <pour or tilt level>`). Debug autoplay plays the golden bonus scripts for 8, 26,
+  373, 878 (Resources/Debug/autoplay.json, "bonus").
+- App CI 46996221022: built first time; `BonusMotionTests` (pour 8 and tilt 26 play to their end headless; the
+  guide covers every cell) and `BonusScreenshotTests` green on all four devices. Reviewed native vs web (lab) at
+  all sizes: guide hatching, headroom line, spout and HOLD TO POUR, rail and bumpers, pots, the pot line and +N
+  match; zoomed the tilt rail side by side.
+Decisions:
+- The bonus board has no frame round the picture, as the web lab; the tool bar is N9's (level screen).
+Open / next:
+- Touch for pour (spout, poke) and tilt (lean, tap a pot) comes with N8, with the main modes' touch.
+- Next: N8 (touch, haptics, tilt, sound). N7 still waits on Dan's phone check.
+Needs from Dan: nothing new (see WAITING-ON-DAN.md).
