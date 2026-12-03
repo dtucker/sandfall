@@ -13,12 +13,15 @@ final class ThemeSheetTests: XCTestCase {
 
     @MainActor
     func testEveryWorld() throws {
-        // the runner doesn't see CI's environment, so the device is told by its screen (iPhone 16: 393 x 852)
-        let size = UIScreen.main.bounds.size
-        guard size == CGSize(width: 393, height: 852) || ProcessInfo.processInfo.environment["SHEET_ALL"] == "1" else {
-            throw XCTSkip("sheet runs on iPhone 16")
-        }
         let app = XCUIApplication()
+        // the runner doesn't see CI's environment, so the device is told by the app's window (iPhone 16: 393 x 852)
+        app.launchArguments = ["-fresh"]
+        app.launch()
+        let size = app.windows.firstMatch.frame.size
+        app.terminate()
+        guard size == CGSize(width: 393, height: 852) || ProcessInfo.processInfo.environment["SHEET_ALL"] == "1" else {
+            throw XCTSkip("sheet runs on iPhone 16 (this is \(size))")
+        }
         for w in 0..<36 {
             let first = w * 71
             let order = w == 0 ? "0" : "0,\(w)"
