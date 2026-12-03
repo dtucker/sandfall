@@ -4,7 +4,7 @@ import SandfallKit
 
 final class SandfallAppTests: XCTestCase {
     func testHomeSubtitleUsesTheKit() {
-        XCTAssertTrue(HomeView.subtitle.contains("36 worlds"))
+        XCTAssertTrue(TitleScreen.subtitle.contains("36 worlds"))
     }
 
     /// The exported game data ships in the app bundle as folders, and decodes there.

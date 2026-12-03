@@ -1,30 +1,6 @@
 import SandfallKit
 import SwiftUI
 
-/// Where the app is: the home screen (title and gallery arrive in N11) or a level.
-@MainActor @Observable
-final class AppModel {
-    enum Screen: Equatable { case home, level(Int) }
-    var screen: Screen
-    /// Bumped by Restart, so the level view (and its game) is rebuilt from scratch.
-    private(set) var generation = 0
-    init(screen: Screen) { self.screen = screen }
-    func restart() { generation += 1 }
-
-    /// A level finished: keep its best stars (SaveStore) and tell Game Center the new totals.
-    func won(_ n: Int, stars: Int) {
-        SaveStore.shared.update { $0.recordWin(n, stars: stars) }
-        let t = SaveStore.shared.progress.totals
-        GameCenter.shared.report(pictures: t.pictures, worlds: t.worlds)
-    }
-    /// "Next level": the next stop on the road (GameProgress.next). At a world's end, home for now (N11 adds picking
-    /// the next world).
-    func next(after n: Int) {
-        let k = SaveStore.shared.progress.next(after: n)
-        screen = k >= 0 ? .level(k) : .home
-    }
-}
-
 /// A level: the header pinned to the top (gallery, world and level, undo, pause), the board anchored to the bottom,
 /// the pause sheet, first-time tips, and the win card. Bonus levels add the lab's tool bar under the board.
 struct LevelScreen: View {
@@ -94,7 +70,7 @@ struct MainLevelScreen: View {
                 .padding(.top, LevelHeader.height)
             VStack(spacing: 8) {
                 LevelHeader(level: level, theme: theme, canUndo: motion.status.canUndo, showUndo: true,
-                            gallery: { app.screen = .home }, undo: { motion.undo() }, pause: { pause = true })
+                            gallery: { app.toGallery() }, undo: { motion.undo() }, pause: { pause = true })
                 if let tip, !motion.status.moved { TipCard(text: tip) { self.tip = nil } }
             }
             #if DEBUG
@@ -103,11 +79,11 @@ struct MainLevelScreen: View {
             if motion.status.won {
                 WinCard(theme: theme, title: winTitle, message: winMessage, picture: motion.scene.pictureImage,
                         next: { app.next(after: level.n) },
-                        gallery: { app.screen = .home }, replay: { restart() })
+                        gallery: { app.toGallery() }, replay: { restart() })
             }
         }
         .sheet(isPresented: $pause) {
-            PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.screen = .home })
+            PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.toGallery() })
         }
         .onChange(of: pause) { _, p in motion.paused = p }
         .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
@@ -152,7 +128,7 @@ struct BonusLevelScreen: View {
                 .padding(.top, LevelHeader.height)
             VStack(spacing: 8) {
                 LevelHeader(level: level, theme: theme, canUndo: false, showUndo: false,
-                            gallery: { app.screen = .home }, undo: {}, pause: { pause = true })
+                            gallery: { app.toGallery() }, undo: {}, pause: { pause = true })
                 TimelineView(.periodic(from: .now, by: 0.25)) { _ in
                     Text(motion.statusLine).font(.caption).monospacedDigit().foregroundStyle(theme.muted)
                         .frame(maxWidth: .infinity, alignment: .leading).padding(.horizontal, 20)
@@ -166,7 +142,7 @@ struct BonusLevelScreen: View {
             if motion.status.won { bonusResult(theme) }
         }
         .sheet(isPresented: $pause) {
-            PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.screen = .home })
+            PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.toGallery() })
         }
         .onChange(of: pause) { _, p in motion.paused = p }
         .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
@@ -188,14 +164,14 @@ struct BonusLevelScreen: View {
         case .pour(let b):
             let pct = Int(((b.result?.score ?? b.score) * 100).rounded())
             WinCard(theme: theme, title: pct >= 84 ? "Perfect" : "Done", message: "\(pct)% of the picture matches.", picture: nil,
-                    next: { app.next(after: n) }, gallery: { app.screen = .home }, replay: restart)
+                    next: { app.next(after: n) }, gallery: { app.toGallery() }, replay: restart)
         case .tilt(let b):
             if b.broke {
                 WinCard(theme: theme, title: "Crash!", message: "The pot hit the end of the rail too fast and broke. Tilt more gently near the ends.",
-                        picture: nil, nextTitle: "Start over", next: restart, gallery: { app.screen = .home }, replay: nil)
+                        picture: nil, nextTitle: "Start over", next: restart, gallery: { app.toGallery() }, replay: nil)
             } else {
                 WinCard(theme: theme, title: "Done", message: "Every pot filled.", picture: nil,
-                        next: { app.next(after: n) }, gallery: { app.screen = .home }, replay: restart)
+                        next: { app.next(after: n) }, gallery: { app.toGallery() }, replay: restart)
             }
         }
     }

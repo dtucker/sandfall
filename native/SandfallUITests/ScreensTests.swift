@@ -1,0 +1,66 @@
+import XCTest
+
+/// N11: the screens around the levels. The title, a world's gallery, tapping a picture (it zooms into the level)
+/// and back, the worlds list, and picking the next world at a world's end.
+final class ScreensTests: XCTestCase {
+    override func setUp() { continueAfterFailure = true }
+
+    @MainActor
+    func testTitleGalleryAndWorlds() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-fresh", "-done", "0-13"]
+        app.launch()
+        let any = app.descendants(matching: .any)
+        XCTAssertTrue(any["title"].waitForExistence(timeout: 15))
+        Thread.sleep(forTimeInterval: 1.0)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "title", in: self)
+
+        any["play"].tap()
+        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "gallery")
+        Thread.sleep(forTimeInterval: 1.2)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "gallery", in: self)
+
+        any["frame-14"].tap()
+        XCTAssertTrue(any["board"].waitForExistence(timeout: 15), "the level opens")
+        Thread.sleep(forTimeInterval: 1.0)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "gallery-level", in: self)
+        app.buttons["Gallery"].tap()
+        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "back in the gallery")
+        Thread.sleep(forTimeInterval: 1.0)
+
+        app.buttons["Worlds"].tap()
+        XCTAssertTrue(any["world-0"].waitForExistence(timeout: 10), "worlds list")
+        Thread.sleep(forTimeInterval: 0.8)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "worlds", in: self)
+        app.terminate()
+    }
+
+    @MainActor
+    func testPickTheNextWorld() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-fresh", "-done", "0-70"]
+        app.launch()
+        let any = app.descendants(matching: .any)
+        XCTAssertTrue(any["play"].waitForExistence(timeout: 15))
+        any["play"].tap()
+        let pick = any["pick-world"]
+        XCTAssertTrue(pick.waitForExistence(timeout: 10), "the gate offers the next world")
+        // the gate is at the end of the wall
+        for _ in 0..<6 where !pick.isHittable { app.swipeUp() }
+        Thread.sleep(forTimeInterval: 0.8)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "gallery-end", in: self)
+        pick.tap()
+        let offer = any.matching(NSPredicate(format: "identifier BEGINSWITH 'offer-'"))
+        XCTAssertTrue(offer.firstMatch.waitForExistence(timeout: 10), "the picker")
+        XCTAssertGreaterThanOrEqual(offer.count, 2)
+        Thread.sleep(forTimeInterval: 0.8)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "choose", in: self)
+        let id = offer.firstMatch.identifier
+        let w = Int(id.dropFirst("offer-".count)) ?? -1
+        offer.firstMatch.tap()
+        XCTAssertTrue(any["frame-\(w * 71)"].waitForExistence(timeout: 10), "the picked world opens on its gallery")
+        Thread.sleep(forTimeInterval: 1.0)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "new-world", in: self)
+        app.terminate()
+    }
+}

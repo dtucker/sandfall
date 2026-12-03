@@ -5,26 +5,26 @@ import SandfallKit
 struct SandfallApp: App {
     /// Debug launch arguments: `-board <level>` opens that level; with `-autoplay` it plays itself, with `-still` it
     /// draws the start once and stops (no header tips), with `-overlay` it shows frame times. `-fresh` starts as a
-    /// new player and keeps nothing (SaveStore).
+    /// new player and keeps nothing (SaveStore). With `-fresh`, `-done 0-13,71` marks those levels finished and
+    /// `-order 0,9` sets the worlds found (UI tests and screenshots of the gallery, worlds and picker).
     static let args = ProcessInfo.processInfo.arguments
     static let boardLevel: Int? = {
-        guard let i = args.firstIndex(of: "-board"), i + 1 < args.count, let n = Int(args[i + 1]),
-              (0..<Game.levelCount).contains(n) else { return nil }
+        guard let n = arg("-board").flatMap(Int.init), (0..<Game.levelCount).contains(n) else { return nil }
         return n
     }()
-    @State private var app = AppModel(screen: boardLevel.map { .level($0) } ?? .home)
+    static func arg(_ name: String) -> String? {
+        guard let i = args.firstIndex(of: name), i + 1 < args.count else { return nil }
+        return args[i + 1]
+    }
+    @State private var app: AppModel = {
+        SandfallApp.seedDemoProgress()
+        return AppModel(level: SandfallApp.boardLevel)
+    }()
 
     var body: some Scene {
         WindowGroup {
-            switch app.screen {
-            case .home:
-                HomeView(play: { app.screen = .level(Self.lastLevel) })
-            case .level(let n):
-                LevelScreen(n: n, app: app, autoplay: Self.args.contains("-autoplay"),
-                            still: Self.args.contains("-still"), overlay: Self.args.contains("-overlay"))
-                    .id("\(n)-\(app.generation)")
-                    .onAppear { SaveStore.shared.update { $0.setLevel(n) } }
-            }
+            RootView(app: app, autoplay: Self.args.contains("-autoplay"),
+                     still: Self.args.contains("-still"), overlay: Self.args.contains("-overlay"))
         }
         .onChange(of: phase, initial: true) { _, p in
             guard p == .active else { return }
@@ -36,6 +36,20 @@ struct SandfallApp: App {
     }
     @Environment(\.scenePhase) private var phase
 
-    /// The level played last (the web's `sandfall-level`), else the first.
-    static var lastLevel: Int { SaveStore.shared.progress.level }
+    /// `-done` and `-order` (only with `-fresh`, so a real save is never touched).
+    private static func seedDemoProgress() {
+        guard args.contains("-fresh") else { return }
+        let order = arg("-order")?.split(separator: ",").compactMap { Int($0) } ?? []
+        let done = (arg("-done") ?? "").split(separator: ",").flatMap { part -> [Int] in
+            let ends = part.split(separator: "-").compactMap { Int($0) }
+            guard let a = ends.first else { return [] }
+            return Array(a...(ends.last ?? a))
+        }
+        guard !order.isEmpty || !done.isEmpty else { return }
+        SaveStore.shared.update { p in
+            for w in order { p.choose(world: w) }
+            for n in done { p.recordWin(n, stars: 2) }
+            if let last = done.last { p.setLevel(last) }
+        }
+    }
 }

@@ -8,8 +8,9 @@ final class ScreenshotTests: XCTestCase {
     @MainActor
     func testHomeScreen() {
         let app = XCUIApplication()
+        app.launchArguments = ["-fresh"]
         app.launch()
-        XCTAssertTrue(app.staticTexts["title"].waitForExistence(timeout: 10))
+        XCTAssertTrue(app.descendants(matching: .any)["title"].waitForExistence(timeout: 10))
         snap("home")
     }
 

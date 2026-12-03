@@ -35,6 +35,13 @@ final class GameData {
         if pictures[w] == nil { pictures[w] = try! PicturePack.world(w, at: picturesDir) }
         return pictures[w]!.first { $0.level == n && $0.kind == .level }!
     }
+    /// A level's picture of a kind (a bonus level's scene is `.bonus`), if the pack has one.
+    func picture(_ n: Int, kind: Picture.Kind) -> Picture? {
+        let w = Game.place(of: n).world
+        if pictures[w] == nil { pictures[w] = try! PicturePack.world(w, at: picturesDir) }
+        return pictures[w]!.first { $0.level == n && $0.kind == kind }
+    }
+    func bonusPicture(_ n: Int) -> Picture? { picture(n, kind: .bonus) }
 
     func theme(level n: Int) -> WorldTheme { themes[Game.place(of: n).world] }
 }
@@ -44,7 +51,7 @@ final class GameData {
 struct ThemeFile: Decodable {
     struct Font: Decodable { let family: String, weight: Int, style: String, file: String, postscript: String }
     struct World: Decodable {
-        let world: Int, name: String, theme: String, movement: String, dark: Bool
+        let world: Int, name: String, theme: String, movement: String, years: String?, dark: Bool
         let tokens: [String: String]
         let cv: [String: CVValue]
     }
@@ -99,10 +106,15 @@ struct RGBA: Equatable {
 /// by the exporter) and the page tokens.
 struct WorldTheme {
     let world: Int, name: String, id: String, dark: Bool
+    /// The art movement and its years ("Bauhaus", "1919–1933").
+    let movement: String, years: String
     let tokens: [String: String]
     private let cv: [String: CVValue]
 
-    init(_ w: ThemeFile.World) { world = w.world; name = w.name; id = w.theme; dark = w.dark; tokens = w.tokens; cv = w.cv }
+    init(_ w: ThemeFile.World) {
+        world = w.world; name = w.name; id = w.theme; dark = w.dark; tokens = w.tokens; cv = w.cv
+        movement = w.movement; years = w.years ?? ""
+    }
 
     func cv(_ k: String) -> RGBA {
         switch cv[k] {

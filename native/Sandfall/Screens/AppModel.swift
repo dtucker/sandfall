@@ -1,0 +1,113 @@
+import SandfallKit
+import SwiftUI
+
+/// Where the player is. The title is the root of a navigation stack (worlds list → a world's gallery → picking the
+/// next world); a level is presented over it, full screen, zooming out of its frame in the gallery (`playing`).
+@MainActor @Observable
+final class AppModel {
+    enum Route: Hashable { case worlds, gallery(Int), choose }
+    var path: [Route] = []
+    /// The level being played, if any (the full-screen cover).
+    var playing: Int?
+    /// The level last played: where the cover zooms back to after it closes, and where the gallery scrolls.
+    private(set) var lastPlayed: Int
+    /// Bumped by Restart, so the level view (and its game) is rebuilt from scratch.
+    private(set) var generation = 0
+
+    init(level: Int?) {
+        lastPlayed = level ?? SaveStore.shared.progress.level
+        if let n = level {
+            path = [.worlds, .gallery(Game.place(of: n).world)]
+            playing = n
+        }
+    }
+
+    var progress: GameProgress { SaveStore.shared.progress }
+    /// The world the title follows: the last one played.
+    var lastWorld: Int { Game.place(of: progress.level).world }
+
+    // MARK: - moving around
+
+    /// Title → the gallery of the world being played (back goes to the worlds list, then the title).
+    func continueGame() { path = [.worlds, .gallery(lastWorld)] }
+    func openWorlds() { path = [.worlds] }
+    func openGallery(_ w: Int) {
+        if path.last != .gallery(w) { path = [.worlds, .gallery(w)] }
+    }
+    func openChoose() { path = [.worlds, .gallery(lastWorld), .choose] }
+
+    func play(_ n: Int) {
+        guard progress.isOpen(n) || progress.isDone(n) else { return }
+        lastPlayed = n
+        SaveStore.shared.update { $0.setLevel(n) }
+        playing = n
+    }
+
+    /// From a level back to its world's gallery: the cover zooms back into the level's frame.
+    func toGallery() {
+        let w = Game.place(of: playing ?? lastPlayed).world
+        openGallery(w)
+        playing = nil
+    }
+
+    func restart() { generation += 1 }
+
+    /// A level finished: keep its best stars (SaveStore) and tell Game Center the new totals.
+    func won(_ n: Int, stars: Int) {
+        SaveStore.shared.update { $0.recordWin(n, stars: stars) }
+        let t = SaveStore.shared.progress.totals
+        GameCenter.shared.report(pictures: t.pictures, worlds: t.worlds)
+    }
+
+    /// "Next level": the next stop on the road (`GameProgress.next`). When the world has nothing left, back to the
+    /// gallery, whose end now offers the next world.
+    func next(after n: Int) {
+        let k = progress.next(after: n)
+        if k >= 0 {
+            lastPlayed = k
+            SaveStore.shared.update { $0.setLevel(k) }
+            playing = k
+        } else {
+            toGallery()
+        }
+    }
+
+    /// The player picks the next world from the offer: it opens on its gallery.
+    func choose(world w: Int) {
+        SaveStore.shared.update { $0.choose(world: w) }
+        path = [.worlds, .gallery(w)]
+    }
+}
+
+/// The whole app: the navigation stack and the level cover with its zoom.
+struct RootView: View {
+    @State var app: AppModel
+    var autoplay = false, still = false, overlay = false
+    @Namespace private var zoom
+
+    var body: some View {
+        NavigationStack(path: $app.path) {
+            TitleScreen(app: app)
+                .navigationDestination(for: AppModel.Route.self) { r in
+                    switch r {
+                    case .worlds: WorldsScreen(app: app)
+                    case .gallery(let w): GalleryScreen(app: app, world: w, zoom: zoom)
+                    case .choose: ChooseScreen(app: app)
+                    }
+                }
+        }
+        .fullScreenCover(isPresented: Binding(get: { app.playing != nil }, set: { if !$0 { app.playing = nil } })) {
+            ZStack {
+                if let n = app.playing {
+                    LevelScreen(n: n, app: app, autoplay: autoplay, still: still, overlay: overlay)
+                        .id("\(n)-\(app.generation)")
+                        .transition(.opacity)
+                }
+            }
+            .animation(.easeInOut(duration: 0.3), value: app.playing)
+            .navigationTransition(.zoom(sourceID: app.lastPlayed, in: zoom))
+            // drags on the board are moves, never a dismissal
+            .interactiveDismissDisabled()
+        }
+    }
+}
