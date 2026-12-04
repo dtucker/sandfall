@@ -743,3 +743,17 @@ Open / next:
 - Pointer hover on the board and the ⌘ shortcuts are only tested by UI test, not felt on a real iPad.
 - Next: N16 (glass app icon, launch, App Store art).
 Needs from Dan: if he has an iPad, try it with a keyboard or trackpad (optional).
+
+## 2026-12-04  Fix  Dan's bonus-level notes
+Dan: a tilt pot just disappears (wants the slide levels' fill-and-pop); no sound on pour levels; on pour levels he
+can't tell how much of a colour is left.
+Done:
+- Tilt: a filled pot tops up to the brim, crouches, hops up and fades with a spark burst; the pop chime (climbing
+  within 4 s) and a medium tap sound at the hop (`BonusMotion.popping`, `BonusChrome.drawPot`). The result card
+  waits for the last pop (0.85 s).
+- Sound: pour levels hiss and rumble softly with the pour rate; tilt hisses while a pot drinks (it only rumbled).
+- Pour colours are jars (`PourJar`): lid always in the colour, tinted glass, sand showing the share left, never
+  below a 14% sliver until truly empty; poured-out jars fade but keep their colour. VoiceOver says "Red sand, 40% left".
+- `BonusLookTests`: frames of a tilt pop, the jars at 100/60/30/4/0%, a real pour. Run 47268969741 green (iPhone 16,
+  SE); reviewed the strips and the pour level screenshot.
+Open: sounds and the pop feel only checked in tests; Dan to try on his phone.
