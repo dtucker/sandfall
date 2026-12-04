@@ -123,3 +123,15 @@ Seeds: tests use `n + 1` to match the fixtures. Undo restores the sand but not t
 | `Tests/SandfallKitTests/Saves/saves.json` | 14 web saves (new player, layouts 1-3, missing or odd keys, a wrapper iCloud copy) and what the web makes of each; `ProgressTests` must match every key and every open level |
 | `Sandfall/Platform/SaveStore.swift` | Local + iCloud copies, merge on launch and on `didChangeExternallyNotification`, stamp (`sandfall-savedAt`) and write both on every change. `-fresh` launch argument: a new player, nothing kept (UI tests) |
 | `Sandfall/Platform/GameCenter.swift` | The wrapper's Game Center, for SwiftUI. Release builds only until the paid account (Debug would show a sign-in sheet over UI tests and has no entitlement) |
+
+## Keepsake video and widget (N14)
+- `Board/Keepsake.swift`: `BoardMotion.keepsake` records the sand every few ticks as one byte a cell
+  (0 empty, 1 floor, 2 + colour * 4 + shade), at most 160 snapshots (thinned by half when full). On a win,
+  `KeepsakeVideo.make` writes `Caches/Sandfall picture N.mp4` off the main thread: 4.0 s, 1080x1350, H.264, 30 fps
+  (`beats`: whole, drain, empty, fade back, whole). The drain picks snapshots by grains left, only ever going down.
+- `Shared/WidgetFeed.swift` is compiled into the app and the widget: `WidgetSnapshot` (names, progress, colours),
+  `WidgetFeed` (App Group `group.com.tucker.sandfall`: `latest.png`, one pixel a grain, and `latest.json`), and
+  `SandfallWidgetContent` (the widget's face; `inWidget: false` lets tests render it). `WidgetPublisher` writes it on
+  every main-mode win and reloads the widget. The widget's tap opens `sandfall://level/N` (the picture's world).
+- App Group entitlements are Release-only (like iCloud) until the paid account; without them the widget shows its
+  empty state.

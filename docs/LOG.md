@@ -681,7 +681,7 @@ Done:
   behind the open level); the Metal pipeline is made once at launch (`SandGPU`) instead of per level; on Gentle a
   blocked pot gives a soft tap instead of the warning buzz. Dropped the web-build check from his list.
 
-## 2026-12-03  N14  Keepsake video, Photos, widget  (In progress)
+## 2026-12-03  N14  Keepsake video, Photos, widget  (Done; device checks pending)
 Done:
 - CI flake: LevelScreenTests no longer waits for autoplay to reach the win card (it polled the UI while sand ran
   and timed out on the iPad); it opens the win card with `-win`. Playing to the end stays in BoardMotionTests.
@@ -694,5 +694,22 @@ Done:
   `group.com.tucker.sandfall` (Release-only like iCloud), small/medium/large, tap opens the world
   (`sandfall://level/N`). App writes it on every main-mode win (`WidgetPublisher`).
 - App and widget versions now come from MARKETING_VERSION / CURRENT_PROJECT_VERSION (were a fixed 1.0).
+- `KeepsakeTests`: plays levels 0 (belt), 2 (blocks), 389 (Outer Space, dark) to the win, makes each video
+  (120 frames, 4.0 s, 1080x1350, about 2.7 MB), checks length/size, attaches frame strips + the MP4; drain plan
+  never refills; recorder stays under its cap; widget faces at iPhone 16 and SE sizes, light, dark and empty.
+- Unit tests can't see SCREENSHOT_DIR, so review images go in as XCTAttachments; app.yml's fallback now pulls
+  PNG and MP4 attachments out of the result bundles, and the log carries iPhone16-keepsake-0.mp4.
+- app.yml commits the Info.plists XcodeGen rewrites (the commit step failed on them).
+- Final run 47230972502: 25 unit tests + LevelScreenTests green on SE, 16, Pro Max and iPad. Reviewed: keepsake
+  strips (light and dark worlds), the MP4 (h264 1080x1350 30 fps, 4.0 s), widgets small/medium/large.
+Decisions:
+- The video shows the picture's sand only (no jars or belt): it reads at a glance and loops cleanly.
+- Sharing the video replaces sharing the still once it's ready (about a second); Save Video in the share sheet
+  is the Photos path, so the win card keeps three buttons.
+- Widget changes only on a win (no timeline polling); bonus levels (pour, tilt) don't update it yet.
 Open / next:
-- CI run, review keepsake strips, the video, widget faces.
+- On device (Dan): share a keepsake to Messages and Save Video to Photos; the widget needs the App Group, which
+  needs the paid account (Release-only until then, like iCloud).
+- Later (N17): bonus-level keepsakes and widget updates; maybe show jars filling in the video.
+- Next: N15 (iPad layout, keyboard, pointer).
+Needs from Dan: try sharing a video from a win card; add the widget once the paid account is active.

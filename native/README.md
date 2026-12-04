@@ -12,7 +12,8 @@
    asks you to trust the developer: Settings > General > VPN & Device Management.
 
 With the free Personal Team the app runs for 7 days, then needs another Run from Xcode. Game Center and iCloud are
-switched off in Debug builds until you have the paid account (they're only in Release builds for now).
+switched off in Debug builds until you have the paid account (they're only in Release builds for now), and so is the
+App Group the Home Screen widget reads from: in Debug the widget says "Finish a picture and it hangs here."
 
 Without arguments it opens on the title screen: Continue goes to the gallery and your next picture.
 

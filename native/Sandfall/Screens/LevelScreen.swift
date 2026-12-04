@@ -76,7 +76,7 @@ struct MainLevelScreen: View {
             VStack(spacing: 8) {
                 LevelHeader(level: level, theme: theme, canUndo: motion.status.canUndo, showUndo: true,
                             gallery: { app.toGallery() }, undo: { motion.undo() }, pause: { pause = true })
-                if let tip, !motion.status.moved, !motion.status.won { TipCard(text: tip) { self.tip = nil } }
+                if let tip, !motion.status.moved, !motion.status.won, !LevelScreen.showWin { TipCard(text: tip) { self.tip = nil } }
             }
             #if DEBUG
             if overlay { FrameOverlay(stats: motion.stats).padding(.top, LevelHeader.height) }
