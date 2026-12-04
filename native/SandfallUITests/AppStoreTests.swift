@@ -8,9 +8,10 @@ final class AppStoreTests: XCTestCase {
 
     @MainActor
     func testAppStoreScreenshots() throws {
-        // the 6.9" iPhone is about 440 pt wide (the runner can report a little less); iPads are wider still (the device name doesn't reach the test runner)
-        let screen = UIScreen.main.bounds.size
-        try XCTSkipUnless(min(screen.width, screen.height) >= 420, "App Store sizes only")
+        // the 6.9" iPhone is 1320 px wide, iPads more; measured from a real screenshot (the test runner's own
+        // UIScreen reports a scaled-down size, and the device name doesn't reach it)
+        let img = XCUIScreen.main.screenshot().image
+        try XCTSkipUnless(min(img.size.width, img.size.height) * img.scale >= 1300, "App Store sizes only")
         let app = XCUIApplication()
         let any = app.descendants(matching: .any)
         func shot(_ name: String) { ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "appstore-\(name)", in: self) }
