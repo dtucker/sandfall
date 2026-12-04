@@ -28,8 +28,8 @@ Background research: Dan's Claude Doc "Sandfall: going truly native" (link in `P
 - [ ] Gallery to level is a zoom: the picture grows out of its frame, and shrinks back into it when you finish.
 - [ ] Status bar and home indicator correct on every screen; nothing under the Dynamic Island; board above the
       home indicator.
-- [ ] Respects the silent switch, other audio playing (mixes, doesn't stop Music), and Low Power Mode (still smooth,
-      may drop to 60).
+- [ ] Plays in Silent mode at the phone's volume with the in-game Sound switch to turn it off (Dan, 2026-12-03),
+      mixes with other audio (doesn't stop Music), and Low Power Mode (still smooth, may drop to 60).
 - [ ] Pauses cleanly on a call, Control Center or app switch, and resumes exactly where it was, even after iOS
       terminates the app in the background.
 

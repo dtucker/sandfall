@@ -86,6 +86,9 @@ final class SandRenderer: NSObject, @preconcurrency MTKViewDelegate {
         var side: Float; var scale: Float; var reveal: Float; var revealDY: Float; var sheenX: Float
     }
 
+    /// The colour-patterns setting the uploaded sand was painted with.
+    private var patternsShown = Settings.patterns
+
     func attach(motion: SandSource, side: Double) {
         let fresh = self.motion !== motion
         self.motion = motion; self.side = side
@@ -116,6 +119,8 @@ final class SandRenderer: NSObject, @preconcurrency MTKViewDelegate {
             motion.frame(dt: last.map { now - $0 } ?? 0)
         }
         last = now
+        // colour patterns switched in Settings: repaint now, even while a tray still holds the sand still
+        if patternsShown != Settings.patterns { patternsShown = Settings.patterns; motion.sandDirty = true }
         if motion.sandDirty {
             motion.repaint()
             upload(motion.pixels, to: texture, motion.gridSize.w, motion.gridSize.h)

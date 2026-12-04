@@ -72,11 +72,16 @@ Open stretch: VoiceOver play for slide and blocks levels (Later, N19 or after re
 
 ## Fix list (in order) and progress
 
-1. [ ] Freeze the game whenever the app isn't active (main + bonus); reopen the open level after termination.
-2. [ ] Release builds leave out debug-only data (autoplay.json); widget privacy manifest.
-3. [ ] Gallery/worlds keep the edge swipe back.
-4. [ ] Gallery opens with the top row clear of the header; win card hides the "Move a pot" pill; tilt badge symbol.
-5. [ ] `AllLevelsTests`: every level's scene, layout and chrome draw without crashing (phone + iPad sizes).
-6. [ ] Pour/tilt wins update the widget.
-7. [ ] CI: iPad 11" + landscape in `IPadTests`; retry a device once when the simulator can't be found or launched.
-8. [ ] Launch-time baseline test.
+1. [x] Freeze the game whenever the app isn't active (main + bonus); reopen the open level after termination
+   (`@SceneStorage`, `AppModel.reopen`; `LifecycleTests`).
+2. [x] Release builds leave out debug-only data (`EXCLUDED_SOURCE_FILE_NAMES: autoplay.json`); widget privacy manifest.
+3. [x] Pushed screens keep the edge swipe back (`Platform/EdgeSwipe.swift`; `LifecycleTests.testEdgeSwipeBack`).
+4. [x] Gallery scrolls by whole rows (the row above yours under the header); the debug win card hides the "Move a
+   pot" pill; tilt badge is SF Symbol `angle`.
+5. [x] `AllLevelsTests`: every level built, run a quarter second and drawn, at phone and iPad sizes.
+6. [-] Pour/tilt wins update the widget: dropped. A pour picture is whatever the player poured, so the widget keeps
+   the last finished main picture (its counts catch up on the next main win).
+7. [x] CI: a device whose simulator can't be found, launched or read gets one more try on a fresh simulator; the
+   screenshot env vars are now exported (they never were; screenshots came only from the fallback). iPad 11" run
+   on demand (`devices` input), not in the default four, to keep full runs under the time limit.
+8. [x] Launch-time baseline (`LifecycleTests.testLaunchTime`).
