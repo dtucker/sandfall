@@ -58,6 +58,10 @@ jobs:
           while IFS=$'\t' read -r name udid; do
             short=$(echo "$name" | tr -cd 'A-Za-z0-9')
             echo "::group::$name"
+            # a clean status bar for screenshots (9:41, full battery and signal)
+            xcrun simctl boot "$udid" 2>/dev/null || true
+            xcrun simctl status_bar "$udid" override --time 9:41 --batteryState charged --batteryLevel 100 \
+              --wifiBars 3 --cellularMode active --cellularBars 4 --operatorName '' 2>/dev/null || true
             TEST_RUNNER_SCREENSHOT_DIR="$PWD/../screenshots" TEST_RUNNER_SCREENSHOT_DEVICE="$short" \
             ONLY=""; for t in ${{ inputs.only }}; do ONLY="$ONLY -only-testing:$t"; done
             xcodebuild test-without-building -project Sandfall.xcodeproj -scheme Sandfall $ONLY \
@@ -85,6 +89,17 @@ jobs:
           done
           ls -la ../screenshots
           exit $fail
+      - name: Commit App Store screenshots
+        # full-size PNGs from AppStoreTests (Pro Max and iPad) go into appstore/, ready to upload
+        if: ${{ always() && github.event_name == 'workflow_dispatch' }}
+        run: |
+          ls screenshots/*-appstore-*.png >/dev/null 2>&1 || exit 0
+          for f in screenshots/*-appstore-*.png; do
+            b=$(basename "$f"); dev=${b%%-appstore-*}; mkdir -p "appstore/$dev"; cp "$f" "appstore/$dev/${b#*-appstore-}"
+          done
+          git config user.name "sandfall-ci"; git config user.email "sandfall-ci@users.noreply.github.com"
+          git add appstore
+          git diff --cached --quiet || { git commit -m "N16: App Store screenshots (CI)"; git pull --rebase; git push; }
       - name: Print screenshots
         if: always()
         run: |

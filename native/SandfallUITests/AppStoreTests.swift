@@ -1,0 +1,58 @@
+import XCTest
+
+/// N16: App Store screenshots from the native app, at full size, on the 6.9" iPhone (16 Pro Max) and the 13" iPad.
+/// CI commits them to appstore/<device>/. Real screens only: no captions, no tips, a clean 9:41 status bar.
+/// Skipped on the other simulators.
+final class AppStoreTests: XCTestCase {
+    override func setUp() { continueAfterFailure = true }
+
+    @MainActor
+    func testAppStoreScreenshots() throws {
+        let dev = ProcessInfo.processInfo.environment["SCREENSHOT_DEVICE"] ?? ""
+        try XCTSkipUnless(dev.contains("ProMax") || dev.contains("iPad"), "App Store sizes only")
+        let app = XCUIApplication()
+        let any = app.descendants(matching: .any)
+        func shot(_ name: String) { ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "appstore-\(name)", in: self) }
+
+        // 1. the title, a player well into the first world
+        app.launchArguments = ["-fresh", "-notips", "-done", "0-44"]
+        app.launch()
+        XCTAssertTrue(any["title"].waitForExistence(timeout: 15))
+        Thread.sleep(forTimeInterval: 1.2)
+        shot("1-title")
+        // 2. the gallery: finished pictures hanging on the wall
+        any["play"].tap()
+        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10))
+        Thread.sleep(forTimeInterval: 1.5)
+        shot("2-gallery")
+        app.terminate()
+
+        // 3. a level mid-drain (belt), 4. a dark world mid-drain, 5. a slide level: screenshots only, no UI queries
+        // while the sand runs (they time out on the big simulators)
+        for (n, wait, name) in [(0, 9.0, "3-belt"), (389, 10.0, "4-space"), (1, 8.0, "5-slide")] {
+            app.launchArguments = ["-board", "\(n)", "-autoplay", "-fresh", "-notips"]
+            app.launch()
+            Thread.sleep(forTimeInterval: wait)
+            shot(name)
+            app.terminate()
+        }
+
+        // 6. a finished picture and its card
+        app.launchArguments = ["-board", "14", "-win", "-fresh", "-notips", "-done", "0-14"]
+        app.launch()
+        XCTAssertTrue(app.buttons["Next level"].waitForExistence(timeout: 20))
+        Thread.sleep(forTimeInterval: 1.0)
+        shot("6-win")
+        app.terminate()
+
+        // 7. the worlds found so far, each in its own art movement
+        app.launchArguments = ["-fresh", "-notips", "-done", "0-70,71-141,142-180", "-order", "0,9,5"]
+        app.launch()
+        XCTAssertTrue(any["worlds"].waitForExistence(timeout: 15))
+        any["worlds"].tap()
+        XCTAssertTrue(any["world-0"].waitForExistence(timeout: 10))
+        Thread.sleep(forTimeInterval: 1.2)
+        shot("7-worlds")
+        app.terminate()
+    }
+}

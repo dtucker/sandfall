@@ -111,11 +111,7 @@ struct GalleryScreen: View {
         } label: {
             VStack(spacing: 6) {
                 FrameArt(n: n, theme: theme, open: open, done: done, round: bonus, next: next)
-                    // the zoom starts from the frame's own shape (a circle stays a circle) on its mat
-                    .matchedTransitionSource(id: n, in: zoom) { src in
-                        // (only rounded rectangles are allowed here: a radius past half the side makes a circle)
-                        src.clipShape(RoundedRectangle(cornerRadius: bonus ? 999 : 1))
-                    }
+                    .modifier(ZoomSource(n: n, zoom: zoom, round: bonus))
                 HStack(spacing: 5) {
                     Text("\(i + 1)").monospacedDigit()
                     if bonus {
@@ -294,5 +290,15 @@ struct LockedSheet: View {
         }
         .padding(24)
         .presentationBackground(theme.page.color)
+    }
+}
+
+/// Where a level zooms out of. Square frames clip the zoom to their edge. Round (bonus) frames keep the default:
+/// a 999-pt radius meant to make a circle made those frames draw nothing at all, so the zoom starts square there.
+private struct ZoomSource: ViewModifier {
+    let n: Int, zoom: Namespace.ID, round: Bool
+    func body(content: Content) -> some View {
+        if round { content.matchedTransitionSource(id: n, in: zoom) }
+        else { content.matchedTransitionSource(id: n, in: zoom) { $0.clipShape(RoundedRectangle(cornerRadius: 1)) } }
     }
 }

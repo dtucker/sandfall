@@ -32,6 +32,8 @@ struct LevelScreen: View {
 
     /// Debug `-win`: show the win card over the level as it starts (theme screenshots, N12).
     static let showWin = SandfallApp.args.contains("-win")
+    /// Debug `-notips`: no first-time tips or hints (App Store screenshots).
+    static let noTips = SandfallApp.args.contains("-notips")
 
     /// The tip shown once per kind of level (`INTROS`), keyed as the web's `sandfall-seen`.
     static func tip(for mode: Mode) -> (key: String, text: String)? {
@@ -114,12 +116,12 @@ struct MainLevelScreen: View {
             makeKeepsake()
         }
         .onAppear {
-            if !still, let t = LevelScreen.tip(for: level.mode), LevelScreen.firstTime(t.key) {
+            if !still && !LevelScreen.noTips, let t = LevelScreen.tip(for: level.mode), LevelScreen.firstTime(t.key) {
                 tip = t.text
                 // first level of each tray type, and the very first level: point at a move until one is made
                 motion.hintOn = true
             }
-            if level.n == 0 && !still { motion.hintOn = true }
+            if level.n == 0 && !still && !LevelScreen.noTips { motion.hintOn = true }
         }
     }
 
@@ -189,7 +191,7 @@ struct BonusLevelScreen: View {
         .onChange(of: pause) { _, p in motion.paused = p }
         .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
         .onChange(of: motion.status.won) { _, w in if w, let s = bonusStars { app.won(motion.n, stars: s) } }
-        .onAppear { if !still, let t = LevelScreen.tip(for: level.mode), LevelScreen.firstTime(t.key) { tip = t.text } }
+        .onAppear { if !still && !LevelScreen.noTips, let t = LevelScreen.tip(for: level.mode), LevelScreen.firstTime(t.key) { tip = t.text } }
     }
 
     /// Stars for a finished bonus level (nil for a broken tilt pot: that's not a finish).

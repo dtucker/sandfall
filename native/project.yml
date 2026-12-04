@@ -24,7 +24,11 @@ targets:
     platform: iOS
     sources:
       - path: Sandfall
-        excludes: [Resources/Levels, Resources/Pictures, Resources/Themes, Resources/Fonts]
+        excludes: [Resources/Levels, Resources/Pictures, Resources/Themes, Resources/Fonts, AppIcon.icon]
+      # the Liquid Glass icon (N16), made by tools/icon/make_icon.py; Icon Composer opens and edits it
+      - path: Sandfall/AppIcon.icon
+        type: file
+        buildPhase: resources
       # shared with the widget (N14): the latest picture's snapshot and the widget's face
       - path: Shared
       # exported game data (docs/DATA.md), kept as folders in the bundle so world-01.json etc. don't collide
