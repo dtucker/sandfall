@@ -66,7 +66,8 @@ Background research: Dan's Claude Doc "Sandfall: going truly native" (link in `P
 
 - [ ] No ads, no tracking, no accounts, no network calls except Apple's (Game Center, iCloud). Privacy manifest:
       Data Not Collected.
-- [ ] One price, everything included. No nagging for reviews (at most iOS's own prompt, rarely, after a world).
+- [ ] One price, everything included. No nagging for reviews: only iOS's own prompt, on a win card once 8 pictures
+      are finished, at most once per version (Dan, 2026-12-03; N16b).
 - [ ] No timers, streaks or guilt. The game stays calm.
 - [ ] The listing says honestly how the pictures were made: drawn in code with an AI assistant, not by an image
       generator.

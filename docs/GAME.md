@@ -87,6 +87,11 @@ The native app must read these (from the iCloud copy) on first launch, so wrappe
   `sandfall.worlds.{1,5,12,all}` (`all` = 2,556 pictures / 36 worlds). Table in `ios-wrapper/README.md`.
 - Business: one price, no ads, no tracking, no accounts. Privacy: "Data Not Collected".
 - Spelling in the game is "colour".
+- Rating ask (N16b, Dan 2026-12-03): Apple's own review prompt, straight away with no question first, on a win card
+  (never mid-level, never on a broken tilt pot) once 8 pictures are finished; once per app version, kept in the save
+  (`sandfall-ratingAsked`, so it follows iCloud). Settings has Send feedback (Mail draft with version, iOS and
+  device; else a mailto link; else copies the address) and Rate Sandfall (the App Store review page). Each row only
+  shows once its value is set in `native/Sandfall/Platform/Support.swift` (support email; App Store ID).
 
 ## Decisions from Dan's level ratings (Q2, 2026-12-01)
 

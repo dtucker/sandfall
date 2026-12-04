@@ -781,3 +781,18 @@ Open / next:
   screenshot shows the level's start behind the card ("Move a pot" pill).
 - Dan: see the icon on his phone after the next pull and run; open AppIcon.icon in Icon Composer only to tweak.
 - Next: N16b (rating prompt + Send feedback), which needs the support email.
+
+## 2026-12-04  N16b  Rating prompt + Send feedback  (In progress)
+Done:
+- `GameProgress.shouldAskForRating(version:)` / `markRatingAsked` (SandfallKit, `RatingAskTests`): 8 pictures
+  finished, once per app version, kept in the save as `sandfall-ratingAsked` (follows iCloud).
+- Win card asks 1.6 s after it appears (after the win is saved), through SwiftUI's `requestReview`; never on the
+  broken-tilt-pot card (`WinCard.finish`). `-fresh` runs skip it unless `-ratingTest`, so screenshots stay clean.
+- `Platform/Support.swift`: support email and App Store ID in one place (both empty for now); Settings' Feedback
+  section shows Send feedback (Mail draft with version, iOS, device model; else mailto; else copies the address)
+  and Rate Sandfall (App Store write-review page) only once each value is set. Debug args `-supportEmail`,
+  `-appStoreID` stand in for tests.
+- `FeedbackTests` (UI): no ask at 7 pictures, ask at 8, none on Replay; Settings rows hidden without values,
+  shown with them. QUALITY 6 and GAME.md updated to Dan's decision (8 pictures, not "after a world").
+Open / next:
+- Fill in the support email (Dan) and the App Store ID (exists once the App Store Connect record is made, N18).
