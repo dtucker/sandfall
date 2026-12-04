@@ -27,7 +27,6 @@
 		64B7513868173831D4A7327B /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 476EF2C23F31D392311592A1 /* AppModel.swift */; };
 		6A65261D40BE6BFDEC270810 /* GalleryScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3A7F4986E3740B674611D98 /* GalleryScreen.swift */; };
 		6DEEE5C866E3A979F1214477 /* AccessibilityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439E15C014745106377E13C3 /* AccessibilityTests.swift */; };
-		6E231FD55812958107FEBA96 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 5ECB3403206ABB95FE1FFE50 /* AppIcon.icon */; };
 		6E2A0FE49D1BA1D869C8AC24 /* WidgetFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF9E67B7740682A8667A9F90 /* WidgetFeed.swift */; };
 		7FDD0867509510BBD1E89A0A /* BoardAccessibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6253846F0491A80B270E4091 /* BoardAccessibility.swift */; };
 		877E581B9119A696B5601743 /* BoardMotionScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3871AC5F08F4293135992423 /* BoardMotionScreenshotTests.swift */; };
@@ -129,7 +128,6 @@
 		52FEE2D3819B146BA00424CF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		55C6EF2CD0423C0A954F717D /* Motion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Motion.swift; sourceTree = "<group>"; };
 		5A4648FB9B79E475F876BFE0 /* BonusLookTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonusLookTests.swift; sourceTree = "<group>"; };
-		5ECB3403206ABB95FE1FFE50 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		6028C1836BA16F0E4C62C74E /* GameCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCenter.swift; sourceTree = "<group>"; };
 		6253846F0491A80B270E4091 /* BoardAccessibility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardAccessibility.swift; sourceTree = "<group>"; };
 		654976CE029E33D733CA5C58 /* Thumbs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Thumbs.swift; sourceTree = "<group>"; };
@@ -321,7 +319,6 @@
 		B65783B0B57F20A2B07BD4D2 /* Sandfall */ = {
 			isa = PBXGroup;
 			children = (
-				5ECB3403206ABB95FE1FFE50 /* AppIcon.icon */,
 				76E84E314FC19A70D017DDA6 /* Info.plist */,
 				22679816CE587D2CABD7E321 /* Sandfall.entitlements */,
 				37F901550F5E803186A175D0 /* App */,
@@ -510,7 +507,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6E231FD55812958107FEBA96 /* AppIcon.icon in Resources */,
 				AE0565CD0CFF378CB9501C21 /* Assets.xcassets in Resources */,
 				A8AEB4A9FFFAE9A9A9E7B09E /* Fonts in Resources */,
 				BBD637C410E29D078647EA32 /* Levels in Resources */,
