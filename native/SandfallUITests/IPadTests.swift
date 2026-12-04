@@ -20,7 +20,12 @@ final class IPadTests: XCTestCase {
 
         // Return = Continue
         app.typeKey(XCUIKeyboardKey.return, modifierFlags: [])
-        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "Return opens the gallery")
+        if !any["frame-14"].waitForExistence(timeout: 8) {
+            ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "dbg-return", in: self)
+            XCTFail("Return opens the gallery")
+            any["play"].tap()
+        }
+        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "the gallery")
         Thread.sleep(forTimeInterval: 1.0)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "land-gallery", in: self)
 

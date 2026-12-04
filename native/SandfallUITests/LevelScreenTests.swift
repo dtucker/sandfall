@@ -29,6 +29,8 @@ final class LevelScreenTests: XCTestCase {
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "win", in: self)
         next.tap()
+        Thread.sleep(forTimeInterval: 1.5)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "after-next", in: self)
         XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] 'Level 2'")).firstMatch.waitForExistence(timeout: 15), "next level")
         app.terminate()
 
