@@ -11,20 +11,24 @@ final class AppStoreTests: XCTestCase {
         // the 6.9" iPhone is 1320 px wide, iPads more; measured from a real screenshot (the test runner's own
         // UIScreen reports a scaled-down size, and the device name doesn't reach it)
         let img = XCUIScreen.main.screenshot().image
-        try XCTSkipUnless(min(img.size.width, img.size.height) * img.scale >= 1300, "App Store sizes only")
+        let px = min(img.size.width, img.size.height) * img.scale
+        try XCTSkipUnless(px >= 1300, "App Store sizes only")
+        // the gallery opens around the next picture: on a 3-column phone keep it near the top, so the wall starts
+        // with the world's name; the iPad's 6 columns show 45 finished pictures from the top
+        let done = px >= 2000 ? "0-44" : "0-14"
         let app = XCUIApplication()
         let any = app.descendants(matching: .any)
         func shot(_ name: String) { ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "appstore-\(name)", in: self) }
 
         // 1. the title, a player well into the first world
-        app.launchArguments = ["-fresh", "-notips", "-done", "0-44"]
+        app.launchArguments = ["-fresh", "-notips", "-done", done]
         app.launch()
         XCTAssertTrue(any["title"].waitForExistence(timeout: 15))
         Thread.sleep(forTimeInterval: 1.2)
         shot("1-title")
         // 2. the gallery: finished pictures hanging on the wall
         any["play"].tap()
-        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10))
+        XCTAssertTrue(any["frame-3"].waitForExistence(timeout: 10) || any["frame-30"].waitForExistence(timeout: 3))
         Thread.sleep(forTimeInterval: 1.5)
         shot("2-gallery")
         app.terminate()
@@ -34,6 +38,8 @@ final class AppStoreTests: XCTestCase {
         for (n, wait, name) in [(0, 9.0, "3-belt"), (389, 10.0, "4-space"), (1, 8.0, "5-slide")] {
             app.launchArguments = ["-board", "\(n)", "-autoplay", "-fresh", "-notips"]
             app.launch()
+            // one look, as the level opens (before the sand gets busy), that it's the level and not the gallery
+            if !any["board"].waitForExistence(timeout: 10) { app.terminate(); app.launch() }
             Thread.sleep(forTimeInterval: wait)
             shot(name)
             app.terminate()
