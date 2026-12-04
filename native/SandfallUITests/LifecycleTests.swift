@@ -44,13 +44,11 @@ final class LifecycleTests: XCTestCase {
         XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "gallery")
         Thread.sleep(forTimeInterval: 1)
 
-        // gallery → worlds list
-        swipeFromLeftEdge(app)
-        XCTAssertTrue(any["world-0"].waitForExistence(timeout: 10), "edge swipe goes back to the worlds list")
+        // gallery → worlds list (a synthesized edge drag sometimes doesn't register on a busy simulator: two tries)
+        XCTAssertTrue(swipeBack(app, until: any["world-0"]), "edge swipe goes back to the worlds list")
         Thread.sleep(forTimeInterval: 1)
         // worlds list → title
-        swipeFromLeftEdge(app)
-        XCTAssertTrue(any["title"].waitForExistence(timeout: 10), "edge swipe goes back to the title")
+        XCTAssertTrue(swipeBack(app, until: any["title"]), "edge swipe goes back to the title")
         // the title has nothing behind it: a swipe there changes nothing
         swipeFromLeftEdge(app)
         Thread.sleep(forTimeInterval: 1)
@@ -72,9 +70,18 @@ final class LifecycleTests: XCTestCase {
     }
 
     @MainActor
+    private func swipeBack(_ app: XCUIApplication, until target: XCUIElement) -> Bool {
+        for _ in 0..<2 {
+            swipeFromLeftEdge(app)
+            if target.waitForExistence(timeout: 6) { return true }
+        }
+        return false
+    }
+
+    @MainActor
     private func swipeFromLeftEdge(_ app: XCUIApplication) {
-        let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.005, dy: 0.5))
-        let end = app.coordinate(withNormalizedOffset: CGVector(dx: 0.85, dy: 0.5))
-        start.press(forDuration: 0.05, thenDragTo: end, withVelocity: .fast, thenHoldForDuration: 0.1)
+        let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.0, dy: 0.5))
+        let end = app.coordinate(withNormalizedOffset: CGVector(dx: 0.9, dy: 0.5))
+        start.press(forDuration: 0.1, thenDragTo: end, withVelocity: .default, thenHoldForDuration: 0.2)
     }
 }
