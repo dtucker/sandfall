@@ -76,5 +76,5 @@ Background research: Dan's Claude Doc "Sandfall: going truly native" (link in `P
 - [ ] Home Screen widget (latest finished picture / world progress).
 - [ ] Share a finished picture as a short video of it draining into its jars; save to Photos.
 - [ ] App icon built in Icon Composer as glass layers, with dark and tinted versions.
-- [ ] iPad: big board, wide gallery, keyboard shortcuts (undo Cmd-Z, restart Cmd-R, pause Cmd-P, next Cmd-Return, gallery Cmd-G), pointer hover.
+- [x] iPad: big board, wide gallery, keyboard shortcuts (undo Cmd-Z, restart Cmd-R, pause Cmd-P, next Cmd-Return, gallery Cmd-G), pointer hover. (N15; on-device feel pending.)
 - [ ] A 20-second screen recording of the first minute that makes someone want to play.

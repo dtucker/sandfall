@@ -714,12 +714,13 @@ Open / next:
 - Next: N15 (iPad layout, keyboard, pointer).
 Needs from Dan: try sharing a video from a win card; add the widget once the paid account is active.
 
-## 2026-12-04  N15  iPad layout, keyboard, pointer  (In progress)
+## 2026-12-04  N15  iPad layout, keyboard, pointer  (Done)
 Done:
 - Board grows on iPad: `BoardLayout(maxW:)` (default 720, the web's cap; the app passes `BoardScene.maxBoard`
   1100), and bonus boards too. Phones never reach 720, so their layouts are unchanged.
-- Tip and win cards at most 560 wide, centred; pause sheet is a standard form sheet on regular width (the medium
-  detent cut off Back to gallery; a fitted sheet still did in landscape).
+- Tip and win cards at most 560 wide, centred. Pause sheet rises to a fixed, text-scaled height (`@ScaledMetric`
+  470) on every device: the medium detent cut off Back to gallery on SE and iPad (size-class checks don't work
+  inside a sheet, it reads compact), and measuring the content to size the sheet looped and hung the UI tests.
 - Landscape title on iPad: poster fills the left half, words centred on the right. Gallery: 8 columns past 1200 pt.
 - Keyboard (`Screens/KeyCommands.swift`): menu commands ⌘Z undo, ⌘P pause/resume, ⌘R restart, ⌘↩ next level,
   ⌘G gallery. They show in the iPad menu bar and the ⌘-hold list, and go through `AppModel.press` (the level
@@ -730,5 +731,15 @@ Done:
   or pot a click would move (`BoardMotion.hover`, `BoardChrome.drawHover`).
 - `IPadTests` (UI, iPad only): landscape title, gallery, level, pause, win, blocks, bonus; ⌘P and ⌘G.
 - app.yml: `devices` input to run on chosen simulators (iPad-only reruns are ~15 min instead of ~40).
+- Runs: 47252181007 all four devices green (IPadTests, LevelScreenTests, ScreensTests, 25 unit tests); 47265916895
+  SE + iPad green after the pause-sheet fix. Reviewed: iPad portrait level (board 840 wide, was 680), landscape
+  title (poster left, words right), gallery (8 columns), levels (belt, blocks, bonus), pause, win; SE pause.
+Decisions:
+- Pause is ⌘P, not Esc (see above). Updated QUALITY.md.
+- Landscape levels keep the board centred with room either side; the first-time tip overlaps the top of the
+  picture until the first move, as it does on phones.
 Open / next:
-- CI run and review of portrait + landscape iPad shots.
+- Only the 13" iPad simulator is in CI; QUALITY 4 also names the 11" (portrait and landscape). Add it in N17.
+- Pointer hover on the board and the ⌘ shortcuts are only tested by UI test, not felt on a real iPad.
+- Next: N16 (glass app icon, launch, App Store art).
+Needs from Dan: if he has an iPad, try it with a keyboard or trackpad (optional).

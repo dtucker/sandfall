@@ -135,3 +135,10 @@ Seeds: tests use `n + 1` to match the fixtures. Undo restores the sand but not t
   every main-mode win and reloads the widget. The widget's tap opens `sandfall://level/N` (the picture's world).
 - App Group entitlements are Release-only (like iCloud) until the paid account; without them the widget shows its
   empty state.
+
+## iPad (N15)
+- `BoardLayout(maxW:)`: the app passes `BoardScene.maxBoard` (1100); the web's 720 stays the default. Bonus boards
+  use the same cap. Cards over the board stop at `LevelScreen.cardWidth` (560).
+- Keyboard: `Screens/KeyCommands.swift` (menu commands) → `AppModel.press(_:)` → `keyTick`, which the open level
+  watches. Pointer: `PressStyle` lifts on hover; `BoardMotion.hover(at:)` + `BoardChrome.drawHover` outline the
+  jar or pot a click would move.

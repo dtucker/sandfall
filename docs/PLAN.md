@@ -36,7 +36,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N12 | The 36 world themes | 2 Screens | Done (Dan's review of the sheets pending) | Review the world sheet | $15-30 |
 | N13 | Settings + accessibility | 3 Details | Done | none | $10-20 |
 | N14 | Keepsake video, Photos, widget | 3 Details | Done (device checks pending) | Share a video from his iPhone; widget once the paid account is active | $15-25 |
-| N15 | iPad layout, keyboard, pointer | 3 Details | In progress | Try on iPad if he has one | $10-20 |
+| N15 | iPad layout, keyboard, pointer | 3 Details | Done (iPad device try optional) | Try on iPad if he has one | $10-20 |
 | N16 | Glass app icon, launch, App Store art | 3 Details | Not started | 15 min in Icon Composer on his Mac | $5-10 |
 | N16b | Rating prompt + Send feedback | 3 Details | Not started | Pick the support email | $5-10 |
 | N17 | Polish pass 1: full review, performance, bugs | 3 Details | Not started | Play for a week, send notes | $15-30 |
