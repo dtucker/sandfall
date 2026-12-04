@@ -1,4 +1,5 @@
 import SandfallKit
+import StoreKit
 import SwiftUI
 
 /// A level: the header pinned to the top (gallery, world and level, undo, pause), the board anchored to the bottom,
@@ -212,7 +213,7 @@ struct BonusLevelScreen: View {
         case .tilt(let b):
             if b.broke {
                 WinCard(theme: theme, title: "Crash!", message: "The pot hit the end of the rail too fast and broke. Tilt more gently near the ends.",
-                        picture: nil, nextTitle: "Start over", next: restart, gallery: { app.toGallery() }, replay: nil)
+                        picture: nil, nextTitle: "Start over", finish: false, next: restart, gallery: { app.toGallery() }, replay: nil)
             } else {
                 WinCard(theme: theme, title: "Done", message: "Every pot filled.", picture: nil,
                         next: { app.next(after: n) }, gallery: { app.toGallery() }, replay: restart)
@@ -473,6 +474,7 @@ struct SettingsSheet: View {
                 } footer: {
                     Text("Your progress is saved on this device and in iCloud. Sandfall has no ads, no tracking and no accounts.")
                 }
+                FeedbackSection()
                 Section {
                     LabeledContent("Version", value: Self.version)
                 }
@@ -493,9 +495,13 @@ struct WinCard: View {
     var video: URL? = nil
     var pictureName = ""
     var nextTitle = "Next level"
+    /// False on cards that aren't a finish (a broken tilt pot): no rating ask there.
+    var finish = true
     let next: () -> Void, gallery: () -> Void
     let replay: (() -> Void)?
     @Environment(\.dynamicTypeSize) private var dynamicType
+    /// Apple's review prompt (N16b), asked for at most once per version, after a few pictures: `Support`.
+    @Environment(\.requestReview) private var requestReview
 
     var body: some View {
         VStack { Spacer()
@@ -531,5 +537,6 @@ struct WinCard: View {
             .padding(.horizontal, 12).padding(.bottom, 8)
         }
         .transition(.move(edge: .bottom).combined(with: .opacity))
+        .onAppear { if finish { Support.askForRatingIfDue(requestReview) } }
     }
 }
