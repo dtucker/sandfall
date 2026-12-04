@@ -18,9 +18,6 @@ struct SandfallApp: App {
     }
     @State private var app: AppModel = {
         _ = A11y.shared   // starts following the iPhone's accessibility settings
-        // the board's shader is compiled just after the first frame, not before it (launch speed, N17); still well
-        // before anyone can open a level
-        Task { @MainActor in try? await Task.sleep(for: .milliseconds(150)); SandGPU.shared.warmUp() }
         SandfallApp.seedDemoProgress()
         return AppModel(level: SandfallApp.boardLevel)
     }()
@@ -29,6 +26,9 @@ struct SandfallApp: App {
         WindowGroup {
             RootView(app: app, autoplay: Self.args.contains("-autoplay"),
                      still: Self.args.contains("-still"), overlay: Self.args.contains("-overlay"))
+                // the board's shader is compiled just after the first frame, not before it (launch speed, N17);
+                // still well before anyone can open a level
+                .task { try? await Task.sleep(for: .milliseconds(150)); SandGPU.shared.warmUp() }
                 // the widget's tap: that picture's world
                 .onOpenURL { url in
                     guard let n = WidgetFeed.level(from: url), (0..<Game.levelCount).contains(n) else { return }

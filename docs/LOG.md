@@ -810,3 +810,26 @@ Open / next:
   `native/Sandfall/Platform/Support.swift`.
 - CI simulators flake ("Unable to find a device", launch timeouts). If it keeps up, N17 could add a retry per device.
 - Next: N17 polish pass 1.
+
+## 2026-12-04  N17  Polish pass 1  (In progress)
+Done:
+- `docs/AUDIT-N17.md`: every QUALITY.md item with Pass / Fix / Dan / Later and its evidence. Fix list there.
+- Game freezes whenever the app isn't in front (Control Center, a call, the switcher); before, only the sound
+  stopped and the sand kept falling. The open level is kept on the device (`sandfall-local-openLevel`) and comes
+  back if iOS ends the app (`AppModel.reopen`). Scene state restoration was tried first and didn't survive the test.
+- Edge swipe back on the worlds list, galleries and picker (`Platform/EdgeSwipe.swift`).
+- Gallery scrolls by whole rows (the row above yours sits under the header; no half-hidden labels). Tilt badge
+  symbol `angle`. The debug win card no longer shows "Move a pot" behind it (App Store shot).
+- Release builds leave out `autoplay.json`; the widget has its own privacy manifest.
+- Colour patterns repaint at once on a tray that still holds its sand; the poke stick draws a ring under the finger.
+- `AllLevelsTests`: all 2,556 levels built, played a quarter second and drawn at phone and iPad sizes (iPhone 16
+  only, ~7 min). First run: all pass.
+- Launch: was 5.0 s to a responsive title on the CI simulator (`LifecycleTests.testLaunchTime`). The first frame
+  now waits only for the last world's fonts (the other ~100 files register on a background thread) and the Metal
+  shader compiles just after it.
+- CI: one retry on a fresh simulator when a device can't be found, launched or read, or hangs 20 min; screenshot
+  env vars exported (never were).
+Decisions:
+- Pour/tilt wins don't update the widget: a poured picture is whatever the player made; the widget keeps the last
+  finished main picture.
+- QUALITY 2's silent-switch line now says what Dan chose (sound in Silent mode, Sound switch to turn it off).
