@@ -14,6 +14,7 @@ session's closing message (Dan asked for this on 2026-12-02). Tick items off her
 | Review the 36-world sheets | N12's last check: every world's title, gallery and win in the native app | Look over the four "Sandfall worlds" images from the N12 message; name any world that looks off | 2026-12-03 |
 | Share a keepsake video, then add the widget | N14's device checks: the video plays in Messages and saves to Photos; the Home Screen widget shows the latest picture | Finish any level, tap the share button on the win card, send it to yourself and tap Save Video. The widget needs the paid account (App Group), so add it after the Team ID change: long-press the Home Screen, +, Sandfall | 2026-12-03 |
 | Try it on an iPad (optional) | N15's last check: the bigger board, landscape, ⌘ shortcuts (⌘Z ⌘P ⌘R ⌘G ⌘↩) and the pointer outline on jars | If he has an iPad: run from Xcode with the iPad selected, hold ⌘ to see the shortcuts | 2026-12-04 |
+| Look at the new app icon | N16: the Liquid Glass icon (jar of sunset sand on purple) on his Home Screen, in light, dark and tinted | Pull, run from Xcode, look at the Home Screen. To tweak: open native/Sandfall/AppIcon.icon in Icon Composer | 2026-12-04 |
 
 Apple Developer Program (paid): paid on 2026-12-03, enrollment showing "Pending" (Apple says up to 48 h). The Team ID
 and the iCloud + Game Center check wait for it to go active.

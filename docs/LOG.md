@@ -757,3 +757,27 @@ Done:
 - `BonusLookTests`: frames of a tilt pop, the jars at 100/60/30/4/0%, a real pour. Run 47268969741 green (iPhone 16,
   SE); reviewed the strips and the pour level screenshot.
 Open: sounds and the pop feel only checked in tests; Dan to try on his phone.
+
+## 2026-12-04  N16  Glass app icon, launch, App Store art  (Done; icon on device pending)
+Done:
+- Icon: `native/Sandfall/AppIcon.icon` (Icon Composer bundle: icon.json + Assets 1-sand.png, 2-jar.svg, 3-lid.svg),
+  Dan's design: a big jar of sunset sand (pink on top) on a purple gradient, sand in the game's grain shades.
+  Made by `tools/icon/make_icon.py` (also writes a flat preview to native/build/icon/). Glass on the jar and lid;
+  iOS makes the dark, tinted and clear versions from the layers. The old asset-catalog icon (the wrapper's sand
+  close-up) is removed, so `AppIconTests` fails if Xcode ever stops compiling the .icon. XcodeGen types it
+  `wrapper.icon` and actool still compiles it (CFBundleIcons → AppIcon).
+- Launch: kept the plain cream launch colour (LaunchBG); the title's first frame follows the last world, so a
+  plain colour is the calm choice.
+- Gallery fix: finished pour/tilt (round) frames drew nothing since the zoom-clip change (a 999-pt corner radius
+  on `matchedTransitionSource`); round frames now use the default zoom source.
+- `-notips` debug arg; CI sets a 9:41 status bar on every simulator.
+- App Store screenshots: `AppStoreTests` (devices by real screenshot width, ≥1300 px) → CI commits full-size PNGs
+  to `appstore/iPhone16ProMax/` (1320x2868) and `appstore/iPadPro13inchM4/` (2064x2752): title, gallery, belt,
+  Space Dog, slide, win, worlds. Order and notes in `appstore/README.md`. Reviewed both sets.
+Decisions:
+- Plain screenshots, no captions (calm; real screens). Worlds list left out of the iPad upload.
+Open / next:
+- N17 polish: the phone gallery opens scrolled a little, so the top row's labels sit under the header; the win
+  screenshot shows the level's start behind the card ("Move a pot" pill).
+- Dan: see the icon on his phone after the next pull and run; open AppIcon.icon in Icon Composer only to tweak.
+- Next: N16b (rating prompt + Send feedback), which needs the support email.
