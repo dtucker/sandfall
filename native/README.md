@@ -44,3 +44,11 @@ and don't commit it.
 - `project.yml` is the source of truth (XcodeGen). CI (`app.yml`) regenerates `Sandfall.xcodeproj` and commits it.
 - `SandfallKit/` has no UI code and builds on Linux (`engine.yml`).
 - `ci/sims.py` makes the four screenshot simulators; `ci/fetchshots.sh <run>` pulls screenshots from a run's log.
+
+## The app icon (Icon Composer)
+
+`Sandfall/AppIcon.icon` is the Liquid Glass icon: a big jar of sunset sand on purple, in three layers (sand, glass
+jar, lid) over a purple gradient. `tools/icon/make_icon.py` makes it; Xcode builds the dark, tinted and clear
+versions from the layers. To look at it or adjust it: open `native/Sandfall/AppIcon.icon` in Icon Composer
+(Xcode > Open Developer Tool > Icon Composer), check Default, Dark and Tinted at the top, tweak glass or shadow on
+each group if you like, and save. Tell Claude what you changed so the script can match it.
