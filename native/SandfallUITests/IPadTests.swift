@@ -1,7 +1,7 @@
 import XCTest
 
 /// N15: the iPad. Landscape screens (title, gallery, a level, pause, the win card) and the hardware keyboard:
-/// Esc pauses, ⌘G goes back to the gallery. Skipped on iPhone.
+/// ⌘P pauses, ⌘G goes back to the gallery. Skipped on iPhone.
 final class IPadTests: XCTestCase {
     override func setUp() { continueAfterFailure = true }
     override func tearDown() { XCUIDevice.shared.orientation = .portrait }
@@ -28,11 +28,11 @@ final class IPadTests: XCTestCase {
         Thread.sleep(forTimeInterval: 1.2)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "land-level", in: self)
 
-        // Esc pauses; the sheet shows every button
-        app.typeKey(XCUIKeyboardKey.escape, modifierFlags: [])
+        // ⌘P pauses; the sheet shows every button
+        app.typeKey("p", modifierFlags: .command)
         if !app.buttons["Resume"].waitForExistence(timeout: 5) {
-            ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "dbg-esc", in: self)
-            XCTFail("Esc pauses")
+            ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "dbg-pause", in: self)
+            XCTFail("⌘P pauses")
             app.buttons["Pause"].tap()
         }
         XCTAssertTrue(app.buttons["Resume"].waitForExistence(timeout: 5), "paused")

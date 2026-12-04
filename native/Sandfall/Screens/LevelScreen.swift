@@ -331,13 +331,13 @@ struct TipCard: View {
     }
 }
 
-/// On iPhone a sheet that rises to half the screen (swipe up for all of it); on iPad (regular width) a form sheet
-/// as tall as its content, so nothing is cut off below the fold (N15).
+/// On iPhone a sheet that rises to half the screen (swipe up for all of it); on iPad (regular width) a standard
+/// form sheet, tall enough for every button in either orientation (N15).
 struct SheetFit: ViewModifier {
     @Environment(\.horizontalSizeClass) private var size
     func body(content: Content) -> some View {
         if size == .regular {
-            content.frame(idealHeight: 470).presentationSizing(.form.fitted(horizontal: false, vertical: true))
+            content.presentationSizing(.form)
         } else {
             content.presentationDetents([.medium, .large])
         }
