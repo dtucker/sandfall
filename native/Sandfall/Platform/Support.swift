@@ -55,6 +55,12 @@ enum Support {
 
     // MARK: - the rating ask
 
+    /// How many times this run has handed over to Apple's prompt. UI tests read it (`RatingAskMarker`), because
+    /// XCUITest can't reliably see the prompt itself: iOS draws it in another process.
+    @MainActor @Observable final class Counter { var value = 0 }
+    static let askCount = Counter()
+    private static var asks: Int { get { askCount.value } set { askCount.value = newValue } }
+
     /// On a win card: if the player has finished enough pictures and this version hasn't asked yet, waits a moment
     /// (so the card settles first) and hands over to Apple's own prompt. iOS decides whether it actually shows.
     static func askForRatingIfDue(_ request: RequestReviewAction) {
@@ -66,6 +72,7 @@ enum Support {
             let version = SettingsSheet.version
             guard SaveStore.shared.progress.shouldAskForRating(version: version) else { return }
             SaveStore.shared.update { $0.markRatingAsked(version: version) }
+            asks += 1
             request()
         }
     }
@@ -143,5 +150,19 @@ struct FeedbackSection: View {
     private func copy(_ email: String) {
         UIPasteboard.general.string = email
         copied = true
+    }
+}
+
+/// Debug builds with `-ratingTest`: an invisible element whose identifier says how many asks this run has made.
+struct RatingAskMarker: View {
+    var body: some View {
+        #if DEBUG
+        if SandfallApp.args.contains("-ratingTest") {
+            Color.clear.frame(width: 1, height: 1)
+                .accessibilityElement()
+                .accessibilityIdentifier("rating-asks-\(Support.askCount.value)")
+                .accessibilityLabel("rating asks \(Support.askCount.value)")
+        }
+        #endif
     }
 }

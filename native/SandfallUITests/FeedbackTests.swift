@@ -9,35 +9,34 @@ final class FeedbackTests: XCTestCase {
     @MainActor
     func testRatingAskWaitsForEightPictures() {
         let app = XCUIApplication()
-        // 7 finished: a win card, and no prompt
+        let any = app.descendants(matching: .any)
+        // 7 finished: a win card, and no ask
         app.launchArguments = ["-fresh", "-ratingTest", "-done", "0-6", "-board", "14", "-still", "-win"]
         app.launch()
         XCTAssertTrue(app.buttons["Next level"].waitForExistence(timeout: 20), "win card")
-        Thread.sleep(forTimeInterval: 8)
-        XCTAssertFalse(notNow(app).exists, "no prompt before 8 pictures")
+        Thread.sleep(forTimeInterval: 4)
+        XCTAssertTrue(any["rating-asks-0"].exists, "no ask before 8 pictures")
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "rating-not-yet", in: self)
         app.terminate()
 
-        // 8 finished: the prompt comes up a moment after the card
+        // 8 finished: the app hands over to Apple's prompt a moment after the card
         app.launchArguments = ["-fresh", "-ratingTest", "-done", "0-7", "-board", "14", "-still", "-win"]
         app.launch()
         XCTAssertTrue(app.buttons["Next level"].waitForExistence(timeout: 20), "win card")
-        // iOS draws the prompt out of process, and slowly on a busy simulator (seen at 5+ s on the SE)
+        XCTAssertTrue(any["rating-asks-1"].waitForExistence(timeout: 10), "asked at 8 pictures")
+        // iOS draws the prompt itself, sometimes several seconds later on a busy simulator
         let button = notNow(app)
-        let shown = button.waitForExistence(timeout: 20)
+        let shown = button.waitForExistence(timeout: 15)
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "rating-ask", in: self)
-        XCTAssertTrue(shown, "rating prompt at 8 pictures")
-        if shown {
-            button.tap()
-            XCTAssertTrue(button.waitForNonExistence(timeout: 10), "prompt dismissed")
-        }
+        if shown { button.tap(); _ = button.waitForNonExistence(timeout: 10) }
 
         // the same version again (Replay brings the card back): no second ask
         app.buttons["Replay"].tap()
         XCTAssertTrue(app.buttons["Next level"].waitForExistence(timeout: 20), "win card again")
-        Thread.sleep(forTimeInterval: 8)
-        XCTAssertFalse(notNow(app).exists, "asked once per version")
+        Thread.sleep(forTimeInterval: 4)
+        XCTAssertTrue(any["rating-asks-1"].exists, "asked once per version")
+        XCTAssertFalse(any["rating-asks-2"].exists, "asked once per version")
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "rating-once", in: self)
     }
 
@@ -63,10 +62,12 @@ final class FeedbackTests: XCTestCase {
         XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10))
         app.buttons["Settings"].tap()
         let feedback = any["setting-feedback"]
-        // the lower rows: scroll until they're on screen
-        for _ in 0..<4 where !feedback.isHittable { app.swipeUp() }
+        // the lower rows: scroll the form (not the gallery behind an iPad's sheet) until they're on screen
+        XCTAssertTrue(any["setting-sound"].waitForExistence(timeout: 10), "settings form")
+        let rate = any["setting-rate"]
+        for _ in 0..<6 where !(rate.exists && rate.isHittable) { app.collectionViews.firstMatch.swipeUp() }
         XCTAssertTrue(feedback.waitForExistence(timeout: 10), "Send feedback row")
-        XCTAssertTrue(any["setting-rate"].exists, "Rate Sandfall row")
+        XCTAssertTrue(rate.exists, "Rate Sandfall row")
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "settings-feedback", in: self)
         // the simulator has no Mail account: the mailto link opens nothing, so the address is copied instead

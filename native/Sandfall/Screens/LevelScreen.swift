@@ -537,6 +537,7 @@ struct WinCard: View {
             .padding(.horizontal, 12).padding(.bottom, 8)
         }
         .transition(.move(edge: .bottom).combined(with: .opacity))
+        .overlay(alignment: .topLeading) { RatingAskMarker() }
         .onAppear { if finish { Support.askForRatingIfDue(requestReview) } }
     }
 }
