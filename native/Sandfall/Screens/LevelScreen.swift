@@ -338,9 +338,11 @@ struct PauseSheet: View {
     @Environment(\.dismiss) private var dismiss
     @State private var howTo = false
     @State private var settings = false
-    /// The buttons' height: the sheet rises exactly that far on every device, so nothing is cut off (N15). With
-    /// very large text it is taller than the screen and the sheet opens full height and scrolls.
-    @State private var contentH = 460.0
+    /// How far the sheet rises: tall enough for the heading and all five buttons, growing with the text size, so
+    /// nothing is cut off on any device (N15). A fixed number, not a measurement: measuring the content and resizing
+    /// the sheet to it fed back into itself and hung the UI tests. With very large text it opens full height and
+    /// scrolls.
+    @ScaledMetric(relativeTo: .body) private var sheetH = 470.0
 
     var body: some View {
         ScrollView { VStack(alignment: .leading, spacing: 12) {
@@ -357,10 +359,9 @@ struct PauseSheet: View {
         }
         .controlSize(.large)
         .padding(24)
-        .padding(.top, 8)
-        .onGeometryChange(for: Double.self) { $0.size.height } action: { contentH = $0 } }
+        .padding(.top, 8) }
         .scrollBounceBehavior(.basedOnSize)
-        .presentationDetents([.height(contentH), .large])
+        .presentationDetents([.height(sheetH), .large])
         .sheet(isPresented: $howTo) {
             let h = LevelScreen.howTo[mode]!
             VStack(alignment: .leading, spacing: 14) {
