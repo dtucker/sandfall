@@ -242,7 +242,7 @@ final class BonusMotion: SandSource, TouchTarget {
     func select(_ c: Int) {
         guard case .pour(let b) = kind else { return }
         status.moved = true
-        b.select(c); tool = .pour; Sound.shared.tick(); Haptics.shared.play(.tick)
+        b.select(c); Sound.shared.tick(); Haptics.shared.play(.tick)
     }
     func finishPour() { if case .pour(let b) = kind { b.finish() } }
     func sendBack() { if case .tilt(let b) = kind { b.sendBack(); Sound.shared.blocked() } }
