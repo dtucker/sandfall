@@ -31,7 +31,7 @@ struct BoardChrome {
             while x < L.picX + L.P - 4 { slots.addRect(CGRect(x: x, y: L.drainY - 1, width: 4, height: 3)); x += 10 }
             g.fill(slots, with: .color(cv("yellow")))
         }
-        if b.level.mode == .belt { drawBelt(&g) } else { drawTray(&g); if b.sandHeld { drawHeldPill(&g) } }
+        if b.level.mode == .belt { drawBelt(&g) } else { drawTray(&g); if b.sandHeld && !LevelScreen.showWin { drawHeldPill(&g) } }   // no "move a pot" behind a (debug) win card
         drawCompleting(&g)
         drawParticles(&g)
         for s in motion.sparks {

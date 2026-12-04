@@ -84,6 +84,8 @@ targets:
         # paid account exists): set CODE_SIGN_ENTITLEMENTS for Debug too, so both builds match.
         Release:
           CODE_SIGN_ENTITLEMENTS: Sandfall/Sandfall.entitlements
+          # debug-only data (the golden bot's moves for -autoplay) stays out of TestFlight and App Store builds
+          EXCLUDED_SOURCE_FILE_NAMES: autoplay.json
   SandfallWidget:
     type: app-extension
     platform: iOS

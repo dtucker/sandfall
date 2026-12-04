@@ -13,6 +13,11 @@ struct GalleryScreen: View {
     @State private var locked: Int?
     @Environment(\.dynamicTypeSize) private var dynamicType
 
+    /// The first picture of the row above `n`'s row (or the first row): where the wall scrolls to.
+    static func rowAbove(_ n: Int, first: Int, cols: Int) -> Int {
+        first + max((n - first) / cols - 1, 0) * cols
+    }
+
     var body: some View {
         let theme = GameData.shared.themes[world], p = app.progress
         let first = world * Game.levelsPerWorld
@@ -30,18 +35,21 @@ struct GalleryScreen: View {
                         }
                     }
                     .padding(.horizontal, 18)
-                    .padding(.top, 14)
+                    .padding(.top, 4)
                     gate(theme: theme, progress: p)
                         .padding(.horizontal, 18).padding(.top, 26).padding(.bottom, 24)
                 }
                 .scrollIndicators(.hidden)
-                .onAppear { Task { @MainActor in scroll.scrollTo(here, anchor: UnitPoint(x: 0.5, y: 0.45)) } }   // after the grid has laid out
+                .contentMargins(.top, 10, for: .scrollContent)
+                // whole rows only: the row above the picture you're on sits right under the header (centring the
+                // picture left a row half under it). After the grid has laid out.
+                .onAppear { Task { @MainActor in scroll.scrollTo(Self.rowAbove(here, first: first, cols: cols), anchor: .top) } }
                 // Next level inside the open level: move the wall behind it, at once, so closing zooms back into the
                 // right frame without the gallery sliding during the zoom
                 .onChange(of: app.scrollTarget) { _, n in
                     guard let n else { return }
                     var t = Transaction(); t.disablesAnimations = true
-                    withTransaction(t) { scroll.scrollTo(n, anchor: UnitPoint(x: 0.5, y: 0.45)) }
+                    withTransaction(t) { scroll.scrollTo(Self.rowAbove(n, first: first, cols: cols), anchor: .top) }
                 }
             }
             .safeAreaInset(edge: .top, spacing: 0) { header(theme: theme, progress: p, width: geo.size.width) }
@@ -115,7 +123,7 @@ struct GalleryScreen: View {
                 HStack(spacing: 5) {
                     Text("\(i + 1)").monospacedDigit()
                     if bonus {
-                        Image(systemName: level.mode == .pour ? "line.3.horizontal.decrease" : "level")
+                        Image(systemName: level.mode == .pour ? "line.3.horizontal.decrease" : "angle")
                             .imageScale(.small)
                         Text(level.mode == .pour ? "POUR" : "TILT")
                             .font(theme.label(size: 9, relativeTo: .caption2)).tracking(theme.tracking("l-track", size: 9))
@@ -266,7 +274,7 @@ struct Legend: View {
         Label { Text("Play next") } icon: { RoundedRectangle(cornerRadius: 2).strokeBorder(theme.accent, lineWidth: 2).frame(width: 12, height: 12) }
         Label("Locked", systemImage: "lock")
         if modes.contains(.pour) { Label("Pour", systemImage: "line.3.horizontal.decrease") }
-        if modes.contains(.tilt) { Label("Tilt", systemImage: "level") }
+        if modes.contains(.tilt) { Label("Tilt", systemImage: "angle") }
     }
 }
 

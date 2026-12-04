@@ -45,6 +45,15 @@ final class AppModel {
         playing = n
     }
 
+    /// After iOS ended the app in the background: back into the level that was open, over its world's gallery
+    /// (it starts again from the beginning: a board mid-play isn't saved).
+    func reopen(_ n: Int) {
+        guard playing == nil, (0..<Game.levelCount).contains(n), progress.isOpen(n) || progress.isDone(n) else { return }
+        path = [.worlds, .gallery(Game.place(of: n).world)]
+        lastPlayed = n
+        playing = n
+    }
+
     /// From a level back to its world's gallery: the cover zooms back into the level's frame.
     func toGallery() {
         let w = Game.place(of: playing ?? lastPlayed).world
@@ -98,6 +107,9 @@ struct RootView: View {
     @State var app: AppModel
     var autoplay = false, still = false, overlay = false
     @Namespace private var zoom
+    /// The level open when the app last went to the background; iOS keeps it with the scene, so if it ends the app
+    /// there, the level comes back (and a swipe-away in the app switcher forgets it, as iOS intends).
+    @SceneStorage("sandfall.openLevel") private var openLevel = -1
 
     var body: some View {
         NavigationStack(path: $app.path) {
@@ -122,6 +134,14 @@ struct RootView: View {
             .modifier(ZoomUnlessReduced(id: app.lastPlayed, zoom: zoom))
             // drags on the board are moves, never a dismissal
             .interactiveDismissDisabled()
+        }
+        .onChange(of: app.playing, initial: false) { _, n in openLevel = n ?? -1 }
+        .onAppear {
+            // not when a launch argument picked the level, nor in UI tests unless they're testing this
+            let args = SandfallApp.args
+            guard SandfallApp.boardLevel == nil, !args.contains("-fresh") || args.contains("-reopenTest"),
+                  openLevel >= 0 else { return }
+            app.reopen(openLevel)
         }
     }
 }

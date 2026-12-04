@@ -108,8 +108,9 @@ struct MainLevelScreen: View {
             }
         }
         .preferredColorScheme(theme.colorScheme)
-        .onChange(of: pause) { _, p in motion.paused = p }
-        .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
+        // frozen while paused, and whenever the app isn't in front (Control Center, a call, the app switcher)
+        .onChange(of: pause) { _, p in motion.paused = p || phase != .active }
+        .onChange(of: phase) { _, p in motion.paused = pause || p != .active }
         .onChange(of: motion.status.won) { _, w in
             guard w else { return }
             app.won(level.n, stars: stars)
@@ -189,8 +190,9 @@ struct BonusLevelScreen: View {
             }
         }
         .preferredColorScheme(theme.colorScheme)
-        .onChange(of: pause) { _, p in motion.paused = p }
-        .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
+        // frozen while paused, and whenever the app isn't in front (Control Center, a call, the app switcher)
+        .onChange(of: pause) { _, p in motion.paused = p || phase != .active }
+        .onChange(of: phase) { _, p in motion.paused = pause || p != .active }
         .onChange(of: motion.status.won) { _, w in if w, let s = bonusStars { app.won(motion.n, stars: s) } }
         .onAppear { if !still && !LevelScreen.noTips, let t = LevelScreen.tip(for: level.mode), LevelScreen.firstTime(t.key) { tip = t.text } }
     }

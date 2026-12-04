@@ -57,20 +57,47 @@ jobs:
           set -o pipefail
           mkdir -p ../screenshots
           fail=0
+          # one device's tests; the full output goes to ../dev.log, the summary to the log
+          run_tests() {
+            # at most 20 minutes a try: a simulator that hangs (seen on the Pro Max, "Timed out while loading
+            # Accessibility") fails that try instead of eating the whole run
+            perl -e 'alarm shift; exec @ARGV' 1200 xcodebuild test-without-building -project Sandfall.xcodeproj -scheme Sandfall $ONLY \
+              -destination "id=$1" -derivedDataPath ../build -resultBundlePath "../results/$short.xcresult" \
+              CODE_SIGNING_ALLOWED=NO > ../dev.log 2>&1
+            local rc=$?; LAST_RC=$rc   # 142 = the 20-minute alarm
+            grep -E "Test (Case|case|Suite)|Executed|error:|failed|passed" ../dev.log | tail -300
+            return $rc
+          }
+          ONLY=""; for t in ${{ inputs.only }}; do ONLY="$ONLY -only-testing:$t"; done
+          export TEST_RUNNER_SCREENSHOT_DIR="$PWD/../screenshots"
           while IFS=$'\t' read -r name udid; do
             short=$(echo "$name" | tr -cd 'A-Za-z0-9')
+            export TEST_RUNNER_SCREENSHOT_DEVICE="$short"
             echo "::group::$name"
             # a clean status bar for screenshots (9:41, full battery and signal)
-            xcrun simctl boot "$udid" 2>/dev/null || true
-            xcrun simctl status_bar "$udid" override --time 9:41 --batteryState charged --batteryLevel 100 \
-              --wifiBars 3 --cellularMode active --cellularBars 4 --operatorName '' 2>/dev/null || true
-            TEST_RUNNER_SCREENSHOT_DIR="$PWD/../screenshots" TEST_RUNNER_SCREENSHOT_DEVICE="$short" \
-            ONLY=""; for t in ${{ inputs.only }}; do ONLY="$ONLY -only-testing:$t"; done
-            # at most 25 minutes per device: a simulator that hangs (seen on the Pro Max, "Timed out while loading
-            # Accessibility") fails that device instead of eating the whole run
-            perl -e 'alarm shift; exec @ARGV' 1500 xcodebuild test-without-building -project Sandfall.xcodeproj -scheme Sandfall $ONLY \
-              -destination "id=$udid" -derivedDataPath ../build -resultBundlePath "../results/$short.xcresult" \
-              CODE_SIGNING_ALLOWED=NO | grep -E "Test (Case|case|Suite)|Executed|error:|failed|passed" | tail -300 || fail=1
+            prep() {
+              xcrun simctl boot "$1" 2>/dev/null || true
+              xcrun simctl status_bar "$1" override --time 9:41 --batteryState charged --batteryLevel 100 \
+                --wifiBars 3 --cellularMode active --cellularBars 4 --operatorName '' 2>/dev/null || true
+            }
+            prep "$udid"
+            if ! run_tests "$udid"; then
+              # CI simulators sometimes can't be found, launched or read; that isn't a test failure: one more try
+              # on a fresh simulator of the same model. Real failures are not retried.
+              if grep -qE "Unable to find a device|Timed out while launching|Failed to launch|Timed out while loading Accessibility|signal 19" ../dev.log \
+                 || [ "$LAST_RC" = 142 ] || ! grep -q "Test Case" ../dev.log; then
+                echo "::warning::$name: simulator trouble, trying once more on a new simulator"
+                xcrun simctl shutdown "$udid" 2>/dev/null || true
+                rt=$(xcrun simctl list -j devices | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print(next(k for k,v in d.items() for x in v if x['udid']=='$udid'))")
+                type=$(xcrun simctl list -j devices | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print(next(x['deviceTypeIdentifier'] for v in d.values() for x in v if x['udid']=='$udid'))")
+                fresh=$(xcrun simctl create "$name (retry)" "$type" "$rt")
+                prep "$fresh"
+                rm -rf "../results/$short.xcresult"
+                run_tests "$fresh" || fail=1
+              else
+                fail=1
+              fi
+            fi
             echo "::endgroup::"
           done < ../sims.txt
           # Fallback: screenshots the test runner didn't write itself come out of the result bundles' attachments
