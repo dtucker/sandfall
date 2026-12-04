@@ -837,6 +837,8 @@ Decisions:
   47374283153 (iPhone 16 + iPad 11": reopen after termination, Screens, Accessibility, Bonus green; iPad 11" passed
   on its retry). Reviewed: gallery by whole rows, tilt mark, worlds list and picker in other worlds' typefaces (fonts
   loaded in the background show correctly), reopened level, iPad 11" gallery and level.
+- Final run 47390411118: SE all LifecycleTests green (reopen, edge swipe, launch); iPhone 16 AllLevelsTests green, then
+  its simulator hung and the retry ran LifecycleTests green.
 - Launch on the CI simulator: 5.06 s -> 4.27 s (iPhone 16), 3.90 s (iPad 11"). A baseline only; Dan's phone gives
   the real number.
 - QUALITY.md: 9 more boxes ticked with evidence; every open box has its reason in AUDIT-N17.md.
