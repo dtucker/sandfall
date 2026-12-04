@@ -713,3 +713,18 @@ Open / next:
 - Later (N17): bonus-level keepsakes and widget updates; maybe show jars filling in the video.
 - Next: N15 (iPad layout, keyboard, pointer).
 Needs from Dan: try sharing a video from a win card; add the widget once the paid account is active.
+
+## 2026-12-04  N15  iPad layout, keyboard, pointer  (In progress)
+Done:
+- Board grows on iPad: `BoardLayout(maxW:)` (default 720, the web's cap; the app passes `BoardScene.maxBoard`
+  1100), and bonus boards too. Phones never reach 720, so their layouts are unchanged.
+- Tip and win cards at most 560 wide, centred; pause sheet is a fitted form sheet on regular width (was cut off).
+- Landscape title on iPad: poster fills the left half, words centred on the right. Gallery: 8 columns past 1200 pt.
+- Keyboard (`Screens/KeyCommands.swift`): menu commands fed by the level on screen (`focusedSceneValue`):
+  ⌘Z undo, Esc pause, ⌘R restart, ⌘↩ next level, ⌘G gallery; Return = Next level on the win card and Continue on
+  the title. They show in the iPad menu bar and the ⌘-hold list.
+- Pointer: buttons, frames and cards lift (`PressStyle` hover effect); on the board a soft outline marks the jar
+  or pot a click would move (`BoardMotion.hover`, `BoardChrome.drawHover`).
+- `IPadTests` (UI, iPad only): landscape title, gallery, level, pause, win, blocks, bonus; Return, Esc and ⌘G.
+Open / next:
+- CI run and review of portrait + landscape iPad shots.

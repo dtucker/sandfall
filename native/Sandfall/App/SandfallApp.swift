@@ -34,6 +34,7 @@ struct SandfallApp: App {
                     app.openGallery(Game.place(of: n).world)
                 }
         }
+        .commands { LevelCommands() }
         .onChange(of: phase, initial: true) { _, p in
             guard p == .active else { return }
             // signs in once; then tells Game Center what's done (pictures finished in the web or wrapper app count too)

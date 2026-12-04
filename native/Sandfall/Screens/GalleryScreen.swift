@@ -20,7 +20,7 @@ struct GalleryScreen: View {
         let nextUp = levels.first { p.isOpen($0) && !p.isDone($0) && !GameProgress.isSide($0) }
         let here = Game.place(of: app.lastPlayed).world == world ? app.lastPlayed : (nextUp ?? first)
         GeometryReader { geo in
-            let cols = geo.size.width > 900 ? 6 : geo.size.width > 600 ? 5 : dynamicType.isAccessibilitySize ? 2 : 3
+            let cols = geo.size.width > 1200 ? 8 : geo.size.width > 900 ? 6 : geo.size.width > 600 ? 5 : dynamicType.isAccessibilitySize ? 2 : 3
             ScrollViewReader { scroll in
                 ScrollView {
                     LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 14, alignment: .top), count: cols), spacing: 18) {

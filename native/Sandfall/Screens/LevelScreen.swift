@@ -26,6 +26,10 @@ struct LevelScreen: View {
         }
     }
 
+    /// Cards over the board (tips, the win card) are never wider than this: on iPad they sit centred instead of
+    /// stretching edge to edge (N15).
+    static let cardWidth = 560.0
+
     /// Debug `-win`: show the win card over the level as it starts (theme screenshots, N12).
     static let showWin = SandfallApp.args.contains("-win")
 
@@ -91,6 +95,11 @@ struct MainLevelScreen: View {
         .sheet(isPresented: $pause) {
             PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.toGallery() })
         }
+        .focusedSceneValue(\.levelActions, LevelActions(
+            undo: motion.status.canUndo ? { motion.undo() } : nil,
+            restart: { pause = false; restart() }, pause: { pause.toggle() },
+            gallery: { pause = false; app.toGallery() },
+            next: motion.status.won ? { app.next(after: level.n) } : nil))
         .preferredColorScheme(theme.colorScheme)
         .onChange(of: pause) { _, p in motion.paused = p }
         .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
@@ -163,6 +172,10 @@ struct BonusLevelScreen: View {
         .sheet(isPresented: $pause) {
             PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.toGallery() })
         }
+        .focusedSceneValue(\.levelActions, LevelActions(
+            undo: nil, restart: { pause = false; restart() }, pause: { pause.toggle() },
+            gallery: { pause = false; app.toGallery() },
+            next: motion.status.won && bonusStars != nil ? { app.next(after: motion.n) } : nil))
         .preferredColorScheme(theme.colorScheme)
         .onChange(of: pause) { _, p in motion.paused = p }
         .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
@@ -304,7 +317,21 @@ struct TipCard: View {
         }
         .padding(14)
         .glassEffect(in: RoundedRectangle(cornerRadius: 18))
+        .frame(maxWidth: LevelScreen.cardWidth)
         .padding(.horizontal, 12)
+    }
+}
+
+/// On iPhone a sheet that rises to half the screen (swipe up for all of it); on iPad (regular width) a form sheet
+/// as tall as its content, so nothing is cut off below the fold (N15).
+struct SheetFit: ViewModifier {
+    @Environment(\.horizontalSizeClass) private var size
+    func body(content: Content) -> some View {
+        if size == .regular {
+            content.frame(idealHeight: 470).presentationSizing(.form.fitted(horizontal: false, vertical: true))
+        } else {
+            content.presentationDetents([.medium, .large])
+        }
     }
 }
 
@@ -332,7 +359,7 @@ struct PauseSheet: View {
         .controlSize(.large)
         .padding(24) }
         .scrollBounceBehavior(.basedOnSize)
-        .presentationDetents([.medium, .large])
+        .modifier(SheetFit())
         .sheet(isPresented: $howTo) {
             let h = LevelScreen.howTo[mode]!
             VStack(alignment: .leading, spacing: 14) {
@@ -442,6 +469,7 @@ struct WinCard: View {
                     .fixedSize(horizontal: false, vertical: true)
                 Button(action: next) { Text(nextTitle).frame(maxWidth: .infinity) }
                     .buttonStyle(.glassProminent).tint(theme.accent).controlSize(.large)
+                    .keyboardShortcut(.defaultAction)
                     .accessibilityIdentifier("next")
                 // side by side, or one under another at the accessibility text sizes
                 (dynamicType.isAccessibilitySize ? AnyLayout(VStackLayout(spacing: 10)) : AnyLayout(HStackLayout(spacing: 10))) {
@@ -464,6 +492,7 @@ struct WinCard: View {
             .padding(22)
             // tinted with the world's surface, so its words read on any picture (dark worlds over bright sand too)
             .glassEffect(.regular.tint(theme.surface.opacity(0.85)), in: RoundedRectangle(cornerRadius: 30))
+            .frame(maxWidth: LevelScreen.cardWidth)
             .padding(.horizontal, 12).padding(.bottom, 8)
         }
         .transition(.move(edge: .bottom).combined(with: .opacity))

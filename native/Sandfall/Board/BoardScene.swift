@@ -45,8 +45,11 @@ final class BoardScene {
 
     var mode: Mode { board.level.mode }
 
+    /// The widest a board gets. Phones never reach the web's 720; on iPad the board grows to fill the room (N15).
+    nonisolated static let maxBoard = 1100.0
+
     func layout(width: Double, height: Double) -> BoardLayout {
-        BoardLayout(level: board.level, engine: engine, availW: width, availH: height)
+        BoardLayout(level: board.level, engine: engine, availW: width, availH: height, maxW: Self.maxBoard)
     }
 
     /// The web's `drawSandImage` for plain sand: each grain in its colour's shade, floor cells in the theme's wall

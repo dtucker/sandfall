@@ -325,14 +325,11 @@ final class BoardMotion: SandSource, TouchTarget {
     /// A finger came down at p (board points).
     func touchDown(_ p: CGPoint) {
         guard let L, !board.finishing else { return }
+        hover = nil
         if board.level.mode == .belt {
-            for q in board.queues.indices where !board.queues[q].isEmpty {
-                let j = board.queues[q][0], w = L.jarBox(j.type, engine: e).w
-                if abs(p.x - L.qX(q)) <= max(L.jw * 0.65, w / 2 + 4) && p.y >= L.qTop - 8 && p.y <= L.qTop + L.jh + 8 {
-                    if board.place(q) { Sound.shared.clink(); Haptics.shared.play(.light); noteAction() }
-                    else { railFlash = 0.45; Sound.shared.blocked(); Haptics.shared.play(.warn) }
-                    return
-                }
+            if let q = lineAt(p, L) {
+                if board.place(q) { Sound.shared.clink(); Haptics.shared.play(.light); noteAction() }
+                else { railFlash = 0.45; Sound.shared.blocked(); Haptics.shared.play(.warn) }
             }
             return
         }
@@ -361,6 +358,33 @@ final class BoardMotion: SandSource, TouchTarget {
         if d.moved && board.pieces.contains(where: { $0 === d.piece }) { landing = d.piece }
         d.end()
         drag = nil
+    }
+
+    /// The line whose front jar is under a point (belt levels).
+    private func lineAt(_ p: CGPoint, _ L: BoardLayout) -> Int? {
+        for q in board.queues.indices where !board.queues[q].isEmpty {
+            let j = board.queues[q][0], w = L.jarBox(j.type, engine: e).w
+            if abs(p.x - L.qX(q)) <= max(L.jw * 0.65, w / 2 + 4) && p.y >= L.qTop - 8 && p.y <= L.qTop + L.jh + 8 { return q }
+        }
+        return nil
+    }
+
+    // MARK: pointer (iPad trackpad and mouse, N15)
+
+    enum Hover: Equatable {
+        case line(Int)
+        case piece(ObjectIdentifier)
+    }
+    /// What the pointer is over and could be tapped or dragged: outlined softly by the chrome.
+    private(set) var hover: Hover?
+
+    func hover(at p: CGPoint?) {
+        guard let p, let L, drag == nil, !touching, !board.finishing, !status.won else { hover = nil; return }
+        if board.level.mode == .belt {
+            hover = lineAt(p, L).map { .line($0) }
+        } else if p.y >= L.picY + L.P + 4, let q = pieceAt(p, L) {
+            hover = .piece(ObjectIdentifier(q))
+        } else { hover = nil }
     }
 
     /// The piece under a point, or the nearest one within a third of a cell (`pieceAt`).

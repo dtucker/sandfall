@@ -5,7 +5,7 @@ import Foundation
 /// renderer and the touch code share one source of truth and the tests run on Linux.
 public struct BoardLayout: Sendable, Equatable {
     public let mode: Mode
-    /// Board width and height. The board is never wider than 720 and shrinks (narrower, centred) when the room is
+    /// Board width and height. The board is never wider than `maxW` (720, the web's cap; the iPad passes more) and shrinks (narrower, centred) when the room is
     /// too short even with the jars squashed to 85%.
     public let W: Double, H: Double
     /// How much the jar area was squashed to fit (0.85...1).
@@ -32,16 +32,21 @@ public struct BoardLayout: Sendable, Equatable {
     public static let QS = 0.72
     static let KMIN = 0.85
 
-    public init(level: Level, engine e: EngineConstants, availW: Double, availH: Double) {
+    public init(level: Level, engine e: EngineConstants, availW: Double, availH: Double, maxW: Double = 720) {
         let spec = Spec(level: level, engine: e)
         let num = { (v: Double, d: Double) in v > 0 ? v : d }
         let aw = num(availW, 360), ah = num(availH, 600)
-        var W = (min(aw, 720)).rounded(.down), k = 1.0
+        var W = (min(aw, maxW)).rounded(.down), k = 1.0
         let fit = { (W: Double, k: Double) in spec.dims(W, k).H <= ah + 0.5 }
         if !fit(W, 1) {
             let h1 = spec.dims(W, 1), h0 = spec.dims(W, Self.KMIN)
             k = h1.H == h0.H ? 1 : max(Self.KMIN, 1 - (1 - Self.KMIN) * (h1.H - ah) / (h1.H - h0.H))
-            if !fit(W, k) { k = Self.KMIN; while W > 200 && !fit(W, k) { W -= 2 } }
+            if !fit(W, k) {
+                k = Self.KMIN
+                // big rooms (iPad) step faster, then finish in 2-pt steps as the web does
+                while W > 240 && !fit(W - 40, k) { W -= 40 }
+                while W > 200 && !fit(W, k) { W -= 2 }
+            }
         }
         W = max(200, W)
         let d = spec.dims(W, k)

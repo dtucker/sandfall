@@ -105,6 +105,8 @@ struct ThemeButton: View {
 struct PressStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
+            // a trackpad or mouse pointer lifts what it's over (iPad, N15)
+            .hoverEffect(.lift)
             .scaleEffect(configuration.isPressed ? 0.97 : 1)
             .opacity(configuration.isPressed ? 0.85 : 1)
             .animation(.spring(duration: 0.2), value: configuration.isPressed)

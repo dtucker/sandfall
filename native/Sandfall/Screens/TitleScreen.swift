@@ -16,6 +16,49 @@ struct TitleScreen: View {
         let w = app.lastWorld, theme = GameData.shared.themes[w], p = app.progress
         let started = p.totals.pictures > 0
         GeometryReader { geo in
+            if geo.size.width > 900 && geo.size.width > geo.size.height * 1.15 {
+                landscape(geo: geo, theme: theme, progress: p, started: started)
+            } else {
+                portrait(geo: geo, theme: theme, progress: p, started: started)
+            }
+        }
+        .toolbar(.hidden, for: .navigationBar)
+        .preferredColorScheme(theme.colorScheme)
+    }
+
+    /// iPad on its side (N15): the poster fills the left half, top to bottom; the words sit centred on the right.
+    @ViewBuilder
+    private func landscape(geo: GeometryProxy, theme: WorldTheme, progress p: GameProgress, started: Bool) -> some View {
+        let w = theme.world, ins = geo.safeAreaInsets
+        let posterW = (geo.size.width + ins.leading + ins.trailing) * 0.5, fullH = geo.size.height + ins.top + ins.bottom
+        HStack(spacing: 0) {
+            // flexible in height, so it runs under the status bar and the home indicator
+            Group {
+                if let img = Thumbs.poster(world: w, width: posterW, height: fullH, scale: scale) {
+                    img.resizable().aspectRatio(contentMode: .fill)
+                } else { Color.clear }
+            }
+            .frame(width: posterW - ins.leading)
+            .frame(maxHeight: .infinity)
+            .clipped()
+            .ignoresSafeArea(edges: [.top, .bottom, .leading])
+            .accessibilityHidden(true)
+            ScrollView {
+                words(theme: theme, progress: p, started: started, width: 560)
+                    .frame(maxWidth: 480, alignment: .leading)
+                    .padding(.horizontal, 56)
+                    .frame(minHeight: geo.size.height)
+            }
+            .scrollBounceBehavior(.basedOnSize)
+            .scrollIndicators(.hidden)
+            .frame(maxWidth: .infinity)
+        }
+        .background(theme.page.color.ignoresSafeArea())
+    }
+
+    @ViewBuilder
+    private func portrait(geo: GeometryProxy, theme: WorldTheme, progress p: GameProgress, started: Bool) -> some View {
+        let w = theme.world
             let wide = geo.size.width > 600
             let colW = min(geo.size.width, wide ? 520 : 600)
             // the poster takes whatever the words leave, at least a third of the screen; with very large text the
@@ -42,9 +85,6 @@ struct TitleScreen: View {
             .scrollBounceBehavior(.basedOnSize)
             .scrollIndicators(.hidden)
             .background(theme.page.color.ignoresSafeArea())
-        }
-        .toolbar(.hidden, for: .navigationBar)
-        .preferredColorScheme(theme.colorScheme)
     }
 
     @ViewBuilder
@@ -77,6 +117,7 @@ struct TitleScreen: View {
             let layout = dynamicType.isAccessibilitySize ? AnyLayout(VStackLayout(spacing: 12)) : AnyLayout(HStackLayout(spacing: 12))
             layout {
                 ThemeButton(title: started ? "Continue" : "Play", theme: theme, primary: true) { app.continueGame() }
+                    .keyboardShortcut(.defaultAction)
                     .accessibilityIdentifier("play")
                 ThemeButton(title: "Worlds", theme: theme) { app.openWorlds() }
                     .frame(maxWidth: dynamicType.isAccessibilitySize ? .infinity : 150)

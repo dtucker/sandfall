@@ -273,7 +273,7 @@ final class BonusMotion: SandSource, TouchTarget {
     struct BonusFile: Decodable { struct Level: Decodable { let actions: [BonusAction] }; let bonus: [String: Level] }
 }
 
-/// The lab's layout (`sizeLab`): a square picture as wide as the room allows (at most 720), with the tilt rail and
+/// The lab's layout (`sizeLab`): a square picture as wide as the room allows (at most 720 in the web; on iPad up to `BoardScene.maxBoard`), with the tilt rail and
 /// the line of pots under it in a band RAIL_H of the picture's height.
 struct BonusLayout: Equatable {
     static let railH = 0.3
@@ -282,7 +282,7 @@ struct BonusLayout: Equatable {
     let P: Double, W: Double, H: Double
     init(tilt: Bool, availW: Double, availH: Double) {
         let tall = tilt ? 1 + Self.railH + Self.rowH : 1
-        P = max(200, min(availW, 720, availH / tall).rounded(.down))
+        P = max(200, min(availW, BoardScene.maxBoard, availH / tall).rounded(.down))
         W = P; H = P * tall
     }
     /// Tilt: where the k-th waiting pot sits (jar body), in a row of `perRow` slots under the rail.

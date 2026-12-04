@@ -33,6 +33,13 @@ struct BoardView: View {
             .frame(width: L.W, height: L.H, alignment: .topLeading)
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
+            // a trackpad or mouse pointer outlines what a click would move (N15)
+            .onContinuousHover(coordinateSpace: .local) { phase in
+                switch phase {
+                case .active(let p): motion.hover(at: p)
+                case .ended: motion.hover(at: nil)
+                }
+            }
             .accessibilityElement(children: .ignore)
             .accessibilityIdentifier("board")
             .accessibilityLabel("Level board")

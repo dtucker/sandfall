@@ -39,6 +39,37 @@ struct BoardChrome {
         }
         drawHint(&g)
         if b.level.mode == .belt { drawLines(&g) }
+        drawHover(&g)
+    }
+
+    /// The pointer's hover (iPad trackpad or mouse): a soft rounded outline round what a click would move.
+    private func drawHover(_ g: inout GraphicsContext) {
+        guard let h = motion.hover else { return }
+        var box: CGRect?
+        switch h {
+        case .line(let q):
+            if q < b.queues.count, let j = b.queues[q].first {
+                let lk = motion.look(j), jb = L.jarBox(j.type, engine: e)
+                box = CGRect(x: lk.px - jb.w / 2, y: lk.py, width: jb.w, height: jb.h)
+            }
+        case .piece(let id):
+            if let p = b.pieces.first(where: { ObjectIdentifier($0) == id }) {
+                if let j = p.jar {
+                    let lk = motion.look(j), jb = L.jarBox(j.type, engine: e)
+                    box = CGRect(x: lk.px - jb.w / 2, y: lk.py, width: jb.w, height: jb.h)
+                } else {
+                    let at = motion.drawnPiece(p)
+                    let rs = p.cells.map { Double($0[0]) }, cs = p.cells.map { Double($0[1]) }
+                    let r0 = at.r + (rs.min() ?? 0), r1 = at.r + (rs.max() ?? 0) + 1
+                    let c0 = at.c + (cs.min() ?? 0), c1 = at.c + (cs.max() ?? 0) + 1
+                    box = CGRect(x: L.picX + c0 * L.cellW, y: L.gridTop + r0 * L.rowH, width: (c1 - c0) * L.cellW, height: (r1 - r0) * L.rowH)
+                }
+            }
+        }
+        guard let r = box?.insetBy(dx: -6, dy: -6) else { return }
+        let shape = Path(roundedRect: r, cornerRadius: 10)
+        g.fill(shape, with: .color(cv("ink").opacity(0.06)))
+        g.stroke(shape, with: .color(cv("ink").opacity(0.35)), lineWidth: 2)
     }
 
     /// The hint (`drawHint`): a pulsing red box round the jar to move; on a belt an arrow up to the belt, in a tray a
