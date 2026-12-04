@@ -850,3 +850,8 @@ Open / next:
 - VoiceOver play for slide/blocks levels; bonus-level keepsakes: after release unless Dan asks.
 - Next: N18 (TestFlight). Needs the paid developer account to be active (Team ID) before anything can upload.
 Needs from Dan: the Team ID once Apple approves; the two quick checks in WAITING-ON-DAN.md.
+
+## 2026-12-04  Fix  Dan: drop the poke stick
+- Dan found the pour levels' poke stick did nothing. It swapped grains with the ones three rows up, so it only
+  showed where two colours met. He chose to drop it: the tool bar is the colour jars and Done; the tip no longer
+  mentions it; the ring added in N17 is gone. `PourBoard.poke` stays for the golden replays and debug autoplay.

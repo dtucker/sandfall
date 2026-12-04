@@ -96,7 +96,7 @@ Checking: `node tools/export/board.js --shots` (web layout fixture + web board P
   `BonusChrome` (Canvas port of `pourMode.draw` / `tiltMode.draw`: headroom line, spout, PICK A COLOR / HOLD TO POUR,
   rail and bumpers, pot with speed glow, pour stream, shards, the pot line), `BonusBoardView`.
 - The Metal view takes any `SandSource` (BoardMotion and BonusMotion both are).
-- 140 pt under the board is kept for N9's tool bar (colour jars, Poke stick, Done; Try tilt, Send back, Restart).
+- 140 pt under the board is kept for N9's tool bar (colour jars, Done; Try tilt, Send back, Restart).
 
 ## Engine API (SandfallKit, N3-N5)
 

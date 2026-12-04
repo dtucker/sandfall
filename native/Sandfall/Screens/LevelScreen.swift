@@ -57,7 +57,7 @@ struct LevelScreen: View {
         .belt: ("Conveyor belt", "Tap the front jar in a line to put it on the belt. Jars ride left to right and drink sand of their color from the picture right above them, looping around until they're full. A jar that makes a whole trip without finding much of its color goes back to the end of its line. The dots show how much room is left on the belt."),
         .slide: ("Slide puzzle", "Drag a jar along a row or column; it pushes any jars in its way and settles into the nearest space when you let go. A jar pressed against the top edge drinks the sand right above its glass, even while you slide it along. The lit strip under the picture shows exactly where each one is drinking. An opening can also pull its own color from a little way up through other colors; the higher it is, the slower it comes."),
         .blocks: ("Shaped pots", "Every shape is a pot of one color. Drag it anywhere; it slides along whatever it bumps and settles into the nearest space when you let go. Push a pot up against the top edge and it fills through every cell that touches the picture. A full pot lifts away and frees its space."),
-        .pour: ("Pour the picture", "Pick a color, then hold on the glass to pour from the spout. Build up from the bottom. The poke stick drags sand down into points."),
+        .pour: ("Pour the picture", "Pick a color, then hold on the glass to pour from the spout. Build up from the bottom."),
         .tilt: ("Tilt the pot", "Tilt your phone to roll the pot along the rail; it drinks its own colour from the picture above. Hit an end too fast and it breaks. No tilt? Hold the left or right side of the screen."),
     ]
 }
@@ -226,7 +226,7 @@ struct BonusLevelScreen: View {
     private func restart() { app.restart() }
 }
 
-/// The lab's tool bar: colour jars (fill shows what's left), Poke stick and Done for pour; Send back and Restart
+/// The lab's tool bar: colour jars (fill shows what's left) and Done for pour; Send back and Restart
 /// for tilt.
 struct BonusTools: View {
     let motion: BonusMotion
@@ -253,7 +253,7 @@ struct BonusTools: View {
                     let need = max(1, motion.need[c]), left = b.left[c]
                     Button { motion.select(c) } label: {
                         PourJar(colour: motion.colour(c), paper: theme.cv("paper"), ink: theme.fg,
-                                left: Double(left) / Double(need), selected: b.selected == c && motion.tool == .pour,
+                                left: Double(left) / Double(need), selected: b.selected == c,
                                 accent: theme.accent)
                     }
                     .buttonStyle(.plain)
@@ -262,11 +262,8 @@ struct BonusTools: View {
                     .accessibilityHint("Pour this color")
                 }
             }
-            HStack(spacing: 12) {
-                Button(motion.tool == .poke ? "Pour" : "Poke stick") { motion.tool = motion.tool == .poke ? .pour : .poke; Sound.shared.tick() }
-                Button("Done") { motion.finishPour() }
-            }
-            .buttonStyle(.glass).controlSize(.large)
+            Button("Done") { motion.finishPour() }
+                .buttonStyle(.glass).controlSize(.large)
         }
     }
 }

@@ -53,12 +53,6 @@ final class BonusMotion: SandSource, TouchTarget {
     // the level screen (N9)
     let status = LevelStatus()
     var paused = false { didSet { if paused { quiet() } } }
-    /// Pour: pouring sand, or the poke stick that drags sand down into points.
-    enum Tool { case pour, poke }
-    var tool = Tool.pour
-    private var lastPoke: (x: Double, y: Double)?
-    /// Where the poke stick is (board points) while a finger pokes: the board draws a ring there.
-    private(set) var pokePoint: CGPoint?
     private var doneT = 0.0
     /// Tilt, after the win: 0...1 as the leftover grains dissolve.
     private var clearT = 0.0
@@ -257,7 +251,6 @@ final class BonusMotion: SandSource, TouchTarget {
         let P = side, GW = Double(engine.GW)
         switch kind {
         case .pour(let b):
-            if tool == .poke { let q = (x: p.x / P * GW, y: p.y / P * Double(engine.GH)); b.poke(from: q, to: q); lastPoke = q; pokePoint = p; return }
             b.down(x: p.x / P * GW)
         case .tilt(let b):
             // the waiting line along the bottom: tap a pot to swap it onto the rail
@@ -273,14 +266,13 @@ final class BonusMotion: SandSource, TouchTarget {
         let P = side
         switch kind {
         case .pour(let b):
-            if tool == .poke, let a = lastPoke { let q = (x: p.x / P * Double(engine.GW), y: p.y / P * Double(engine.GH)); b.poke(from: a, to: q); lastPoke = q; pokePoint = p; return }
             b.move(x: p.x / P * Double(engine.GW))
         case .tilt: if !picking { pointerLean = max(-1, min(1, (p.x - P / 2) / (P * 0.35))) }
         }
     }
     func touchUp() {
         switch kind {
-        case .pour(let b): b.up(); lastPoke = nil; pokePoint = nil
+        case .pour(let b): b.up()
         case .tilt: pointerLean = 0; picking = false
         }
     }
@@ -301,6 +293,7 @@ final class BonusMotion: SandSource, TouchTarget {
                 if let x = e.down { b.down(x: x) }
                 if let x = e.move { b.move(x: x) }
                 if e.up != nil { b.up() }
+                // the web's scripted player still pokes; players can't (Dan dropped the poke stick, 2026-12-04)
                 if let p = e.poke, p.count == 4 { b.poke(from: (p[0], p[1]), to: (p[2], p[3])) }
                 if e.finish != nil { b.finish() }
             case .tilt(let b):
@@ -369,16 +362,6 @@ struct BonusChrome {
         g.stroke(line, with: .color(Color(.sRGB, red: 21 / 255, green: 21 / 255, blue: 21 / 255, opacity: 0.35)),
                  style: StrokeStyle(lineWidth: 1, dash: [4, 6]))
         let sx = b.spout / GW * P
-        if m.tool == .poke {
-            // the stick's tip: a ring where the finger is (sand is dragged towards it)
-            if let p = m.pokePoint {
-                let r = max(10, P / 30)
-                let ring = Path(ellipseIn: CGRect(x: p.x - r, y: p.y - r, width: r * 2, height: r * 2))
-                g.stroke(ring, with: .color(.white.opacity(0.85)), lineWidth: 3)
-                g.stroke(ring, with: .color(cv("ink")), lineWidth: 1.5)
-            }
-            return
-        }
         if b.selected < 0 && b.left.contains(where: { $0 > 0 }) {
             g.draw(Text("PICK A COLOR").font(labFont).foregroundStyle(cv("text")), at: CGPoint(x: sx, y: 32), anchor: .bottom)
         } else if b.selected >= 0 {
