@@ -331,19 +331,6 @@ struct TipCard: View {
     }
 }
 
-/// On iPhone a sheet that rises to half the screen (swipe up for all of it); on iPad (regular width) a standard
-/// form sheet, tall enough for every button in either orientation (N15).
-struct SheetFit: ViewModifier {
-    @Environment(\.horizontalSizeClass) private var size
-    func body(content: Content) -> some View {
-        if size == .regular {
-            content.presentationSizing(.form)
-        } else {
-            content.presentationDetents([.medium, .large])
-        }
-    }
-}
-
 /// Paused: Resume, Restart level, How to play, Settings, Back to gallery. A sheet: swipe down to resume.
 struct PauseSheet: View {
     let theme: WorldTheme, mode: Mode
@@ -351,6 +338,9 @@ struct PauseSheet: View {
     @Environment(\.dismiss) private var dismiss
     @State private var howTo = false
     @State private var settings = false
+    /// The buttons' height: the sheet rises exactly that far on every device, so nothing is cut off (N15). With
+    /// very large text it is taller than the screen and the sheet opens full height and scrolls.
+    @State private var contentH = 460.0
 
     var body: some View {
         ScrollView { VStack(alignment: .leading, spacing: 12) {
@@ -366,9 +356,11 @@ struct PauseSheet: View {
             .buttonStyle(.glass)
         }
         .controlSize(.large)
-        .padding(24) }
+        .padding(24)
+        .padding(.top, 8)
+        .onGeometryChange(for: Double.self) { $0.size.height } action: { contentH = $0 } }
         .scrollBounceBehavior(.basedOnSize)
-        .modifier(SheetFit())
+        .presentationDetents([.height(contentH), .large])
         .sheet(isPresented: $howTo) {
             let h = LevelScreen.howTo[mode]!
             VStack(alignment: .leading, spacing: 14) {
