@@ -12,6 +12,13 @@ final class AllLevelsTests: XCTestCase {
     /// Phone (iPhone 16 board room) and iPad 13" portrait.
     private let sizes: [(w: Double, h: Double)] = [(393, 697), (1032, 1240)]
 
+    /// Seven minutes a run and the same on every simulator (sizes are given above, not taken from the screen), so
+    /// it runs on the iPhone 16 only.
+    override func setUpWithError() throws {
+        let model = ProcessInfo.processInfo.environment["SIMULATOR_DEVICE_NAME"] ?? ""
+        try XCTSkipUnless(model == "iPhone 16" || model.isEmpty, "all-levels run happens on the iPhone 16 simulator")
+    }
+
     func testEveryMainLevelBuildsAndDraws() {
         var drawn = 0
         for n in 0..<Game.levelCount {
