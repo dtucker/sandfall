@@ -247,18 +247,14 @@ struct BonusTools: View {
                 ForEach(0..<b.left.count, id: \.self) { c in
                     let need = max(1, motion.need[c]), left = b.left[c]
                     Button { motion.select(c) } label: {
-                        ZStack(alignment: .bottom) {
-                            RoundedRectangle(cornerRadius: 8).fill(theme.fg.opacity(0.07))
-                            Rectangle().fill(motion.colour(c).color).frame(height: 58 * Double(left) / Double(need))
-                        }
-                        .frame(width: 46, height: 58)
-                        .clipShape(RoundedRectangle(cornerRadius: 8))
-                        .overlay(RoundedRectangle(cornerRadius: 8).stroke(theme.fg.opacity(0.45), lineWidth: 1.5))
-                        .overlay(RoundedRectangle(cornerRadius: 10).stroke(theme.accent, lineWidth: b.selected == c && motion.tool == .pour ? 3 : 0).padding(-3))
+                        PourJar(colour: motion.colour(c), paper: theme.cv("paper"), ink: theme.fg,
+                                left: Double(left) / Double(need), selected: b.selected == c && motion.tool == .pour,
+                                accent: theme.accent)
                     }
                     .buttonStyle(.plain)
                     .disabled(left <= 0)
-                    .accessibilityLabel("Pour this color")
+                    .accessibilityLabel("\(ColourNames.name(motion.colour(c))) sand, \(left <= 0 ? "all poured" : "\(Int((100 * Double(left) / Double(need)).rounded()))% left")")
+                    .accessibilityHint("Pour this color")
                 }
             }
             HStack(spacing: 12) {
@@ -271,6 +267,42 @@ struct BonusTools: View {
 }
 
 // MARK: - pieces
+
+/// A pour colour as a little jar (N15 feedback): its lid always in its colour, so even an empty jar says which
+/// colour it was; tinted glass; the sand inside shows what's left to pour. While any is left, at least a sliver
+/// shows, so the last bit never looks gone. Poured out, the jar fades back.
+struct PourJar: View {
+    let colour: RGBA, paper: RGBA, ink: Color
+    /// Share of the colour still to pour, 0...1.
+    let left: Double
+    let selected: Bool
+    let accent: Color
+
+    var body: some View {
+        let shown = left <= 0 ? 0 : max(0.14, min(1, left))
+        Canvas { g, size in
+            let w = size.width, h = size.height, lidH = 9.0, bodyTop = lidH + 2
+            let body = BonusChrome.jar(1, bodyTop, w - 2, h - bodyTop - 1)
+            g.fill(body, with: .color(paper.mixed(with: colour, 0.22).color))
+            g.drawLayer { s in
+                s.clip(to: body)
+                let bh = h - bodyTop - 1, top = bodyTop + bh * (1 - shown)
+                s.fill(Path(CGRect(x: 0, y: top, width: w, height: h - top)), with: .color(colour.color))
+                // a lighter rim on the sand's surface, and the glass highlight
+                if shown > 0 { s.fill(Path(CGRect(x: 0, y: top, width: w, height: 2)), with: .color(.white.opacity(0.35))) }
+                s.fill(Path(roundedRect: CGRect(x: w * 0.16, y: bodyTop + bh * 0.14, width: max(2, w * 0.09), height: bh * 0.5), cornerRadius: 2),
+                       with: .color(.white.opacity(0.45)))
+            }
+            g.stroke(body, with: .color(ink.opacity(0.7)), lineWidth: 1.5)
+            let lid = Path(roundedRect: CGRect(x: w * 0.14, y: 1, width: w * 0.72, height: lidH), cornerRadius: 3)
+            g.fill(lid, with: .color(colour.color)); g.stroke(lid, with: .color(ink.opacity(0.7)), lineWidth: 1.5)
+        }
+        .frame(width: 46, height: 66)
+        .opacity(left <= 0 ? 0.45 : 1)
+        .padding(3)
+        .overlay(RoundedRectangle(cornerRadius: 10).stroke(accent, lineWidth: selected ? 3 : 0))
+    }
+}
 
 /// The header: gallery button, world and level, undo, pause. Pinned to the top in the same place on every level.
 struct LevelHeader: View {
