@@ -117,7 +117,6 @@ struct TitleScreen: View {
             let layout = dynamicType.isAccessibilitySize ? AnyLayout(VStackLayout(spacing: 12)) : AnyLayout(HStackLayout(spacing: 12))
             layout {
                 ThemeButton(title: started ? "Continue" : "Play", theme: theme, primary: true) { app.continueGame() }
-                    .keyboardShortcut(.defaultAction)
                     .accessibilityIdentifier("play")
                 ThemeButton(title: "Worlds", theme: theme) { app.openWorlds() }
                     .frame(maxWidth: dynamicType.isAccessibilitySize ? .infinity : 150)

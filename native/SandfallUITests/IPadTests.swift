@@ -1,7 +1,7 @@
 import XCTest
 
 /// N15: the iPad. Landscape screens (title, gallery, a level, pause, the win card) and the hardware keyboard:
-/// Esc pauses, ⌘G goes back to the gallery, Return on the title continues. Skipped on iPhone.
+/// Esc pauses, ⌘G goes back to the gallery. Skipped on iPhone.
 final class IPadTests: XCTestCase {
     override func setUp() { continueAfterFailure = true }
     override func tearDown() { XCUIDevice.shared.orientation = .portrait }
@@ -18,13 +18,7 @@ final class IPadTests: XCTestCase {
         Thread.sleep(forTimeInterval: 1.0)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "land-title", in: self)
 
-        // Return = Continue
-        app.typeKey(XCUIKeyboardKey.return, modifierFlags: [])
-        if !any["frame-14"].waitForExistence(timeout: 8) {
-            ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "dbg-return", in: self)
-            XCTFail("Return opens the gallery")
-            any["play"].tap()
-        }
+        any["play"].tap()
         XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "the gallery")
         Thread.sleep(forTimeInterval: 1.0)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "land-gallery", in: self)
@@ -36,7 +30,12 @@ final class IPadTests: XCTestCase {
 
         // Esc pauses; the sheet shows every button
         app.typeKey(XCUIKeyboardKey.escape, modifierFlags: [])
-        XCTAssertTrue(app.buttons["Resume"].waitForExistence(timeout: 5), "Esc pauses")
+        if !app.buttons["Resume"].waitForExistence(timeout: 5) {
+            ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "dbg-esc", in: self)
+            XCTFail("Esc pauses")
+            app.buttons["Pause"].tap()
+        }
+        XCTAssertTrue(app.buttons["Resume"].waitForExistence(timeout: 5), "paused")
         Thread.sleep(forTimeInterval: 0.8)
         XCTAssertTrue(app.buttons["Back to gallery"].isHittable, "the pause sheet isn't cut off")
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "land-pause", in: self)

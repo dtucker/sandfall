@@ -54,6 +54,17 @@ final class AppModel {
 
     func restart() { generation += 1 }
 
+    // MARK: - keyboard (N15)
+
+    enum Key { case undo, pause, restart, next, gallery }
+    /// The last menu shortcut pressed while a level is open, and a counter the level watches.
+    private(set) var key: Key = .pause
+    private(set) var keyTick = 0
+    func press(_ k: Key) {
+        guard playing != nil else { return }
+        key = k; keyTick += 1
+    }
+
     /// A level finished: keep its best stars (SaveStore) and tell Game Center the new totals.
     func won(_ n: Int, stars: Int) {
         SaveStore.shared.update { $0.recordWin(n, stars: stars) }

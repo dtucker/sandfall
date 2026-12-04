@@ -95,11 +95,15 @@ struct MainLevelScreen: View {
         .sheet(isPresented: $pause) {
             PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.toGallery() })
         }
-        .focusedSceneValue(\.levelActions, LevelActions(
-            undo: motion.status.canUndo ? { motion.undo() } : nil,
-            restart: { pause = false; restart() }, pause: { pause.toggle() },
-            gallery: { pause = false; app.toGallery() },
-            next: motion.status.won ? { app.next(after: level.n) } : nil))
+        .onChange(of: app.keyTick) { _, _ in
+            switch app.key {
+            case .undo: if motion.status.canUndo && !pause { motion.undo() }
+            case .pause: pause.toggle()
+            case .restart: pause = false; restart()
+            case .next: if motion.status.won || LevelScreen.showWin { app.next(after: level.n) }
+            case .gallery: pause = false; app.toGallery()
+            }
+        }
         .preferredColorScheme(theme.colorScheme)
         .onChange(of: pause) { _, p in motion.paused = p }
         .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
@@ -172,10 +176,15 @@ struct BonusLevelScreen: View {
         .sheet(isPresented: $pause) {
             PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.toGallery() })
         }
-        .focusedSceneValue(\.levelActions, LevelActions(
-            undo: nil, restart: { pause = false; restart() }, pause: { pause.toggle() },
-            gallery: { pause = false; app.toGallery() },
-            next: motion.status.won && bonusStars != nil ? { app.next(after: motion.n) } : nil))
+        .onChange(of: app.keyTick) { _, _ in
+            switch app.key {
+            case .undo: break
+            case .pause: pause.toggle()
+            case .restart: pause = false; restart()
+            case .next: if motion.status.won && bonusStars != nil { app.next(after: motion.n) }
+            case .gallery: pause = false; app.toGallery()
+            }
+        }
         .preferredColorScheme(theme.colorScheme)
         .onChange(of: pause) { _, p in motion.paused = p }
         .onChange(of: phase) { _, p in if p != .active { motion.quiet() } }
@@ -469,7 +478,6 @@ struct WinCard: View {
                     .fixedSize(horizontal: false, vertical: true)
                 Button(action: next) { Text(nextTitle).frame(maxWidth: .infinity) }
                     .buttonStyle(.glassProminent).tint(theme.accent).controlSize(.large)
-                    .keyboardShortcut(.defaultAction)
                     .accessibilityIdentifier("next")
                 // side by side, or one under another at the accessibility text sizes
                 (dynamicType.isAccessibilitySize ? AnyLayout(VStackLayout(spacing: 10)) : AnyLayout(HStackLayout(spacing: 10))) {
