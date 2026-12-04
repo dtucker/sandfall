@@ -8,8 +8,9 @@ final class AppStoreTests: XCTestCase {
 
     @MainActor
     func testAppStoreScreenshots() throws {
-        let dev = ProcessInfo.processInfo.environment["SCREENSHOT_DEVICE"] ?? ""
-        try XCTSkipUnless(dev.contains("ProMax") || dev.contains("iPad"), "App Store sizes only")
+        // the 6.9" iPhone is 440 pt wide; iPads are wider still (the device name doesn't reach the test runner)
+        let screen = UIScreen.main.bounds.size
+        try XCTSkipUnless(min(screen.width, screen.height) >= 440, "App Store sizes only")
         let app = XCUIApplication()
         let any = app.descendants(matching: .any)
         func shot(_ name: String) { ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "appstore-\(name)", in: self) }
@@ -46,7 +47,7 @@ final class AppStoreTests: XCTestCase {
         app.terminate()
 
         // 7. the worlds found so far, each in its own art movement
-        app.launchArguments = ["-fresh", "-notips", "-done", "0-70,71-141,142-180", "-order", "0,9,5"]
+        app.launchArguments = ["-fresh", "-notips", "-done", "0-70,639-709,355-390", "-order", "0,9,5"]
         app.launch()
         XCTAssertTrue(any["worlds"].waitForExistence(timeout: 15))
         any["worlds"].tap()
