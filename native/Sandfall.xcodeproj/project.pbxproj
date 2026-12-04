@@ -31,6 +31,7 @@
 		7FDD0867509510BBD1E89A0A /* BoardAccessibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6253846F0491A80B270E4091 /* BoardAccessibility.swift */; };
 		877E581B9119A696B5601743 /* BoardMotionScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3871AC5F08F4293135992423 /* BoardMotionScreenshotTests.swift */; };
 		888C17889E62A26B121D839F /* WorldsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = C936292759FA8C25F050D866 /* WorldsScreen.swift */; };
+		8EE32F91A6E02DB0A3ED193C /* Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6503993848380BD8DFC07D6 /* Support.swift */; };
 		93423E83D1399B80ABD19A5B /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72ACB6B06FFE883DFBF626AB /* Haptics.swift */; };
 		945BCDE051D8F58B31D5434D /* BoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC4C8FAD0094537697891C40 /* BoardView.swift */; };
 		9B2716E4F887A34DE3CDDC3B /* ScreensTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F23AB09AC180864097B53DC9 /* ScreensTests.swift */; };
@@ -54,6 +55,7 @@
 		CFAEEE55DC86FF06B87F062E /* SandfallApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFF606405C21DF0ACCD3EC65 /* SandfallApp.swift */; };
 		D73DC0C9630CBC494771E2C2 /* TouchScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181B3ECBB0BA8537C3FE174E /* TouchScreenshotTests.swift */; };
 		D8DDE208E4B706AE5982EE22 /* Themes in Resources */ = {isa = PBXBuildFile; fileRef = AC656967A00CBF7082BAA3A9 /* Themes */; };
+		D9D4FE29F3231E758A7FF296 /* FeedbackTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E3A4F451D6D22114074E8D3 /* FeedbackTests.swift */; };
 		DABFB22A4B1915EB955AEC82 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 07D53C9404F7B374B8E48829 /* PrivacyInfo.xcprivacy */; };
 		DFECDA5005A5AFEB1C5AB49B /* GameData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE72AA98214A92E600BDA506 /* GameData.swift */; };
 		E737866BC19A2C4340BE8F0D /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4A7C14F563A696E4F445FFB /* Sound.swift */; };
@@ -132,6 +134,7 @@
 		76E84E314FC19A70D017DDA6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		7AE4681C25B07A5F72A992F4 /* BonusBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonusBoard.swift; sourceTree = "<group>"; };
 		7BA058AF85489FE17C506189 /* autoplay.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = autoplay.json; sourceTree = "<group>"; };
+		7E3A4F451D6D22114074E8D3 /* FeedbackTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackTests.swift; sourceTree = "<group>"; };
 		88C0AFEE0CF9D86C99A387B2 /* LevelScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelScreen.swift; sourceTree = "<group>"; };
 		8F168632EE9C0C58E3A0AA39 /* AppIconTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconTests.swift; sourceTree = "<group>"; };
 		8F83E92DF8968533095725EF /* BoardMotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardMotion.swift; sourceTree = "<group>"; };
@@ -155,6 +158,7 @@
 		D112C79965027E11E1849B79 /* A11y.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = A11y.swift; sourceTree = "<group>"; };
 		D263E3C5A6742635A13ED339 /* SaveStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveStore.swift; sourceTree = "<group>"; };
 		D2E7E3076161B4044A2BADBB /* SandfallWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandfallWidget.swift; sourceTree = "<group>"; };
+		D6503993848380BD8DFC07D6 /* Support.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Support.swift; sourceTree = "<group>"; };
 		DE44E8BEBECA5748A5FAF11C /* Keepsake.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keepsake.swift; sourceTree = "<group>"; };
 		E1DB2F64A10290BEBAAF0E53 /* TitleScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitleScreen.swift; sourceTree = "<group>"; };
 		E44EF69D2C569DE2F0FEB807 /* SandfallAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandfallAppTests.swift; sourceTree = "<group>"; };
@@ -239,6 +243,7 @@
 				C7CA20729E967550228B7FB0 /* AppStoreTests.swift */,
 				3871AC5F08F4293135992423 /* BoardMotionScreenshotTests.swift */,
 				700909F094B7D11518915516 /* BoardScreenshotTests.swift */,
+				7E3A4F451D6D22114074E8D3 /* FeedbackTests.swift */,
 				BFFF79623D90D6BC6ECC84BD /* IPadTests.swift */,
 				C2851A64BFB22954623BE8C9 /* LevelScreenTests.swift */,
 				196E84652876A78D71E83880 /* ScreenshotTests.swift */,
@@ -342,6 +347,7 @@
 				D263E3C5A6742635A13ED339 /* SaveStore.swift */,
 				71B6B125E06BEE0661C17191 /* Settings.swift */,
 				A4A7C14F563A696E4F445FFB /* Sound.swift */,
+				D6503993848380BD8DFC07D6 /* Support.swift */,
 				235A35DDA1342E74AE712FB5 /* WidgetPublisher.swift */,
 			);
 			path = Platform;
@@ -544,6 +550,7 @@
 				AA69344A31EA3C25C979ECC8 /* SaveStore.swift in Sources */,
 				B5BEB6CBE97DE79F6FA7ECF5 /* Settings.swift in Sources */,
 				E737866BC19A2C4340BE8F0D /* Sound.swift in Sources */,
+				8EE32F91A6E02DB0A3ED193C /* Support.swift in Sources */,
 				2080516FA3E188F6FBD15E81 /* ThemeStyle.swift in Sources */,
 				B799A0696C44D84361536BF2 /* Thumbs.swift in Sources */,
 				1135043C7C2DD9575BCD16A6 /* TitleScreen.swift in Sources */,
@@ -561,6 +568,7 @@
 				9C757588D34804683EA22FC5 /* AppStoreTests.swift in Sources */,
 				877E581B9119A696B5601743 /* BoardMotionScreenshotTests.swift in Sources */,
 				5EA03D5CE05C3E171CCC7B2F /* BoardScreenshotTests.swift in Sources */,
+				D9D4FE29F3231E758A7FF296 /* FeedbackTests.swift in Sources */,
 				0A87786C9E642853BB18606A /* IPadTests.swift in Sources */,
 				05B7220B2B8C95EAE4F4439D /* LevelScreenTests.swift in Sources */,
 				9B2716E4F887A34DE3CDDC3B /* ScreensTests.swift in Sources */,
