@@ -2,8 +2,7 @@ import XCTest
 
 /// N16b: Apple's review prompt on a win card once enough pictures are finished, once per version; Settings'
 /// Feedback rows (Send feedback, Rate Sandfall), shown here with stand-in values since the real ones aren't set yet.
-/// The prompt is drawn by iOS outside the app, so the screenshots are the main check; the test taps Not Now
-/// when XCUITest can see it.
+/// The prompt is drawn by iOS outside the app (springboard), and can take several seconds on CI.
 final class FeedbackTests: XCTestCase {
     override func setUp() { continueAfterFailure = true }
 
@@ -14,7 +13,7 @@ final class FeedbackTests: XCTestCase {
         app.launchArguments = ["-fresh", "-ratingTest", "-done", "0-6", "-board", "14", "-still", "-win"]
         app.launch()
         XCTAssertTrue(app.buttons["Next level"].waitForExistence(timeout: 20), "win card")
-        Thread.sleep(forTimeInterval: 3)
+        Thread.sleep(forTimeInterval: 8)
         XCTAssertFalse(notNow(app).exists, "no prompt before 8 pictures")
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "rating-not-yet", in: self)
         app.terminate()
@@ -23,16 +22,21 @@ final class FeedbackTests: XCTestCase {
         app.launchArguments = ["-fresh", "-ratingTest", "-done", "0-7", "-board", "14", "-still", "-win"]
         app.launch()
         XCTAssertTrue(app.buttons["Next level"].waitForExistence(timeout: 20), "win card")
-        Thread.sleep(forTimeInterval: 3)
-        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "rating-ask", in: self)
+        // iOS draws the prompt out of process, and slowly on a busy simulator (seen at 5+ s on the SE)
         let button = notNow(app)
-        if button.waitForExistence(timeout: 3) { button.tap() } else { print("rating prompt not visible to XCUITest; see rating-ask.png") }
-        Thread.sleep(forTimeInterval: 1)
+        let shown = button.waitForExistence(timeout: 20)
+        Thread.sleep(forTimeInterval: 0.8)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "rating-ask", in: self)
+        XCTAssertTrue(shown, "rating prompt at 8 pictures")
+        if shown {
+            button.tap()
+            XCTAssertTrue(button.waitForNonExistence(timeout: 10), "prompt dismissed")
+        }
 
         // the same version again (Replay brings the card back): no second ask
         app.buttons["Replay"].tap()
         XCTAssertTrue(app.buttons["Next level"].waitForExistence(timeout: 20), "win card again")
-        Thread.sleep(forTimeInterval: 3)
+        Thread.sleep(forTimeInterval: 8)
         XCTAssertFalse(notNow(app).exists, "asked once per version")
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "rating-once", in: self)
     }
