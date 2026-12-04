@@ -6,6 +6,8 @@ detail and respect for the player. Every item below is checkable. A session isn'
 
 Background research: Dan's Claude Doc "Sandfall: going truly native" (link in `PLAN.md`).
 
+Item-by-item status, evidence and the reason for every open box: `AUDIT-N17.md`.
+
 ## 1. Feel and speed
 
 - [ ] The board draws at the screen's full rate: 120 fps on ProMotion iPhones, 60 on others. A full drain on an
@@ -19,12 +21,12 @@ Background research: Dan's Claude Doc "Sandfall: going truly native" (link in `P
 
 ## 2. Behaves like iOS
 
-- [ ] No web view anywhere in the shipping app.
-- [ ] Sheets swipe down to dismiss; pushed screens swipe back from the left edge; nothing traps the user.
+- [x] No web view anywhere in the shipping app. (N17: no WebKit in native/.)
+- [x] Sheets swipe down to dismiss; pushed screens swipe back from the left edge; nothing traps the user. (N17)
 - [ ] System components where they exist (sheets, menus, toggles, share sheet, Game Center). Custom controls behave
       like system ones: 44 pt touch targets, pressed states, VoiceOver traits.
-- [ ] iOS 26 design: Liquid Glass on buttons and bars floating over the art. With Reduce Transparency on, glass
-      becomes solid.
+- [x] iOS 26 design: Liquid Glass on buttons and bars floating over the art. With Reduce Transparency on, glass
+      becomes solid. (System `.glass`, which iOS makes opaque.)
 - [ ] Gallery to level is a zoom: the picture grows out of its frame, and shrinks back into it when you finish.
 - [ ] Status bar and home indicator correct on every screen; nothing under the Dynamic Island; board above the
       home indicator.
@@ -51,16 +53,16 @@ Background research: Dan's Claude Doc "Sandfall: going truly native" (link in `P
 - [ ] Screenshots reviewed for every screen at iPhone SE (375x667), iPhone 16 (393x852), Pro Max (440x956),
       iPad 11" and iPad 13" (portrait and landscape).
 - [ ] All 36 worlds reviewed on a screenshot sheet (title, gallery, one level, win) before each TestFlight build.
-- [ ] Pictures match the web version cell for cell (automated image diff on sample levels).
+- [x] Pictures match the web version cell for cell (automated image diff on sample levels). (N6 BoardLayoutTests.)
 - [ ] No clipped text, no placeholder text, no misaligned edges (things that should line up do, to the point).
-- [ ] Header pinned to the top in the same place on every level; the board anchored to the bottom.
+- [x] Header pinned to the top in the same place on every level; the board anchored to the bottom.
 
 ## 5. Correct
 
-- [ ] All 2,556 levels replay their recorded solutions to a win in the Swift engine, on every engine change (CI).
-- [ ] The engine is deterministic: same moves, same result, on every device.
+- [x] All 2,556 levels replay their recorded solutions to a win in the Swift engine, on every engine change (CI).
+- [x] The engine is deterministic: same moves, same result, on every device.
 - [ ] No crash in an automated run of 300 levels (UI test), and none in TestFlight crash reports at release.
-- [ ] Web-version players (wrapper app) keep their progress when the native app replaces it.
+- [x] Web-version players (wrapper app) keep their progress when the native app replaces it. (N10)
 
 ## 6. Respect
 
@@ -68,7 +70,7 @@ Background research: Dan's Claude Doc "Sandfall: going truly native" (link in `P
       Data Not Collected.
 - [ ] One price, everything included. No nagging for reviews: only iOS's own prompt, on a win card once 8 pictures
       are finished, at most once per version (Dan, 2026-12-03; N16b).
-- [ ] No timers, streaks or guilt. The game stays calm.
+- [x] No timers, streaks or guilt. The game stays calm.
 - [ ] The listing says honestly how the pictures were made: drawn in code with an AI assistant, not by an image
       generator.
 

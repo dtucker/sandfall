@@ -811,7 +811,7 @@ Open / next:
 - CI simulators flake ("Unable to find a device", launch timeouts). If it keeps up, N17 could add a retry per device.
 - Next: N17 polish pass 1.
 
-## 2026-12-04  N17  Polish pass 1  (In progress)
+## 2026-12-04  N17  Polish pass 1  (Done on Claude's side; device checks with Dan)
 Done:
 - `docs/AUDIT-N17.md`: every QUALITY.md item with Pass / Fix / Dan / Later and its evidence. Fix list there.
 - Game freezes whenever the app isn't in front (Control Center, a call, the switcher); before, only the sound
@@ -833,3 +833,18 @@ Decisions:
 - Pour/tilt wins don't update the widget: a poured picture is whatever the player made; the widget keeps the last
   finished main picture.
 - QUALITY 2's silent-switch line now says what Dan chose (sound in Silent mode, Sound switch to turn it off).
+- Runs: 47352096788 (iPhone 16: 30 unit tests incl. AllLevelsTests, LevelScreen, Screens, edge swipe green),
+  47374283153 (iPhone 16 + iPad 11": reopen after termination, Screens, Accessibility, Bonus green; iPad 11" passed
+  on its retry). Reviewed: gallery by whole rows, tilt mark, worlds list and picker in other worlds' typefaces (fonts
+  loaded in the background show correctly), reopened level, iPad 11" gallery and level.
+- Launch on the CI simulator: 5.06 s -> 4.27 s (iPhone 16), 3.90 s (iPad 11"). A baseline only; Dan's phone gives
+  the real number.
+- QUALITY.md: 9 more boxes ticked with evidence; every open box has its reason in AUDIT-N17.md.
+Open / next:
+- On Dan's phone: smoothness (N7), touch/sound feel (N8), launch under a second, sand stops under Control Center.
+- The SE simulator hung twice this session; runs on it often need the retry. The edge-swipe UI test now tries twice.
+- A board mid-play isn't saved: after iOS ends the app, the level reopens from its start. Exact restore needs the
+  dice state; later if Dan wants it.
+- VoiceOver play for slide/blocks levels; bonus-level keepsakes: after release unless Dan asks.
+- Next: N18 (TestFlight). Needs the paid developer account to be active (Team ID) before anything can upload.
+Needs from Dan: the Team ID once Apple approves; the two quick checks in WAITING-ON-DAN.md.
