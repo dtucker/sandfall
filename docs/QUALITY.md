@@ -78,6 +78,7 @@ Item-by-item status, evidence and the reason for every open box: `AUDIT-N17.md`.
 
 - [ ] Home Screen widget (latest finished picture / world progress).
 - [ ] Share a finished picture as a short video of it draining into its jars; save to Photos.
-- [ ] App icon built in Icon Composer as glass layers, with dark and tinted versions.
+- [ ] Dan's icon (J4, Dec 1) with dark and tinted versions. An Icon Composer glass version only if Dan asks for one
+      and approves how it looks (N16 rebuilt it from an outdated note and was reverted, 2026-12-04).
 - [x] iPad: big board, wide gallery, keyboard shortcuts (undo Cmd-Z, restart Cmd-R, pause Cmd-P, next Cmd-Return, gallery Cmd-G), pointer hover. (N15; on-device feel pending.)
 - [ ] A 20-second screen recording of the first minute that makes someone want to play.

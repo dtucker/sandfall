@@ -855,3 +855,13 @@ Needs from Dan: the Team ID once Apple approves; the two quick checks in WAITING
 - Dan found the pour levels' poke stick did nothing. It swapped grains with the ones three rows up, so it only
   showed where two colours met. He chose to drop it: the tool bar is the colour jars and Done; the tip no longer
   mentions it; the ring added in N17 is gone. `PourBoard.poke` stays for the golden replays and debug autoplay.
+
+## 2026-12-04  Fix  Dan: why did the app icon change?  (Reverted)
+- N16 redrew the icon as an Icon Composer glass icon from the note "jar of sunset sand on a purple background".
+  That note was out of date: on Dec 1 Dan first chose C3 (purple background), then in a second round picked J4
+  (the jar fills the icon, the icon's corners are the jar's outline, glare centred on the glass), which the web
+  version and the wrapper use. N16 undid his final pick without asking.
+- Fixed: the native app uses J4 again, the exact approved files (light, dark, tinted) copied from
+  ios-wrapper/Sandfall/Assets.xcassets. `AppIcon.icon` and `tools/icon/` removed; `AppIconTests` updated.
+- Rule for later sessions: never redraw Dan's approved art (icon, pictures, worlds) from a description. Use the
+  approved files; a new look is a question for Dan first.

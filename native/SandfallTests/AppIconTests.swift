@@ -1,14 +1,13 @@
 import XCTest
+import UIKit
 @testable import Sandfall
 
-/// N16: the app's icon comes from AppIcon.icon (Icon Composer). The old asset-catalog icon is gone, so if Xcode
-/// didn't compile the .icon the app would have no icon at all, and this fails.
+/// The app icon is Dan's pick from Dec 1 (J4: the jar fills the icon, glare centred on the glass), the same files
+/// as the wrapper app and the web version, with its dark and tinted versions (Assets.xcassets/AppIcon).
 final class AppIconTests: XCTestCase {
     func testTheAppHasItsIcon() throws {
         let icons = try XCTUnwrap(Bundle.main.infoDictionary?["CFBundleIcons"] as? [String: Any], "CFBundleIcons")
         let primary = try XCTUnwrap(icons["CFBundlePrimaryIcon"] as? [String: Any])
-        let name = (primary["CFBundleIconName"] as? String) ?? ""
-        XCTAssertEqual(name, "AppIcon")
-        // (an Icon Composer icon is compiled as an icon stack, not an image UIImage(named:) can load)
+        XCTAssertEqual((primary["CFBundleIconName"] as? String) ?? "", "AppIcon")
     }
 }

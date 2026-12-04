@@ -42,6 +42,8 @@ Everything else is yours to plan, decide and do. Dan's usual message is just **"
 - He declined computer use (controlling his Mac's apps). Don't ask again.
 - The web version is deployed by Dan dragging `lab/phone/index.html` onto Netlify Drop
   (https://jazzy-crostata-1aee85.netlify.app). Hand him the file; don't deploy it yourself.
+- Never redraw art Dan approved (the icon, level pictures, world looks) from a written description: use the approved
+  files. A new look is a question for Dan first, with pictures.
 - Dan finds the game peaceful. Keep it calm: no timers, no pressure, no nagging, no ads, no tracking, no accounts.
 
 ## Where things are

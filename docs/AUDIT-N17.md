@@ -66,7 +66,7 @@ Open stretch: VoiceOver play for slide and blocks levels (Later, N19 or after re
 | --- | --- | --- |
 | Home Screen widget | Pass (device: Dan) | N14; needs the paid account's App Group to show on his phone. Fix (small): pour/tilt wins update it too. |
 | Share a picture as a video; save to Photos | Pass (device: Dan) | N14 `KeepsakeTests`. |
-| Icon Composer glass icon, dark + tinted | Pass (device: Dan) | N16 `AppIcon.icon`, `AppIconTests`. |
+| App icon, dark + tinted | Pass (device: Dan) | Dan's J4 icon (Dec 1) in Assets.xcassets; `AppIconTests`. N16's rebuilt icon reverted. |
 | iPad big board, keyboard, pointer | Pass | N15 (ticked). |
 | 20-second screen recording | Later | N20 (pitch). Can be made from a CI simulator recording; Dan picks. |
 

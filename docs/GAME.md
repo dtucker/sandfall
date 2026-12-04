@@ -81,8 +81,10 @@ The native app must read these (from the iCloud copy) on first launch, so wrappe
 
 - Name: **Sandfall** for now (a list of alternatives was checked for App Store availability; no change chosen yet).
 - Bundle ID `com.tucker.sandfall`, iPhone first, portrait.
-- Icon: a big glass jar filled with sunset-coloured sand (pink layer on top) on a purple background, glare centred on
-  the glass. Source in `lab/` history; the iOS 26 version gets rebuilt as layers in Icon Composer (session N16).
+- Icon: Dan's pick J4 (Dec 1): the jar fills the whole icon (the icon's rounded corners are the jar's outline), a
+  pink lid band on top, sunset sand layers (pink on top), no pouring stream, glare centred on the glass. An earlier
+  pick (C3, the jar on purple) was replaced by J4 the same night. The files are the approved PNGs (light, dark,
+  tinted) in `ios-wrapper/` and `native/Sandfall/Resources/Assets.xcassets/AppIcon.appiconset`; don't redraw them.
 - Game Center: leaderboard `sandfall.pictures`; achievements `sandfall.pictures.{1,25,100,500,1000,all}` and
   `sandfall.worlds.{1,5,12,all}` (`all` = 2,556 pictures / 36 worlds). Table in `ios-wrapper/README.md`.
 - Business: one price, no ads, no tracking, no accounts. Privacy: "Data Not Collected".
