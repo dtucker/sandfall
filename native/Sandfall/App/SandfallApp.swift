@@ -18,7 +18,9 @@ struct SandfallApp: App {
     }
     @State private var app: AppModel = {
         _ = A11y.shared   // starts following the iPhone's accessibility settings
-        SandGPU.shared.warmUp()
+        // the board's shader is compiled just after the first frame, not before it (launch speed, N17); still well
+        // before anyone can open a level
+        Task { @MainActor in try? await Task.sleep(for: .milliseconds(150)); SandGPU.shared.warmUp() }
         SandfallApp.seedDemoProgress()
         return AppModel(level: SandfallApp.boardLevel)
     }()

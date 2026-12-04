@@ -170,6 +170,13 @@ struct WorldStyles: Decodable {
         return (try? JSONDecoder().decode(WorldStyles.self, from: Data(contentsOf: url))) ?? WorldStyles(worlds: [])
     }()
 
+    /// Every CSS font stack this world's styles use, as one string (to find which faces to load first).
+    @MainActor static func familiesText(world w: Int) -> String {
+        guard w < shared.worlds.count else { return "" }
+        let x = shared.worlds[w]
+        return (x.phone.values.map(\.family) + x.ipad.values.map(\.family)).joined(separator: "|")
+    }
+
     /// A part's style for a world at a screen width: the size interpolated between the phone and iPad measures.
     func style(_ part: String, world w: Int, width: Double) -> (WebTextStyle, Double)? {
         guard w < worlds.count, let p = worlds[w].phone[part] else { return nil }

@@ -21,7 +21,12 @@ final class GameData {
         engine = try! LevelData.engine(at: levelsDir)
         let file = try! JSONDecoder().decode(ThemeFile.self, from: Data(contentsOf: res.appendingPathComponent("Themes/themes.json")))
         themes = file.worlds.map(WorldTheme.init)
-        Fonts.register(file.fonts, in: res.appendingPathComponent("Fonts"))
+        // launch speed (N17): only the faces the first screen can show (the last world played) are registered before
+        // the first frame; the other ~100 files load on a background thread a moment later
+        let w = Game.place(of: SaveStore.shared.progress.level).world
+        Fonts.register(file.fonts, in: res.appendingPathComponent("Fonts"),
+                       first: Fonts.families(in: [String(describing: file.worlds[w].tokens), String(describing: file.worlds[w].cv),
+                                                  WorldStyles.familiesText(world: w)], of: file.fonts))
     }
 
     func level(_ n: Int) -> Level {
@@ -144,12 +149,25 @@ struct WorldTheme {
 enum Fonts {
     nonisolated(unsafe) private static var faces: [ThemeFile.Font] = []
 
-    static func register(_ list: [ThemeFile.Font], in dir: URL) {
+    /// Registers `first` families now, the rest in the background (one batch call).
+    static func register(_ list: [ThemeFile.Font], in dir: URL, first: Set<String>) {
         faces = list
-        for f in list {
+        for f in list where first.contains(f.family) {
             var err: Unmanaged<CFError>?
             _ = CTFontManagerRegisterFontsForURL(dir.appendingPathComponent(f.file) as CFURL, .process, &err)
         }
+        let rest = list.filter { !first.contains($0.family) }.map { dir.appendingPathComponent($0.file) as NSURL }
+        guard !rest.isEmpty else { return }
+        DispatchQueue.global(qos: .userInitiated).async {
+            CTFontManagerRegisterFontURLs(rest as CFArray, .process, true, nil)
+        }
+    }
+
+    /// The families named anywhere in these bits of theme data (plus the app's own UI faces, Jost).
+    static func families(in texts: [String], of list: [ThemeFile.Font]) -> Set<String> {
+        var out: Set<String> = ["Jost"]
+        for f in Set(list.map(\.family)) where texts.contains(where: { $0.contains(f) }) { out.insert(f) }
+        return out
     }
     /// The face of a family nearest to a weight (upright faces first), as a browser would pick it.
     static func postscript(family: String, weight: Int) -> String? {

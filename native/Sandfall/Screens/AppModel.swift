@@ -107,9 +107,10 @@ struct RootView: View {
     @State var app: AppModel
     var autoplay = false, still = false, overlay = false
     @Namespace private var zoom
-    /// The level open when the app last went to the background; iOS keeps it with the scene, so if it ends the app
-    /// there, the level comes back (and a swipe-away in the app switcher forgets it, as iOS intends).
-    @SceneStorage("sandfall.openLevel") private var openLevel = -1
+    /// The level open when the app last went away (kept on this device only, not in the synced save): if iOS ends
+    /// the app in the background, that level comes back. (Scene state restoration wasn't reliable enough: iOS may
+    /// end the app before it saves.)
+    @AppStorage("sandfall-local-openLevel") private var openLevel = -1
 
     var body: some View {
         NavigationStack(path: $app.path) {
