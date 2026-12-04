@@ -38,7 +38,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N14 | Keepsake video, Photos, widget | 3 Details | Done (device checks pending) | Share a video from his iPhone; widget once the paid account is active | $15-25 |
 | N15 | iPad layout, keyboard, pointer | 3 Details | Done (iPad device try optional) | Try on iPad if he has one | $10-20 |
 | N16 | Glass app icon, launch, App Store art | 3 Details | Done (icon look on device pending) | Look at the icon on his phone; Icon Composer only if he wants changes | $5-10 |
-| N16b | Rating prompt + Send feedback | 3 Details | Not started | Pick the support email | $5-10 |
+| N16b | Rating prompt + Send feedback | 3 Details | Done (rows show once the email + App Store ID are set) | Pick the support email | $5-10 |
 | N17 | Polish pass 1: full review, performance, bugs | 3 Details | Not started | Play for a week, send notes | $15-30 |
 | N18 | TestFlight beta | 4 Launch | Not started | Archive + upload in Xcode, invite testers | $5-10 |
 | N19 | Beta fixes + polish pass 2 | 4 Launch | Not started | Forward tester feedback | $15-30 |

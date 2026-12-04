@@ -782,7 +782,7 @@ Open / next:
 - Dan: see the icon on his phone after the next pull and run; open AppIcon.icon in Icon Composer only to tweak.
 - Next: N16b (rating prompt + Send feedback), which needs the support email.
 
-## 2026-12-04  N16b  Rating prompt + Send feedback  (In progress)
+## 2026-12-04  N16b  Rating prompt + Send feedback  (Done; rows wait for the email + App Store ID)
 Done:
 - `GameProgress.shouldAskForRating(version:)` / `markRatingAsked` (SandfallKit, `RatingAskTests`): 8 pictures
   finished, once per app version, kept in the save as `sandfall-ratingAsked` (follows iCloud).
@@ -794,5 +794,19 @@ Done:
   `-appStoreID` stand in for tests.
 - `FeedbackTests` (UI): no ask at 7 pictures, ask at 8, none on Replay; Settings rows hidden without values,
   shown with them. QUALITY 6 and GAME.md updated to Dan's decision (8 pictures, not "after a world").
+- Tests read the app's own ask count (`RatingAskMarker`, debug + `-ratingTest` only): XCUITest can't reliably see
+  iOS's prompt, which is drawn in another process and on CI sometimes 10+ s late.
+- CI: each simulator capped at 25 min (`perl alarm`), the test step at 78, so one hung simulator no longer loses
+  every screenshot (the Pro Max hung twice: "Timed out while loading Accessibility"). `fetchshots.sh` now decodes
+  a log GitHub cut off before the END marker.
+- Runs: 47286997442 (SE, iPhone 16: all unit + LevelScreen + Feedback green), 47313924368 (Pro Max green),
+  47330253791 (SE, iPad green; 16 and Pro Max simulators not found, CI hiccup). Reviewed: Apple's "Enjoying
+  Sandfall?" prompt over the win card (SE), Settings with the Feedback section (Pro Max, iPad sheet), and the
+  copy-the-address fallback (SE, no Mail on the simulator).
+Decisions:
+- With no address or App Store ID set, Settings shows no Feedback section at all (nothing broken-looking ships).
 Open / next:
-- Fill in the support email (Dan) and the App Store ID (exists once the App Store Connect record is made, N18).
+- Fill in the support email (Dan) and the App Store ID (exists once the App Store Connect record is made, N18), in
+  `native/Sandfall/Platform/Support.swift`.
+- CI simulators flake ("Unable to find a device", launch timeouts). If it keeps up, N17 could add a retry per device.
+- Next: N17 polish pass 1.
