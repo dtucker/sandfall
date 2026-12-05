@@ -40,7 +40,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N16 | Glass app icon, launch, App Store art | 3 Details | Done (icon look on device pending) | Look at the icon on his phone; Icon Composer only if he wants changes | $5-10 |
 | N16b | Rating prompt + Send feedback | 3 Details | Done (rows show once the email + App Store ID are set) | Pick the support email | $5-10 |
 | N17 | Polish pass 1: full review, performance, bugs | 3 Details | Done (device checks with Dan; see AUDIT-N17.md) | Play for a week, send notes | $15-30 |
-| N18 | TestFlight beta | 4 Launch | Blocked on Dan (paid account + Team ID) | Archive + upload in Xcode, invite testers | $5-10 |
+| N18 | TestFlight beta | 4 Launch | In progress: Dan uploads (steps in native/README.md) | Archive + upload in Xcode, invite testers | $5-10 |
 | N19 | Beta fixes + polish pass 2 | 4 Launch | Not started | Forward tester feedback | $15-30 |
 | N20 | Release + pitch | 4 Launch | Not started | Submit for review, send the pitch emails | $5-10 |
 

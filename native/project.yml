@@ -13,10 +13,10 @@ packages:
 settings:
   base:
     SWIFT_VERSION: "6.0"
-    MARKETING_VERSION: "2.0"
+    MARKETING_VERSION: "1.0"  # the first App Store version (the wrapper app never shipped)
     CURRENT_PROJECT_VERSION: "1"
     CODE_SIGN_STYLE: Automatic
-    DEVELOPMENT_TEAM: 3P957J84L7  # Dan's Personal Team (free). When the paid account is approved, its team ID replaces this
+    DEVELOPMENT_TEAM: 3P957J84L7  # Dan's paid Apple Developer Program team (individual; active 2026-12-04, same ID as his old Personal Team)
     ENABLE_USER_SCRIPT_SANDBOXING: YES
 targets:
   Sandfall:
@@ -74,12 +74,11 @@ targets:
         TARGETED_DEVICE_FAMILY: "1,2"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        # Game Center, iCloud and the App Group (widget) in every build (N18: Dan's paid team is active, so Debug
+        # builds from Xcode match TestFlight and the App Store)
+        CODE_SIGN_ENTITLEMENTS: Sandfall/Sandfall.entitlements
       configs:
-        # Game Center, iCloud and the App Group (widget) need a paid Apple Developer account. Until Dan has one, only Release (TestFlight,
-        # App Store) asks for them, so Debug builds sign with Xcode's free Personal Team. TODO (N10/N18, once the
-        # paid account exists): set CODE_SIGN_ENTITLEMENTS for Debug too, so both builds match.
         Release:
-          CODE_SIGN_ENTITLEMENTS: Sandfall/Sandfall.entitlements
           # debug-only data (the golden bot's moves for -autoplay) stays out of TestFlight and App Store builds
           EXCLUDED_SOURCE_FILE_NAMES: autoplay.json
   SandfallWidget:
@@ -102,10 +101,8 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.tucker.sandfall.widget
         TARGETED_DEVICE_FAMILY: "1,2"
         SKIP_INSTALL: YES
-      configs:
-        # the App Group the app shares the latest picture through; like iCloud, Release-only until the paid account
-        Release:
-          CODE_SIGN_ENTITLEMENTS: SandfallWidget/SandfallWidget.entitlements
+        # the App Group the app shares the latest picture through (every build, N18)
+        CODE_SIGN_ENTITLEMENTS: SandfallWidget/SandfallWidget.entitlements
   SandfallTests:
     type: bundle.unit-test
     platform: iOS

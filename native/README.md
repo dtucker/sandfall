@@ -4,16 +4,11 @@
 
 1. Get the code: `git clone https://github.com/dtucker/sandfall.git` the first time (later: `git pull` inside it),
    or download it from the repo page (Code > Download ZIP). Open `native/Sandfall.xcodeproj` in Xcode 26.
-2. Xcode > Settings > Accounts: add your Apple Account if it isn't there. A free account is fine for now.
-3. The Team is already set to your Personal Team (3P957J84L7, in `project.yml`), so pulls no longer reset it. If Xcode
-   says the bundle id is taken, add `.dev` to the end of both bundle ids locally (`com.tucker.sandfall.dev`,
-   `com.tucker.sandfall.dev.widget`).
-4. Plug in your iPhone (or pick it from the device menu at the top), press Run (Cmd-R). The first time, the phone
-   asks you to trust the developer: Settings > General > VPN & Device Management.
-
-With the free Personal Team the app runs for 7 days, then needs another Run from Xcode. Game Center and iCloud are
-switched off in Debug builds until you have the paid account (they're only in Release builds for now), and so is the
-App Group the Home Screen widget reads from: in Debug the widget says "Finish a picture and it hangs here."
+2. Xcode > Settings > Accounts: your Apple Account should show the paid team (Individual).
+3. The Team is set to your paid team (3P957J84L7, in `project.yml`), so pulls don't reset it. Game Center, iCloud
+   and the widget's shared folder are on in every build now. The first Run with them, Xcode registers them for the
+   app in your developer account by itself (Signing & Capabilities may show "Registering..." for a moment).
+4. Plug in your iPhone (or pick it from the device menu at the top), press Run (Cmd-R).
 
 Without arguments it opens on the title screen: Continue goes to the gallery and your next picture.
 
@@ -45,10 +40,33 @@ and don't commit it.
 - `SandfallKit/` has no UI code and builds on Linux (`engine.yml`).
 - `ci/sims.py` makes the four screenshot simulators; `ci/fetchshots.sh <run>` pulls screenshots from a run's log.
 
-## The app icon (Icon Composer)
+## The app icon
 
-`Sandfall/AppIcon.icon` is the Liquid Glass icon: a big jar of sunset sand on purple, in three layers (sand, glass
-jar, lid) over a purple gradient. `tools/icon/make_icon.py` makes it; Xcode builds the dark, tinted and clear
-versions from the layers. To look at it or adjust it: open `native/Sandfall/AppIcon.icon` in Icon Composer
-(Xcode > Open Developer Tool > Icon Composer), check Default, Dark and Tinted at the top, tweak glass or shadow on
-each group if you like, and save. Tell Claude what you changed so the script can match it.
+`Sandfall/Resources/Assets.xcassets/AppIcon.appiconset`: your pick from Dec 1 (J4), with its dark and tinted
+versions, the same files as the wrapper app and the web version.
+
+## TestFlight (N18, Dan)
+
+TestFlight is Apple's beta app: you install the uploaded build from it, and can invite up to 100 people with your
+App Store Connect account (internal testers) without Apple's review.
+
+1. **Check iCloud and Game Center first.** Pull, Run on your phone. On the title, Game Center's "Welcome back"
+   banner should slide in (sign in under Settings > Game Center if it doesn't). Finish a picture, delete the app,
+   run it again: your progress should come back from iCloud within a minute.
+2. **Make the app's page.** In [App Store Connect](https://appstoreconnect.apple.com): Apps, +, New App. iOS; name
+   Sandfall (or any name you like; it can change before release); language English (U.S.); bundle ID
+   `com.tucker.sandfall`; SKU `sandfall-1`; full access. Nothing else is needed for TestFlight.
+3. **Upload.** In Xcode, set the run destination to **Any iOS Device (arm64)**, then Product > Archive. When the
+   Organizer opens: Distribute App > App Store Connect > Upload, and accept the defaults. Encryption is already
+   answered in the app (it uses none), so no compliance question.
+4. **Install it.** After 10-30 minutes the build appears under the app's TestFlight tab. Internal Testing > +, make
+   a group (say "Family"), add yourself (and anyone else with access to your account). Install the TestFlight app on
+   your phone and tap Install.
+5. **What to Test** (paste into the build's "What to Test" box):
+
+   > First native build of Sandfall. Play through a few worlds: belt, slide, blocks, pour and tilt levels. Check
+   > that progress carries over between your devices, the Game Center welcome appears, and the Home Screen
+   > widget shows your latest picture. Feedback: take a screenshot and tap Share Beta Feedback, or just tell Dan.
+
+Game Center leaderboard and achievements: optional until release. The IDs and titles are in
+`ios-wrapper/README.md` ("Game Center"); until they exist in App Store Connect the game simply doesn't report them.

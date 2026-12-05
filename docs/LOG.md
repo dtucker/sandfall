@@ -873,3 +873,16 @@ Needs from Dan: the Team ID once Apple approves; the two quick checks in WAITING
   Paid individual memberships usually get a new ID, so asked him to confirm it in Membership details before
   N18 turns Game Center + iCloud on in every build.
 - Icon revert (J4) run 47428304651 green.
+
+## 2026-12-04  N18  TestFlight beta  (In progress: Dan's upload)
+Done:
+- Dan's paid team is active (Membership details, 2026-12-04: Individual, Team ID 3P957J84L7, the same ID as his old
+  Personal Team, renews Dec 2027).
+- project.yml: Game Center, iCloud key-value store and the App Group entitlements in every build (app and widget),
+  not just Release. Version 1.0 (1): the first App Store version, since the wrapper never shipped (was 2.0).
+- native/README.md: run steps for the paid team; "TestFlight": the iCloud + Game Center check, the App Store Connect
+  app page (name, bundle ID, SKU), Archive and Upload, internal testing, What to Test text. Stale Icon Composer
+  section replaced (J4 icon).
+Next: Dan does the README steps; then N18 is Done when the build is on TestFlight and he's installed it.
+Open: Game Center leaderboard/achievements in App Store Connect (optional until release); support email (before
+external testers or release).
