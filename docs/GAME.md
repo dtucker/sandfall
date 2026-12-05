@@ -79,7 +79,9 @@ The native app must read these (from the iCloud copy) on first launch, so wrappe
 
 ## App Store details already decided
 
-- Name: **Sandfall** for now (a list of alternatives was checked for App Store availability; no change chosen yet).
+- Name: **Jar Nouveau** (Dan, 2026-12-05), Art Nouveau in jars. Chosen from the Dec 1 list (Sandfall clashed with
+  "Sandfall Blocks"; Siftworks with the jar puzzle "Sift"). Players see it on the title, Home Screen, widget,
+  Settings, shares and feedback mail. The code, repo, targets and bundle ID (`com.tucker.sandfall`) keep "Sandfall".
 - Bundle ID `com.tucker.sandfall`, iPhone first, portrait.
 - Icon: Dan's pick J4 (Dec 1): the jar fills the whole icon (the icon's rounded corners are the jar's outline), a
   pink lid band on top, sunset sand layers (pink on top), no pouring stream, glare centred on the glass. An earlier

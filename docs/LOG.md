@@ -886,3 +886,11 @@ Done:
 Next: Dan does the README steps; then N18 is Done when the build is on TestFlight and he's installed it.
 Open: Game Center leaderboard/achievements in App Store Connect (optional until release); support email (before
 external testers or release).
+
+## 2026-12-05  Rename: Jar Nouveau
+- Dan picked Jar Nouveau (favourites were Jar Nouveau, Siftworks, Sandvas; Siftworks now clashes with a jar puzzle
+  called "Sift"). Visible name changed: title wordmark ("Jar" / "Nouveau"), CFBundleDisplayName (app + widget),
+  Settings (Rate Jar Nouveau, privacy line), worlds kicker, share subtitle, keepsake file name, feedback mail,
+  Photos permission text. Code, targets, repo and bundle ID stay "Sandfall".
+- `HomeScreenTests`: finds the icon on the Home Screen and screenshots it, to check whether iOS cuts the name.
+- Still to do: App Store screenshots (title shows the name) rerun before upload; wrapper/web keep "Sandfall".

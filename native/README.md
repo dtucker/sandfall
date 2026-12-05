@@ -54,7 +54,7 @@ App Store Connect account (internal testers) without Apple's review.
    banner should slide in (sign in under Settings > Game Center if it doesn't). Finish a picture, delete the app,
    run it again: your progress should come back from iCloud within a minute.
 2. **Make the app's page.** In [App Store Connect](https://appstoreconnect.apple.com): Apps, +, New App. iOS; name
-   Sandfall (or any name you like; it can change before release); language English (U.S.); bundle ID
+   **Jar Nouveau** (if App Store Connect says it's taken, tell Claude; the name can still change before release); language English (U.S.); bundle ID
    `com.tucker.sandfall`; SKU `sandfall-1`; full access. Nothing else is needed for TestFlight.
 3. **Upload.** In Xcode, set the run destination to **Any iOS Device (arm64)**, then Product > Archive. When the
    Organizer opens: Distribute App > App Store Connect > Upload, and accept the defaults. Encryption is already
@@ -64,7 +64,7 @@ App Store Connect account (internal testers) without Apple's review.
    your phone and tap Install.
 5. **What to Test** (paste into the build's "What to Test" box):
 
-   > First native build of Sandfall. Play through a few worlds: belt, slide, blocks, pour and tilt levels. Check
+   > First build of Jar Nouveau. Play through a few worlds: belt, slide, blocks, pour and tilt levels. Check
    > that progress carries over between your devices, the Game Center welcome appears, and the Home Screen
    > widget shows your latest picture. Feedback: take a screenshot and tap Share Beta Feedback, or just tell Dan.
 
