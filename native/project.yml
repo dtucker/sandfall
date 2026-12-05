@@ -46,11 +46,11 @@ targets:
     info:
       path: Sandfall/Info.plist
       properties:
-        CFBundleDisplayName: Sandfall
+        CFBundleDisplayName: Jar Nouveau  # the game's name (Dan, 2026-12-05); targets and bundle IDs keep "Sandfall"
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         # the share sheet's Save Video puts the keepsake video in Photos (N14); nothing is ever read from Photos
-        NSPhotoLibraryAddUsageDescription: Sandfall saves your picture's video to Photos when you ask it to.
+        NSPhotoLibraryAddUsageDescription: Jar Nouveau saves your picture's video to Photos when you ask it to.
         # the widget opens a picture's world (sandfall://level/N)
         CFBundleURLTypes:
           - CFBundleURLName: com.tucker.sandfall
@@ -91,7 +91,7 @@ targets:
     info:
       path: SandfallWidget/Info.plist
       properties:
-        CFBundleDisplayName: Sandfall
+        CFBundleDisplayName: Jar Nouveau
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         NSExtension:

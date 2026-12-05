@@ -11,7 +11,7 @@ struct WorldsScreen: View {
         let left = p.lockedWorlds.count, owed = p.picksOwed > 0
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
-                ScreenTitle(theme: theme, kicker: "Sandfall", title: "Your worlds",
+                ScreenTitle(theme: theme, kicker: "Jar Nouveau", title: "Your worlds",
                             sub: "\(p.order.count) of \(Game.worldCount) worlds found", back: { app.path = [] })
                 ProgressShelf(progress: p, theme: theme).padding(.bottom, 8)
                 ForEach(Array(p.order.enumerated()), id: \.element) { k, w in

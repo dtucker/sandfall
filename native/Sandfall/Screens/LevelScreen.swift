@@ -141,7 +141,7 @@ struct MainLevelScreen: View {
     private func makeKeepsake() {
         let theme = motion.scene.theme
         guard let spec = motion.keepsake.spec(scene: motion.scene, title: motion.board.level.name,
-                                              subtitle: "\(theme.name) · Sandfall") else { return }
+                                              subtitle: "\(theme.name) · Jar Nouveau") else { return }
         Task { video = try? await KeepsakeVideo.make(spec) }
     }
 }
@@ -471,7 +471,7 @@ struct SettingsSheet: View {
                         Button("Game Center") { GameCenter.shared.showDashboard() }
                     }
                 } footer: {
-                    Text("Your progress is saved on this device and in iCloud. Sandfall has no ads, no tracking and no accounts.")
+                    Text("Your progress is saved on this device and in iCloud. Jar Nouveau has no ads, no tracking and no accounts.")
                 }
                 FeedbackSection()
                 Section {

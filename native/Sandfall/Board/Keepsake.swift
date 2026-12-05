@@ -121,7 +121,7 @@ enum KeepsakeVideo {
 
     nonisolated static func render(_ spec: Spec) throws -> URL {
         let dir = FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0]
-        let url = dir.appendingPathComponent("Sandfall picture \(spec.level + 1).mp4")
+        let url = dir.appendingPathComponent("Jar Nouveau picture \(spec.level + 1).mp4")
         try? FileManager.default.removeItem(at: url)
 
         let W = Int(size.width), H = Int(size.height)

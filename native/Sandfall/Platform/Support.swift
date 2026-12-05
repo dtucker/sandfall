@@ -6,7 +6,7 @@ import SandfallKit
 /// N16b: the support address, the App Store page, and the calm rating ask.
 ///
 /// The two values Dan still has to give live here and nowhere else. Until they're set, Settings simply leaves out the
-/// row that needs them: no "Send feedback" without an address, no "Rate Sandfall" without the App Store ID (it
+/// row that needs them: no "Send feedback" without an address, no "Rate Jar Nouveau" without the App Store ID (it
 /// exists once the app has a record in App Store Connect). Debug launch arguments `-supportEmail a@b.c` and
 /// `-appStoreID 123` fill them in for UI tests and screenshots.
 @MainActor
@@ -24,13 +24,13 @@ enum Support {
         appStoreID.flatMap { URL(string: "https://apps.apple.com/app/id\($0)?action=write-review") }
     }
 
-    static var subject: String { "Sandfall feedback" }
+    static var subject: String { "Jar Nouveau feedback" }
 
     /// The details a bug report needs, filled into the email under a gap for the player's words.
     static var details: String {
         let os = ProcessInfo.processInfo.operatingSystemVersion
         let system = UIDevice.current.systemName
-        return "\n\n\n—\nSandfall \(SettingsSheet.version)\n\(system) \(os.majorVersion).\(os.minorVersion).\(os.patchVersion)\n\(deviceModel)"
+        return "\n\n\n—\nJar Nouveau \(SettingsSheet.version)\n\(system) \(os.majorVersion).\(os.minorVersion).\(os.patchVersion)\n\(deviceModel)"
     }
 
     /// The hardware model, such as "iPhone17,3" (the simulator reports the model it's pretending to be).
@@ -125,7 +125,7 @@ struct FeedbackSection: View {
                         .accessibilityIdentifier("setting-feedback")
                 }
                 if let url = Support.reviewURL {
-                    Button("Rate Sandfall") { openURL(url) }
+                    Button("Rate Jar Nouveau") { openURL(url) }
                         .accessibilityIdentifier("setting-rate")
                 }
             } header: {

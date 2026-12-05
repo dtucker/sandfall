@@ -1,7 +1,7 @@
 import XCTest
 
 /// N16b: Apple's review prompt on a win card once enough pictures are finished, once per version; Settings'
-/// Feedback rows (Send feedback, Rate Sandfall), shown here with stand-in values since the real ones aren't set yet.
+/// Feedback rows (Send feedback, Rate Jar Nouveau), shown here with stand-in values since the real ones aren't set yet.
 /// The prompt is drawn by iOS outside the app (springboard), and can take several seconds on CI.
 final class FeedbackTests: XCTestCase {
     override func setUp() { continueAfterFailure = true }
@@ -67,7 +67,7 @@ final class FeedbackTests: XCTestCase {
         let rate = any["setting-rate"]
         for _ in 0..<6 where !(rate.exists && rate.isHittable) { app.collectionViews.firstMatch.swipeUp() }
         XCTAssertTrue(feedback.waitForExistence(timeout: 10), "Send feedback row")
-        XCTAssertTrue(rate.exists, "Rate Sandfall row")
+        XCTAssertTrue(rate.exists, "Rate Jar Nouveau row")
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "settings-feedback", in: self)
         // the simulator has no Mail account: the mailto link opens nothing, so the address is copied instead
