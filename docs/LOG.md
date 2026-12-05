@@ -865,3 +865,11 @@ Needs from Dan: the Team ID once Apple approves; the two quick checks in WAITING
   ios-wrapper/Sandfall/Assets.xcassets. `AppIcon.icon` and `tools/icon/` removed; `AppIconTests` updated.
 - Rule for later sessions: never redraw Dan's approved art (icon, pictures, worlds) from a description. Use the
   approved files; a new look is a question for Dan first.
+
+## 2026-12-04  Dan's phone check  N7 + N8 done
+- Dan: "played well more than 10 levels and it's feeling really smooth." N7 (motion at 120 fps) and N8 (touch,
+  haptics, tilt, sound) marked Done.
+- Dan sent Team ID 3P957J84L7 as his paid team. project.yml already has that ID as his free Personal Team (Dec 3).
+  Paid individual memberships usually get a new ID, so asked him to confirm it in Membership details before
+  N18 turns Game Center + iCloud on in every build.
+- Icon revert (J4) run 47428304651 green.

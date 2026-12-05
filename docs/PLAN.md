@@ -27,9 +27,9 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N4 | Engine: slide + blocks modes | 1 Board | Done | none | $25-45 |
 | N5 | Engine: pour + tilt + undo; all 2,556 replay | 1 Board | Done | none | $20-40 |
 | N6 | Board renderer: still picture, jars, pots | 1 Board | Done | none | $25-50 |
-| N7 | Board renderer: motion at 120 Hz | 1 Board | Blocked on Dan | Run a build on his iPhone, report smoothness | $25-50 |
+| N7 | Board renderer: motion at 120 Hz | 1 Board | Done (Dan, 2026-12-04: really smooth) | Run a build on his iPhone, report smoothness | $25-50 |
 | N7b | Pour + tilt bonus boards (drawing, motion) | 1 Board | Done | none | $15-30 |
-| N8 | Touch, haptics, tilt, sound | 1 Board | Blocked on Dan | Play 10 levels on device, say how it feels | $15-30 |
+| N8 | Touch, haptics, tilt, sound | 1 Board | Done (Dan played 10+ levels, 2026-12-04) | Play 10 levels on device, say how it feels | $15-30 |
 | N9 | Level screen: header, pause, win, hints | 2 Screens | Done | none | $15-30 |
 | N10 | Progress, saves, migration, Game Center | 2 Screens | Done (device check waits for paid account) | Paid developer account (to test iCloud + Game Center on device) | $10-20 |
 | N11 | Title, gallery, world picker, zoom transition | 2 Screens | Done (zoom feel on device pending) | Try the gallery on device | $20-40 |
