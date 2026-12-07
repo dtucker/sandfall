@@ -902,3 +902,6 @@ external testers or release).
 - If the banner still doesn't come after a pull and Run, Game Center may not recognise the app until its App Store
   Connect page exists (TestFlight step 2); check again after that.
 - Dan, after the pull: Game Center works. iCloud + Game Center check done.
+- 2026-12-07: Dan made the App Store Connect page (name Jar Nouveau accepted, so it's reserved) and uploaded build
+  1.0 (1) from Xcode's Organizer; processing. Next: internal group "Family", install from TestFlight. (He also
+  started an Xcode Cloud "Default" build-only workflow by accident; harmless, uses the free 25 h/month.)

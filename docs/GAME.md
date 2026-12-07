@@ -79,7 +79,7 @@ The native app must read these (from the iCloud copy) on first launch, so wrappe
 
 ## App Store details already decided
 
-- Name: **Jar Nouveau** (Dan, 2026-12-05), Art Nouveau in jars. Chosen from the Dec 1 list (Sandfall clashed with
+- Name: **Jar Nouveau** (Dan, 2026-12-05; reserved in App Store Connect 2026-12-07), Art Nouveau in jars. Chosen from the Dec 1 list (Sandfall clashed with
   "Sandfall Blocks"; Siftworks with the jar puzzle "Sift"). Players see it on the title, Home Screen, widget,
   Settings, shares and feedback mail. The code, repo, targets and bundle ID (`com.tucker.sandfall`) keep "Sandfall".
 - Bundle ID `com.tucker.sandfall`, iPhone first, portrait.
