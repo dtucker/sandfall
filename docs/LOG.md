@@ -908,3 +908,4 @@ external testers or release).
 - 2026-12-07: Dan installed 1.0 (1) from TestFlight. N18 Done. Next: N19 (beta fixes + polish pass 2): his notes
   from playing the TestFlight build, then testers. Internal testers must be users on his App Store Connect account;
   family/friends without that need an external group, which needs Beta App Review and the support email.
+- 2026-12-07: Dan: the sand stops when he pulls down Control Center (N17 pause check passed on device).
