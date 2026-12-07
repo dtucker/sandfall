@@ -901,3 +901,4 @@ external testers or release).
   entitlement on for Debug but missed this. Now: on for every device build, off only in the simulator.
 - If the banner still doesn't come after a pull and Run, Game Center may not recognise the app until its App Store
   Connect page exists (TestFlight step 2); check again after that.
+- Dan, after the pull: Game Center works. iCloud + Game Center check done.
