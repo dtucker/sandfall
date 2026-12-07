@@ -202,6 +202,7 @@ Each session: goal, steps, done when, notes. "Done when" items are the checks; d
 - Done when: no open bugs above "nit"; QUALITY.md fully ticked.
 
 ### N20 Release + pitch
+- Listing draft: Claude Doc "Jar Nouveau: App Store listing" (https://claude.ai/artifact/HMSSNUR3wv8Hd5vjMU6QRX).
 - Goal: App Store listing (text from `ios-wrapper/README.md`, refreshed), privacy, price; submit; a press page;
   pitch emails drafted for Dan to send (3 sentences, a video, a promo code, how the art was made).
 - Done when: Dan has submitted and the pitch drafts are in his hands.

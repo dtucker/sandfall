@@ -909,3 +909,14 @@ external testers or release).
   from playing the TestFlight build, then testers. Internal testers must be users on his App Store Connect account;
   family/friends without that need an external group, which needs Beta App Review and the support email.
 - 2026-12-07: Dan: the sand stops when he pulls down Control Center (N17 pause check passed on device).
+
+## 2026-12-07  N20 prep  App Store listing drafted
+- Claude Doc "Jar Nouveau: App Store listing" (https://claude.ai/artifact/HMSSNUR3wv8Hd5vjMU6QRX): checklist of every
+  App Store Connect field; subtitle options (recommended "A calm sand-art puzzle"); promo text; description;
+  keywords (98 chars); category Puzzle/Casual; 4+; Data Not Collected; new privacy and support page text; site
+  address options (rename Netlify site to jarnouveau.netlify.app, or a domain); screenshot captions plan (no
+  Midjourney for screenshots); preview video plan; App Review notes; Game Center IDs; price options; support email
+  options (recommended an iCloud Mail alias); EU trader-status heads-up.
+- Open for Claude (N19/N20): add Erase Progress to Settings (privacy page promises it); build the support/privacy/
+  home pages folder; remake screenshots with the new name (captions if Dan says yes); draft the preview video.
+- Waiting on Dan: support email, price, captions yes/no, Netlify rename or domain.
