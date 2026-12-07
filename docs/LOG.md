@@ -894,3 +894,10 @@ external testers or release).
   Photos permission text. Code, targets, repo and bundle ID stay "Sandfall".
 - `HomeScreenTests`: finds the icon on the Home Screen and screenshots it, to check whether iOS cuts the name.
 - Still to do: App Store screenshots (title shows the name) rerun before upload; wrapper/web keep "Sandfall".
+
+## 2026-12-07  N18  Dan's phone: iCloud works; Game Center fixed
+- Dan: deleted and reinstalled from Xcode, progress came back (iCloud check passed). No Game Center banner.
+- Cause: `GameCenter.available` was false in every DEBUG build (left over from the free-team days); N18 turned the
+  entitlement on for Debug but missed this. Now: on for every device build, off only in the simulator.
+- If the banner still doesn't come after a pull and Run, Game Center may not recognise the app until its App Store
+  Connect page exists (TestFlight step 2); check again after that.

@@ -5,9 +5,8 @@ import UIKit
 /// finished" leaderboard after each level, and shows the Game Center screen from Settings. The IDs must match
 /// App Store Connect (ios-wrapper/README.md); until they exist there, reporting does nothing.
 ///
-/// Game Center needs the paid developer account's entitlement, which only Release builds ask for until Dan has it
-/// (native/project.yml), so Debug builds (simulator tests, the free Personal Team) leave it off entirely: no
-/// sign-in sheet over the game.
+/// Every build on a real device signs in (Dan's paid team has the entitlement in every build since N18). The
+/// simulator leaves it off: it has no Game Center account, and a sign-in sheet would sit over the UI tests.
 @MainActor
 final class GameCenter: NSObject, GKGameCenterControllerDelegate {
     static let shared = GameCenter()
@@ -27,9 +26,9 @@ final class GameCenter: NSObject, GKGameCenterControllerDelegate {
         ("sandfall.worlds.all", "worlds", 36),
     ]
 
-    /// Game Center is part of this build (Release, until the paid account lets Debug have it too).
+    /// Game Center is on for this build: every build on a device, never in the simulator.
     static var available: Bool {
-        #if DEBUG
+        #if targetEnvironment(simulator)
         false
         #else
         true

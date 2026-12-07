@@ -16,5 +16,5 @@ session's closing message (Dan asked for this on 2026-12-02). Tick items off her
 
 Apple Developer Program (paid): active 2026-12-04, Individual, Team ID 3P957J84L7 (renews Dec 2027).
 
-Done: paid Team ID confirmed (2026-12-04, Membership details: 3P957J84L7, same as his old Personal Team). Smoothness and feel on his iPhone (2026-12-04: "played well more than 10 levels and it's feeling really smooth"). Rating ask style, (b) Apple's prompt directly (2026-12-03). First run of the native app on his iPhone (2026-12-03; free Personal Team 3P957J84L7, set in project.yml).
+Done: iCloud on his iPhone (2026-12-07: deleted, reinstalled, progress came back). Paid Team ID confirmed (2026-12-04, Membership details: 3P957J84L7, same as his old Personal Team). Smoothness and feel on his iPhone (2026-12-04: "played well more than 10 levels and it's feeling really smooth"). Rating ask style, (b) Apple's prompt directly (2026-12-03). First run of the native app on his iPhone (2026-12-03; free Personal Team 3P957J84L7, set in project.yml).
 Dropped: playing the latest web build (Dan, 2026-12-03: focus on the native app).
