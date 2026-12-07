@@ -5,7 +5,6 @@ session's closing message (Dan asked for this on 2026-12-02). Tick items off her
 
 | Item | Why it matters | What to do | Since |
 | --- | --- | --- | --- |
-| First TestFlight build (N18) | The first beta; also the first time the app is in App Store Connect | `native/README.md`, "TestFlight": make the app's page in App Store Connect, Archive, Upload, add himself as an internal tester | 2026-12-04 |
 | Support email for the App Store pages | Needed before any App Store submission; Settings' Send feedback row (N16b, built) appears once it's set | Tell Claude which address to use (replaces `YOUR-EMAIL-HERE` in `ios-wrapper/site/`; also where in-app Send feedback goes, N16b) | 2026-11-30 |
 | Try the gallery and the zoom on his iPhone | N11's last check: the zoom from a picture into its level and back, and whether tapping straight into a level (no level card) feels right | Same Xcode run as the checks above, without `-board`: Continue, tap a picture, Gallery | 2026-12-03 |
 | Review the 36-world sheets | N12's last check: every world's title, gallery and win in the native app | Look over the four "Sandfall worlds" images from the N12 message; name any world that looks off | 2026-12-03 |
@@ -15,5 +14,5 @@ session's closing message (Dan asked for this on 2026-12-02). Tick items off her
 
 Apple Developer Program (paid): active 2026-12-04, Individual, Team ID 3P957J84L7 (renews Dec 2027).
 
-Done: iCloud and Game Center on his iPhone (2026-12-07: progress came back after a reinstall; Game Center welcome showed after the fix). Paid Team ID confirmed (2026-12-04, Membership details: 3P957J84L7, same as his old Personal Team). Smoothness and feel on his iPhone (2026-12-04: "played well more than 10 levels and it's feeling really smooth"). Rating ask style, (b) Apple's prompt directly (2026-12-03). First run of the native app on his iPhone (2026-12-03; free Personal Team 3P957J84L7, set in project.yml).
+Done: first TestFlight build installed (2026-12-07, 1.0 (1)). iCloud and Game Center on his iPhone (2026-12-07: progress came back after a reinstall; Game Center welcome showed after the fix). Paid Team ID confirmed (2026-12-04, Membership details: 3P957J84L7, same as his old Personal Team). Smoothness and feel on his iPhone (2026-12-04: "played well more than 10 levels and it's feeling really smooth"). Rating ask style, (b) Apple's prompt directly (2026-12-03). First run of the native app on his iPhone (2026-12-03; free Personal Team 3P957J84L7, set in project.yml).
 Dropped: playing the latest web build (Dan, 2026-12-03: focus on the native app).
