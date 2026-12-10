@@ -920,3 +920,20 @@ external testers or release).
 - Open for Claude (N19/N20): add Erase Progress to Settings (privacy page promises it); build the support/privacy/
   home pages folder; remake screenshots with the new name (captions if Dan says yes); draft the preview video.
 - Waiting on Dan: support email, price, captions yes/no, Netlify rename or domain.
+
+## 2026-12-10  N19  Beta fixes: pour levels removed; analytics decision  (In progress)
+Done:
+- Analytics: Dan chose Apple's own App Store Connect analytics only (opt-in usage data Apple collects itself). No
+  SDK, nothing in the app, privacy label stays "Data Not Collected".
+- Pour bonus levels removed (Dan: "the pour levels just aren't fun"). Like dig/sort on Nov 30: `levelMode` in
+  `lab/sandfall.html` turns the 189 pour spots into ordinary levels (81 belt, 108 slide), same pictures, same
+  numbers, so the total stays 2,556 and everyone's finished pictures stay finished. Re-exported; only those 189
+  levels changed. Now: belt 852, slide 915, blocks 600, tilt 189.
+- Native: `PourBoard`, the pour screen (colour jars, spout, guide), its tests and fixtures are gone; `BonusMotion`
+  runs only `TiltBoard` (`board`). Gallery shows only the TILT tag. Golden fixtures recorded for the 189 new levels
+  (`golden.yml` has an `only` input now; `tools/export/keepgolden.js` keeps the rest when merging).
+- The web lab still contains `pourMode` code (unreachable now); the web version isn't the product any more.
+Open / next:
+- Dan's TestFlight feedback: the built-in browser hit Apple's account-unlock page (Apple ID locked after tries).
+  Asked Dan to send the screenshots from Xcode Organizer → Feedback or Safari instead.
+- A new TestFlight build (1.0 (2)) once the feedback fixes are in.
