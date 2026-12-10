@@ -6,7 +6,7 @@ public enum Game {
     public static let levelsPerWorld = 71
     /// Number of worlds.
     public static let worldCount = 36
-    /// All levels, including the bonus pour and tilt levels.
+    /// All levels, including the bonus tilt levels.
     public static var levelCount: Int { levelsPerWorld * worldCount }
 
     /// The world (0-based) and the level within it (0-based) for a global level number.

@@ -23,7 +23,7 @@ final class AllLevelsTests: XCTestCase {
         var drawn = 0
         for n in 0..<Game.levelCount {
             let mode = GameData.shared.level(n).mode
-            guard mode != .pour && mode != .tilt else { continue }
+            guard mode != .tilt else { continue }
             print("level \(n)")   // the last line before a crash names the level
             for (i, s) in sizes.enumerated() {
                 let m = BoardMotion(scene: BoardScene(level: n), autoplay: false)
@@ -46,17 +46,17 @@ final class AllLevelsTests: XCTestCase {
         var drawn = 0
         for n in 0..<Game.levelCount {
             let mode = GameData.shared.level(n).mode
-            guard mode == .pour || mode == .tilt else { continue }
+            guard mode == .tilt else { continue }
             print("bonus level \(n)")
             for (i, s) in sizes.enumerated() {
                 let m = BonusMotion(level: n, autoplay: false)
-                let L = BonusLayout(tilt: m.isTilt, availW: s.w - 32, availH: s.h - 120)
+                let L = BonusLayout(availW: s.w - 32, availH: s.h - 120)
                 m.side = L.P
                 for _ in 0..<30 { m.frame(dt: 1.0 / 120) }
                 if i == 0 { drawn += render(width: s.w, height: s.h) { g in BonusChrome(m: m, L: L).draw(&g) } }
             }
         }
-        XCTAssertGreaterThan(drawn, 300, "bonus levels drawn")
+        XCTAssertGreaterThan(drawn, 150, "bonus levels drawn")
     }
 
     /// Draws into a small offscreen image (scale 1 keeps it quick); 1 when it produced an image.

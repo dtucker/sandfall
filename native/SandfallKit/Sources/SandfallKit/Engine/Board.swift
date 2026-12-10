@@ -79,7 +79,7 @@ public final class Board {
     public var events = BoardEvents()
 
     public init(level: Level, picture: Picture, engine e: EngineConstants, seed: UInt32) {
-        precondition(level.mode == .belt || level.mode == .slide || level.mode == .blocks, "pour and tilt are their own scenes (N5)")
+        precondition(level.mode == .belt || level.mode == .slide || level.mode == .blocks, "tilt is its own scene (N5)")
         self.level = level; engine = e
         random = SimRandom(seed: seed)
         let floor = level.mode == .slide || level.mode == .blocks ? (e.floor.tray, e.flow.tray) : (e.floor.belt, e.flow.belt)

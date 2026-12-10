@@ -20,14 +20,15 @@ no lives, no pressure. Dan finds it peaceful, and that's the point.
 
 | Mode | Count | How it plays |
 | --- | --- | --- |
-| belt | 771 | Jars ride a conveyor under the picture; you choose which jar goes next |
-| slide | 807 | Pots sit in a tray under the picture; slide them into place |
+| belt | 852 | Jars ride a conveyor under the picture; you choose which jar goes next |
+| slide | 915 | Pots sit in a tray under the picture; slide them into place |
 | blocks | 600 | Tray with blocks in the way, like a sliding-block puzzle; each has a verified "salt" in `BLOCK_SALT` |
-| pour | 189 | Bonus level: pour colours into jars |
 | tilt | 189 | Bonus level: lean the phone to roll a jar under its colour (motion sensor in the app). Native: the player picks every pot (a full pot leaves the rail; nothing comes on or goes back by itself), Dan, Dec 2026 |
 
 Dig and sort bonus levels were removed (Nov 30): Dan found them not fun. Their spots became ordinary belt or slide
-levels with the same pictures, so the total stays 2,556 and nobody's progress changed.
+levels with the same pictures, so the total stays 2,556 and nobody's progress changed. Pour bonus levels went the
+same way (Dec 10, Dan after a lot of TestFlight play: "the pour levels just aren't fun"): 81 became belt and 108
+slide, same pictures; tilt is the only bonus level left.
 
 Rules every level obeys (`lab/finish.sh` checks every level builds and runs; real solvability was checked per mode
 by the bots in `lab/bots/`, to be unified in session Q1):
@@ -52,7 +53,7 @@ by the bots in `lab/bots/`, to be unified in session Q1):
 
 - Title: the last-played world's poster, the game name, progress shelf, Play/Continue.
 - Gallery (per world): grid of framed pictures; finished in colour, open ones as grey sketches, locked frames empty,
-  the next one pulses. Bonus levels in round frames tagged Pour/Tilt. At the end: pick the next world.
+  the next one pulses. Bonus levels in round frames tagged Tilt. At the end: pick the next world.
 - Level: header pinned to the top (gallery button, world + level name, undo, pause), board anchored to the bottom.
   No bottom bar, no hint button, no drain-progress bar (all removed Nov 30).
 - Pause: Resume, Restart level, How to play, Settings, Back to gallery.
@@ -91,12 +92,10 @@ The native app must read these (from the iCloud copy) on first launch, so wrappe
   `sandfall.worlds.{1,5,12,all}` (`all` = 2,556 pictures / 36 worlds). Table in `ios-wrapper/README.md`.
 - Business: one price, no ads, no tracking, no accounts. Privacy: "Data Not Collected".
 - Spelling in the game is "colour".
-- Pour levels have no poke stick (Dan, 2026-12-04): it only swapped grains where two colours met, so it seemed to do
-  nothing. Pick a colour, pour, Done. The engine keeps `poke` for the web-matching replays.
 - Rating ask (N16b, Dan 2026-12-03): Apple's own review prompt, straight away with no question first, on a win card
   (never mid-level, never on a broken tilt pot) once 8 pictures are finished; once per app version, kept in the save
   (`sandfall-ratingAsked`, so it follows iCloud). Settings has Send feedback (Mail draft with version, iOS and
-  device; else a mailto link; else copies the address) and Rate Sandfall (the App Store review page). Each row only
+  device; else a mailto link; else copies the address) and Rate Jar Nouveau (the App Store review page). Each row only
   shows once its value is set in `native/Sandfall/Platform/Support.swift` (support email; App Store ID).
 
 ## Decisions from Dan's level ratings (Q2, 2026-12-01)
@@ -104,7 +103,6 @@ The native app must read these (from the iCloud copy) on first launch, so wrappe
 - Slide end-sweep: keep it as it is (the last grains drain when you slide a pot along the top). No auto sweep.
 - Belt: show 3 rows of pots, so the player can see which colours are coming (Dan's suggestion). Every level must
   have at least one usable pot visible at the start.
-- Pour: never switch colour by itself when a pot runs out; the player always picks the next colour.
 - Tilt: add the bottom-left and bottom-right sand corners the other modes have; jars start in the middle, not the left.
 - Pictures: drop the dirt strips that appear at the bottom of some levels.
 - Easy levels are fine. Peaceful beats clever; don't re-roll a level just because the bots find it trivial.

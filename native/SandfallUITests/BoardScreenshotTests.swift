@@ -22,13 +22,13 @@ final class BoardScreenshotTests: XCTestCase {
     }
 }
 
-/// N7b: the pour and tilt boards (light and dark worlds) at the start, and a pour and a tilt in play.
+/// N7b: the tilt board (light and dark worlds) at the start, and in play.
 final class BonusScreenshotTests: XCTestCase {
     override func setUp() { continueAfterFailure = true }
 
     @MainActor
     func testBonusBoards() {
-        for n in [8, 26, 373, 878] {
+        for n in [26, 878] {
             let app = XCUIApplication()
             app.launchArguments = ["-board", String(n), "-still"]
             app.launch()
@@ -37,7 +37,7 @@ final class BonusScreenshotTests: XCTestCase {
             ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "bonus-\(n)", in: self)
             app.terminate()
         }
-        for n in [8, 26] {
+        for n in [26] {
             let app = XCUIApplication()
             app.launchArguments = ["-board", String(n), "-autoplay", "-overlay"]
             app.launch()

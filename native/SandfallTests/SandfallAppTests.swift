@@ -81,28 +81,16 @@ final class BoardMotionTests: XCTestCase {
     }
 }
 
-/// The bonus boards: the debug scripts play a pour and a tilt level to their end without a screen.
+/// The bonus board: the debug script plays a tilt level to its end without a screen.
 @MainActor
 final class BonusMotionTests: XCTestCase {
     func testBonusAutoplayEnds() {
-        for n in [8, 26] {   // pour, tilt
-            let m = BonusMotion(level: n, autoplay: true)
-            var t = 0.0
-            func ended() -> Bool { switch m.kind { case .pour(let b): b.done; case .tilt(let b): b.done } }
-            while t < 200 && !ended() { m.frame(dt: 1.0 / 120); t += 1.0 / 120 }
-            XCTAssertTrue(ended(), "level \(n) ended")
-            m.repaint()
-            XCTAssertEqual(m.pixels.count, 192 * 192 * 4)
-        }
-    }
-
-    func testPourGuideHatchesEveryColour() {
-        let m = BonusMotion(level: 8, autoplay: false)
-        // nothing poured yet: every cell is opaque (headroom or guide), and the guide shows more than one colour
-        XCTAssertTrue(stride(from: 3, to: m.pixels.count, by: 4).allSatisfy { m.pixels[$0] == 255 })
-        var seen = Set<UInt32>()
-        for i in stride(from: 0, to: m.pixels.count, by: 4 * 97) { seen.insert(UInt32(m.pixels[i]) << 16 | UInt32(m.pixels[i + 1]) << 8 | UInt32(m.pixels[i + 2])) }
-        XCTAssertGreaterThan(seen.count, 5)
+        let m = BonusMotion(level: 26, autoplay: true)
+        var t = 0.0
+        while t < 200 && !m.isDone { m.frame(dt: 1.0 / 120); t += 1.0 / 120 }
+        XCTAssertTrue(m.isDone, "level 26 ended")
+        m.repaint()
+        XCTAssertEqual(m.pixels.count, 192 * 192 * 4)
     }
 }
 
@@ -140,18 +128,11 @@ final class TouchTests: XCTestCase {
         XCTAssertFalse(b.sandHeld, "the sand flows after the first move")
     }
 
-    func testPourAndTiltTouch() {
-        let pour = BonusMotion(level: 8, autoplay: false); pour.side = 361
-        pour.touchDown(CGPoint(x: 100, y: 50))
-        if case .pour(let b) = pour.kind { XCTAssertTrue(b.pouring); XCTAssertEqual(b.spout, 100.0 / 361 * 192, accuracy: 1e-9) }
-        for _ in 0..<30 { pour.frame(dt: 1.0 / 60) }
-        pour.touchUp()
-        if case .pour(let b) = pour.kind { XCTAssertFalse(b.pouring); XCTAssertLessThan(b.left.reduce(0, +), b.total) }
-
+    func testTiltTouch() {
         let tilt = BonusMotion(level: 26, autoplay: false); tilt.side = 361
         tilt.touchDown(CGPoint(x: 20, y: 100))   // well left of centre: lean left
         for _ in 0..<20 { tilt.frame(dt: 1.0 / 60) }
-        if case .tilt(let b) = tilt.kind { XCTAssertLessThan(b.v, 0); XCTAssertLessThan(b.x, 96) }
+        XCTAssertLessThan(tilt.board.v, 0); XCTAssertLessThan(tilt.board.x, 96)
         tilt.touchUp()
     }
 }

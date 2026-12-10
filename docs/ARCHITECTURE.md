@@ -90,10 +90,10 @@ Checking: `node tools/export/board.js --shots` (web layout fixture + web board P
 
 ## Bonus boards (N7b)
 
-- `Board/BonusBoard.swift`: `BonusMotion` (runs `PourBoard` / `TiltBoard` at 60 Hz, paints the sand: grains keep a
-  `newGrain`-style shade from a hash of their id; pour's empty cells show the hatched guide, tilt's the dark well),
+- `Board/BonusBoard.swift`: `BonusMotion` (runs `TiltBoard` at 60 Hz, paints the sand: grains keep a
+  `newGrain`-style shade from a hash of their id; empty cells show the dark well),
   `BonusLayout` (the lab's `sizeLab`: a square picture, tilt adds a 0.3 band for the rail and pot line),
-  `BonusChrome` (Canvas port of `pourMode.draw` / `tiltMode.draw`: headroom line, spout, PICK A COLOR / HOLD TO POUR,
+  `BonusChrome` (Canvas port of `tiltMode.draw`:
   rail and bumpers, pot with speed glow, pour stream, shards, the pot line), `BonusBoardView`.
 - The Metal view takes any `SandSource` (BoardMotion and BonusMotion both are).
 - 140 pt under the board is kept for N9's tool bar (colour jars, Done; Try tilt, Send back, Restart).
@@ -107,7 +107,6 @@ Everything is plain Swift with no UI or timing; one call = one 1/60 s step. Buil
 | --- | --- |
 | `Board(level:picture:engine:seed:)` | A belt, slide or blocks level. `tick()`; `place(line)` (belt); `pieces`, `startPieces`, `piece(startIndex:)`; `remaining`, `totalGrains`, `won` (finishing); `jarsUsed`, `moves` (par); `snapshot()`, `restore(_:)`, `undo()`, `history` (200). `gridHash`, `jarHash` for tests |
 | `TrayDrag(board:piece:cellW:rowH:)` | One finger drag on a tray: `move(dx:dy:)` in points from the touch-down (returns "held back" for the bump), `end()` snaps (pieces glide at 9 cells/s in `Board.tick`). The first real move pushes undo history and counts a move |
-| `PourBoard(picture:engine:seed:)` | Pour bonus: `select(c)`, `down(x:)`, `move(x:)`, `up()`, `poke(from:to:)`, `finish()`, `step()`; `result` (score, stars) |
 | `TiltBoard(picture:level:par:engine:seed:)` | Tilt bonus: `lean` (-1...1), `swapIn(k)`, `sendBack()`, `step()`; `broke`, `result` (seconds, stars) |
 | `Sand` | The grain grid, used by all of the above: `cell`, `gc` (colour), `gkd` (kind), `wall`, `step(slip:random:)` |
 | `SimRandom` | mulberry32, the sand's dice. Seed per level start; in play use any fresh seed |

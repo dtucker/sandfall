@@ -1,7 +1,7 @@
-// Bonus-level fixtures (pour and tilt): scripted input, played by the web version's own lab code, with state
+// Bonus-level fixtures (tilt; pour levels were removed Dec 10, their spots are ordinary levels now): scripted input, played by the web version's own lab code, with state
 // hashes. The Swift PourBoard / TiltBoard must reach the same hashes.
 //   node tools/export/bonus.js      (from the repo root; needs python3 lab/quality/mkq.py)
-// Writes native/SandfallKit/Tests/SandfallKitTests/Golden/bonus.json: every third pour and tilt level (126).
+// Writes native/SandfallKit/Tests/SandfallKitTests/Golden/bonus.json: every third tilt level (63).
 // Hashes every 120 ticks and at the end.
 // Input actions, applied before tick t:
 //   pour: {t, sel: c} pick a colour · {t, down: x} start pouring at column x · {t, move: x} move the spout ·

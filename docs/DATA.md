@@ -29,13 +29,13 @@ column), `flow.belt`/`flow.tray` (which way floor sand creeps per column), world
 
 ```
 { version: 1, index, name, color, levels: [ Level ] }
-Level: { n, index, name, mode: belt|slide|blocks|pour|tilt, difficulty,
+Level: { n, index, name, mode: belt|slide|blocks|tilt, difficulty,
          startHash,           FNV-1a of the starting sand (below)
          grains,              sand grains at the start
          belt?: { slots, lines: [[Jar]] }                 belt levels; lines front first
          tray?: { rows, cols, pieces: [{ r, c, cells: [[dr, dc]], jar?: Jar, block?: true }] }   slide, blocks
          par?: [threeStarMoves, twoStarMoves]
-         bonus?: { scene, colors } (pour) | { par } (tilt) }
+         bonus?: { par } (tilt) }
 Jar:   { c: colour index into the level picture's palette, cap: grains when full, type }
 ```
 
@@ -44,8 +44,8 @@ with the cells under the raised floor removed (`floor.tray` for slide and blocks
 rest). Rocks, gems, mystery and packed sand are retired, so every grain starts as plain sand. Each colour's jar
 capacities add up exactly to its grains (checked by `verify.py` and the Swift test).
 
-Pour and tilt levels are played in their own scene: `bonus` describes it and the pack holds its picture as kind 1
-(pour: the 48x48 layered scene in the level's colours; tilt: the level picture cut to 3 colours).
+Tilt levels are played in their own scene: `bonus` holds its par and the pack holds its picture as kind 1 (the
+level picture cut to 3 colours). (Pour levels, with a 48x48 layered scene, were removed on 2026-12-10.)
 
 ## Pictures: world-NN.sfpx
 
@@ -78,7 +78,7 @@ Action: { t, place: line }               belt: tap the front jar of that line, b
 Replay: start level `n` with the sand dice seeded to `seed` (`SIM_SEED`, mulberry32), then for t = 0, 1, 2...:
 apply the actions for tick t, run one tick (1/60 s), and after ticks with an action or with t % 120 == 119 the state
 must hash to the recorded `grid` and `jars`, with `rem` grains left. The last entry is the final state at `end`.
-`won`: whether the replay finished the picture. Pour and tilt have no fixtures yet (N5).
+`won`: whether the replay finished the picture. Tilt is covered by Golden/bonus.json (tools/export/bonus.js).
 
 Hashes (FNV-1a 32, lower-case hex):
 - `grid`: every cell row by row: 0xFE floor, 0xFF empty, colour index for sand, 0xF0 + kind for other grains.

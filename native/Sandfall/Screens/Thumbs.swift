@@ -8,8 +8,7 @@ enum Thumbs {
     private static var cache: [Int: Image] = [:]
     private static var posters: [String: Image] = [:]
 
-    /// A level's picture, one pixel per grain (draw it with `.interpolation(.none)` so it stays crisp). Pour levels
-    /// show their bonus scene, as the web gallery does (`mapThumb`).
+    /// A level's picture, one pixel per grain (draw it with `.interpolation(.none)` so it stays crisp).
     static func image(_ n: Int) -> Image {
         if let i = cache[n] { return i }
         let pic = GameData.shared.thumbPicture(n)
@@ -58,9 +57,8 @@ enum Thumbs {
 }
 
 extension GameData {
-    /// The picture a level's gallery frame shows: the bonus scene for pour levels, else the level's picture.
+    /// The picture a level's gallery frame shows: the level's picture.
     func thumbPicture(_ n: Int) -> Picture {
-        if level(n).mode == .pour, let b = bonusPicture(n) { return b }
         return picture(n, kind: .level) ?? bonusPicture(n)!
     }
 }

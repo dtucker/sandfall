@@ -112,7 +112,7 @@ struct GalleryScreen: View {
     private func frame(_ n: Int, theme: WorldTheme, progress p: GameProgress, next: Bool) -> some View {
         let level = GameData.shared.level(n)
         let open = p.isOpen(n), done = p.isDone(n)
-        let bonus = level.mode == .pour || level.mode == .tilt
+        let bonus = level.mode == .tilt
         let i = Game.place(of: n).index
         Button {
             if open || done { app.play(n) } else { locked = n }
@@ -123,9 +123,9 @@ struct GalleryScreen: View {
                 HStack(spacing: 5) {
                     Text("\(i + 1)").monospacedDigit()
                     if bonus {
-                        Image(systemName: level.mode == .pour ? "line.3.horizontal.decrease" : "angle")
+                        Image(systemName: "angle")
                             .imageScale(.small)
-                        Text(level.mode == .pour ? "POUR" : "TILT")
+                        Text("TILT")
                             .font(theme.label(size: 9, relativeTo: .caption2)).tracking(theme.tracking("l-track", size: 9))
                     }
                     if done { Circle().fill(theme.fg).frame(width: 5, height: 5) }
@@ -143,7 +143,7 @@ struct GalleryScreen: View {
 
     private func frameLabel(_ n: Int, level: Level, open: Bool, done: Bool) -> String {
         let i = Game.place(of: n).index + 1
-        let kind = level.mode == .pour ? ", bonus pour level" : level.mode == .tilt ? ", bonus tilt level" : ""
+        let kind = level.mode == .tilt ? ", bonus tilt level" : ""
         let name = open || done ? level.name : "locked"
         let state = done ? "done" : open ? "not played yet" : ""
         return "Picture \(i)\(kind), \(name)\(state.isEmpty ? "" : ", " + state)"
@@ -273,7 +273,6 @@ struct Legend: View {
         Label { Text("Finished") } icon: { Circle().fill(theme.fg).frame(width: 6, height: 6) }
         Label { Text("Play next") } icon: { RoundedRectangle(cornerRadius: 2).strokeBorder(theme.accent, lineWidth: 2).frame(width: 12, height: 12) }
         Label("Locked", systemImage: "lock")
-        if modes.contains(.pour) { Label("Pour", systemImage: "line.3.horizontal.decrease") }
         if modes.contains(.tilt) { Label("Tilt", systemImage: "angle") }
     }
 }

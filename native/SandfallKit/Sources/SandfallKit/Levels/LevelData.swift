@@ -29,7 +29,7 @@ public struct EngineConstants: Codable, Sendable {
     public let worlds: [String]
 }
 
-public enum Mode: String, Codable, Sendable { case belt, slide, blocks, pour, tilt }
+public enum Mode: String, Codable, Sendable { case belt, slide, blocks, tilt }
 
 public struct Jar: Codable, Sendable, Equatable {
     /// Colour index into the level picture's palette.
@@ -61,9 +61,6 @@ public struct Tray: Codable, Sendable {
 }
 
 public struct Bonus: Codable, Sendable {
-    /// Pour: the layered scene (bands, dunes, peaks) and its colours, lightest first.
-    public let scene: String?
-    public let colors: [String]?
     /// Tilt: the par time.
     public let par: Int?
 }

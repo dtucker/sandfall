@@ -3,14 +3,13 @@ import XCTest
 import SandfallKit
 @testable import Sandfall
 
-/// Dan's bonus-level notes (Dec 3): a filled tilt pot tops up, crouches and hops away instead of vanishing; the
-/// pour colours are jars that show what's left (lid always in colour, a sliver kept until truly empty); pour and
-/// tilt make the sand hiss. Plays the scripted levels without a screen and draws the moments for review.
+/// Dan's bonus-level notes (Dec 3): a filled tilt pot tops up, crouches and hops away instead of vanishing.
+/// Plays the scripted level without a screen and draws the moments for review.
 @MainActor
 final class BonusLookTests: XCTestCase {
     func testTiltPotsPopInsteadOfVanishing() throws {
         let m = BonusMotion(level: 26, autoplay: true)
-        let L = BonusLayout(tilt: true, availW: 393, availH: 700)
+        let L = BonusLayout(availW: 393, availH: 700)
         m.side = L.P
         var t = 0.0, maxPopping = 0, frames: [CGImage] = []
         // play to the first finished pot, then draw it at a few moments of its pop
@@ -28,26 +27,6 @@ final class BonusLookTests: XCTestCase {
         while t < 200 && !m.status.won { m.frame(dt: 1.0 / 120); t += 1.0 / 120 }
         XCTAssertTrue(m.status.won)
         XCTAssertTrue(m.popping.isEmpty, "the last pot has popped before the card")
-    }
-
-    func testPourJarsShowWhatsLeft() throws {
-        let theme = GameData.shared.theme(level: 8), red = RGBA(hex: 0xd94f30), blue = RGBA(hex: 0x2a5bb8)
-        let row = HStack(spacing: 10) {
-            ForEach(Array([(red, 1.0, false), (red, 0.6, true), (blue, 0.3, false), (blue, 0.04, false), (red, 0.0, false)].enumerated()), id: \.offset) { _, v in
-                PourJar(colour: v.0, paper: theme.cv("paper"), ink: theme.fg, left: v.1, selected: v.2, accent: theme.accent)
-            }
-        }
-        .padding(16).background(theme.page.color)
-        let r = ImageRenderer(content: row); r.scale = 3
-        save(try XCTUnwrap(r.cgImage), name: "pour-jars")
-
-        // pouring for real: the colour's share drops, and the sound follows (no crash with sound on)
-        let m = BonusMotion(level: 8, autoplay: true)
-        guard case .pour(let b) = m.kind else { return XCTFail("pour level") }
-        let start = b.left
-        var t = 0.0
-        while t < 20 { m.frame(dt: 1.0 / 120); t += 1.0 / 120 }
-        XCTAssertLessThan(b.left.reduce(0, +), start.reduce(0, +), "sand was poured")
     }
 
     // MARK: - helpers

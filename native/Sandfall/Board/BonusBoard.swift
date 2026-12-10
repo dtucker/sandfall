@@ -2,15 +2,13 @@ import QuartzCore
 import SandfallKit
 import SwiftUI
 
-/// The two bonus levels on screen, ports of the web lab's `pourMode.draw` and `tiltMode.draw`:
-/// pour (build the picture by pouring sand into an empty glass, over a hatched guide of where each colour goes) and
-/// tilt (steer one pot at a time along a rail under the picture). The game is `PourBoard` / `TiltBoard`; this
-/// draws them and runs their clock (60 Hz steps on the Metal view's display link, animation per frame).
+/// The bonus tilt level on screen, a port of the web lab's `tiltMode.draw`: steer one pot at a time along a rail
+/// under the picture. The game is `TiltBoard`; this draws it and runs its clock (60 Hz steps on the Metal view's
+/// display link, animation per frame). (There was a pour bonus level too; Dan removed it on 2026-12-10.)
 @MainActor
 final class BonusMotion: SandSource, TouchTarget {
-    enum Kind { case pour(PourBoard), tilt(TiltBoard) }
     let n: Int
-    let kind: Kind
+    let board: TiltBoard
     let theme: WorldTheme
     let engine: EngineConstants
     /// Palette colours and their four grain shades.
@@ -18,13 +16,9 @@ final class BonusMotion: SandSource, TouchTarget {
     let shades: [[RGBA]]
     private(set) var pixels: [UInt8]
     private(set) var startPixels: [UInt8] = []
-    /// Pour: grains of each colour the picture needs (the colour jars show what's left of it).
-    private(set) var need: [Int] = []
     var sandDirty = true
     let stats = FrameStats()
     var reveal: Double? { nil }
-    /// Pour: what each empty cell shows (the guide), as RGBA.
-    private var guide: [UInt8] = []
 
     // tilt's visual state
     struct Shard { var x: Double, y: Double, vx: Double, vy: Double; let r: Double }
@@ -34,8 +28,7 @@ final class BonusMotion: SandSource, TouchTarget {
     private(set) var popping: [Popping] = []
     static let crouch = 0.12, hop = 0.5
     private(set) var sparks: [BoardMotion.Spark] = []
-    /// Pour: grains poured last step, smoothed (the hiss and rumble follow it).
-    private var pourAvg = 0.0, popStreak = 0, lastPopT = -10.0
+    private var popStreak = 0, lastPopT = -10.0
     /// Grains the pot took in the last step (draws the stream from the picture into it).
     private(set) var pour = 0
     private var lastGot: (c: Int, got: Int)?
@@ -66,14 +59,12 @@ final class BonusMotion: SandSource, TouchTarget {
         let pic = try! PicturePack.world(w, at: Bundle.main.resourceURL!.appendingPathComponent("Pictures")).first { $0.level == n && $0.kind == .bonus }!
         base = pic.palette.map { RGBA(hex: $0) }
         shades = pic.palette.map { GrainShades.shades($0).map { RGBA(hex: $0) } }
-        if level.mode == .pour { kind = .pour(PourBoard(picture: pic, engine: engine, seed: UInt32(n + 1))) }
-        else { kind = .tilt(TiltBoard(picture: pic, level: n, par: level.bonus?.par ?? 70, engine: engine, seed: UInt32(n + 1))) }
+        board = TiltBoard(picture: pic, level: n, par: level.bonus?.par ?? 70, engine: engine, seed: UInt32(n + 1))
         pixels = [UInt8](repeating: 0, count: engine.GW * engine.GH * 4)
-        if case .pour(let b) = kind { makeGuide(b); need = b.left }
         if autoplay, let url = Bundle.main.url(forResource: "autoplay", withExtension: "json"),
            let f = try? JSONDecoder().decode(BonusFile.self, from: Data(contentsOf: url)), let s = f.bonus[String(n)] { script = s.actions }
         // tilt: the player picks every pot (a scripted autoplay replays the web's moves, so it keeps the web's way)
-        if case .tilt(let b) = kind, script.isEmpty { b.picks = true }
+        if script.isEmpty { board.picks = true }
         repaint()
         startPixels = pixels
     }
@@ -81,43 +72,20 @@ final class BonusMotion: SandSource, TouchTarget {
     var gridSize: (w: Int, h: Int) { (engine.GW, engine.GH) }
     var well: RGBA { theme.cv("well") }
     var wellLine: RGBA { theme.cv("wellLine") }
-    var sand: Sand { switch kind { case .pour(let b): b.sand; case .tilt(let b): b.sand } }
-    var isTilt: Bool { switch kind { case .tilt: true; case .pour: false } }
+    var sand: Sand { board.sand }
     func colour(_ c: Int) -> RGBA { c >= 0 && c < base.count ? base[c] : RGBA(hex: 0xffffff) }
 
-    /// The pour guide (`pourMode.start`'s bgT): each spot in its colour, hatched with the page's empty colour, so
-    /// what's still to fill is clear and a pale colour stands apart from the empty headroom above.
-    private func makeGuide(_ b: PourBoard) {
-        let W = engine.GW, empty = theme.cv("empty")
-        guide = [UInt8](repeating: 255, count: b.target.count * 4)
-        for i in b.target.indices {
-            let c = Int(b.target[i]), x = i % W, y = i / W
-            var v: (Double, Double, Double)
-            if c < 0 { v = (empty.r * 255, empty.g * 255, empty.b * 255) }
-            else {
-                let s = shades[c][1], q = (s.r * 255, s.g * 255, s.b * 255)
-                let l = (q.0 * 0.3 + q.1 * 0.59 + q.2 * 0.11) / 255
-                if (x + y) % 6 < 2 { let k = l > 0.82 ? 0.78 : 1; v = (q.0 * k, q.1 * k, q.2 * k) }
-                else { v = (empty.r * 255 * 0.55 + q.0 * 0.45, empty.g * 255 * 0.55 + q.1 * 0.45, empty.b * 255 * 0.55 + q.2 * 0.45) }
-            }
-            guide[i * 4] = UInt8(v.0.rounded(.toNearestOrAwayFromZero))
-            guide[i * 4 + 1] = UInt8(v.1.rounded(.toNearestOrAwayFromZero))
-            guide[i * 4 + 2] = UInt8(v.2.rounded(.toNearestOrAwayFromZero))
-        }
-    }
-
     /// The web's `drawSandGrid`: grains in their shade (each grain keeps one, as `newGrain` picks it), empty cells
-    /// in the guide (pour) or the tilt well's dark colour, floor cells black.
+    /// in the tilt well's dark colour, floor cells black.
     func repaint() {
         let s = sand, sh8 = shades.map { $0.map(\.rgba8) }
-        let pourGuide = !isTilt, clear = clearT
+        let clear = clearT
         pixels.withUnsafeMutableBufferPointer { d in
             for i in 0..<(s.width * s.height) {
                 let o = i * 4, id = s.cell[i]
                 var c: (UInt8, UInt8, UInt8, UInt8)
                 if id >= 0 && (clear <= 0 || Self.fade(id) >= clear) { c = sh8[Int(s.gc[Int(id)])][Int(Self.grainShade(id))] }
                 else if s.wall[i] { c = (0, 0, 0, 255) }
-                else if pourGuide { c = (guide[o], guide[o + 1], guide[o + 2], 255) }
                 else { c = (24, 20, 44, 255) }
                 d[o] = c.0; d[o + 1] = c.1; d[o + 2] = c.2; d[o + 3] = c.3
             }
@@ -149,22 +117,15 @@ final class BonusMotion: SandSource, TouchTarget {
         let dt = min(0.1, raw)
         simT += dt
         // the result card comes up once the level ends (after the shards fly, if a pot broke)
-        if isDone && !status.won { doneT += dt; if doneT > (isBroke ? 0.7 : isTilt ? 0.85 : 0.3) { status.won = true } }
+        if isDone && !status.won { doneT += dt; if doneT > (isBroke ? 0.7 : 0.85) { status.won = true } }
         // a finished tilt level: the last scraps of sand dissolve away, so the well ends clean
-        if isTilt && isDone && !isBroke && clearT < 1 { clearT = min(1, clearT + dt / 0.6); sandDirty = true }
+        if isDone && !isBroke && clearT < 1 { clearT = min(1, clearT + dt / 0.6); sandDirty = true }
         acc += dt
         while acc >= engine.STEP {
             acc -= engine.STEP
             act()
-            switch kind {
-            case .pour(let b):
-                let before = b.left.reduce(0, +)
-                b.step()
-                // the hiss and a soft rumble follow the pour, as on the main boards
-                pourAvg += (Double(before - b.left.reduce(0, +)) - pourAvg) * 0.15
-                Sound.shared.pour(b.done ? 0 : min(70, pourAvg * 10))
-                Haptics.shared.flow(b.done ? 0 : min(0.6, pourAvg / 8))
-            case .tilt(let b):
+            do {
+                let b = board
                 let wasBroke = b.broke, v0 = b.v, x0 = b.x, left0 = b.queue.count + (b.pot == nil ? 0 : 1), pot0 = b.pot
                 if script.isEmpty { b.lean = pointerLean != 0 ? pointerLean : sensorLean }
                 if abs(b.lean) > 0.2 && !status.moved { status.moved = true }   // the tip goes once you steer
@@ -223,58 +184,34 @@ final class BonusMotion: SandSource, TouchTarget {
 
     // MARK: touch (the lab's pointer handlers)
 
-    var isDone: Bool { switch kind { case .pour(let b): b.done; case .tilt(let b): b.done } }
-    var isBroke: Bool { if case .tilt(let b) = kind { return b.broke } else { return false } }
+    var isDone: Bool { board.done }
+    var isBroke: Bool { board.broke }
 
     /// The line under the board (`status`), without the clock: the game stays calm.
     var statusLine: String {
-        switch kind {
-        case .pour(let b):
-            let used = b.total - b.left.reduce(0, +)
-            return "\(Int((100 * Double(used) / Double(max(1, b.total))).rounded()))% poured · \(Int((100 * b.score).rounded()))% matching so far"
-        case .tilt(let b):
-            let left = b.queue.count + (b.pot == nil ? 0 : 1)
-            if b.pot == nil && !b.done { return "Tap a pot to bring it onto the rail · \(left) pot\(left == 1 ? "" : "s") to go" }
-            return "Lean the phone, or hold left or right, to steer · \(left) pot\(left == 1 ? "" : "s") to go"
-        }
+        let b = board, left = b.queue.count + (b.pot == nil ? 0 : 1)
+        if b.pot == nil && !b.done { return "Tap a pot to bring it onto the rail · \(left) pot\(left == 1 ? "" : "s") to go" }
+        return "Lean the phone, or hold left or right, to steer · \(left) pot\(left == 1 ? "" : "s") to go"
     }
 
-    func select(_ c: Int) {
-        guard case .pour(let b) = kind else { return }
-        status.moved = true
-        b.select(c); Sound.shared.tick(); Haptics.shared.play(.tick)
-    }
-    func finishPour() { if case .pour(let b) = kind { b.finish() } }
-    func sendBack() { if case .tilt(let b) = kind { b.sendBack(); Sound.shared.blocked() } }
+    func sendBack() { board.sendBack(); Sound.shared.blocked() }
 
     func touchDown(_ p: CGPoint) {
-        let P = side, GW = Double(engine.GW)
-        switch kind {
-        case .pour(let b):
-            b.down(x: p.x / P * GW)
-        case .tilt(let b):
-            // the waiting line along the bottom: tap a pot to swap it onto the rail
-            let shown = b.queue.count > BonusLayout.perRow ? BonusLayout.perRow - 1 : BonusLayout.perRow
-            if let k = BonusLayout.slotIndex(at: p, P: P), k >= 0, k < min(shown, b.queue.count) {
-                b.swapIn(k); picking = true; Sound.shared.clink(); Haptics.shared.play(.light); return
-            }
-            picking = false
-            pointerLean = max(-1, min(1, (p.x - P / 2) / (P * 0.35)))
+        let P = side, b = board
+        // the waiting line along the bottom: tap a pot to swap it onto the rail
+        let shown = b.queue.count > BonusLayout.perRow ? BonusLayout.perRow - 1 : BonusLayout.perRow
+        if let k = BonusLayout.slotIndex(at: p, P: P), k >= 0, k < min(shown, b.queue.count) {
+            b.swapIn(k); picking = true; Sound.shared.clink(); Haptics.shared.play(.light); return
         }
+        picking = false
+        pointerLean = max(-1, min(1, (p.x - P / 2) / (P * 0.35)))
     }
     func touchMoved(_ p: CGPoint) {
         let P = side
-        switch kind {
-        case .pour(let b):
-            b.move(x: p.x / P * Double(engine.GW))
-        case .tilt: if !picking { pointerLean = max(-1, min(1, (p.x - P / 2) / (P * 0.35))) }
-        }
+        if !picking { pointerLean = max(-1, min(1, (p.x - P / 2) / (P * 0.35))) }
     }
     func touchUp() {
-        switch kind {
-        case .pour(let b): b.up()
-        case .tilt: pointerLean = 0; picking = false
-        }
+        pointerLean = 0; picking = false
     }
     func quiet() { Haptics.shared.flow(0); Sound.shared.pour(0) }
 
@@ -287,26 +224,14 @@ final class BonusMotion: SandSource, TouchTarget {
     private func act() {
         while next < script.count && script[next].t <= ticks {
             let e = script[next]; next += 1
-            switch kind {
-            case .pour(let b):
-                if let c = e.sel { b.select(c) }
-                if let x = e.down { b.down(x: x) }
-                if let x = e.move { b.move(x: x) }
-                if e.up != nil { b.up() }
-                // the web's scripted player still pokes; players can't (Dan dropped the poke stick, 2026-12-04)
-                if let p = e.poke, p.count == 4 { b.poke(from: (p[0], p[1]), to: (p[2], p[3])) }
-                if e.finish != nil { b.finish() }
-            case .tilt(let b):
-                if let v = e.lean { b.lean = v }
-                if let k = e.swap { b.swapIn(k) }
-                if e.sendBack != nil { b.sendBack() }
-            }
+            if let v = e.lean { board.lean = v }
+            if let k = e.swap { board.swapIn(k) }
+            if e.sendBack != nil { board.sendBack() }
         }
     }
 
     struct BonusAction: Decodable {
         let t: Int
-        let sel: Int?, down: Double?, move: Double?, up: Int?, poke: [Double]?, finish: Int?
         let lean: Double?, swap: Int?, sendBack: Int?
     }
     struct BonusFile: Decodable { struct Level: Decodable { let actions: [BonusAction] }; let bonus: [String: Level] }
@@ -319,8 +244,8 @@ struct BonusLayout: Equatable {
     /// Tilt: the row of waiting pots under the rail, big enough to tap easily.
     static let rowH = 0.24, perRow = 6
     let P: Double, W: Double, H: Double
-    init(tilt: Bool, availW: Double, availH: Double) {
-        let tall = tilt ? 1 + Self.railH + Self.rowH : 1
+    init(availW: Double, availH: Double) {
+        let tall = 1 + Self.railH + Self.rowH
         P = max(200, min(availW, BoardScene.maxBoard, availH / tall).rounded(.down))
         W = P; H = P * tall
     }
@@ -335,7 +260,7 @@ struct BonusLayout: Equatable {
     }
 }
 
-/// The bonus board's vector parts, over the Metal sand (`pourMode.draw` / `tiltMode.draw`).
+/// The bonus board's vector parts, over the Metal sand (`tiltMode.draw`).
 @MainActor
 struct BonusChrome {
     let m: BonusMotion
@@ -348,30 +273,7 @@ struct BonusChrome {
     }
 
     func draw(_ g: inout GraphicsContext) {
-        switch m.kind {
-        case .pour(let b): drawPour(&g, b)
-        case .tilt(let b): drawTilt(&g, b)
-        }
-    }
-
-    private func drawPour(_ g: inout GraphicsContext, _ b: PourBoard) {
-        let P = L.P, GW = Double(m.engine.GW)
-        // headroom line: the picture starts here
-        var line = Path(), ty = Double(PourBoard.top) / Double(m.engine.GH) * P
-        line.move(to: CGPoint(x: 0, y: ty)); line.addLine(to: CGPoint(x: P, y: ty))
-        g.stroke(line, with: .color(Color(.sRGB, red: 21 / 255, green: 21 / 255, blue: 21 / 255, opacity: 0.35)),
-                 style: StrokeStyle(lineWidth: 1, dash: [4, 6]))
-        let sx = b.spout / GW * P
-        if b.selected < 0 && b.left.contains(where: { $0 > 0 }) {
-            g.draw(Text("PICK A COLOR").font(labFont).foregroundStyle(cv("text")), at: CGPoint(x: sx, y: 32), anchor: .bottom)
-        } else if b.selected >= 0 {
-            var spout = Path()
-            spout.move(to: CGPoint(x: sx - 16, y: 0)); spout.addLine(to: CGPoint(x: sx + 16, y: 0))
-            spout.addLine(to: CGPoint(x: sx + 4, y: 16)); spout.addLine(to: CGPoint(x: sx - 4, y: 16)); spout.closeSubpath()
-            g.fill(spout, with: .color(m.colour(b.selected).color))
-            g.stroke(spout, with: .color(cv("ink")), lineWidth: 2)
-            if !b.pouring { g.draw(Text("HOLD TO POUR").font(labFont).foregroundStyle(cv("text")), at: CGPoint(x: sx, y: 32), anchor: .bottom) }
-        }
+        drawTilt(&g, m.board)
     }
 
     private func drawTilt(_ g: inout GraphicsContext, _ b: TiltBoard) {
@@ -493,13 +395,13 @@ struct BonusChrome {
 struct BonusBoardView: View {
     let motion: BonusMotion
     var still = false
-    /// Room under the board for the colour jars / Send back buttons N9 adds (the web lab's tool bar).
-    static let toolsHeight = 140.0
+    /// Room under the board for N9's one row of buttons (Send back, Restart).
+    static let toolsHeight = 76.0
 
     var body: some View {
         GeometryReader { geo in
-            let tools = motion.isTilt ? 76 : Self.toolsHeight   // tilt: one row of buttons (Send back, Restart)
-            let L = BonusLayout(tilt: motion.isTilt, availW: geo.size.width - 32, availH: geo.size.height - tools)
+            let tools = Self.toolsHeight
+            let L = BonusLayout(availW: geo.size.width - 32, availH: geo.size.height - tools)
             let _ = { motion.side = L.P }()
             let chrome = BonusChrome(m: motion, L: L)
             ZStack(alignment: .topLeading) {
@@ -519,7 +421,7 @@ struct BonusBoardView: View {
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
             .position(x: geo.size.width / 2, y: (geo.size.height - tools) / 2)
-            .onAppear { if motion.isTilt && !still { Motion.shared.start { [weak motion] deg in motion?.sensorLean = Motion.lean(degrees: deg) } } }
+            .onAppear { if !still { Motion.shared.start { [weak motion] deg in motion?.sensorLean = Motion.lean(degrees: deg) } } }
             .onDisappear { Motion.shared.stop() }
             .accessibilityElement(children: .ignore)
             .accessibilityIdentifier("board")

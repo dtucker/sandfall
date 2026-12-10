@@ -45,7 +45,7 @@ final class LevelDataTests: XCTestCase {
                     XCTAssertEqual(caps, sand, "level \(lv.n)")
                     XCTAssertTrue(lv.jars.allSatisfy { $0.c < pic.palette.count })
                 }
-                if lv.mode == .pour || lv.mode == .tilt {
+                if lv.mode == .tilt {
                     XCTAssertNotNil(lv.bonus)
                     XCTAssertTrue(pics.contains { $0.level == lv.n && $0.kind == .bonus }, "no bonus picture for \(lv.n)")
                 }
@@ -53,7 +53,7 @@ final class LevelDataTests: XCTestCase {
             }
         }
         XCTAssertEqual(checked, Game.levelCount)
-        XCTAssertEqual(modes, [.belt: 771, .slide: 807, .blocks: 600, .pour: 189, .tilt: 189])
+        XCTAssertEqual(modes, [.belt: 852, .slide: 915, .blocks: 600, .tilt: 189])
     }
 
     func testPicturePackRejectsGarbage() {

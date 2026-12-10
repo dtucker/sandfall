@@ -27,8 +27,8 @@ On an iPhone with ProMotion (Pro models) it should read about 120 fps; others 60
 
 ### Play a level (N8 feel check)
 
-Same place, just `-board <level>` (no `-autoplay`): `0` belt, `1` slide, `2` blocks, `8` pour, `26` tilt, or any
-level number 0-2555. Tap a line's front jar; drag jars and pots; on pour, hold to pour; on tilt, lean the phone or
+Same place, just `-board <level>` (no `-autoplay`): `0` belt, `1` slide, `2` blocks, `26` tilt, or any
+level number 0-2555. Tap a line's front jar; drag jars and pots; on tilt, lean the phone or
 hold left/right. The win card's Next level, or the gallery, takes you on from there.
 The bundle id is `com.tucker.sandfall`, the same as the wrapper app, so if that is on your phone this replaces the
 wrapper there. Its saves live in iCloud, so nothing is lost; to keep both, change the bundle id locally
@@ -64,7 +64,7 @@ App Store Connect account (internal testers) without Apple's review.
    your phone and tap Install.
 5. **What to Test** (paste into the build's "What to Test" box):
 
-   > First build of Jar Nouveau. Play through a few worlds: belt, slide, blocks, pour and tilt levels. Check
+   > First build of Jar Nouveau. Play through a few worlds: belt, slide, blocks and tilt levels. Check
    > that progress carries over between your devices, the Game Center welcome appears, and the Home Screen
    > widget shows your latest picture. Feedback: take a screenshot and tap Share Beta Feedback, or just tell Dan.
 
