@@ -145,8 +145,13 @@ const [shard = 0, shards = 1, from = 0, to = 2556] = process.argv.slice(2).map(N
 fs.mkdirSync(outDir, { recursive: true });
 const out = path.join(outDir, `golden.${shard}.jsonl`);
 fs.writeFileSync(out, '');
-for (let n = from; n < to; n++) {
-  if (n % shards !== shard) continue;
+// GOLDEN_ONLY="8,23,37" records just those levels (still split across shards); the rest keep their fixtures.
+// Before --merge, put the current fixtures back in build/golden with tools/export/keepgolden.js so they aren't lost.
+const only = process.env.GOLDEN_ONLY ? new Set(process.env.GOLDEN_ONLY.split(',').map(Number)) : null;
+const todo = [];
+for (let n = from; n < to; n++) if (!only || only.has(n)) todo.push(n);
+for (const [k, n] of todo.entries()) {
+  if (k % shards !== shard) continue;
   const mode = T.levelMode(n);
   if (mode === 'pour' || mode === 'tilt') continue;
   const t0 = Date.now();

@@ -8,6 +8,7 @@ on:
     inputs:
       from: { description: 'first level', default: '0' }
       to: { description: 'last level + 1', default: '2556' }
+      only: { description: 'just these levels, comma-separated (empty: all)', default: '' }
 jobs:
   golden:
     runs-on: ubuntu-latest
@@ -27,6 +28,7 @@ jobs:
           sed -i "s/^openMap(worldOf(saved), 'world');$//; s/^openTitle();$//" t36b.js
           python3 quality/mkq.py
       - name: Record
+        env: { GOLDEN_ONLY: '${{ inputs.only }}' }
         run: |
           a=$(( ${{ matrix.job }} * 2 )); b=$(( a + 1 ))
           node tools/export/golden.js $a 32 ${{ inputs.from }} ${{ inputs.to }} > g-$a.log 2>&1 &

@@ -2385,8 +2385,9 @@ const LAB_SET = new Set(SIDE_MODES);
 // Main-road levels rotate belt, slide and shaped pots; side-branch spots get the other types.
 function levelMode(n) {
   const w = worldOf(n), i = indexIn(n), side = routeOf(w).side;
-  // side spots used to cycle dig, sort, pour, tilt; the dig and sort spots are now ordinary pictures
-  if (side.includes(i)) { const k = (side.indexOf(i) + w) % 4; return k >= 2 ? SIDE_MODES[k - 2] : MODES[(i + w) % 2]; }
+  // side spots used to cycle dig, sort, pour, tilt; the dig and sort (Nov 30) and pour (Dec 10, Dan: not fun) spots
+  // are now ordinary pictures, so only tilt is left as a bonus level
+  if (side.includes(i)) { const k = (side.indexOf(i) + w) % 4; return k === 3 ? 'tilt' : MODES[(i + w) % 2]; }
   return MODES[(i + w) % 3];
 }
 
