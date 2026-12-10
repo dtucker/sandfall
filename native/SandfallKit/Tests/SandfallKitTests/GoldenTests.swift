@@ -28,6 +28,6 @@ final class GoldenTests: XCTestCase {
             }
             XCTAssertEqual(g.levels.count, lv.levels.filter { $0.mode != .tilt }.count, "world \(w + 1)")
         }
-        XCTAssertEqual(count, 771 + 807 + 600)
+        XCTAssertEqual(count, 852 + 915 + 600)
     }
 }
