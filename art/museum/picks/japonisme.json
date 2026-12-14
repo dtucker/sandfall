@@ -1,0 +1,482 @@
+[
+ {
+  "src": "cma",
+  "id": "162932",
+  "crop": [
+   253,
+   0,
+   759
+  ],
+  "title": "The Progress of the Stars: Les P\u00eacheurs",
+  "artist": "Henri Rivi\u00e8re, C. Marpon & Flammarion",
+  "date": "1890",
+  "credit": "Henri Rivi\u00e8re, C. Marpon & Flammarion. The Progress of the Stars: Les P\u00eacheurs, 1890. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.395.n",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "339460",
+  "crop": [
+   110,
+   110,
+   332
+  ],
+  "title": "Modern Art",
+  "artist": "Arthur Wesley Dow",
+  "date": "1895",
+  "credit": "Arthur Wesley Dow. Modern Art, 1895. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/339460",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "121377",
+  "crop": [
+   284,
+   0,
+   427
+  ],
+  "title": "Boats at Rest",
+  "artist": "Arthur Wesley Dow",
+  "date": "c. 1895",
+  "credit": "Arthur Wesley Dow. Boats at Rest, c. 1895. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/121377",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "162900",
+  "crop": [
+   426,
+   142,
+   426
+  ],
+  "title": "Aspects of Nature: The Stream",
+  "artist": "Henri Rivi\u00e8re, Printed by Verneau",
+  "date": "1898",
+  "credit": "Henri Rivi\u00e8re, Printed by Verneau. Aspects of Nature: The Stream, 1898. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.379",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "77605",
+  "crop": [
+   196,
+   392,
+   590
+  ],
+  "title": "A Summer Girl",
+  "artist": "Helen Hyde",
+  "date": "1905",
+  "credit": "Helen Hyde. A Summer Girl, 1905. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77605",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "77587",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Blossom Child",
+  "artist": "Helen Hyde",
+  "date": "1902",
+  "credit": "Helen Hyde. Blossom Child, 1902. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77587",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "711538",
+  "crop": [
+   107,
+   107,
+   322
+  ],
+  "title": "\"The Derelict\" or \"The Lost Boat\"",
+  "artist": "Arthur Wesley Dow",
+  "date": "1916",
+  "credit": "Arthur Wesley Dow. \"The Derelict\" or \"The Lost Boat\", 1916. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/711538",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "74859",
+  "crop": [
+   162,
+   324,
+   486
+  ],
+  "title": "The Derelict, or the Lost Boat",
+  "artist": "Arthur Wesley Dow",
+  "date": "1916",
+  "credit": "Arthur Wesley Dow. The Derelict, or the Lost Boat, 1916. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.1070",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "86502",
+  "crop": [
+   0,
+   0,
+   308
+  ],
+  "title": "The Old Bridge or Ipswich Bridge",
+  "artist": "Arthur Wesley Dow",
+  "date": "c. 1893\u201395",
+  "credit": "Arthur Wesley Dow. The Old Bridge or Ipswich Bridge, c. 1893\u201395. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2016.2",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "77601",
+  "crop": [
+   0,
+   196,
+   590
+  ],
+  "title": "Cherry Blossom Rain",
+  "artist": "Helen Hyde",
+  "date": "1905",
+  "credit": "Helen Hyde. Cherry Blossom Rain, 1905. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77601",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "77574",
+  "crop": [
+   0,
+   196,
+   590
+  ],
+  "title": "In the Snow at Tokyo",
+  "artist": "Helen Hyde",
+  "date": "1900",
+  "credit": "Helen Hyde. In the Snow at Tokyo, 1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77574",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "77603",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "The Bath",
+  "artist": "Helen Hyde",
+  "date": "1905",
+  "credit": "Helen Hyde. The Bath, 1905. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77603",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "77595",
+  "crop": [
+   139,
+   139,
+   417
+  ],
+  "title": "The Bamboo Fence",
+  "artist": "Helen Hyde",
+  "date": "1904",
+  "credit": "Helen Hyde. The Bamboo Fence, 1904. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77595",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "359416",
+  "crop": [
+   0,
+   116,
+   349
+  ],
+  "title": "View of Ipswich, or A Bend in the River",
+  "artist": "Arthur Wesley Dow",
+  "date": "ca. 1895",
+  "credit": "Arthur Wesley Dow. View of Ipswich, or A Bend in the River, ca. 1895. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/359416",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "162910",
+  "crop": [
+   287,
+   0,
+   862
+  ],
+  "title": "Parisian Landscapes: The Borough of Perros-Guirec",
+  "artist": "Henri Rivi\u00e8re, Verneau",
+  "date": "1896",
+  "credit": "Henri Rivi\u00e8re, Verneau. Parisian Landscapes: The Borough of Perros-Guirec, 1896. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.388",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "77609",
+  "crop": [
+   143,
+   143,
+   431
+  ],
+  "title": "The Roundelay",
+  "artist": "Helen Hyde",
+  "date": "1906",
+  "credit": "Helen Hyde. The Roundelay, 1906. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77609",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "77621",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "The Red Curtain",
+  "artist": "Helen Hyde",
+  "date": "1907",
+  "credit": "Helen Hyde. The Red Curtain, 1907. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77621",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "met",
+  "id": "711554",
+  "crop": [
+   0,
+   105,
+   317
+  ],
+  "title": "Little Venice",
+  "artist": "Arthur Wesley Dow",
+  "date": "ca. 1893",
+  "credit": "Arthur Wesley Dow. Little Venice, ca. 1893. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/711554",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "cma",
+  "id": "86501",
+  "crop": [
+   0,
+   0,
+   561
+  ],
+  "title": "The Long Road or Argilla Road",
+  "artist": "Arthur Wesley Dow",
+  "date": "c. 1898",
+  "credit": "Arthur Wesley Dow. The Long Road or Argilla Road, c. 1898. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2016.1",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "79175",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Honorable Mr. Cat",
+  "artist": "Helen Hyde",
+  "date": "1903",
+  "credit": "Helen Hyde. Honorable Mr. Cat, 1903. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/79175",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "77607",
+  "crop": [
+   169,
+   169,
+   509
+  ],
+  "title": "Teasing the Daruma",
+  "artist": "Helen Hyde",
+  "date": "1905",
+  "credit": "Helen Hyde. Teasing the Daruma, 1905. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77607",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "cma",
+  "id": "162947",
+  "crop": [
+   253,
+   0,
+   759
+  ],
+  "title": "The Prodigal Son: page 17",
+  "artist": "Henri Rivi\u00e8re, E. Flammarion",
+  "date": "1895",
+  "credit": "Henri Rivi\u00e8re, E. Flammarion. The Prodigal Son: page 17, 1895. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.396.h",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "met",
+  "id": "711557",
+  "crop": [
+   226,
+   0,
+   341
+  ],
+  "title": "The Big Sky, or Marshes",
+  "artist": "Arthur Wesley Dow",
+  "date": "ca. 1912",
+  "credit": "Arthur Wesley Dow. The Big Sky, or Marshes, ca. 1912. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/711557",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "met",
+  "id": "359417",
+  "crop": [
+   202,
+   101,
+   303
+  ],
+  "title": "The Long Road \u2013 Argilla Road, Ipswich",
+  "artist": "Arthur Wesley Dow",
+  "date": "ca. 1898\u20131912",
+  "credit": "Arthur Wesley Dow. The Long Road \u2013 Argilla Road, Ipswich, ca. 1898\u20131912. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/359417",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "cma",
+  "id": "162905",
+  "crop": [
+   0,
+   0,
+   506
+  ],
+  "title": "The Woods, Winter",
+  "artist": "Henri Rivi\u00e8re, Eugene Verneau",
+  "date": "1898",
+  "credit": "Henri Rivi\u00e8re, Eugene Verneau. The Woods, Winter, 1898. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.383",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "77631",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Miss Apricot-Cloud",
+  "artist": "Helen Hyde",
+  "date": "1908",
+  "credit": "Helen Hyde. Miss Apricot-Cloud, 1908. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77631",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "77578",
+  "crop": [
+   196,
+   784,
+   590
+  ],
+  "title": "O Tsuyu San",
+  "artist": "Helen Hyde",
+  "date": "1900",
+  "credit": "Helen Hyde. O Tsuyu San, 1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77578",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "77616",
+  "crop": [
+   196,
+   392,
+   590
+  ],
+  "title": "Cherry Snow",
+  "artist": "Helen Hyde",
+  "date": "1906",
+  "credit": "Helen Hyde. Cherry Snow, 1906. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77616",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "77585",
+  "crop": [
+   174,
+   0,
+   522
+  ],
+  "title": "Day Dreams",
+  "artist": "Helen Hyde",
+  "date": "1901",
+  "credit": "Helen Hyde. Day Dreams, 1901. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77585",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "met",
+  "id": "711555",
+  "crop": [
+   112,
+   0,
+   338
+  ],
+  "title": "Marsh Creek",
+  "artist": "Arthur Wesley Dow",
+  "date": "ca. 1907",
+  "credit": "Arthur Wesley Dow. Marsh Creek, ca. 1907. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/711555",
+  "converter": "sandify_hi",
+  "colours": 3
+ }
+]

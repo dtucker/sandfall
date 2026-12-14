@@ -476,5 +476,306 @@
     }
    ]
   ]
+ },
+ "surimono": {
+  "movement": "Japanese surimono",
+  "years": [
+   1760,
+   1870
+  ],
+  "artists": [],
+  "skip_kinds": [
+   "drawing",
+   "book",
+   "photograph",
+   "ceramic",
+   "textile",
+   "painting"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "surimono",
+    {
+     "departmentId": "6"
+    }
+   ],
+   [
+    "aic",
+    "surimono",
+    {}
+   ],
+   [
+    "cma",
+    "surimono",
+    {}
+   ]
+  ]
+ },
+ "rinpa": {
+  "movement": "Rinpa",
+  "years": [
+   1600,
+   1900
+  ],
+  "artists": [
+   "Korin",
+   "Kenzan",
+   "Sotatsu",
+   "Hoitsu",
+   "Kiitsu",
+   "Rinpa",
+   "Koetsu",
+   "Shiko",
+   "Sakai",
+   "Suzuki",
+   "Nakamura",
+   "Kamisaka",
+   "Sekka",
+   "Watanabe"
+  ],
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 300,
+  "queries": [
+   [
+    "met",
+    "Rinpa",
+    {
+     "departmentId": "6"
+    }
+   ],
+   [
+    "met",
+    "Ogata Korin",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Sakai Hoitsu",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Suzuki Kiitsu",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Kamisaka Sekka",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "aic",
+    "Korin",
+    {}
+   ],
+   [
+    "aic",
+    "Sekka",
+    {}
+   ],
+   [
+    "cma",
+    "Rinpa",
+    {}
+   ],
+   [
+    "cma",
+    "Korin",
+    {}
+   ],
+   [
+    "cma",
+    "Hoitsu",
+    {}
+   ]
+  ]
+ },
+ "japonisme": {
+  "movement": "Japonisme",
+  "years": [
+   1860,
+   1928
+  ],
+  "artists": [
+   "Dow",
+   "Rivi",
+   "Hyde",
+   "Lum",
+   "Jacoulet",
+   "Bonnard",
+   "Vallotton",
+   "Whistler",
+   "Riviere",
+   "Rivi\u00e8re",
+   "Ripley",
+   "Lilien",
+   "Mahler",
+   "Watson",
+   "Hall",
+   "Meyer",
+   "Rose",
+   "Ihlefeld",
+   "Orlik",
+   "Jacques",
+   "Nordfeldt",
+   "Moser"
+  ],
+  "skip_kinds": [
+   "drawing",
+   "photograph",
+   "book"
+  ],
+  "per_query": 300,
+  "queries": [
+   [
+    "aic",
+    "Arthur Wesley Dow",
+    {}
+   ],
+   [
+    "aic",
+    "Henri Riviere",
+    {}
+   ],
+   [
+    "aic",
+    "Helen Hyde",
+    {}
+   ],
+   [
+    "aic",
+    "Bertha Lum",
+    {}
+   ],
+   [
+    "aic",
+    "color woodcut",
+    {}
+   ],
+   [
+    "aic",
+    "Provincetown print",
+    {}
+   ],
+   [
+    "cma",
+    "Arthur Wesley Dow",
+    {}
+   ],
+   [
+    "cma",
+    "Helen Hyde",
+    {}
+   ],
+   [
+    "cma",
+    "Bertha Lum",
+    {}
+   ],
+   [
+    "cma",
+    "Riviere",
+    {}
+   ],
+   [
+    "met",
+    "Arthur Wesley Dow",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Helen Hyde",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Henri Rivi\u00e8re",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Bertha Lum",
+    {
+     "artistOrCulture": "true"
+    }
+   ]
+  ]
+ },
+ "jp-textiles": {
+  "movement": "Japanese stencils and textiles",
+  "years": [
+   1650,
+   1910
+  ],
+  "artists": [],
+  "skip_kinds": [
+   "photograph",
+   "book"
+  ],
+  "per_query": 300,
+  "queries": [
+   [
+    "met",
+    "katagami",
+    {
+     "departmentId": "6"
+    }
+   ],
+   [
+    "met",
+    "kosode",
+    {
+     "departmentId": "6"
+    }
+   ],
+   [
+    "met",
+    "Japan textile stencil",
+    {}
+   ],
+   [
+    "aic",
+    "katagami",
+    {}
+   ],
+   [
+    "aic",
+    "kosode",
+    {}
+   ],
+   [
+    "cma",
+    "katagami",
+    {}
+   ],
+   [
+    "cma",
+    "kosode",
+    {}
+   ],
+   [
+    "cma",
+    "Japanese textile",
+    {}
+   ]
+  ]
  }
 }

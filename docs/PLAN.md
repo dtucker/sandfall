@@ -44,8 +44,8 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N19 | Beta fixes + polish pass 2 | 4 Launch | In progress | Forward tester feedback | $15-30 |
 | N20 | Release + pitch | 4 Launch | Not started | Submit for review, send the pitch emails | $5-10 |
 | M1 | Museum art: sourcing + conversion tools; pilot world (Pointillism) | 5 Museum art | In progress | Review the pilot sheet, play it | $20-40 |
-| M1b | Worlds of any size (12+ levels each, more worlds): web lab, native engine, progress, gallery, Game Center | 5 Museum art | Not started | Decide what happens to TestFlight progress | $25-50 |
-| M2 | Museum art: worlds batch 1 (Japanese worlds: Ukiyo-e landscapes, birds and flowers, surimono, Rinpa, stencils, Japonisme) | 5 Museum art | Not started | Review sheets | $25-50 |
+| M1b | Worlds of any size (12+ levels each, more worlds): web lab, native engine, progress, gallery, Game Center | 5 Museum art | In progress (app CI waiting on GitHub runners) | Decide what happens to TestFlight progress | $25-50 |
+| M2 | Museum art: worlds batch 1 (Japanese worlds: Ukiyo-e landscapes, birds and flowers, surimono, Rinpa, stencils, Japonisme) | 5 Museum art | In progress (picks done; Rinpa and stencils dropped) | Review sheets | $25-50 |
 | M3 | Museum art: worlds batch 2 (ancient + medieval: Egypt, Greek vases, mosaics, manuscripts, bestiaries, stained glass, tapestry) | 5 Museum art | Not started | Review sheets | $25-50 |
 | M4 | Museum art: worlds batch 3 (Islamic tiles, Persian, Indian, blue-and-white, Andean, Chinese New Year prints) | 5 Museum art | Not started | Review sheets | $25-50 |
 | M5 | Museum art: worlds batch 4 (folk art, samplers, fraktur, picture books, natural history, Victorian, Arts and Crafts) | 5 Museum art | Not started | Review sheets | $25-50 |

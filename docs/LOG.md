@@ -1007,3 +1007,16 @@ Open / next:
 - Dan (Dec 14): drop the web/Netlify version (the lab stays as the level workshop, nothing deployed). Launch from
   the Home Screen and gallery-to-level both feel good (N17/N11 checks done). Keep going on worlds in batches.
   Open: the App Store still needs support + privacy page URLs; the Netlify plan is gone, so they need a new home.
+
+## 2026-12-14  M2  Museum art batch 1: Pointillism + Japanese worlds  (In progress)
+- Dan: drop the web version; launch + gallery checks done; keep going in batches.
+- App CI: three runs cancelled, "not acquired by hosted runner" (GitHub macOS arm64 capacity). Engine CI green.
+  NEXT: re-run app.yml for M1b.
+- Picks (sandify_hi, `art/museum/picks/*.json` + sheets): Pointillism 40 (detail crops of ~20 works),
+  Ukiyo-e famous views 69, Ukiyo-e roads 40, Ukiyo-e birds, flowers and fish 49 (one world: ~87 candidates, so
+  no split), Japanese surimono 27 (270 candidates but most are too intricate to read), Japonisme 30.
+- Dropped for lack of good free works: Rinpa (18 candidates, mostly scrolls with mounts), Japanese stencils and
+  textiles (~10 real textiles; the searches mostly return paintings). World count now 44.
+- Tools: `finalize.py RANKED WORLD keep:/drop:` records a world's final picks + sheet; autopick uses sandify_hi.
+- Lesson: keyword searches without an artist filter pull in unrelated works (the textiles pool was mostly
+  paintings, though the Post-Impressionist ones in it look good: reuse for that world).
