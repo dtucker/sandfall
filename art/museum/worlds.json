@@ -1,0 +1,277 @@
+{
+ "pointillism": {
+  "movement": "Pointillism",
+  "years": [
+   1884,
+   1915
+  ],
+  "artists": [
+   "Seurat",
+   "Signac",
+   "Cross",
+   "Luce",
+   "Rysselberghe",
+   "Angrand",
+   "Pissarro",
+   "Dubois-Pillet",
+   "Petitjean",
+   "Lemmen",
+   "Velde",
+   "Delavall\u00e9e",
+   "Laug\u00e9",
+   "Toorop",
+   "Hayet",
+   "Gausson",
+   "Finch",
+   "Rippl",
+   "Morren",
+   "Smith"
+  ],
+  "skip_kinds": [
+   "drawing",
+   "sketchbook",
+   "photograph",
+   "book"
+  ],
+  "queries": [
+   [
+    "aic",
+    "Seurat",
+    {}
+   ],
+   [
+    "aic",
+    "Signac",
+    {}
+   ],
+   [
+    "aic",
+    "Henri-Edmond Cross",
+    {}
+   ],
+   [
+    "aic",
+    "Maximilien Luce",
+    {}
+   ],
+   [
+    "aic",
+    "Rysselberghe",
+    {}
+   ],
+   [
+    "aic",
+    "Charles Angrand",
+    {}
+   ],
+   [
+    "aic",
+    "Camille Pissarro",
+    {}
+   ],
+   [
+    "aic",
+    "Lucien Pissarro",
+    {}
+   ],
+   [
+    "aic",
+    "Hippolyte Petitjean",
+    {}
+   ],
+   [
+    "aic",
+    "Georges Lemmen",
+    {}
+   ],
+   [
+    "aic",
+    "neo-impressionism",
+    {}
+   ],
+   [
+    "met",
+    "Seurat",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Signac",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Henri-Edmond Cross",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Maximilien Luce",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Rysselberghe",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Angrand",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Pissarro",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Petitjean",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Dubois-Pillet",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "cma",
+    "Signac",
+    {}
+   ],
+   [
+    "cma",
+    "Seurat",
+    {}
+   ],
+   [
+    "cma",
+    "Henri-Edmond Cross",
+    {}
+   ],
+   [
+    "cma",
+    "Maximilien Luce",
+    {}
+   ],
+   [
+    "cma",
+    "Rysselberghe",
+    {}
+   ],
+   [
+    "cma",
+    "Camille Pissarro",
+    {}
+   ],
+   [
+    "cma",
+    "Angrand",
+    {}
+   ],
+   [
+    "cma",
+    "Petitjean",
+    {}
+   ],
+   [
+    "cma",
+    "pointillist",
+    {}
+   ]
+  ]
+ },
+ "ukiyoe-landscape": {
+  "movement": "Ukiyo-e landscapes",
+  "years": [
+   1760,
+   1870
+  ],
+  "artists": [
+   "Hiroshige",
+   "Hokusai",
+   "Eisen",
+   "Kuniyoshi",
+   "Hokuju",
+   "Kunisada",
+   "Toyokuni",
+   "Shigenobu",
+   "Hiroshige II"
+  ],
+  "skip_kinds": [
+   "drawing",
+   "book",
+   "photograph"
+  ],
+  "per_query": 120,
+  "queries": [
+   [
+    "aic",
+    "Hiroshige landscape",
+    {}
+   ],
+   [
+    "aic",
+    "Hokusai Thirty-six Views",
+    {}
+   ],
+   [
+    "aic",
+    "Hiroshige Tokaido",
+    {}
+   ],
+   [
+    "aic",
+    "Hiroshige Edo",
+    {}
+   ],
+   [
+    "aic",
+    "Eisen Kisokaido",
+    {}
+   ],
+   [
+    "cma",
+    "Hiroshige",
+    {}
+   ],
+   [
+    "cma",
+    "Hokusai",
+    {}
+   ],
+   [
+    "met",
+    "Hiroshige",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Hokusai",
+    {
+     "artistOrCulture": "true"
+    }
+   ]
+  ]
+ }
+}

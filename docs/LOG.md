@@ -957,3 +957,16 @@ Open / next:
 - Fallback: `art/archive/2026-12-14-before-museum/` (hi_all.json.gz + 36 contact sheets; full restore = commit 47710ec).
 - Sources need these hosts allowed by Dan (Settings > Capabilities): done api.artic.edu, www.artic.edu; asked for the
   Met, Cleveland, Library of Congress, Getty.
+
+## 2026-12-14  M1  Museum art: tools + first worlds  (In progress)
+- Dan picked option 2 (Pointillism opens the game; Japanese surimono added as a new movement) and allowed the Met,
+  Cleveland, Library of Congress and Getty hosts.
+- Built `art/museum/` (README there). The Met retired its v1 search on 2026-10-01; `sources.py` uses v1.1.
+- Pointillism supply test: 107 free-to-use works across AIC, Met, Cleveland, but only ~20 are colour works (the
+  rest are etchings and drawings, 1-3 colours). Detail crops of those 20 (`details.py`) mostly become abstract
+  blotches; maybe 30-40 readable. Not enough for 71 good pictures. Asked Dan (see closing message).
+- Ukiyo-e landscapes: 690 works, 461 pass the colour rules after conversion; first 71 picked by eye
+  (`art/museum/picks/ukiyoe-landscape.json` + sheet). About a quarter are muddy and the same print can come from two
+  museums (two Red Fujis): next, swap the weak ones and dedupe by image hash.
+- Open: the credits (artist, title, museum) need a place in the game (win card or a credits screen), M8.
+- Open: Dan's plan doc has no M rows yet; add them at the end of M1.

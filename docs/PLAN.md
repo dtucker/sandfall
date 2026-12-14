@@ -43,6 +43,14 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N18 | TestFlight beta | 4 Launch | Done (2026-12-07: build 1.0 (1) installed from TestFlight) | Archive + upload in Xcode, invite testers | $5-10 |
 | N19 | Beta fixes + polish pass 2 | 4 Launch | In progress | Forward tester feedback | $15-30 |
 | N20 | Release + pitch | 4 Launch | Not started | Submit for review, send the pitch emails | $5-10 |
+| M1 | Museum art: sourcing + conversion tools; pilot world (Pointillism) | 5 Museum art | In progress | Review the pilot sheet, play it | $20-40 |
+| M2 | Museum art: worlds batch 1 (Japanese worlds: Ukiyo-e landscapes, birds and flowers, surimono, Rinpa, stencils, Japonisme) | 5 Museum art | Not started | Review sheets | $25-50 |
+| M3 | Museum art: worlds batch 2 (ancient + medieval: Egypt, Greek vases, mosaics, manuscripts, bestiaries, stained glass, tapestry) | 5 Museum art | Not started | Review sheets | $25-50 |
+| M4 | Museum art: worlds batch 3 (Islamic tiles, Persian, Indian, blue-and-white, Andean, Chinese New Year prints) | 5 Museum art | Not started | Review sheets | $25-50 |
+| M5 | Museum art: worlds batch 4 (folk art, samplers, fraktur, picture books, natural history, Victorian, Arts and Crafts) | 5 Museum art | Not started | Review sheets | $25-50 |
+| M6 | Museum art: worlds batch 5 (posters and modern: Post-Impressionism, Art Nouveau, Belle Epoque, Vienna Secession, Plakatstil, Expressionist woodcut, Art Deco, Constructivism, WPA) | 5 Museum art | Not started | Review sheets | $25-50 |
+| M7 | World looks: names, order (Pointillism first), colours, fonts, posters for the new movements; Bauhaus menus | 5 Museum art | Not started | Approve the new looks (pictures first) | $20-40 |
+| M8 | Puzzles re-checked for every new picture, credits screen, native export, TestFlight build | 5 Museum art | Not started | Play the new build | $15-30 |
 
 ## Sessions in detail
 
@@ -200,6 +208,20 @@ Each session: goal, steps, done when, notes. "Done when" items are the checks; d
 ### N19 Beta fixes + polish pass 2
 - Goal: fix what testers find; final 36-world review; crash-free.
 - Done when: no open bugs above "nit"; QUALITY.md fully ticked.
+
+### M1-M8 Museum art (Dec 14, Dan: the pictures look like poor AI art)
+- Goal: every level picture is a real public-domain artwork (CC0 / no known restrictions) from a museum, turned into
+  a 192x192 sand picture; every world is one art period or movement, never a single artist. Bauhaus is the menus'
+  look only. World list and reasons: LOG 2026-12-14. Fallback: `art/archive/2026-12-14-before-museum/`.
+- Tools: `art/museum/` (search the Art Institute of Chicago, the Met, Cleveland, Library of Congress, Getty; keep only
+  works marked free to use; convert; rank; contact sheets). Each world's picks are recorded in
+  `art/museum/picks/world-NN.json` (source, id, crop, credit) so any picture can be rebuilt or swapped.
+- Picture rules (as before): 3-7 colours, CIEDE2000 >= 16 between any two, no colour under 1.5% or over 65%, reads at
+  phone size. Claude reviews every world's sheet by eye before it goes in.
+- Pictures go into the existing slots first (a world's 71 pictures replace that slot's), so puzzles and progress
+  keep working; renaming, reordering and new looks are M7, with Dan's approval.
+- Done when: all 2,556 pictures are museum art, `lab/finish.sh` prints `bad []`, bots win every level, native export
+  and golden fixtures pass CI, and Dan has played the TestFlight build.
 
 ### N20 Release + pitch
 - Listing draft: Claude Doc "Jar Nouveau: App Store listing" (https://claude.ai/artifact/HMSSNUR3wv8Hd5vjMU6QRX).
