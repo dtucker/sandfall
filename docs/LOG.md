@@ -937,3 +937,23 @@ Open / next:
 - Dan's TestFlight feedback: the built-in browser hit Apple's account-unlock page (Apple ID locked after tries).
   Asked Dan to send the screenshots from Xcode Organizer → Feedback or Safari instead.
 - A new TestFlight build (1.0 (2)) once the feedback fixes are in.
+
+## 2026-12-14  Art direction: museum art (planning, no session id yet)
+- Dan, after a lot of play: gameplay is in good shape, but the pictures look like poor AI art. Options weighed:
+  Retro Diffusion, Recraft, Midjourney, public-domain museum art. Test: 7 Art Institute of Chicago (CC0) works run
+  through an automatic converter (crop, mean-shift, Lab k-means, distinct-colour pick at CIEDE2000 >= 16, mode
+  filter). Bold flat works (Hokusai's Great Wave and Red Fuji, Van Gogh's Bedroom) read well; soft or finely drawn
+  ones (Monet, Mucha's Zodiaque, Hokusai's Cranes) don't. Script: `art/museum/` (to be added with the pilot).
+- Dan chose museum art, every world an art period or movement, none a single artist. Bauhaus: menus only.
+- Proposed world list (36): keep Pointillism, WPA posters, Ukiyo-e landscapes, American folk art, Art Nouveau,
+  Expressionist woodcut, Illuminated manuscripts, Art Deco, Arts and Crafts, Belle Epoque posters, Victorian
+  chromolithographs, Egyptian tomb painting, Rinpa, Constructivism; new: Roman & Byzantine mosaics, Islamic tile &
+  ceramic art, Post-Impressionism, Japanese stencil & textile design, Golden Age picture books, Greek vase painting,
+  Medieval tapestry, Needlework samplers, Persian miniatures, Plakatstil, Vienna Secession, Blue-and-white ceramics,
+  Indian court painting, Ukiyo-e birds & flowers, Japonisme, Gothic stained glass, Ancient Andean textiles, Natural
+  history illustration, Pennsylvania German fraktur, Chinese New Year prints, Medieval bestiaries. World 1 (was
+  Bauhaus) needs a new movement. "Check" rows (supply unsure): Expressionist woodcut, Art Deco, Constructivism,
+  Chinese New Year prints.
+- Fallback: `art/archive/2026-12-14-before-museum/` (hi_all.json.gz + 36 contact sheets; full restore = commit 47710ec).
+- Sources need these hosts allowed by Dan (Settings > Capabilities): done api.artic.edu, www.artic.edu; asked for the
+  Met, Cleveland, Library of Congress, Getty.

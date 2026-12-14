@@ -39,6 +39,10 @@ by the bots in `lab/bots/`, to be unified in session Q1):
 ## Progression
 
 - World 1 is always Bauhaus (Dan loves that art). After that the order is the player's choice.
+- Dec 14 (Dan): the level pictures move to real public-domain museum art, one art period or movement per world (no
+  single-artist worlds). Bauhaus stays as the look of the menus only, not a world of pictures, so world 1 needs a
+  new opening movement. Proposed world list: LOG 2026-12-14. Old pictures kept in
+  `art/archive/2026-12-14-before-museum/` (restore steps in its README).
 - Finishing a world offers 2-3 random locked worlds; you pick the next one. No stars or gems gate anything.
   (Stars still exist in the code as a record of finished levels; Dan doesn't care about them, so they stay quiet.)
 - Inside a world, the gallery shows 71 frames in order. Bonus levels open early beside the level they used to
