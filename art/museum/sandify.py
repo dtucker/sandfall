@@ -68,3 +68,49 @@ def render_sand(idx, pal, scale=3):
     jit = (0.92 + 0.13 * h.reshape(N, N))[..., None]
     out = np.clip(rgb * jit, 0, 255).astype(np.uint8)
     return cv2.resize(out, (N * scale, N * scale), interpolation=cv2.INTER_NEAREST)
+
+
+def sandify_hi(path, crop, k=14, chroma=1.5, maxc=6, speck=16, smooth=5, up=3):
+    """Like sandify, but picks colours and cleans shapes at 3x size, then takes each cell's most common colour
+    (as art/redraw.py does for SVGs): outlines and small shapes survive better than when quantizing at 192."""
+    img = path if isinstance(path, np.ndarray) else cv2.cvtColor(cv2.imread(path), cv2.COLOR_BGR2RGB)
+    x, y, s = crop
+    big = cv2.resize(img[y:y + s, x:x + s], (N * up, N * up), interpolation=cv2.INTER_AREA)
+    big = cv2.cvtColor(cv2.pyrMeanShiftFiltering(cv2.cvtColor(big, cv2.COLOR_RGB2BGR), 10, 24), cv2.COLOR_BGR2RGB)
+    big = boost(big, chroma)
+    L = lab(big).astype(np.float32)
+    sub = L[::7]
+    _, lbl, cen = cv2.kmeans(sub, k, None, (cv2.TERM_CRITERIA_EPS + cv2.TERM_CRITERIA_MAX_ITER, 40, 0.2), 4, cv2.KMEANS_PP_CENTERS)
+    flat = big.reshape(-1, 3)
+    pal_all = [tuple(int(v) for v in np.median(flat[::7][lbl.ravel() == i], 0)) for i in range(k)]
+    share = [(lbl == i).mean() for i in range(k)]
+    pal = []
+    for i in sorted(range(k), key=lambda i: -share[i]):
+        if share[i] >= 0.012 and all(de(pal_all[i], q) >= 16 for q in pal) and len(pal) < maxc: pal.append(pal_all[i])
+    def assign(P):
+        PL = lab(P).astype(np.float32); out = np.zeros(len(L), np.int32); best = np.full(len(L), 1e9, np.float32)
+        for j, c in enumerate(PL):
+            d = ((L - c) ** 2).sum(1); m = d < best; best[m] = d[m]; out[m] = j
+        return out.reshape(N * up, N * up)
+    while True:
+        idx = assign(pal)
+        for _ in range(2): idx = mode3(idx, len(pal), smooth)
+        # down to 192: each cell's most common colour among its up x up block
+        oh = np.stack([(idx == i).reshape(N, up, N, up).sum((1, 3)) for i in range(len(pal))])
+        cell = oh.argmax(0)
+        sh = np.bincount(cell.ravel(), minlength=len(pal)) / cell.size
+        if sh.min() >= 0.015 or len(pal) <= 3: break
+        pal.pop(int(sh.argmin()))
+    idx = cell
+    for i in range(len(pal)):
+        n, cc, st, _ = cv2.connectedComponentsWithStats((idx == i).astype(np.uint8), connectivity=4)
+        for c in range(1, n):
+            if st[c, cv2.CC_STAT_AREA] < speck:
+                m = cc == c
+                ring = cv2.dilate(m.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool) & ~m
+                vals = idx[ring]; vals = vals[vals != i]
+                if len(vals): idx[m] = np.bincount(vals).argmax()
+    live = sorted(set(idx.ravel().tolist()), key=lambda i: -(idx == i).sum())
+    remap = np.zeros(len(pal), int)
+    for n_, o in enumerate(live): remap[o] = n_
+    return remap[idx], [pal[i] for i in live]
