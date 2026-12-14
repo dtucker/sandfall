@@ -992,3 +992,15 @@ Open / next:
   GameCenter `.all` targets from Game.levelCount / worldCount; gallery/worlds/widget use size(of:). Then CI.
 - Dan (Dec 14): add an artwork reveal before each level (real art -> dissolve into sand -> play). Planned in M8;
   the art pipeline must keep each pick's crop image.
+- M1b native: done in code (commit 7e0c1ca + fix). `Game.sizes` from engine.json (`sizes`, also found from the
+  repo by the Linux tests), `Game.size/start/levels(inWorld:)/place`, routes cut to size
+  (`GameProgress.route/last(ofWorld:)`), Game Center `.all` from the totals, gallery/worlds/widget per-world sizes,
+  `GameProgress.contentVersion` + `forCurrentContent` (a save from another level set keeps settings, drops
+  progress; bump to 2 when the museum worlds ship). New kit tests for 35/12/70 worlds. Engine CI green.
+  App CI: twice "not acquired by hosted runner" (GitHub macOS capacity); NEXT: re-run app.yml
+  (`only=SandfallTests SandfallUITests/ScreensTests SandfallUITests/ThemeSheetTests`).
+- Converter: `sandify_hi` (colours and shapes chosen at 3x, then each cell's most common colour, like redraw.py)
+  keeps outlines, boats, trees much crisper; now the default in `split.py`.
+- Ukiyo-e split: `picks/ukiyoe-views.json` (209 candidates, top 70) and `picks/ukiyoe-roads.json` (97 candidates;
+  only ~40 are clearly readable, so the roads world will likely be ~40). Known dup to drop: Red Fuji appears under
+  two titles (views #1 and #3).
