@@ -1004,3 +1004,6 @@ Open / next:
 - Ukiyo-e split: `picks/ukiyoe-views.json` (209 candidates, top 70) and `picks/ukiyoe-roads.json` (97 candidates;
   only ~40 are clearly readable, so the roads world will likely be ~40). Known dup to drop: Red Fuji appears under
   two titles (views #1 and #3).
+- Dan (Dec 14): drop the web/Netlify version (the lab stays as the level workshop, nothing deployed). Launch from
+  the Home Screen and gallery-to-level both feel good (N17/N11 checks done). Keep going on worlds in batches.
+  Open: the App Store still needs support + privacy page URLs; the Netlify plan is gone, so they need a new home.
