@@ -51,7 +51,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | M5 | Museum art: worlds batch 4 (folk art, samplers, fraktur, picture books, natural history, Victorian, Arts and Crafts) | 5 Museum art | Not started | Review sheets | $25-50 |
 | M6 | Museum art: worlds batch 5 (posters and modern: Post-Impressionism, Art Nouveau, Belle Epoque, Vienna Secession, Plakatstil, Expressionist woodcut, Art Deco, Constructivism, WPA) | 5 Museum art | Not started | Review sheets | $25-50 |
 | M7 | World looks: names, order (Pointillism first), colours, fonts, posters for the new movements; Bauhaus menus | 5 Museum art | Not started | Approve the new looks (pictures first) | $20-40 |
-| M8 | Puzzles re-checked for every new picture, credits screen, native export, TestFlight build | 5 Museum art | Not started | Play the new build | $15-30 |
+| M8 | Puzzles re-checked for every new picture, artwork reveal + credits, native export, TestFlight build | 5 Museum art | Not started | Play the new build | $15-30 |
 
 ## Sessions in detail
 
@@ -223,7 +223,11 @@ Each session: goal, steps, done when, notes. "Done when" items are the checks; d
   total stays roughly 2,500. Supply survey: `art/museum/survey-out.json` (AIC + Cleveland; the Met and Library of
   Congress add more). Proposed 39-world list with sizes: LOG 2026-12-14 (M1). M1b makes world sizes variable
   everywhere before new pictures go in.
-- Done when: all 2,556 pictures are museum art, `lab/finish.sh` prints `bad []`, bots win every level, native export
+- Artwork reveal (Dan, Dec 14): each level opens on the real artwork (its square crop) with its credit (title,
+  artist, date, museum), then dissolves grain by grain into the sand picture and play starts. Tap skips; Reduce
+  Motion gets a plain crossfade. Needs each level's crop shipped with the app (about 384px JPEG, ~25 KB each, ~55 MB
+  for ~2,300 levels): the art pipeline saves every pick's crop. This is also where the credits live.
+- Done when: every level picture is museum art, `lab/finish.sh` prints `bad []`, bots win every level, native export
   and golden fixtures pass CI, and Dan has played the TestFlight build.
 
 ### N20 Release + pitch

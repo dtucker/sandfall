@@ -981,3 +981,14 @@ Open / next:
 - Dan (Dec 14): cap every world at 70 pictures (so it doesn't get samey); where a movement has over ~100 good
   works, split it into two slightly more specific worlds. Result: 46 worlds, ~2,295 levels (list sent to Dan);
   offered 2-3 more (ukiyo-e kabuki actors, warrior prints) to get back near 2,500. Progress question still open.
+- Dan (Dec 14): no extra worlds (keep it from getting too Japan-heavy): 46 worlds, ~2,300 levels. TestFlight
+  progress: start everyone over (new save format, old saves ignored).
+- M1b, web: done. `lab/sandfall.html` has SIZES/START (world `size`, default 71); worldOf/indexIn by lookup; a
+  smaller world uses the first SIZES[w] spots of the same road; lastOf = last main-road spot. With every size 71
+  the export is byte-identical (finish.sh `bad []`); a trial with sizes 35/12/70 also builds and solves.
+- M1b, native: NEXT. Plan: `Game.configure(sizes:)` from engine.json (export writes `sizes` instead of
+  `perWorld`); Game.worldCount/levelCount/size(of:)/start(of:)/place(level) by lookup; GameProgress routes cut to
+  size like the web, isWorldDone = last main-road spot; save format v4, old saves ignored (Dan: start over);
+  GameCenter `.all` targets from Game.levelCount / worldCount; gallery/worlds/widget use size(of:). Then CI.
+- Dan (Dec 14): add an artwork reveal before each level (real art -> dissolve into sand -> play). Planned in M8;
+  the art pipeline must keep each pick's crop image.
