@@ -1492,7 +1492,7 @@ const BONUS = [
     'ssssssssssssssssssssssssssssssssssssssssssssssss'] },
 ].map(prepArt);
 // ---------- worlds ----------
-// Thirty-six worlds of 71 levels (50 on the main road, 21 on side spurs). A world opens once you've collected enough stars in total;
+// Worlds of up to 71 levels (`size`, default 71: 50 on the main road, 21 on side spurs). A world opens once you've collected enough stars in total;
 // inside a world, clearing a level opens the next. Each level has its own picture once
 // its art is in LEVEL_ART; until then it borrows one of the existing pictures.
 const WORLDS = [
@@ -1569,7 +1569,9 @@ const WORLDS = [
   { name: "Dreamland", need: 4100, color: '#7a6ae0', stand: ['Fox', 'Giraffe', 'Penguin'],
     levels: ["Sleepy Moon", "Counting Sheep", "Cloud Bed", "Floating Pillow", "Starry Nightcap", "Dream Teddy", "Lullaby Notes", "Moon Swing", "Star Ladder", "Lollipop Clouds", "Upside-Down House", "Melting Clock", "Giant Mushroom", "Rainbow Slide", "Sleep Sand", "Snoozing Cat", "Yawning Dog", "Pajamas", "Bunny Slippers", "Toothbrush", "Bedtime Story", "Sleep Mask", "Moon Boat", "Star Fishing", "Lullaby Owl", "Galaxy Blanket", "Moon Pillow", "Dream Door", "Dream Balloon", "Jelly Bean Rain", "Marshmallow Hills", "Cotton Clouds", "Sleepy Dragon", "Night Garden", "Glowing Flowers", "Bubble Dream", "Rocking Chair", "Alarm Clock", "Sunrise Wake Up", "Morning Stretch", "Teddy Tea Party", "Sock Monster", "Under-the-Bed Friend", "Closet Glow", "Marching Toys", "Kaleidoscope Sky", "Spiral Dream", "Upside-Down Rain", "Giant Bunny", "Moon in a Jar", "Bottle Galaxy", "Star Pond", "Moonbeam", "Dream Map", "Feather Bed", "Patchwork Quilt", "Moon Cheese", "Sleepwalking Penguin", "Paper Moon", "Crescent Cradle", "Sweet Dreams", "Dream Train Tracks", "Pillow Fight", "Night Kite", "Goodnight House", "Dreamland Gate", "Sleepy Fox", "Star Blanket Fort", "Dream Bubble Bath", "Lights Out", "Crib Mobile"] },
 ];
-const PER_WORLD = 71, LEVEL_COUNT = WORLDS.length * PER_WORLD;
+// Worlds can be any size (Dan, 2026-12-14: 12 to 70 pictures each); a world's levels are numbered START[w]..START[w]+SIZES[w]-1.
+const SIZES = WORLDS.map(w => w.size || 71), START = SIZES.map((_, i) => SIZES.slice(0, i).reduce((a, b) => a + b, 0));
+const LEVEL_COUNT = SIZES.reduce((a, b) => a + b, 0);
 // Finished art for a level goes here, keyed 'world-level' like '1-3', as { pal, rows }.
 // Each world is a main road with a few optional side spurs of one or two levels. PARENTS[i] is the level
 // whose clear opens level i; SIDE marks the spur levels. Two shapes alternate from world to world.
@@ -1589,11 +1591,13 @@ const ROUTES = WORLDS.map((_, w) => {
     h.parents.forEach(p => parents.push(p < 0 ? off - 1 : p + off));
     h.side.forEach(k => side.push(k + off));
   });
-  return { parents, side };
+  // a smaller world uses the first SIZES[w] spots of the same road (every parent comes before its child)
+  const n = SIZES[w];
+  return { parents: parents.slice(0, n), side: side.filter(k => k < n) };
 });
 const routeOf = w => ROUTES[w];
-const seedId = n => { const w = Math.floor(n / PER_WORLD), i = n % PER_WORLD; return w < 12 && i < 30 ? w * 30 + i : 100000 + n; };
-const parentOf = g => { const p = routeOf(worldOf(g)).parents[indexIn(g)]; return p < 0 ? -1 : worldOf(g) * PER_WORLD + p; };
+const seedId = n => { const w = worldOf(n), i = indexIn(n); return w < 12 && i < 30 ? w * 30 + i : 100000 + n; };
+const parentOf = g => { const p = routeOf(worldOf(g)).parents[indexIn(g)]; return p < 0 ? -1 : START[worldOf(g)] + p; };
 const isSide = g => routeOf(worldOf(g)).side.includes(indexIn(g));
 // One side spot per world sits behind a gem toll: clear the level before it, then pay to open it.
 // It's the first one-level spur on the road; tolls climb from world to world.
@@ -1609,7 +1613,8 @@ let paidGates = [], keptOpen = 0;
 const MAP_WASH = { 0: 0.55, 3: 0.45, 7: 0.4, 9: 0.35, 10: 0.4, 13: 0.45, 14: 0.72, 15: 0.35, 16: 0.5, 17: 0.5, 18: 0.45, 19: 0.6, 21: 0.55, 22: 0.55, 24: 0.45, 26: 0.62, 29: 0.5, 30: 0.55, 35: 0.82 };
 let worldOrder = [0], worldOffer = [];
 const worldNo = w => { const k = worldOrder.indexOf(w); return k < 0 ? w + 1 : k + 1; };
-const lastOf = w => w * PER_WORLD + PER_WORLD - 1;
+// a world's last picture is its last spot on the main road (a small world's road can end beside a spur)
+const lastOf = w => { const r = routeOf(w); let i = SIZES[w] - 1; while (i > 0 && r.side.includes(i)) i--; return START[w] + i; };
 const worldDone = w => (bestStars['L' + lastOf(w)] || 0) > 0;
 const lockedWorlds = () => WORLDS.map((_, i) => i).filter(i => !worldOrder.includes(i));
 function picksOwed() {
@@ -1746,7 +1751,8 @@ const LEVEL_ART = new Proxy({}, { get(t, k) {
   }
   return t[k];
 } });
-const worldOf = g => Math.floor(g / PER_WORLD), indexIn = g => g % PER_WORLD;
+const worldOf = g => { let lo = 0, hi = START.length - 1; while (lo < hi) { const m = (lo + hi + 1) >> 1; if (START[m] <= g) lo = m; else hi = m - 1; } return lo; };
+const indexIn = g => g - START[worldOf(g)];
 const ALL_ART = () => ARTS.concat(BONUS);
 const artByName = name => ALL_ART().find(a => a.name === name) || ARTS[0];
 const levelArtCache = {}, artDataCache = {};
@@ -2260,7 +2266,7 @@ function loseGem() {
   updateHud(); bumpEl($('gemBtn'));
 }
 let bestGem = {};
-const worldGems = wi => { let s = 0, t = 0; for (let i = 0; i < PER_WORLD; i++) { const n = wi * PER_WORLD + i; if (!LAB_SET.has(levelMode(n))) { t++; if (bestGem['L' + n]) s++; } } return [s, t]; };
+const worldGems = wi => { let s = 0, t = 0; for (let i = 0; i < SIZES[wi]; i++) { const n = START[wi] + i; if (!LAB_SET.has(levelMode(n))) { t++; if (bestGem['L' + n]) s++; } } return [s, t]; };
 const totalGems = () => Object.keys(bestGem).length;
 // Tray levels hold their sand until the player first picks up a piece, so the picture can be
 // looked at before anything drains.
@@ -3057,14 +3063,14 @@ function renderPicker() {
     WORLDS.forEach((w, wi) => {
       const open = worldOpen(wi);
       let got = 0;
-      for (let i = 0; i < PER_WORLD; i++) got += bestStars['L' + (wi * PER_WORLD + i)] || 0;
+      for (let i = 0; i < SIZES[wi]; i++) got += bestStars['L' + (START[wi] + i)] || 0;
       const it = el('button', 'item world' + (open ? '' : ' locked'));
       it.type = 'button';
-      const th = copyCanvas(artCanvas(artFor(wi * PER_WORLD)));
+      const th = copyCanvas(artCanvas(artFor(START[wi])));
       th.className = 'wthumb'; th.style.borderColor = w.color;
       const body = el('span', 'body');
       body.append(el('span', 't', `${wi + 1}. ${w.name}`),
-        el('span', 's', open ? `★ ${got} of ${PER_WORLD * 3}` : `Locked: collect ${w.need} ★ to open (you have ${total})`));
+        el('span', 's', open ? `★ ${got} of ${SIZES[wi] * 3}` : `Locked: collect ${w.need} ★ to open (you have ${total})`));
       it.append(th, body);
       it.disabled = !open;
       it.addEventListener('click', () => { pickWorld = wi; renderPicker(); });
@@ -3079,8 +3085,8 @@ function renderPicker() {
     const g = $('lvgrid'); g.textContent = '';
     const back = btn('‹ All worlds', () => { pickWorld = null; renderPicker(); }, 'backbtn');
     g.append(back);
-    for (let i = 0; i < PER_WORLD; i++) {
-      const n = pickWorld * PER_WORLD + i, m = levelMode(n), a = artFor(n);
+    for (let i = 0; i < SIZES[pickWorld]; i++) {
+      const n = START[pickWorld] + i, m = levelMode(n), a = artFor(n);
       const got = bestStars['L' + n] || 0, open = levelOpen(n);
       const b = el('button', 'lv' + (n === level && !custom ? ' cur' : '') + (got ? '' : ' todo') + (open ? '' : ' locked'));
       b.type = 'button'; b.disabled = !open;
@@ -3142,7 +3148,7 @@ const MODE_SVG = {
 const LOCK_SVG = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
 let mapOpen = false, mapView = 'world', mapW = 0, mapAnim = null, levelDone = false;
 const levelName = g => LEVEL_ART[(worldOf(g) + 1) + '-' + (indexIn(g) + 1)] ? WORLDS[worldOf(g)].levels[indexIn(g)] : artFor(g).name;
-const worldStars = wi => { let s = 0; for (let i = 0; i < PER_WORLD; i++) s += bestStars['L' + (wi * PER_WORLD + i)] || 0; return s; };
+const worldStars = wi => { let s = 0; for (let i = 0; i < SIZES[wi]; i++) s += bestStars['L' + (START[wi] + i)] || 0; return s; };
 const resumable = () => !levelDone && (jarsUsed > 0 || moves > 0);
 function html(tag, cls, inner) { const e = el(tag, cls); e.innerHTML = inner; return e; }
 // a level's mark: nothing until it's done, a dot when done, a star when done perfectly
@@ -3304,7 +3310,7 @@ function defaultPoster(W, H, w) {
   const c = WORLDS[w].color, u = Math.min(W, H * 0.62) / 100;
   return svgWrap('tposter', W, H, `<circle cx="${f1(W * 0.62)}" cy="${f1(H * 0.28)}" r="${f1(44 * u)}" fill="${c}" opacity=".9"/><circle cx="${f1(W * 0.62)}" cy="${f1(H * 0.28)}" r="${f1(58 * u)}" fill="none" stroke="${c}" stroke-width="2" opacity=".4"/>`, 'xMidYMid slice');
 }
-function artEmblem(w) { const c = copyCanvas(artCanvas(artFor(w * PER_WORLD))); return c; }
+function artEmblem(w) { const c = copyCanvas(artCanvas(artFor(START[w]))); return c; }
 
 // ---------- Ukiyo-e: washi, Prussian blue in stepped bands, sumi lines, a vermilion sun ----------
 const UK = { washi: '#efe3c8', cream: '#f7eedb', ink: '#1f1a17', prus: '#1d3c6e', indigo: '#5b7fa6', sky: '#a9c3d6', red: '#b8392b', ochre: '#d9a441', pine: '#2f4a3a', mist: '#e6d3ab', rose: '#e7c4ae' };
@@ -4383,9 +4389,9 @@ const sceneURL = (w, W, H) => 'url("data:image/svg+xml;charset=utf-8,' + encodeU
 
 function renderMap() {
   const total = totalStars();
-  const doneIn = wi => { let c = 0; for (let i = 0; i < PER_WORLD; i++) if (bestStars['L' + (wi * PER_WORLD + i)]) c++; return c; };
+  const doneIn = wi => { let c = 0; for (let i = 0; i < SIZES[wi]; i++) if (bestStars['L' + (START[wi] + i)]) c++; return c; };
   const doneAll = Object.keys(bestStars).filter(k => /^L\d+$/.test(k) && bestStars[k]).length;
-  $('mapStars').textContent = mapView === 'world' ? `${doneIn(mapW)} / ${PER_WORLD}` : `${doneAll} / ${LEVEL_COUNT}`;
+  $('mapStars').textContent = mapView === 'world' ? `${doneIn(mapW)} / ${SIZES[mapW]}` : `${doneAll} / ${LEVEL_COUNT}`;
   const board = $('mapBoard'), foot = $('mapFoot'), sub = $('mapSub');
   board.textContent = ''; foot.textContent = ''; sub.textContent = '';
   board.style.height = ''; board.classList.remove('gal');
@@ -4398,16 +4404,16 @@ function renderMap() {
     const body = el('span', '');
     body.append(el('div', 't', w.name));
     if (themeLabel(wi)) body.append(el('div', 'mv', themeLabel(wi)));
-    if (pick) body.append(el('div', 's', `${PER_WORLD} pictures`));
+    if (pick) body.append(el('div', 's', `${SIZES[wi]} pictures`));
     else {
       const cleared = doneIn(wi);
-      body.append(el('div', 's', worldDone(wi) ? `Finished · ${cleared} of ${PER_WORLD} done` : cleared ? `${cleared} of ${PER_WORLD} done` : `${PER_WORLD} pictures`));
-      const bar = el('div', 'bar'), fill = el('i'); fill.style.width = (100 * cleared / PER_WORLD) + '%'; bar.append(fill); body.append(bar);
+      body.append(el('div', 's', worldDone(wi) ? `Finished · ${cleared} of ${SIZES[wi]} done` : cleared ? `${cleared} of ${SIZES[wi]} done` : `${SIZES[wi]} pictures`));
+      const bar = el('div', 'bar'), fill = el('i'); fill.style.width = (100 * cleared / SIZES[wi]) + '%'; bar.append(fill); body.append(bar);
     }
     const emb = THEMES[themeIdOf(wi)].emblem(wi), eb = el('span', 'emb');
     if (typeof emb === 'string') eb.innerHTML = emb; else eb.append(emb);
     c.append(el('span', 'no', num), body, eb);
-    c.setAttribute('aria-label', pick ? `Pick ${w.name}, ${themeLabel(wi)}` : `World ${worldNo(wi)}, ${w.name}, ${doneIn(wi)} of ${PER_WORLD} done`);
+    c.setAttribute('aria-label', pick ? `Pick ${w.name}, ${themeLabel(wi)}` : `World ${worldNo(wi)}, ${w.name}, ${doneIn(wi)} of ${SIZES[wi]} done`);
     return c;
   };
   if (mapView === 'worlds' || mapView === 'choose') {
@@ -4460,16 +4466,16 @@ function renderMap() {
   $('mapMv').textContent = themeLabel(mapW); $('map').classList.remove('wv');
   $('mapBack').hidden = false;
   $('mapWnum').textContent = 'World ' + worldNo(mapW); $('mapName').textContent = w.name;
-  const bar = el('div', 'bar'), fill = el('i'); fill.style.width = (100 * doneIn(mapW) / PER_WORLD) + '%'; bar.append(fill);
+  const bar = el('div', 'bar'), fill = el('i'); fill.style.width = (100 * doneIn(mapW) / SIZES[mapW]) + '%'; bar.append(fill);
   sub.append(bar);
   board.classList.add('gal');
   let nextUp = -1;
-  for (let i = 0; i < PER_WORLD; i++) { const n = mapW * PER_WORLD + i; if (levelOpen(n) && !bestStars['L' + n] && nextUp < 0 && !isSide(n)) nextUp = n; }
-  const here = !custom && worldOf(level) === mapW ? level : nextUp >= 0 ? nextUp : mapW * PER_WORLD;
+  for (let i = 0; i < SIZES[mapW]; i++) { const n = START[mapW] + i; if (levelOpen(n) && !bestStars['L' + n] && nextUp < 0 && !isSide(n)) nextUp = n; }
+  const here = !custom && worldOf(level) === mapW ? level : nextUp >= 0 ? nextUp : START[mapW];
   const anim = mapAnim && worldOf(mapAnim.n) === mapW ? mapAnim : null;
   let focus = null;
-  for (let i = 0; i < PER_WORLD; i++) {
-    const n = mapW * PER_WORLD + i, m = levelMode(n), open = levelOpen(n), st = bestStars['L' + n] || 0, bonus = LAB_SET.has(m);
+  for (let i = 0; i < SIZES[mapW]; i++) {
+    const n = START[mapW] + i, m = levelMode(n), open = levelOpen(n), st = bestStars['L' + n] || 0, bonus = LAB_SET.has(m);
     const b = el('button', `node m-${m}` + (open ? '' : ' locked') + (st ? ' done' : ' todo') + (n === here ? ' here' : '') + (n === nextUp ? ' next' : '') + (bonus ? ' bonus' : '') + (anim && anim.opened.includes(n) ? ' unlocking' : ''));
     b.dataset.n = n; b.type = 'button';
     const disc = el('span', 'disc');
@@ -4501,7 +4507,7 @@ function renderMap() {
   const leg = el('div', 'legend');
   // what the node states mean, then what each little type badge means
   [['d', '●', 'Finished'], ['x', '', 'Play next'], ['l', '', 'Locked']].forEach(([k, g, t]) => { const s = el('span'); s.append(el('b', 'st ' + k, g), document.createTextNode(t)); leg.append(s); });
-  const modesHere = new Set(Array.from({ length: PER_WORLD }, (_, k) => levelMode(mapW * PER_WORLD + k)));
+  const modesHere = new Set(Array.from({ length: SIZES[mapW] }, (_, k) => levelMode(START[mapW] + k)));
   SIDE_MODES.filter(m => modesHere.has(m)).forEach(m => { const s = el('span', 'm-' + m); s.append(html('i', '', MODE_SVG[m]), document.createTextNode(MODE_INFO[m].name)); leg.append(s); });
   // the key to the level types lives behind a small button
   leg.hidden = true;
@@ -4770,7 +4776,7 @@ function labWin(score, stars, line) {
   const onMap = lab.mapN !== undefined, n = lab.mapN;
   const key = onMap ? 'L' + n : labKey(lab.i), prev = bestStars[key] || 0;
   const openBefore = WORLDS.map((w, i) => worldOpen(i));
-  const kids = onMap ? Array.from({ length: PER_WORLD }, (_, k) => worldOf(n) * PER_WORLD + k).filter(g => parentOf(g) === n) : [];
+  const kids = onMap ? Array.from({ length: SIZES[worldOf(n)] }, (_, k) => START[worldOf(n)] + k).filter(g => parentOf(g) === n) : [];
   const shut = kids.filter(g => !levelOpen(g));
   if (stars > prev) { bestStars[key] = stars; store.set('stars', bestStars); }
   if (onMap) {
@@ -5825,7 +5831,7 @@ function showWin() {
   updateHud();
   const stars = starsFor(), key = starKey(), prev = bestStars[key] || 0;
   const openBefore = WORLDS.map((w, i) => worldOpen(i));
-  const kids = custom ? [] : Array.from({ length: PER_WORLD }, (_, i) => worldOf(level) * PER_WORLD + i).filter(g => parentOf(g) === level);
+  const kids = custom ? [] : Array.from({ length: SIZES[worldOf(level)] }, (_, i) => START[worldOf(level)] + i).filter(g => parentOf(g) === level);
   const shutBefore = kids.filter(g => !levelOpen(g));
   if (stars > prev) { bestStars[key] = stars; store.set('stars', bestStars); }
   const opened = WORLDS.filter((w, i) => !openBefore[i] && worldOpen(i)).map(w => w.name);
@@ -5852,7 +5858,7 @@ function showWin() {
     // the map plays back what just happened: new stars pop in, the next spot opens
     mapAnim = { n: level, from: Math.min(prev, stars), to: Math.max(prev, stars), opened: shutBefore.filter(g => levelOpen(g)) };
     if (stars <= prev) mapAnim.from = mapAnim.to;
-    if (picksOwed() > 0 && indexIn(level) === PER_WORLD - 1) {
+    if (picksOwed() > 0 && indexIn(level) === SIZES[worldOf(level)] - 1) {
       // the end of a world: straight on to picking the next one
       showOverlay('World finished', `That's all of ${WORLDS[w].name}. Pick where to go next.`, 'Pick a world', () => { hideOverlay(); openMap(null, 'choose'); }, 'Map', toMap, 'Replay', restartLevel);
     } else {
@@ -5876,7 +5882,7 @@ function restartLevel() { startLevel(level, custom); }
 function nextLevelAfter(n) {
   // Next goes forward: the next stop on the road from here if it's still to play, then the first
   // unplayed open level after this one, and only then anything unplayed earlier in the world.
-  const w = worldOf(n), all = Array.from({ length: PER_WORLD }, (_, i) => w * PER_WORLD + i);
+  const w = worldOf(n), all = Array.from({ length: SIZES[w] }, (_, i) => START[w] + i);
   const todo = g => levelOpen(g) && !(bestStars['L' + g] > 0) && g !== n;
   const kids = all.filter(g => parentOf(g) === n && todo(g)).sort((a, b) => isSide(a) - isSide(b) || a - b);
   if (kids.length) return kids[0];
@@ -5927,11 +5933,11 @@ const BUILTIN_WC = { bauhaus: '#d6392b', ukiyoe: '#1d3c6e', deco: '#c9a24a' };
 const worldColor = w => { const id = themeIdOf(w); return (THEMES[id] && THEMES[id].accent) || BUILTIN_WC[id] || '#888'; };
 function progressTotals() {
   let pics = 0, fin = 0;
-  worldOrder.forEach(w => { for (let i = 0; i < PER_WORLD; i++) if ((bestStars['L' + (w * PER_WORLD + i)] || 0) > 0) pics++; if (worldDone(w)) fin++; });
+  worldOrder.forEach(w => { for (let i = 0; i < SIZES[w]; i++) if ((bestStars['L' + (START[w] + i)] || 0) > 0) pics++; if (worldDone(w)) fin++; });
   return { pics, fin };
 }
 function progressShelf() {
-  const doneIn = w => { let k = 0; for (let i = 0; i < PER_WORLD; i++) if ((bestStars['L' + (w * PER_WORLD + i)] || 0) > 0) k++; return k; };
+  const doneIn = w => { let k = 0; for (let i = 0; i < SIZES[w]; i++) if ((bestStars['L' + (START[w] + i)] || 0) > 0) k++; return k; };
   const order = [...worldOrder, ...WORLDS.map((_, i) => i).filter(i => !worldOrder.includes(i))];
   const shelf = el('div', 'shelf'); let pics = 0, fin = 0;
   shelf.setAttribute('role', 'img');
@@ -5940,7 +5946,7 @@ function progressShelf() {
     pics += n; if (done) fin++;
     const j = el('i', found ? (done ? 'done' : '') : 'unfound');
     j.style.setProperty('--c', worldColor(w));
-    if (found) { const f = el('b'); f.style.height = (100 * n / PER_WORLD) + '%'; j.append(f); }
+    if (found) { const f = el('b'); f.style.height = (100 * n / SIZES[w]) + '%'; j.append(f); }
     shelf.append(j);
   });
   const note = el('div', 'shelfnote', `${pics.toLocaleString()} of ${LEVEL_COUNT.toLocaleString()} pictures · ${fin} of ${WORLDS.length} worlds finished`);
@@ -6666,8 +6672,8 @@ function loadSaves() {
     // first run of this version: world 1, then every world this player already has pictures done in
     worldOrder = [0];
     let lastN = 0; try { lastN = parseInt(localStorage.getItem('sandfall-level') || '0', 10) || 0; } catch (e) {}
-    for (let w = 1; w < WORLDS.length; w++) for (let i = 0; i < PER_WORLD; i++) if (bestStars['L' + (w * PER_WORLD + i)]) { worldOrder.push(w); break; }
-    const lw = Math.floor(lastN / PER_WORLD);
+    for (let w = 1; w < WORLDS.length; w++) for (let i = 0; i < SIZES[w]; i++) if (bestStars['L' + (START[w] + i)]) { worldOrder.push(w); break; }
+    const lw = lastN >= 0 && lastN < LEVEL_COUNT ? worldOf(lastN) : -1;
     if (lw > 0 && lw < WORLDS.length && !worldOrder.includes(lw)) worldOrder.push(lw);
     store.set('order', worldOrder);
   }
@@ -6702,7 +6708,7 @@ function migrate15() {
 // Worlds used to be 30 levels long: those 30 keep their spots at the start of each 71-level world,
 // and every world the old star thresholds had opened stays open.
 function migrate71() {
-  const mv = n => Math.floor(n / 30) * PER_WORLD + n % 30;
+  const mv = n => Math.floor(n / 30) * 71 + n % 30;
   const remap = o => { const r = {}; for (const k in o) { const m = /^L(\d+)$/.exec(k); r[m ? 'L' + mv(+m[1]) : k] = o[k]; } return r; };
   const st = store.get('stars', null);
   if (st) { bestStars = remap(st); store.set('stars', bestStars); }
