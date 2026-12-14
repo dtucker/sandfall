@@ -1,17 +1,49 @@
+import Foundation
+
 /// Facts about the game that every layer shares. The engine, level data and progress arrive in N2-N5 and N10.
 public enum Game {
     /// Every level picture is a square of this many cells per side (one grain per cell).
     public static let pictureSize = 192
-    /// Levels per world, as in the web version (`PER_WORLD`).
-    public static let levelsPerWorld = 71
+    /// How many levels each world has (Dan, 2026-12-14: any size, 12 to 70 pictures; 71 each before), as the web's
+    /// `SIZES`. Read from the bundle's `Levels/engine.json` (`sizes`) the first time it's needed; `configure(sizes:)`
+    /// sets it directly (tests). A world's levels are numbered `start(of: w) ..< start(of: w) + size(of: w)`.
+    nonisolated(unsafe) private static var _sizes: [Int]?
+    nonisolated(unsafe) private static var _starts: [Int] = []
+    public static var sizes: [Int] {
+        if let s = _sizes { return s }
+        configure(sizes: bundledSizes() ?? Array(repeating: 71, count: 36))
+        return _sizes!
+    }
+    public static func configure(sizes: [Int]) {
+        _sizes = sizes
+        var a = 0; _starts = sizes.map { defer { a += $0 }; return a }
+    }
+    private static func bundledSizes() -> [Int]? {
+        struct E: Decodable { let sizes: [Int]? }
+        // the app's bundle; else (the engine's tests on Linux) the exported file in the repo
+        let repo = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
+            .deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("Sandfall/Resources/Levels/engine.json")
+        guard let url = Bundle.main.url(forResource: "engine", withExtension: "json", subdirectory: "Levels") ?? repo as URL?,
+              let d = try? Data(contentsOf: url) else { return nil }
+        return (try? JSONDecoder().decode(E.self, from: d))?.sizes
+    }
     /// Number of worlds.
-    public static let worldCount = 36
+    public static var worldCount: Int { sizes.count }
     /// All levels, including the bonus tilt levels.
-    public static var levelCount: Int { levelsPerWorld * worldCount }
+    public static var levelCount: Int { sizes.reduce(0, +) }
+    /// The biggest world (the road through a world is cut from a 71-spot road, so never more than 71).
+    public static var maxWorldSize: Int { sizes.max() ?? 0 }
+    public static func size(of world: Int) -> Int { sizes[world] }
+    public static func start(of world: Int) -> Int { _ = sizes; return _starts[world] }
+    /// The global level numbers of a world.
+    public static func levels(inWorld w: Int) -> Range<Int> { start(of: w) ..< start(of: w) + size(of: w) }
 
     /// The world (0-based) and the level within it (0-based) for a global level number.
     public static func place(of level: Int) -> (world: Int, index: Int) {
         precondition((0..<levelCount).contains(level), "level \(level) out of range")
-        return (level / levelsPerWorld, level % levelsPerWorld)
+        _ = sizes
+        var lo = 0, hi = _starts.count - 1
+        while lo < hi { let m = (lo + hi + 1) / 2; if _starts[m] <= level { lo = m } else { hi = m - 1 } }
+        return (lo, level - _starts[lo])
     }
 }

@@ -127,7 +127,7 @@ struct ProgressShelf: View {
                 let x = Double(k) * (w + gap)
                 let jar = Path(roundedRect: CGRect(x: x, y: 0, width: w, height: h), cornerRadius: min(w / 2, 4))
                 if progress.order.contains(wd) {
-                    let done = Double(progress.doneCount(inWorld: wd)) / Double(Game.levelsPerWorld)
+                    let done = Double(progress.doneCount(inWorld: wd)) / Double(Game.size(of: wd))
                     let col = themes[wd].signature
                     ctx.fill(jar, with: .color(theme.fg.opacity(0.06)))
                     if done > 0 {

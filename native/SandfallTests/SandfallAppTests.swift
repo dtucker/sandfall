@@ -14,7 +14,7 @@ final class SandfallAppTests: XCTestCase {
         let levels = app.appendingPathComponent("Levels")
         let e = try LevelData.engine(at: levels)
         XCTAssertEqual(e.levelCount, Game.levelCount)
-        XCTAssertEqual(try LevelData.world(35, at: levels).levels.count, Game.levelsPerWorld)
+        XCTAssertEqual(try LevelData.world(35, at: levels).levels.count, Game.size(of: 35))
         XCTAssertEqual(try PicturePack.world(0, at: app.appendingPathComponent("Pictures")).filter { $0.kind == .level }.count, 71)
         XCTAssertTrue(FileManager.default.fileExists(atPath: app.appendingPathComponent("Themes/themes.json").path))
         XCTAssertTrue(FileManager.default.fileExists(atPath: app.appendingPathComponent("Fonts/fraunces-latin-800-italic.ttf").path))

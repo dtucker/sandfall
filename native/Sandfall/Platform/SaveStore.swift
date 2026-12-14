@@ -47,7 +47,7 @@ final class SaveStore {
             for k in Self.looseKeys { if let v = d.string(forKey: k) { if here[k] == nil { here[k] = v }; d.removeObject(forKey: k) } }
         }
         let there = Self.strings(cloud?.dictionary(forKey: Self.key))
-        progress = GameProgress(GameProgress.merge(here, there))
+        progress = GameProgress(GameProgress.merge(GameProgress.forCurrentContent(here), GameProgress.forCurrentContent(there)))
         if progress.save != here { defaults?.set(progress.save, forKey: Self.key) }
         if progress.save != there && !progress.save.isEmpty { cloud?.set(progress.save, forKey: Self.key) }
         if let store = cloud as? NSUbiquitousKeyValueStore {
@@ -74,7 +74,7 @@ final class SaveStore {
     func cloudChanged() {
         let there = Self.strings(cloud?.dictionary(forKey: Self.key))
         guard !there.isEmpty, there != progress.save else { return }
-        let merged = GameProgress.merge(progress.save, there)
+        let merged = GameProgress.merge(progress.save, GameProgress.forCurrentContent(there))
         if merged != progress.save {
             progress = GameProgress(merged)
             defaults?.set(merged, forKey: Self.key)

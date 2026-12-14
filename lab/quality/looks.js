@@ -135,7 +135,7 @@ if (require.main === module) {
   }
   // palette fit: distance from each colour to the nearest colour in the other pictures of the same world
   for (const r of rows) {
-    const w = Math.floor(r.n / Q.PER_WORLD), others = rows.filter(o => Math.floor(o.n / Q.PER_WORLD) === w && o.n !== r.n && o.lm !== 'pour').flatMap(o => o.labs);
+    const w = Q.worldOf(r.n), others = rows.filter(o => Q.worldOf(o.n) === w && o.n !== r.n && o.lm !== 'pour').flatMap(o => o.labs);
     const d = r.labs.map(c => Math.min(...others.map(o => de2000(c, o))));
     r.paletteOff = +(d.reduce((a, b) => a + b, 0) / d.length).toFixed(2);
   }

@@ -48,8 +48,8 @@ function exportWorld(w) {
     return o;
   };
   const levels = [], pictures = [];
-  for (let i = 0; i < X.PER_WORLD; i++) {
-    const n = w * X.PER_WORLD + i, mode = X.levelMode(n);
+  for (let i = 0; i < X.SIZES[w]; i++) {
+    const n = X.START[w] + i, mode = X.levelMode(n);
     X.startLevel(n); X.hideOverlay();
     const a = X.art, S = X.cols;
     // nothing but plain sand at the start: rocks, gems, mystery and packed sand are all retired (levelFeatures)
@@ -104,7 +104,7 @@ function packPictures(list) {
   const page = await browser.newPage({ viewport: { width: 393, height: 852 } });
   await page.goto('file://' + path.join(__dirname, 'build', 'export_hook.html'));
   await page.waitForFunction(() => window.__X);
-  const consts = await page.evaluate(() => { const X = window.__X; return { vol: X.VOL, worlds: X.WORLDS.length, perWorld: X.PER_WORLD, count: X.LEVEL_COUNT }; });
+  const consts = await page.evaluate(() => { const X = window.__X; return { vol: X.VOL, worlds: X.WORLDS.length, perWorld: Math.max(...X.SIZES), count: X.LEVEL_COUNT }; });
   // the engine's fixed numbers, so the native port reads them instead of copying them by hand
   const engine = await page.evaluate(() => {
     const X = window.__X;
@@ -117,7 +117,7 @@ function packPictures(list) {
     for (const t of ['jar', 'vial', 'flask']) { const w = X.jarBox({ type: t }).w; trayOpenings[t] = X.openings(t, w).map(o => [o.dx / X.L.gs, o.half / X.L.gs]); }
     return { version: 1, GW: X.GW, GH: X.GH, GC: X.GC, G: X.G, AW: X.AW, STEP: X.STEP, SC: X.SC, RATE: X.RATE, GRAV: X.GRAV,
       JC: X.JC, SPEED: X.SPEED, ENTRY: X.ENTRY, LOOP: X.LOOP, GAP: X.GAP, REACH_UP: X.REACH_UP, SLIP: X.SLIP,
-      SAND_STEPS: X.SAND_STEPS, TOUCH: X.TOUCH, trayJarW: X.L.jw / X.L.gs, trayOpenings, tiltDrag: Math.pow(0.12, X.STEP), EPS: X.EPS, perWorld: X.PER_WORLD, levelCount: X.LEVEL_COUNT, types,
+      SAND_STEPS: X.SAND_STEPS, TOUCH: X.TOUCH, trayJarW: X.L.jw / X.L.gs, trayOpenings, tiltDrag: Math.pow(0.12, X.STEP), EPS: X.EPS, perWorld: Math.max(...X.SIZES), sizes: X.SIZES, levelCount: X.LEVEL_COUNT, types,
       floor: { belt: X.floorFor('belt'), tray }, flow: { belt: Array.from(X.flowFor(X.floorFor('belt'))), tray: Array.from(X.flowFor(tray)) },
       worlds: X.WORLDS.map(W => W.name) };
   });

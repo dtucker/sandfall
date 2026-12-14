@@ -6,7 +6,10 @@
 // with belt levels). Q2 refits the weights against Dan's ratings.
 const fs = require('fs'), path = require('path');
 const OUT = path.join(__dirname, 'out');
-const PER_WORLD = 71;
+// world sizes as exported for the native app (any size since Dec 14; 71 each before)
+const SIZES = (() => { try { return require('../../native/Sandfall/Resources/Levels/engine.json').sizes; } catch (e) { return null; } })() || Array(36).fill(71);
+const START = SIZES.map((_, i) => SIZES.slice(0, i).reduce((a, b) => a + b, 0));
+const worldOf = n => { let w = 0; while (w + 1 < START.length && START[w + 1] <= n) w++; return w; };
 
 const readJsonl = f => fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l));
 const play = new Map();
@@ -26,7 +29,7 @@ const BONUS_W = { colour: 40, variety: 30, readability: 30 };
 const rows = [];
 for (let n = 0; n < N; n++) {
   const L = looks.get(n), P = play.get(n);
-  rows.push({ n, w: Math.floor(n / PER_WORLD), i: n % PER_WORLD, mode: L.lm, name: L.name, L, P, fun: {}, lk: {}, flags: [] });
+  rows.push({ n, w: worldOf(n), i: n - START[worldOf(n)], mode: L.lm, name: L.name, L, P, fun: {}, lk: {}, flags: [] });
 }
 
 // length: expected search moves at this spot in the world, per mode (least-squares line on the level index)

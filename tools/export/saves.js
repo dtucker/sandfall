@@ -28,7 +28,7 @@ const a1 = "if (!(saved >= 0 && saved < LEVEL_COUNT)) saved = 0;\n";
 const a2 = "bootQuiet = false;\nopenMap(worldOf(saved), 'world');";
 if (html.split(a1).length !== 2 || html.split(a2).length !== 2) throw new Error('anchor moved');
 html = html.replace(a1, a1 + `window.__stored=${snap};window.__level=saved;\n`)
-  .replace(a2, `window.__P={levelOpen,worldDone,picksOwed,progressTotals,nextLevelAfter,ROUTES,LEVEL_COUNT,PER_WORLD,WORLDS};\n` + a2);
+  .replace(a2, `window.__P={levelOpen,worldDone,picksOwed,progressTotals,nextLevelAfter,ROUTES,LEVEL_COUNT,SIZES,START,WORLDS};\n` + a2);
 
 const S = v => JSON.stringify(v);
 const stars = ns => Object.fromEntries(ns.map(n => ['L' + n, 1 + (n % 3)]));

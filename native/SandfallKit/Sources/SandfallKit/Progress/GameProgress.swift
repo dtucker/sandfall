@@ -25,7 +25,8 @@ public struct GameProgress: Sendable {
     /// The level the game opens on (the web's boot check: missing or out of range → 0).
     public private(set) var level: Int
 
-    static let perWorld = Game.levelsPerWorld, worlds = Game.worldCount, levels = Game.levelsPerWorld * Game.worldCount
+    static var worlds: Int { Game.worldCount }
+    static var levels: Int { Game.levelCount }
 
     /// Loads a save, running the web's migrations, which write their results into the save (as the web does).
     public init(_ save: Save) {
@@ -41,11 +42,11 @@ public struct GameProgress: Sendable {
         } else {
             // first run of this version: world 1, then every world this player already has pictures done in
             order = [0]
-            for w in 1..<Self.worlds where (0..<Self.perWorld).contains(where: { (stars["L\(w * Self.perWorld + $0)"] ?? 0) != 0 }) {
+            for w in 1..<Self.worlds where Game.levels(inWorld: w).contains(where: { (stars["L\($0)"] ?? 0) != 0 }) {
                 order.append(w)
             }
             let lastN = Self.parseInt(save["sandfall-level"]) ?? 0
-            let lw = lastN >= 0 ? lastN / Self.perWorld : -1
+            let lw = (0..<Self.levels).contains(lastN) ? Game.place(of: lastN).world : -1
             if lw > 0 && lw < Self.worlds && !order.contains(lw) { order.append(lw) }
             write("order", order)
         }
@@ -59,6 +60,22 @@ public struct GameProgress: Sendable {
         level = (0..<Self.levels).contains(saved) ? saved : 0
     }
 
+    /// Which set of levels the save's progress belongs to. Bump it when the levels themselves are replaced (the
+    /// museum-art worlds, Dan 2026-12-14: "start it all over"); a save from another set keeps its settings and loses
+    /// its progress. A save without the key is from set 1.
+    public static let contentVersion = 1
+    static let progressKeys = ["sandfall-stars", "sandfall-order", "sandfall-offer", "sandfall-gates", "sandfall-keptOpen",
+                               "sandfall-level", "sandfall-gemsGot", "sandfall-layout", "sandfall-unlockAll"]
+    public static func forCurrentContent(_ save: Save) -> Save {
+        let v = Int(save["sandfall-content"] ?? "1") ?? 1
+        if v == contentVersion { return save }
+        var s = save
+        for k in progressKeys { s[k] = nil }
+        s["sandfall-content"] = String(contentVersion)
+        s["sandfall-layout"] = "3"
+        return s
+    }
+
     /// Save-format version: 1 = 15-level worlds, 2 = 30, 3 = 71 (today).
     var layout: Double { JSONValue.parse(save["sandfall-layout"]).map { $0.number ?? 0 } ?? 1 }
 
@@ -66,7 +83,7 @@ public struct GameProgress: Sendable {
 
     /// `migrate15` (worlds were 15 levels; their spots move into 30-level worlds) and `migrate71` (30 → 71).
     private mutating func migrate(from15: Bool, gates: inout [Int], keptOpen: inout Int) {
-        let (from, to) = from15 ? (15, 30) : (30, Self.perWorld)
+        let (from, to) = from15 ? (15, 30) : (30, 71)   // the old layouts (worlds of 15, 30, then 71)
         let mv = { (n: Int) in n / from * to + n % from }
         let remap = { (o: [String: Int]) -> [String: Int] in
             var r: [String: Int] = [:]
@@ -97,13 +114,15 @@ public struct GameProgress: Sendable {
     /// Each world's road: `parents[i]` is the spot whose finish opens spot i (-1 for the first), `side` the spur
     /// spots (`ROUTES`). Two 15-spot halves alternate from world to world, twice, then a closing stretch.
     public struct Route: Sendable, Equatable { public let parents: [Int], side: [Int] }
-    public static let routes: [Route] = {
+    /// The 71-spot road for even and odd worlds; a world of n levels uses its first n spots (every parent comes before
+    /// its child), as the web does since worlds can be any size.
+    static let fullRoutes: [Route] = {
         let halves: [(parents: [Int], side: [Int])] = [
             ([-1, 0, 1, 2, 2, 4, 5, 6, 7, 6, 9, 10, 11, 11, 13], [3, 7, 8, 12]),
             ([-1, 0, 1, 2, 1, 4, 5, 6, 7, 7, 9, 10, 11, 10, 13], [2, 3, 8, 11, 12]),
         ]
         let tail: (parents: [Int], side: [Int]) = ([-1, 0, 1, 1, 3, 4, 5, 5, 7, 8, 9], [2, 6, 7])
-        return (0..<Game.worldCount).map { w in
+        return (0..<2).map { w in
             let a = halves[w % 2], b = halves[(w + 1) % 2]
             var parents: [Int] = [], side: [Int] = []
             for h in [a, b, a, b, tail] {
@@ -115,13 +134,26 @@ public struct GameProgress: Sendable {
         }
     }()
 
+    public static func route(_ w: Int) -> Route {
+        let r = fullRoutes[w % 2], n = Game.size(of: w)
+        return Route(parents: Array(r.parents.prefix(n)), side: r.side.filter { $0 < n })
+    }
+    public static var routes: [Route] { (0..<Game.worldCount).map(route) }
+    /// A world's last picture: its last spot on the main road (a small world's road can end beside a spur).
+    public static func last(ofWorld w: Int) -> Int {
+        let side = fullRoutes[w % 2].side
+        var i = Game.size(of: w) - 1
+        while i > 0 && side.contains(i) { i -= 1 }
+        return Game.start(of: w) + i
+    }
+
     /// The level whose finish opens level n, or -1.
     public static func parent(of n: Int) -> Int {
         let (w, i) = Game.place(of: n)
-        let p = routes[w].parents[i]
-        return p < 0 ? -1 : w * Game.levelsPerWorld + p
+        let p = fullRoutes[w % 2].parents[i]
+        return p < 0 ? -1 : Game.start(of: w) + p
     }
-    public static func isSide(_ n: Int) -> Bool { let (w, i) = Game.place(of: n); return routes[w].side.contains(i) }
+    public static func isSide(_ n: Int) -> Bool { let (w, i) = Game.place(of: n); return fullRoutes[w % 2].side.contains(i) }
 
     // MARK: - questions
 
@@ -132,17 +164,17 @@ public struct GameProgress: Sendable {
         guard (0..<Self.levels).contains(n) else { return false }
         if unlockAll { return true }
         let p = Self.parent(of: n)
-        return isWorldOpen(n / Self.perWorld) && (p < 0 || isDone(p))
+        return isWorldOpen(Game.place(of: n).world) && (p < 0 || isDone(p))
     }
     /// A world is finished when its last picture is.
-    public func isWorldDone(_ w: Int) -> Bool { isDone(w * Self.perWorld + Self.perWorld - 1) }
+    public func isWorldDone(_ w: Int) -> Bool { isDone(Self.last(ofWorld: w)) }
     public var lockedWorlds: [Int] { (0..<Self.worlds).filter { !order.contains($0) } }
     /// Worlds the player has earned the right to pick and hasn't yet.
     public var picksOwed: Int {
         if lockedWorlds.isEmpty { return 0 }
         return max(0, order.filter(isWorldDone).count - (order.count - 1))
     }
-    public func doneCount(inWorld w: Int) -> Int { (0..<Self.perWorld).filter { isDone(w * Self.perWorld + $0) }.count }
+    public func doneCount(inWorld w: Int) -> Int { Game.levels(inWorld: w).filter(isDone).count }
     /// Pictures finished and worlds finished, counting found worlds only (what Game Center is told).
     public var totals: (pictures: Int, worlds: Int) {
         (order.map(doneCount(inWorld:)).reduce(0, +), order.filter(isWorldDone).count)
@@ -154,8 +186,7 @@ public struct GameProgress: Sendable {
     /// road's main line and skipping side spots looked like pictures being skipped). The web's rule, main road
     /// before side spots, is `webNext(after:)`.
     public func next(after n: Int) -> Int {
-        let w = n / Self.perWorld
-        let all = (0..<Self.perWorld).map { w * Self.perWorld + $0 }
+        let all = Array(Game.levels(inWorld: Game.place(of: n).world))
         let todo = { (g: Int) in isOpen(g) && !isDone(g) && g != n }
         if let k = all.first(where: { $0 > n && todo($0) }) { return k }
         return all.first(where: todo) ?? -1
@@ -164,8 +195,7 @@ public struct GameProgress: Sendable {
     /// The web's `nextLevelAfter`: the next stop along the road if it's still to play, then the first unplayed open
     /// level after this one (main road before side spots), then anything unplayed earlier in the world.
     public func webNext(after n: Int) -> Int {
-        let w = n / Self.perWorld
-        let all = (0..<Self.perWorld).map { w * Self.perWorld + $0 }
+        let all = Array(Game.levels(inWorld: Game.place(of: n).world))
         let todo = { (g: Int) in isOpen(g) && !isDone(g) && g != n }
         let mainFirst = { (a: Int, b: Int) -> Bool in
             let sa = Self.isSide(a), sb = Self.isSide(b)

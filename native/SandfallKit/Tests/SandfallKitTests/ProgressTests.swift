@@ -88,7 +88,7 @@ final class ProgressTests: XCTestCase {
 
     func testFinishingAWorldOffersTwoOrThreeLockedWorldsAndPickingOneOpensIt() {
         var p = GameProgress([:])
-        for i in 0..<Game.levelsPerWorld { p.recordWin(i, stars: 1) }
+        for i in Game.levels(inWorld: 0) { p.recordWin(i, stars: 1) }
         XCTAssertEqual(p.next(after: 70), -1, "nothing left in Bauhaus")
         XCTAssertEqual(p.picksOwed, 1)
         var calls = 0

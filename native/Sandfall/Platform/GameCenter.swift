@@ -19,11 +19,11 @@ final class GameCenter: NSObject, GKGameCenterControllerDelegate {
         ("sandfall.pictures.100", "pictures", 100),
         ("sandfall.pictures.500", "pictures", 500),
         ("sandfall.pictures.1000", "pictures", 1000),
-        ("sandfall.pictures.all", "pictures", 2556),
+        ("sandfall.pictures.all", "pictures", Game.levelCount),
         ("sandfall.worlds.1", "worlds", 1),
         ("sandfall.worlds.5", "worlds", 5),
         ("sandfall.worlds.12", "worlds", 12),
-        ("sandfall.worlds.all", "worlds", 36),
+        ("sandfall.worlds.all", "worlds", Game.worldCount),
     ]
 
     /// Game Center is on for this build: every build on a device, never in the simulator.

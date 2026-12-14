@@ -9,7 +9,7 @@ enum WidgetPublisher {
         return WidgetSnapshot(
             level: n, world: t.name, place: "World \(place.world + 1) · Level \(place.index + 1)",
             name: scene.board.level.name,
-            worldDone: p.doneCount(inWorld: place.world), worldTotal: Game.levelsPerWorld,
+            worldDone: p.doneCount(inWorld: place.world), worldTotal: Game.size(of: place.world),
             pictures: p.totals.pictures, total: Game.levelCount,
             page: t.page.argb, ink: t.token("fg").argb, muted: t.token("muted").argb, accent: t.token("accent").argb,
             dark: t.dark)

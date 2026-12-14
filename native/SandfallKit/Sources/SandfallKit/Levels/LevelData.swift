@@ -21,6 +21,8 @@ public struct EngineConstants: Codable, Sendable {
     /// Tilt pots slow by this factor every step (`Math.pow(0.12, STEP)` as the web computes it).
     public let tiltDrag: Double
     public let perWorld: Int, levelCount: Int
+    /// Levels in each world (any size since Dec 14; absent in older exports = 71 each).
+    public let sizes: [Int]?
     public let types: [String: JarType]
     /// How many cells the floor is raised in each column (`floorFor`), for belt levels and for tray levels.
     public let floor: PerFloor

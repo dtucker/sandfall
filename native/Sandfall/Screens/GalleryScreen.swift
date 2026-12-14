@@ -20,8 +20,7 @@ struct GalleryScreen: View {
 
     var body: some View {
         let theme = GameData.shared.themes[world], p = app.progress
-        let first = world * Game.levelsPerWorld
-        let levels = Array(first..<(first + Game.levelsPerWorld))
+        let levels = Array(Game.levels(inWorld: world)), first = Game.start(of: world)
         let nextUp = levels.first { p.isOpen($0) && !p.isDone($0) && !GameProgress.isSide($0) }
         let here = Game.place(of: app.lastPlayed).world == world ? app.lastPlayed : (nextUp ?? first)
         GeometryReader { geo in
@@ -83,15 +82,15 @@ struct GalleryScreen: View {
                         .lineLimit(1).minimumScaleFactor(0.7)
                 }
                 Spacer(minLength: 6)
-                Text("\(done) / \(Game.levelsPerWorld)")
+                Text("\(done) / \(Game.size(of: world))")
                     .font(theme.label(size: 15, relativeTo: .subheadline)).monospacedDigit()
                     .foregroundStyle(theme.fg)
-                    .accessibilityLabel("\(done) of \(Game.levelsPerWorld) done")
+                    .accessibilityLabel("\(done) of \(Game.size(of: world)) done")
             }
             GeometryReader { g in
                 ZStack(alignment: .leading) {
                     Capsule().fill(theme.fg.opacity(0.12))
-                    Capsule().fill(theme.accent).frame(width: max(4, g.size.width * Double(done) / Double(Game.levelsPerWorld)))
+                    Capsule().fill(theme.accent).frame(width: max(4, g.size.width * Double(done) / Double(Game.size(of: world))))
                 }
             }
             .frame(height: 4)
@@ -258,7 +257,7 @@ struct FrameArt: View {
 struct Legend: View {
     let theme: WorldTheme, world: Int
     var body: some View {
-        let modes = Set((0..<Game.levelsPerWorld).map { GameData.shared.level(world * Game.levelsPerWorld + $0).mode })
+        let modes = Set(Game.levels(inWorld: world).map { GameData.shared.level($0).mode })
         ViewThatFits {
             HStack(spacing: 16) { items(modes) }
             VStack(alignment: .leading, spacing: 6) { items(modes) }

@@ -14,7 +14,8 @@ final class LevelDataTests: XCTestCase {
     func testEngineConstants() throws {
         let e = try LevelData.engine(at: levelsDir)
         XCTAssertEqual(e.GW, Game.pictureSize)
-        XCTAssertEqual(e.perWorld, Game.levelsPerWorld)
+        XCTAssertEqual(e.sizes ?? [], Game.sizes)
+        XCTAssertEqual(e.perWorld, Game.maxWorldSize)
         XCTAssertEqual(e.levelCount, Game.levelCount)
         XCTAssertEqual(e.worlds.count, Game.worldCount)
         XCTAssertEqual(e.floor.tray.count, e.GW)
@@ -26,7 +27,7 @@ final class LevelDataTests: XCTestCase {
         var modes: [Mode: Int] = [:], checked = 0
         for w in 0..<Game.worldCount {
             let world = try LevelData.world(w, at: levelsDir)
-            XCTAssertEqual(world.levels.count, Game.levelsPerWorld)
+            XCTAssertEqual(world.levels.count, Game.size(of: w))
             let pics = try PicturePack.world(w, at: picturesDir)
             let byLevel = Dictionary(pics.filter { $0.kind == .level }.map { ($0.level, $0) }, uniquingKeysWith: { a, _ in a })
             for lv in world.levels {

@@ -123,15 +123,15 @@ struct WorldCard: View {
                 Text(t.movement.uppercased())
                     .font(t.label(size: 10)).tracking(t.tracking("l-track", size: 10))
                     .foregroundStyle(t.accent)
-                Text(progress == nil ? "\(Game.levelsPerWorld) pictures"
-                     : finished ? "Finished · \(done) of \(Game.levelsPerWorld) done"
-                     : done > 0 ? "\(done) of \(Game.levelsPerWorld) done" : "\(Game.levelsPerWorld) pictures")
+                Text(progress == nil ? "\(Game.size(of: world)) pictures"
+                     : finished ? "Finished · \(done) of \(Game.size(of: world)) done"
+                     : done > 0 ? "\(done) of \(Game.size(of: world)) done" : "\(Game.size(of: world)) pictures")
                     .font(t.bodyFont(size: 13, relativeTo: .footnote)).foregroundStyle(t.muted)
                 if progress != nil {
                     GeometryReader { g in
                         ZStack(alignment: .leading) {
                             Capsule().fill(t.fg.opacity(0.12))
-                            Capsule().fill(t.signature).frame(width: g.size.width * Double(done) / Double(Game.levelsPerWorld))
+                            Capsule().fill(t.signature).frame(width: g.size.width * Double(done) / Double(Game.size(of: world)))
                         }
                     }
                     .frame(height: 3).padding(.top, 2)

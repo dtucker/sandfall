@@ -61,7 +61,7 @@ final class ScreensTests: XCTestCase {
         let id = offer.firstMatch.identifier
         let w = Int(id.dropFirst("offer-".count)) ?? -1
         offer.firstMatch.tap()
-        XCTAssertTrue(any["frame-\(w * 71)"].waitForExistence(timeout: 10), "the picked world opens on its gallery")
+        XCTAssertTrue(any["frame-\(WorldSizes.start(of: w))"].waitForExistence(timeout: 10), "the picked world opens on its gallery")
         Thread.sleep(forTimeInterval: 1.0)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "new-world", in: self)
         app.terminate()

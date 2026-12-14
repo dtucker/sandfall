@@ -23,7 +23,7 @@ final class ThemeSheetTests: XCTestCase {
             throw XCTSkip("sheet runs on iPhone 16 (this is \(size))")
         }
         for w in 0..<36 {
-            let first = w * 71
+            let first = WorldSizes.start(of: w)
             let order = w == 0 ? "0" : "0,\(w)"
             app.launchArguments = ["-fresh", "-order", order, "-done", "\(first)-\(first + 13)"]
             app.launch()
