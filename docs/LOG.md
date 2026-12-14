@@ -970,3 +970,11 @@ Open / next:
   museums (two Red Fujis): next, swap the weak ones and dedupe by image hash.
 - Open: the credits (artist, title, museum) need a place in the game (win card or a credits screen), M8.
 - Open: Dan's plan doc has no M rows yet; add them at the end of M1.
+- Dan (Dec 14): drop the fixed 71 levels per world; a world can be 12+ good pictures; add worlds to keep the total
+  roughly the same. New session M1b (variable world sizes in web + native, progress, gallery, Game Center).
+- Supply survey (`art/museum/survey.py`, results in `survey-out.json`): free-to-use works at AIC + Cleveland per
+  movement and the share that are colourful pictures (est = upper bound; ~45% of est end up good, from the
+  Pointillism and Ukiyo-e checks). Library of Congress: WPA 944 posters, Hohlwein ~50, Bernhard ~34, Soviet ~40.
+  Too thin to keep: Art Deco, Fauvism, Cubism, De Stijl, Shin-hanga, Aesthetic Movement, Hudson River (muddy).
+  New candidates that are deep: Pre-Columbian painted pottery, Coptic textiles, Ottoman textiles.
+- Proposed 39 worlds, ~2,505 levels (sizes are estimates until each world is built): sent to Dan.

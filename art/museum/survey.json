@@ -1,0 +1,603 @@
+{
+ "Pointillism": [
+  [
+   1884,
+   1915
+  ],
+  [
+   "Seurat",
+   "Signac",
+   "Henri-Edmond Cross",
+   "Maximilien Luce",
+   "Rysselberghe",
+   "Angrand",
+   "Lemmen"
+  ]
+ ],
+ "Ukiyo-e landscapes": [
+  [
+   1760,
+   1870
+  ],
+  [
+   "Hiroshige landscape",
+   "Hokusai views",
+   "Eisen",
+   "Hiroshige Tokaido",
+   "Hiroshige Edo"
+  ]
+ ],
+ "Ukiyo-e birds and flowers": [
+  [
+   1760,
+   1870
+  ],
+  [
+   "Hiroshige birds flowers",
+   "Hokusai flowers",
+   "kacho-e",
+   "Koryusai birds"
+  ]
+ ],
+ "Japanese surimono": [
+  [
+   1760,
+   1870
+  ],
+  [
+   "surimono"
+  ]
+ ],
+ "Rinpa": [
+  [
+   1600,
+   1870
+  ],
+  [
+   "Rinpa",
+   "Korin",
+   "Sotatsu",
+   "Hoitsu",
+   "Kiitsu"
+  ]
+ ],
+ "Japanese stencils and textiles": [
+  [
+   1700,
+   1910
+  ],
+  [
+   "katagami",
+   "stencil Japan",
+   "kosode",
+   "kimono"
+  ]
+ ],
+ "Japonisme": [
+  [
+   1860,
+   1925
+  ],
+  [
+   "Arthur Wesley Dow",
+   "Henri Riviere",
+   "Helen Hyde",
+   "Bertha Lum",
+   "color woodcut 1910"
+  ]
+ ],
+ "Egyptian tomb painting": [
+  [
+   -3000,
+   -30
+  ],
+  [
+   "tomb painting facsimile",
+   "Egyptian painting",
+   "Egyptian facsimile"
+  ]
+ ],
+ "Greek vase painting": [
+  [
+   -700,
+   -300
+  ],
+  [
+   "black-figure",
+   "red-figure",
+   "amphora",
+   "kylix",
+   "lekythos"
+  ]
+ ],
+ "Roman and Byzantine mosaics": [
+  [
+   -200,
+   800
+  ],
+  [
+   "mosaic"
+  ]
+ ],
+ "Illuminated manuscripts": [
+  [
+   1000,
+   1550
+  ],
+  [
+   "illuminated manuscript",
+   "leaf from a book of hours",
+   "antiphonary",
+   "initial"
+  ]
+ ],
+ "Gothic stained glass": [
+  [
+   1150,
+   1600
+  ],
+  [
+   "stained glass",
+   "roundel glass"
+  ]
+ ],
+ "Medieval tapestry": [
+  [
+   1350,
+   1600
+  ],
+  [
+   "tapestry"
+  ]
+ ],
+ "Islamic tile and ceramics": [
+  [
+   900,
+   1800
+  ],
+  [
+   "Iznik",
+   "tile Iran",
+   "lusterware",
+   "Kashan",
+   "Ottoman tile"
+  ]
+ ],
+ "Persian miniatures": [
+  [
+   1300,
+   1750
+  ],
+  [
+   "Shahnama",
+   "Persian folio",
+   "Safavid painting",
+   "Timurid"
+  ]
+ ],
+ "Indian court painting": [
+  [
+   1550,
+   1870
+  ],
+  [
+   "Mughal",
+   "Rajasthan painting",
+   "Pahari",
+   "Rajput",
+   "Ragamala"
+  ]
+ ],
+ "Blue-and-white ceramics": [
+  [
+   1300,
+   1850
+  ],
+  [
+   "blue and white porcelain",
+   "Delftware",
+   "Ming porcelain",
+   "Arita"
+  ]
+ ],
+ "Ancient Andean textiles": [
+  [
+   -500,
+   1600
+  ],
+  [
+   "Paracas",
+   "Nasca textile",
+   "Wari tunic",
+   "Inca textile",
+   "Chancay"
+  ]
+ ],
+ "Chinese New Year prints": [
+  [
+   1700,
+   1930
+  ],
+  [
+   "nianhua",
+   "New Year print China",
+   "Chinese woodblock print"
+  ]
+ ],
+ "American folk art": [
+  [
+   1750,
+   1910
+  ],
+  [
+   "folk art",
+   "weathervane",
+   "quilt",
+   "Edward Hicks",
+   "Ammi Phillips"
+  ]
+ ],
+ "Needlework samplers": [
+  [
+   1650,
+   1880
+  ],
+  [
+   "sampler"
+  ]
+ ],
+ "Pennsylvania German fraktur": [
+  [
+   1750,
+   1880
+  ],
+  [
+   "fraktur",
+   "Taufschein",
+   "Pennsylvania German"
+  ]
+ ],
+ "Golden Age picture books": [
+  [
+   1860,
+   1925
+  ],
+  [
+   "Walter Crane",
+   "Randolph Caldecott",
+   "Kate Greenaway",
+   "toy book",
+   "Edmund Evans"
+  ]
+ ],
+ "Natural history illustration": [
+  [
+   1700,
+   1910
+  ],
+  [
+   "Audubon",
+   "Redoute",
+   "botanical print",
+   "Havell",
+   "ornithology plate"
+  ]
+ ],
+ "Victorian chromolithographs": [
+  [
+   1850,
+   1905
+  ],
+  [
+   "trade card",
+   "chromolithograph",
+   "Prang",
+   "valentine"
+  ]
+ ],
+ "Arts and Crafts": [
+  [
+   1855,
+   1915
+  ],
+  [
+   "William Morris",
+   "Voysey",
+   "Morris & Co",
+   "Arts and Crafts textile"
+  ]
+ ],
+ "Post-Impressionism": [
+  [
+   1885,
+   1910
+  ],
+  [
+   "Van Gogh",
+   "Gauguin",
+   "Cezanne",
+   "Emile Bernard",
+   "Nabis",
+   "Vuillard",
+   "Bonnard"
+  ]
+ ],
+ "Art Nouveau": [
+  [
+   1890,
+   1914
+  ],
+  [
+   "Mucha",
+   "Grasset",
+   "Privat-Livemont",
+   "Berthon",
+   "art nouveau poster"
+  ]
+ ],
+ "Belle Epoque posters": [
+  [
+   1875,
+   1914
+  ],
+  [
+   "Cheret",
+   "Toulouse-Lautrec",
+   "Steinlen",
+   "poster 1895"
+  ]
+ ],
+ "Vienna Secession": [
+  [
+   1897,
+   1920
+  ],
+  [
+   "Koloman Moser",
+   "Wiener Werkstatte",
+   "Ver Sacrum",
+   "Josef Hoffmann",
+   "Klimt"
+  ]
+ ],
+ "Plakatstil": [
+  [
+   1900,
+   1930
+  ],
+  [
+   "Lucian Bernhard",
+   "Hohlwein",
+   "Plakat",
+   "German poster"
+  ]
+ ],
+ "Expressionist woodcut": [
+  [
+   1905,
+   1930
+  ],
+  [
+   "Kirchner",
+   "Heckel",
+   "Nolde",
+   "Pechstein",
+   "Die Brucke",
+   "Kandinsky woodcut"
+  ]
+ ],
+ "Art Deco": [
+  [
+   1918,
+   1930
+  ],
+  [
+   "Art Deco",
+   "Erte",
+   "Lepape",
+   "Barbier",
+   "pochoir"
+  ]
+ ],
+ "Constructivism": [
+  [
+   1915,
+   1930
+  ],
+  [
+   "Rodchenko",
+   "Lissitzky",
+   "Stepanova",
+   "Soviet poster",
+   "constructivist"
+  ]
+ ],
+ "WPA posters": [
+  [
+   1935,
+   1943
+  ],
+  [
+   "WPA poster",
+   "Federal Art Project"
+  ]
+ ],
+ "Medieval bestiaries": [
+  [
+   1100,
+   1400
+  ],
+  [
+   "bestiary"
+  ]
+ ],
+ "Mughal and Deccan": [
+  [
+   1550,
+   1800
+  ],
+  [
+   "Deccan",
+   "Golconda",
+   "Bijapur"
+  ]
+ ],
+ "Hudson River School": [
+  [
+   1825,
+   1880
+  ],
+  [
+   "Hudson River School",
+   "Thomas Cole",
+   "Frederic Church"
+  ]
+ ],
+ "Aesthetic Movement": [
+  [
+   1865,
+   1900
+  ],
+  [
+   "Aesthetic Movement",
+   "Christopher Dresser",
+   "Japonaiserie"
+  ]
+ ],
+ "Shin-hanga and sosaku-hanga": [
+  [
+   1905,
+   1930
+  ],
+  [
+   "Hasui",
+   "Hiroshi Yoshida",
+   "Shin hanga",
+   "Koson",
+   "Goyo"
+  ]
+ ],
+ "Ballets Russes and Orientalism": [
+  [
+   1905,
+   1930
+  ],
+  [
+   "Bakst",
+   "Ballets Russes",
+   "Goncharova"
+  ]
+ ],
+ "Fauvism": [
+  [
+   1904,
+   1912
+  ],
+  [
+   "Fauvism",
+   "Derain",
+   "Vlaminck",
+   "Dufy"
+  ]
+ ],
+ "Cubism (pre-1931)": [
+  [
+   1907,
+   1930
+  ],
+  [
+   "Cubism",
+   "Picasso",
+   "Braque",
+   "Juan Gris",
+   "Leger"
+  ]
+ ],
+ "De Stijl": [
+  [
+   1917,
+   1930
+  ],
+  [
+   "De Stijl",
+   "Mondrian",
+   "van Doesburg"
+  ]
+ ],
+ "Navajo textiles": [
+  [
+   1850,
+   1920
+  ],
+  [
+   "Navajo blanket",
+   "Navajo textile"
+  ]
+ ],
+ "Polish and folk papercuts": [
+  [
+   1800,
+   1930
+  ],
+  [
+   "wycinanki",
+   "papercut",
+   "scherenschnitte"
+  ]
+ ],
+ "Coptic textiles": [
+  [
+   200,
+   900
+  ],
+  [
+   "Coptic textile",
+   "Coptic",
+   "Egypt textile fragment"
+  ]
+ ],
+ "Pre-Columbian painted pottery": [
+  [
+   -500,
+   1550
+  ],
+  [
+   "Nasca vessel",
+   "Moche",
+   "Maya vase",
+   "polychrome vessel"
+  ]
+ ],
+ "Indonesian batik and wayang": [
+  [
+   1700,
+   1930
+  ],
+  [
+   "batik",
+   "wayang"
+  ]
+ ],
+ "Medieval enamel": [
+  [
+   1000,
+   1400
+  ],
+  [
+   "champleve",
+   "Limoges enamel"
+  ]
+ ],
+ "Ottoman textiles": [
+  [
+   1450,
+   1800
+  ],
+  [
+   "Ottoman textile",
+   "velvet Ottoman",
+   "kaftan",
+   "Ottoman embroidery"
+  ]
+ ]
+}

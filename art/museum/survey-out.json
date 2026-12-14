@@ -1,0 +1,308 @@
+{
+ "Pointillism": {
+  "pool": 155,
+  "sample": 36,
+  "colour_ok": 21,
+  "est": 90
+ },
+ "Ukiyo-e landscapes": {
+  "pool": 847,
+  "sample": 36,
+  "colour_ok": 28,
+  "est": 659
+ },
+ "Ukiyo-e birds and flowers": {
+  "pool": 574,
+  "sample": 36,
+  "colour_ok": 26,
+  "est": 415
+ },
+ "Japanese surimono": {
+  "pool": 6,
+  "sample": 6,
+  "colour_ok": 1,
+  "est": 1
+ },
+ "Rinpa": {
+  "pool": 6,
+  "sample": 6,
+  "colour_ok": 3,
+  "est": 3
+ },
+ "Japanese stencils and textiles": {
+  "pool": 43,
+  "sample": 36,
+  "colour_ok": 24,
+  "est": 29
+ },
+ "Japonisme": {
+  "pool": 344,
+  "sample": 36,
+  "colour_ok": 11,
+  "est": 105
+ },
+ "Egyptian tomb painting": {
+  "pool": 225,
+  "sample": 36,
+  "colour_ok": 8,
+  "est": 50
+ },
+ "Greek vase painting": {
+  "pool": 106,
+  "sample": 36,
+  "colour_ok": 27,
+  "est": 80
+ },
+ "Roman and Byzantine mosaics": {
+  "pool": 25,
+  "sample": 25,
+  "colour_ok": 20,
+  "est": 20
+ },
+ "Illuminated manuscripts": {
+  "pool": 482,
+  "sample": 36,
+  "colour_ok": 21,
+  "est": 281
+ },
+ "Gothic stained glass": {
+  "pool": 57,
+  "sample": 36,
+  "colour_ok": 28,
+  "est": 44
+ },
+ "Medieval tapestry": {
+  "pool": 61,
+  "sample": 36,
+  "colour_ok": 33,
+  "est": 56
+ },
+ "Islamic tile and ceramics": {
+  "pool": 207,
+  "sample": 36,
+  "colour_ok": 27,
+  "est": 155
+ },
+ "Persian miniatures": {
+  "pool": 117,
+  "sample": 36,
+  "colour_ok": 32,
+  "est": 104
+ },
+ "Indian court painting": {
+  "pool": 567,
+  "sample": 36,
+  "colour_ok": 34,
+  "est": 536
+ },
+ "Blue-and-white ceramics": {
+  "pool": 287,
+  "sample": 36,
+  "colour_ok": 10,
+  "est": 80
+ },
+ "Ancient Andean textiles": {
+  "pool": 539,
+  "sample": 36,
+  "colour_ok": 22,
+  "est": 329
+ },
+ "Chinese New Year prints": {
+  "pool": 454,
+  "sample": 36,
+  "colour_ok": 25,
+  "est": 315
+ },
+ "American folk art": {
+  "pool": 265,
+  "sample": 36,
+  "colour_ok": 15,
+  "est": 110
+ },
+ "Needlework samplers": {
+  "pool": 209,
+  "sample": 36,
+  "colour_ok": 29,
+  "est": 168
+ },
+ "Pennsylvania German fraktur": {
+  "pool": 15,
+  "sample": 15,
+  "colour_ok": 7,
+  "est": 7
+ },
+ "Golden Age picture books": {
+  "pool": 53,
+  "sample": 36,
+  "colour_ok": 13,
+  "est": 19
+ },
+ "Natural history illustration": {
+  "pool": 348,
+  "sample": 36,
+  "colour_ok": 14,
+  "est": 135
+ },
+ "Victorian chromolithographs": {
+  "pool": 82,
+  "sample": 36,
+  "colour_ok": 20,
+  "est": 46
+ },
+ "Arts and Crafts": {
+  "pool": 138,
+  "sample": 36,
+  "colour_ok": 21,
+  "est": 80
+ },
+ "Post-Impressionism": {
+  "pool": 378,
+  "sample": 36,
+  "colour_ok": 18,
+  "est": 189
+ },
+ "Art Nouveau": {
+  "pool": 35,
+  "sample": 35,
+  "colour_ok": 30,
+  "est": 30
+ },
+ "Belle Epoque posters": {
+  "pool": 614,
+  "sample": 36,
+  "colour_ok": 10,
+  "est": 171
+ },
+ "Vienna Secession": {
+  "pool": 6,
+  "sample": 6,
+  "colour_ok": 2,
+  "est": 2
+ },
+ "Plakatstil": {
+  "pool": 8,
+  "sample": 8,
+  "colour_ok": 7,
+  "est": 7
+ },
+ "Expressionist woodcut": {
+  "pool": 25,
+  "sample": 25,
+  "colour_ok": 14,
+  "est": 14
+ },
+ "Art Deco": {
+  "pool": 0,
+  "sample": 0,
+  "colour_ok": 0,
+  "est": 0
+ },
+ "Constructivism": {
+  "pool": 7,
+  "sample": 7,
+  "colour_ok": 6,
+  "est": 6
+ },
+ "WPA posters": {
+  "pool": 0,
+  "sample": 0,
+  "colour_ok": 0,
+  "est": 0
+ },
+ "Medieval bestiaries": {
+  "pool": 0,
+  "sample": 0,
+  "colour_ok": 0,
+  "est": 0
+ },
+ "Mughal and Deccan": {
+  "pool": 54,
+  "sample": 36,
+  "colour_ok": 25,
+  "est": 38
+ },
+ "Hudson River School": {
+  "pool": 214,
+  "sample": 36,
+  "colour_ok": 17,
+  "est": 101
+ },
+ "Aesthetic Movement": {
+  "pool": 22,
+  "sample": 22,
+  "colour_ok": 7,
+  "est": 7
+ },
+ "Shin-hanga and sosaku-hanga": {
+  "pool": 5,
+  "sample": 5,
+  "colour_ok": 2,
+  "est": 2
+ },
+ "Ballets Russes and Orientalism": {
+  "pool": 0,
+  "sample": 0,
+  "colour_ok": 0,
+  "est": 0
+ },
+ "Fauvism": {
+  "pool": 0,
+  "sample": 0,
+  "colour_ok": 0,
+  "est": 0
+ },
+ "Cubism (pre-1931)": {
+  "pool": 3,
+  "sample": 3,
+  "colour_ok": 0,
+  "est": 0
+ },
+ "De Stijl": {
+  "pool": 2,
+  "sample": 2,
+  "colour_ok": 0,
+  "est": 0
+ },
+ "Navajo textiles": {
+  "pool": 86,
+  "sample": 36,
+  "colour_ok": 24,
+  "est": 57
+ },
+ "Polish and folk papercuts": {
+  "pool": 0,
+  "sample": 0,
+  "colour_ok": 0,
+  "est": 0
+ },
+ "Coptic textiles": {
+  "pool": 328,
+  "sample": 36,
+  "colour_ok": 27,
+  "est": 246
+ },
+ "Pre-Columbian painted pottery": {
+  "pool": 706,
+  "sample": 36,
+  "colour_ok": 29,
+  "est": 569
+ },
+ "Indonesian batik and wayang": {
+  "pool": 0,
+  "sample": 0,
+  "colour_ok": 0,
+  "est": 0
+ },
+ "Medieval enamel": {
+  "pool": 17,
+  "sample": 17,
+  "colour_ok": 8,
+  "est": 8
+ },
+ "Ottoman textiles": {
+  "pool": 132,
+  "sample": 36,
+  "colour_ok": 29,
+  "est": 106
+ }
+}

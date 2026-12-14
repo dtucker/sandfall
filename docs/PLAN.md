@@ -44,6 +44,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N19 | Beta fixes + polish pass 2 | 4 Launch | In progress | Forward tester feedback | $15-30 |
 | N20 | Release + pitch | 4 Launch | Not started | Submit for review, send the pitch emails | $5-10 |
 | M1 | Museum art: sourcing + conversion tools; pilot world (Pointillism) | 5 Museum art | In progress | Review the pilot sheet, play it | $20-40 |
+| M1b | Worlds of any size (12+ levels each, more worlds): web lab, native engine, progress, gallery, Game Center | 5 Museum art | Not started | Decide what happens to TestFlight progress | $25-50 |
 | M2 | Museum art: worlds batch 1 (Japanese worlds: Ukiyo-e landscapes, birds and flowers, surimono, Rinpa, stencils, Japonisme) | 5 Museum art | Not started | Review sheets | $25-50 |
 | M3 | Museum art: worlds batch 2 (ancient + medieval: Egypt, Greek vases, mosaics, manuscripts, bestiaries, stained glass, tapestry) | 5 Museum art | Not started | Review sheets | $25-50 |
 | M4 | Museum art: worlds batch 3 (Islamic tiles, Persian, Indian, blue-and-white, Andean, Chinese New Year prints) | 5 Museum art | Not started | Review sheets | $25-50 |
@@ -218,8 +219,10 @@ Each session: goal, steps, done when, notes. "Done when" items are the checks; d
   `art/museum/picks/world-NN.json` (source, id, crop, credit) so any picture can be rebuilt or swapped.
 - Picture rules (as before): 3-7 colours, CIEDE2000 >= 16 between any two, no colour under 1.5% or over 65%, reads at
   phone size. Claude reviews every world's sheet by eye before it goes in.
-- Pictures go into the existing slots first (a world's 71 pictures replace that slot's), so puzzles and progress
-  keep working; renaming, reordering and new looks are M7, with Dan's approval.
+- Dec 14 (Dan): worlds no longer need 71 levels. A world can be as small as 12 good pictures; add worlds so the
+  total stays roughly 2,500. Supply survey: `art/museum/survey-out.json` (AIC + Cleveland; the Met and Library of
+  Congress add more). Proposed 39-world list with sizes: LOG 2026-12-14 (M1). M1b makes world sizes variable
+  everywhere before new pictures go in.
 - Done when: all 2,556 pictures are museum art, `lab/finish.sh` prints `bad []`, bots win every level, native export
   and golden fixtures pass CI, and Dan has played the TestFlight build.
 
