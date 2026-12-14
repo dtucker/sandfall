@@ -11,7 +11,7 @@ for k, r in enumerate(pool):
     try:
         f = S.fetch(r); img = cv2.cvtColor(cv2.imread(f), cv2.COLOR_BGR2RGB)
         x, y, s, sc = D.pick(img, 1, sizes=(1.0, 0.85, 0.7), min_px=300)[0]
-        idx, pal = Z.sandify(img, (x, y, s))
+        idx, pal = Z.sandify_hi(img, (x, y, s))
     except Exception as e: print('skip', k, e); continue
     share = np.bincount(idx.ravel(), minlength=len(pal)) / idx.size
     g = idx; edges = ((g[1:] != g[:-1]).sum() + (g[:, 1:] != g[:, :-1]).sum()) / g.size

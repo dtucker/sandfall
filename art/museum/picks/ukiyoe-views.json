@@ -12,7 +12,8 @@
   "date": "1781/89",
   "credit": "Katsushika Hokusai. A Perspective View: The Two Deva Kings Gate of Kinryuzan Temple (Ukie: Kinryuzan niomon no zu), 1781/89. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/149104",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -27,7 +28,8 @@
   "date": "c. 1830-33",
   "credit": "Katsushika Hokusai. A Mild Breeze on a Fine Day (Gaifu kaisei), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\", c. 1830-33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/77328",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -42,22 +44,8 @@
   "date": "ca. 1835",
   "credit": "Utagawa Hiroshige. Sailing Boats Returning to Yabase, Lake Biwa, ca. 1835. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36534",
-  "converter": "sandify_hi"
- },
- {
-  "src": "met",
-  "id": "36490",
-  "crop": [
-   234,
-   0,
-   351
-  ],
-  "title": "South Wind, Clear Sky (Gaif\u016b kaisei), also known as Red Fuji, from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei)",
-  "artist": "Katsushika Hokusai",
-  "date": "ca. 1830\u201332",
-  "credit": "Katsushika Hokusai. South Wind, Clear Sky (Gaif\u016b kaisei), also known as Red Fuji, from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/36490",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -72,7 +60,8 @@
   "date": "ca. 1830\u201332",
   "credit": "Katsushika Hokusai. Fuji from the Katakura Tea Fields in Suruga (Sunsh\u016b Katakura chaen no Fuji), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/37320",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -87,7 +76,8 @@
   "date": "ca. 1832",
   "credit": "Katsushika Hokusai. Evening Moon at Izumizaki (Izaumizaki yagetsu), from the series Eight Views of the Ry\u016bky\u016b Islands (Ry\u016bky\u016b hakkei), ca. 1832. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/49934",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -102,7 +92,8 @@
   "date": "c. 1830/33",
   "credit": "Katsushika Hokusai. Sea Lane off Kazusa Province (Kazusa no kairo), from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\", c. 1830/33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/22173",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -117,7 +108,8 @@
   "date": "ca. 1830\u201332",
   "credit": "Katsushika Hokusai. At Sea off Kazusa (Kazusa no kairo), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36502",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -132,7 +124,8 @@
   "date": "19th century",
   "credit": "Keisai Eisen. Fleeing from the Samurai, 19th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/81290",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -147,7 +140,8 @@
   "date": "c. 1832/34",
   "credit": "Utagawa Hiroshige. Moon over Ryogoku Bridge in Summer (Natsu Ryogoku no tsuki), from the series \"Famous Places in Edo in the Four Seasons (Shiki Koto meisho)\", c. 1832/34. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/3642",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -162,7 +156,8 @@
   "date": "ca. 1830\u201332",
   "credit": "Katsushika Hokusai. In the Mountains of T\u014dtomi Province (T\u014dtomi sanch\u016b), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36505",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -177,7 +172,8 @@
   "date": "ca. 1830",
   "credit": "Katsushika Hokusai. Ancient View of Yatsuhashi in Mikawa Province (Mikawa no Yatsuhashi no kozu), from the series Remarkable Views of Bridges in Various Provinces (Shokoku meiky\u014d kiran), ca. 1830. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/53793",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -192,7 +188,8 @@
   "date": "ca. 1838",
   "credit": "Utagawa Hiroshige. Kanagawa, ca. 1838. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36548",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -207,7 +204,8 @@
   "date": "ca. 1830",
   "credit": "Katsushika Hokusai. The Arched Bridge at Kameido Tenjin Shrine (Kameido Tenjin Taikobashi), from the series Remarkable Views of Bridges in Various Provinces (Shokoku meiky\u014d kiran), ca. 1830. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/53792",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -222,7 +220,8 @@
   "date": "c. 1830/33",
   "credit": "Katsushika Hokusai. The Tea Plantation of Katakura in Suruga Province (Sunshu Katakura chaen no Fuji), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\", c. 1830/33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/86985",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -237,7 +236,8 @@
   "date": "ca. 1830\u201332",
   "credit": "Katsushika Hokusai. View from the Other Side of Fuji from the Minobu River (Minobugawa ura Fuji), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36494",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -252,7 +252,8 @@
   "date": "ca. 1830",
   "credit": "Katsushika Hokusai. The Suspension Bridge on the Border of Hida and Etch\u016b Provinces (Hietsu no sakai tsuribashi), from the series Remarkable Views of Bridges in Various Provinces (Shokoku meiky\u014d kiran), ca. 1830. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/53192",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -267,7 +268,8 @@
   "date": "snake year 1857",
   "credit": "Utagawa Hiroshige. \u201cMinowa, Kanasugi at Mikawashima,\u201d from the series One Hundred Famous Views of Edo (Meisho Edo hyakkei, Minowa Kanasugi, Mikawashima), snake year 1857. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36542",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -282,7 +284,8 @@
   "date": "ca. 1830",
   "credit": "Katsushika Hokusai. Old View of the Boat-bridge at Sano in K\u014dzuke Province (K\u014dzuke Sano funabashi no kozu), from the series Remarkable Views of Bridges in Various Provinces (Shokoku meiky\u014d kiran), ca. 1830. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/53698",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -297,7 +300,8 @@
   "date": "1856",
   "credit": "Utagawa Hiroshige. Ryogoku Bridge and the Great Riverbank (Ryogokubashi Okawabata), from the series \"One Hundred Famous Views of Edo (Meisho Edo hyakkei)\", 1856. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/34277",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -312,7 +316,8 @@
   "date": "ca. 1831\u201332",
   "credit": "Katsushika Hokusai. The Inume Pass in Kai Province (K\u014dsh\u016b Inume t\u014dge), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1831\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/45030",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -327,7 +332,8 @@
   "date": "ca. 1834",
   "credit": "Utagawa Hiroshige. Yase no Sato, ca. 1834. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36516",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -342,7 +348,8 @@
   "date": "1857 (Ansei 4), 11th month",
   "credit": "Utagawa Hiroshige. Pilgrimage to the Torinomachi Festival across the Ricefields of Asakusa (Asakusa tanbo Torinomachi m\u014dde), from the series One Hundred Famous  Views of Edo (Meisho Edo hyakkei), 1857 (Ansei 4), 11th month. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36539",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -357,7 +364,8 @@
   "date": "ca. 1838",
   "credit": "Utagawa Hiroshige. Hiratsuka, ca. 1838. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36552",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -372,7 +380,8 @@
   "date": "ca. 1830\u201331",
   "credit": "Katsushika Hokusai. Viewing the Sunset over Ry\u014dgoku Bridge from the Onmaya Embankment (Onmayagashi yori Ry\u014dgokubashi sekiy\u014d o miru), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201331. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/37362",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -387,7 +396,8 @@
   "date": "ca. 1830\u201332",
   "credit": "Katsushika Hokusai. Sazai Hall at the Temple of the Five Hundred Arhats (Gohyaku Rakanji Sazaid\u014d), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/37321",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -402,7 +412,8 @@
   "date": "ca. 1830\u201332",
   "credit": "Katsushika Hokusai. Noboto Bay (Noboto no ura), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/39655",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -417,7 +428,8 @@
   "date": "ca. 1827",
   "credit": "Katsushika Hokusai. R\u014dben Waterfall at \u014cyama in Sagami Province (S\u014dsh\u016b \u014cyama R\u014dben no taki), from the series A Tour of Waterfalls in Various Provinces (Shokoku taki meguri), ca. 1827. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36484",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -432,7 +444,8 @@
   "date": "ca. 1838",
   "credit": "Utagawa Hiroshige. \u014ciso, ca. 1838. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36553",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -447,7 +460,8 @@
   "date": "1827\u201330",
   "credit": "Katsushika Hokusai. Fukui Bridge in Echizen Province (Echizen Fukui no hashi), from the series Remarkable Views of Bridges in Various Provinces (Shokoku meiky\u014d kiran), 1827\u201330. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/50924",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -462,7 +476,8 @@
   "date": "c. 1833/34",
   "credit": "Katsushika Hokusai. Fishing Boats at Choshi in Shimosa (Soshu Choshi) from the series \"One Thousand Pictures of the Ocean (Chie no umi)\", c. 1833/34. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/100627",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 5
  },
  {
   "src": "met",
@@ -477,7 +492,8 @@
   "date": "ca. 1830\u201332",
   "credit": "Katsushika Hokusai. Cushion Pine at Aoyama (Aoyama enza no matsu), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36509",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -492,7 +508,8 @@
   "date": "c. 1830/33",
   "credit": "Katsushika Hokusai. Nakahara in Sagami Province (Soshu Nakahara), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\", c. 1830/33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/86982",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -507,7 +524,8 @@
   "date": "ca. 1830",
   "credit": "Katsushika Hokusai. Togetsu Bridge at Arashiyama in Yamashiro, from the series Remarkable Views of Bridges in Various Provinces (Shokoku meiky\u014d kiran), ca. 1830. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/53786",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -522,7 +540,8 @@
   "date": "ca. 1838",
   "credit": "Utagawa Hiroshige. Fujieda, ca. 1838. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36565",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -537,7 +556,8 @@
   "date": "c. 1830/33",
   "credit": "Katsushika Hokusai. Surugadai in Edo (Toto surugadai), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\", c. 1830/33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/24751",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -552,7 +572,8 @@
   "date": "ca. 1830\u201332",
   "credit": "Katsushika Hokusai. The Waterwheel at Onden (Onden no suisha), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/37322",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -567,7 +588,8 @@
   "date": "ca. 1838",
   "credit": "Utagawa Hiroshige. Kyoto: Dairi, ca. 1838. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36589",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -582,7 +604,8 @@
   "date": "ca. 1816\u201320",
   "credit": "Katsushika Hokusai. View of Saruhashi (Monkey Bridge), ca. 1816\u201320. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/45029",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -597,7 +620,8 @@
   "date": "ca. 1834",
   "credit": "Utagawa Hiroshige. Yodogawa, ca. 1834. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36517",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -612,7 +636,8 @@
   "date": "ca. 1830\u201332",
   "credit": "Katsushika Hokusai. The Lake at Hakone in Sagami Province (S\u014dsh\u016b Hakone kosui), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36498",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -627,7 +652,8 @@
   "date": "ca. 1830\u201332",
   "credit": "Katsushika Hokusai. Mitsui Shop at Surugach\u014d in Edo (Edo Surugach\u014d Mitsui mise ryaku zu), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/53692",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -642,7 +668,8 @@
   "date": "ca. 1830\u201332",
   "credit": "Katsushika Hokusai. Tsukudajima in Musashi Province (Buy\u014d Tsukudajima), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36504",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -657,7 +684,8 @@
   "date": "ca. 1833",
   "credit": "Utagawa Hiroshige. Morning Mist at Mishima, ca. 1833. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36520",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -672,7 +700,8 @@
   "date": "c. 1830/33",
   "credit": "Katsushika Hokusai. Tatekawa River Lumberyard at Honjo (Honjo Tatekawa), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\", c. 1830/33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/36674",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -687,7 +716,8 @@
   "date": "1831-32",
   "credit": "Katsushika Hokusai. Kohada Koheiji, from the series \"One Hundred Ghost Tales (Hyaku monogatari)\", 1831-32. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/47398",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -702,7 +732,8 @@
   "date": "ca. 1838",
   "credit": "Utagawa Hiroshige. Ishiyakushi, ca. 1838. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36579",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -717,7 +748,8 @@
   "date": "ca. 1830\u201332",
   "credit": "Katsushika Hokusai. Tama River in Musashi Province (Bush\u016b Tamagawa), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36497",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -732,7 +764,8 @@
   "date": "c. 1830/33",
   "credit": "Katsushika Hokusai. Seashore at Nobutoura (Nobutoura), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\", c. 1830/33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/86988",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -747,7 +780,8 @@
   "date": "ca. 1835",
   "credit": "Utagawa Hiroshige. View of Enoshima in the Province of Soshu, ca. 1835. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36745",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -762,7 +796,8 @@
   "date": "c. 1830/33",
   "credit": "Katsushika Hokusai. Senju Musashi Province (Bushu Senju), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\", c. 1830/33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/13274",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -777,7 +812,8 @@
   "date": "1827\u201330",
   "credit": "Katsushika Hokusai. Kintai Bridge in Su\u014d Province (Su\u014d no kuni Kintaibashi), from the series Remarkable Views of Bridges in Various Provinces (Shokoku meiky\u014d kiran), 1827\u201330. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36489",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -792,7 +828,8 @@
   "date": "ca. 1838",
   "credit": "Utagawa Hiroshige. Hara, ca. 1838. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36558",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -807,7 +844,8 @@
   "date": "c. 1830/33",
   "credit": "Katsushika Hokusai. Rice Paddies at Ono in Suruga Province (Sunshu Ono shinden), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\", c. 1830/33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/87017",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -822,7 +860,8 @@
   "date": "c. 1837/38",
   "credit": "Utagawa Hiroshige. Autumn Moon over Tama River (Tamagawa no shugetsu), from the series \"Eight Views in the Environs of Edo (Edo kinko hakkei no uchi)\", c. 1837/38. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/47805",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -837,7 +876,8 @@
   "date": "1853",
   "credit": "Utagawa Hiroshige. Shimosa Province: Choshi Beach on the Outer Bay (Shimosa, Choshi no hama Toura), from the series \"Famous Places in the Sixty-odd Provinces (Rokujuyoshu meisho zue)\", 1853. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/13149",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -852,7 +892,8 @@
   "date": "1857",
   "credit": "Utagawa Hiroshige. Evening Bell at Mii Temple (Mii bansho), from the series \"Eight Views of Omi (Omi hakkei)\", 1857. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/18983",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -867,7 +908,8 @@
   "date": "1857",
   "credit": "Utagawa Hiroshige. Sudden Shower over Shin-\u014chashi Bridge and Atake (\u014chashi Atake no y\u016bdachi), from the series One Hundred Famous Views of Edo (Meisho Edo hyakkei), 1857. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36461",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -882,7 +924,8 @@
   "date": "c. 1830/33",
   "credit": "Katsushika Hokusai. Ushibori in Hitachi Province (Joshu Ushibori), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\", c. 1830/33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/86993",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -897,7 +940,8 @@
   "date": "1760\u20131849",
   "credit": "Katsushika Hokusai. The Hanging-cloud Bridge at Mount Gy\u014dd\u014d near Ashikaga (Ashikaga Gy\u014dd\u014dzan kumo no kakehashi), from the series Remarkable Views of Bridges in Various Provinces (Shokoku meiky\u014d kiran), 1760\u20131849. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/53191",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -912,7 +956,8 @@
   "date": "ca. 1838",
   "credit": "Utagawa Hiroshige. Kanaya, ca. 1838. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36566",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -927,7 +972,8 @@
   "date": "ca. 1832",
   "credit": "Katsushika Hokusai. The Sacred Spring at J\u014dgaku (J\u014dgaku reisen), from the series Eight Views of the Ry\u016bky\u016b Islands (Ry\u016bky\u016b hakkei), ca. 1832. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/49937",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -942,7 +988,8 @@
   "date": "ca. 1830\u201332",
   "credit": "Katsushika Hokusai. Enoshima in Sagami Province (S\u014dsh\u016b Enoshima), from the series Thirty-six Views of Mount Fuji (Fugaku sanj\u016brokkei), ca. 1830\u201332. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36503",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -957,7 +1004,8 @@
   "date": "ca. 1838",
   "credit": "Utagawa Hiroshige. Kawasaki, ca. 1838. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36547",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -972,7 +1020,8 @@
   "date": "ca. 1832",
   "credit": "Katsushika Hokusai. Sound of the Lake at Rinkai (Rinkai kosei), from the series Eight Views of the Ry\u016bky\u016b Islands (Ry\u016bky\u016b hakkei), ca. 1832. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/49938",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -987,7 +1036,8 @@
   "date": "ca. 1832",
   "credit": "Katsushika Hokusai. Banana Garden at Nakashima (Nakashima sh\u014den), from the series Eight Views of the Ry\u016bky\u016b Islands (Ry\u016bky\u016b hakkei), ca. 1832. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/49935",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "met",
@@ -1002,7 +1052,8 @@
   "date": "ca. 1838",
   "credit": "Utagawa Hiroshige. Fujisawa, ca. 1838. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36551",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -1017,7 +1068,8 @@
   "date": "c. 1831\u201333",
   "credit": "Katsushika Hokusai. Whaling off the Coast of the Goto Islands (Goto kujira tsuki), from the series \"One Thousand Pictures of the Ocean (Chie no umi)\", c. 1831\u201333. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/100626",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 5
  },
  {
   "src": "aic",
@@ -1032,7 +1084,8 @@
   "date": "c. 1840/42",
   "credit": "Utagawa Hiroshige. Evening Snow at Mimeguri, Eight Views of the Sumida River (Sumidagawa hakkei, Mimeguri bosetsu), from the series \"Famous Places in the Eastern Capital (Toto meisho no uchi)\", c. 1840/42. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/19037",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  },
  {
   "src": "aic",
@@ -1047,6 +1100,7 @@
   "date": "c. 1840/44",
   "credit": "Keisai Eisen. Distant View of Snow on the Sumida River in Edo, c. 1840/44. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/109406",
-  "converter": "sandify_hi"
+  "converter": "sandify_hi",
+  "colours": 6
  }
 ]

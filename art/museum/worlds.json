@@ -273,5 +273,208 @@
     }
    ]
   ]
+ },
+ "ukiyoe-nature": {
+  "movement": "Ukiyo-e birds and flowers",
+  "years": [
+   1750,
+   1900
+  ],
+  "artists": [
+   "Hiroshige",
+   "Hokusai",
+   "Koryusai",
+   "Kuniyoshi",
+   "Eisen",
+   "Utamaro",
+   "Shigenobu",
+   "Hokuju",
+   "Kunisada",
+   "Toyokuni",
+   "Harunobu",
+   "Shunsho",
+   "Kiyonaga",
+   "Hokkei",
+   "Gakutei",
+   "Shinsai",
+   "Hiroshige II",
+   "Koson",
+   "Bairei",
+   "Taito"
+  ],
+  "skip_kinds": [
+   "drawing",
+   "book",
+   "photograph"
+  ],
+  "per_query": 150,
+  "queries": [
+   [
+    "aic",
+    "Hiroshige bird",
+    {}
+   ],
+   [
+    "aic",
+    "Hiroshige flowers",
+    {}
+   ],
+   [
+    "aic",
+    "Hokusai flowers",
+    {}
+   ],
+   [
+    "aic",
+    "Koryusai bird",
+    {}
+   ],
+   [
+    "aic",
+    "kacho-e",
+    {}
+   ],
+   [
+    "aic",
+    "Hokusai bird",
+    {}
+   ],
+   [
+    "aic",
+    "Bairei",
+    {}
+   ],
+   [
+    "cma",
+    "Hiroshige bird",
+    {}
+   ],
+   [
+    "cma",
+    "Hiroshige flower",
+    {}
+   ],
+   [
+    "cma",
+    "Hokusai flower",
+    {}
+   ],
+   [
+    "met",
+    "Hiroshige bird",
+    {}
+   ],
+   [
+    "met",
+    "Hiroshige flowers",
+    {}
+   ],
+   [
+    "met",
+    "Hokusai flowers",
+    {}
+   ],
+   [
+    "met",
+    "Koryusai",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Bairei",
+    {
+     "artistOrCulture": "true"
+    }
+   ]
+  ]
+ },
+ "ukiyoe-nature2": {
+  "movement": "Ukiyo-e birds and flowers",
+  "years": [
+   1750,
+   1900
+  ],
+  "artists": [
+   "Hiroshige",
+   "Hokusai",
+   "Koryusai",
+   "Kuniyoshi",
+   "Eisen",
+   "Utamaro",
+   "Shigenobu",
+   "Hokuju",
+   "Kunisada",
+   "Toyokuni",
+   "Harunobu",
+   "Shunsho",
+   "Kiyonaga",
+   "Hokkei",
+   "Gakutei",
+   "Shinsai",
+   "Hiroshige II",
+   "Koson",
+   "Bairei",
+   "Taito"
+  ],
+  "skip_kinds": [
+   "drawing",
+   "book",
+   "photograph",
+   "ceramic",
+   "textile",
+   "lacquer",
+   "metal",
+   "painting"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "bird",
+    {
+     "departmentId": "6",
+     "dateBegin": "1750",
+     "dateEnd": "1900"
+    }
+   ],
+   [
+    "met",
+    "flower",
+    {
+     "departmentId": "6",
+     "dateBegin": "1750",
+     "dateEnd": "1900"
+    }
+   ],
+   [
+    "met",
+    "insect",
+    {
+     "departmentId": "6",
+     "dateBegin": "1750",
+     "dateEnd": "1900"
+    }
+   ],
+   [
+    "met",
+    "fish",
+    {
+     "departmentId": "6",
+     "dateBegin": "1750",
+     "dateEnd": "1900"
+    }
+   ],
+   [
+    "met",
+    "butterfly",
+    {
+     "departmentId": "6",
+     "dateBegin": "1750",
+     "dateEnd": "1900"
+    }
+   ]
+  ]
  }
 }
