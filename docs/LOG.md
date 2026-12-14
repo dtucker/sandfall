@@ -978,3 +978,6 @@ Open / next:
   Too thin to keep: Art Deco, Fauvism, Cubism, De Stijl, Shin-hanga, Aesthetic Movement, Hudson River (muddy).
   New candidates that are deep: Pre-Columbian painted pottery, Coptic textiles, Ottoman textiles.
 - Proposed 39 worlds, ~2,505 levels (sizes are estimates until each world is built): sent to Dan.
+- Dan (Dec 14): cap every world at 70 pictures (so it doesn't get samey); where a movement has over ~100 good
+  works, split it into two slightly more specific worlds. Result: 46 worlds, ~2,295 levels (list sent to Dan);
+  offered 2-3 more (ukiyo-e kabuki actors, warrior prints) to get back near 2,500. Progress question still open.
