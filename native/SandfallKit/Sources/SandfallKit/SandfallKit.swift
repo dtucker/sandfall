@@ -16,7 +16,9 @@ public enum Game {
     }
     public static func configure(sizes: [Int]) {
         _sizes = sizes
-        var a = 0; _starts = sizes.map { defer { a += $0 }; return a }
+        var starts: [Int] = [], a = 0
+        for n in sizes { starts.append(a); a += n }
+        _starts = starts
     }
     private static func bundledSizes() -> [Int]? {
         struct E: Decodable { let sizes: [Int]? }
