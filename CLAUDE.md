@@ -40,8 +40,7 @@ Everything else is yours to plan, decide and do. Dan's usual message is just **"
 - Dan logs in to every account himself. Never ask for, type or store his passwords or tokens.
 - Don't create or change anything in his GitHub, App Store Connect or Apple Developer accounts without asking first.
 - He declined computer use (controlling his Mac's apps). Don't ask again.
-- The web version is deployed by Dan dragging `lab/phone/index.html` onto Netlify Drop
-  (https://jazzy-crostata-1aee85.netlify.app). Hand him the file; don't deploy it yourself.
+- No web version any more (Dan, 2026-12-14): `lab/` is only the level workshop; nothing is deployed from it.
 - Never redraw art Dan approved (the icon, level pictures, world looks) from a written description: use the approved
   files. A new look is a question for Dan first, with pictures.
 - Dan finds the game peaceful. Keep it calm: no timers, no pressure, no nagging, no ads, no tracking, no accounts.
