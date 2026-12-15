@@ -1,0 +1,578 @@
+[
+ {
+  "src": "met",
+  "id": "453080",
+  "crop": [
+   108,
+   216,
+   326
+  ],
+  "title": "\"The Monkey Tries Carpentry\", Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. \"The Monkey Tries Carpentry\", Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453080",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "453139",
+  "crop": [
+   0,
+   155,
+   465
+  ],
+  "title": "\"The Lioness Advises her Son\", Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. \"The Lioness Advises her Son\", Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453139",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "453087",
+  "crop": [
+   0,
+   214,
+   322
+  ],
+  "title": "Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453087",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "20508",
+  "crop": [
+   0,
+   392,
+   590
+  ],
+  "title": "The Wedding Night of Anushirvan and the Khaqan's Daughter (from a copy of Firdausi's Shahnama)",
+  "artist": "Islamic",
+  "date": "Safavid dynasty (1501\u20131722), c.1560/1570",
+  "credit": "Islamic. The Wedding Night of Anushirvan and the Khaqan's Daughter (from a copy of Firdausi's Shahnama), Safavid dynasty (1501\u20131722), c.1560/1570. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/20508",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "453089",
+  "crop": [
+   109,
+   218,
+   329
+  ],
+  "title": "\"The Fish and the Fisherman\", Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. \"The Fish and the Fisherman\", Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453089",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "453980",
+  "crop": [
+   104,
+   208,
+   312
+  ],
+  "title": "\"Khusrau Seated on his Throne\", Folio 64 from a Khamsa (Quintet) of Nizami of Ganja",
+  "artist": "Nizami",
+  "date": "dated 931 AH/1524\u201325 CE",
+  "credit": "Nizami. \"Khusrau Seated on his Throne\", Folio 64 from a Khamsa (Quintet) of Nizami of Ganja, dated 931 AH/1524\u201325 CE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453980",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "146122",
+  "crop": [
+   141,
+   141,
+   423
+  ],
+  "title": "Rustam Lassoing his Horse, Rakhsh, in a Landscape (recto)",
+  "artist": "Afghanistan, Herat or Iran, Qazvin, Timurid period (1370\u20131501) or Safavid period (1501\u20131722)",
+  "date": "1400s-1500s",
+  "credit": "Afghanistan, Herat or Iran, Qazvin, Timurid period (1370\u20131501) or Safavid period (1501\u20131722). Rustam Lassoing his Horse, Rakhsh, in a Landscape (recto), 1400s-1500s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1971.305.a",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "446609",
+  "crop": [
+   0,
+   103,
+   310
+  ],
+  "title": "\"Bahram Gur in the Sandal Palace on Thursday\", Folio 230 from a Khamsa (Quintet) of Nizami of Ganja",
+  "artist": "Nizami",
+  "date": "dated 931 AH/1524\u201325 CE",
+  "credit": "Nizami. \"Bahram Gur in the Sandal Palace on Thursday\", Folio 230 from a Khamsa (Quintet) of Nizami of Ganja, dated 931 AH/1524\u201325 CE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446609",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "453083",
+  "crop": [
+   105,
+   210,
+   317
+  ],
+  "title": "\"The Fox and the Drum\", Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. \"The Fox and the Drum\", Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453083",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "137667",
+  "crop": [
+   136,
+   272,
+   409
+  ],
+  "title": "The prince, a son of the ruler of Sistan, enters the service of a snake, from a Tuti-nama (Tales of a Parrot): Thirty-seventh Night",
+  "artist": "Mughal India, court of Akbar (reigned 1556\u20131605)",
+  "date": "c. 1560",
+  "credit": "Mughal India, court of Akbar (reigned 1556\u20131605). The prince, a son of the ruler of Sistan, enters the service of a snake, from a Tuti-nama (Tales of a Parrot): Thirty-seventh Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.245.b",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "137492",
+  "crop": [
+   0,
+   324,
+   487
+  ],
+  "title": "The merchant has the hateful skull ground and put into a box, from a Tuti-nama (Tales of a Parrot): Twenty-third Night",
+  "artist": "Mughal India, court of Akbar (reigned 1556\u20131605)",
+  "date": "c. 1560",
+  "credit": "Mughal India, court of Akbar (reigned 1556\u20131605). The merchant has the hateful skull ground and put into a box, from a Tuti-nama (Tales of a Parrot): Twenty-third Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.161.a",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "454358",
+  "crop": [
+   100,
+   200,
+   301
+  ],
+  "title": "\"The Court of Ravana\", Folio from a Ramayana",
+  "artist": "",
+  "date": "ca. 1605",
+  "credit": "Unknown. \"The Court of Ravana\", Folio from a Ramayana, ca. 1605. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/454358",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "453153",
+  "crop": [
+   102,
+   102,
+   308
+  ],
+  "title": "\"The Execution of the Brahmins\", Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. \"The Execution of the Brahmins\", Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453153",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "453116",
+  "crop": [
+   109,
+   218,
+   329
+  ],
+  "title": "\"The Crow King Consults his Ministers\", Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. \"The Crow King Consults his Ministers\", Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453116",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "120666",
+  "crop": [
+   420,
+   0,
+   317
+  ],
+  "title": "The Siege of Ujjain and the Slaying of the Magic Donkey, from a copy of the Kalakacharyakatha",
+  "artist": "",
+  "date": "c. 1450",
+  "credit": "Unknown. The Siege of Ujjain and the Slaying of the Magic Donkey, from a copy of the Kalakacharyakatha, c. 1450. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/120666",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "455059",
+  "crop": [
+   0,
+   115,
+   347
+  ],
+  "title": "\"The Eavesdropper\", Folio 47r from a Haft Paikar (Seven Portraits) of the Khamsa (Quintet) of Nizami of Ganja",
+  "artist": "Maulana Azhar",
+  "date": "ca. 1430",
+  "credit": "Maulana Azhar. \"The Eavesdropper\", Folio 47r from a Haft Paikar (Seven Portraits) of the Khamsa (Quintet) of Nizami of Ganja, ca. 1430. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/455059",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "453103",
+  "crop": [
+   0,
+   216,
+   324
+  ],
+  "title": "\"Kalila Visits the Imprisoned Dimna\", Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. \"Kalila Visits the Imprisoned Dimna\", Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453103",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "453128",
+  "crop": [
+   0,
+   212,
+   318
+  ],
+  "title": "\"The Tortoise Ferries the Monkey\", Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. \"The Tortoise Ferries the Monkey\", Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453128",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "446603",
+  "crop": [
+   0,
+   128,
+   385
+  ],
+  "title": "\"Laila and Majnun in School\", Folio 129 from a Khamsa (Quintet) of Nizami of Ganja",
+  "artist": "Nizami",
+  "date": "dated 931 AH/1524\u201325 CE",
+  "credit": "Nizami. \"Laila and Majnun in School\", Folio 129 from a Khamsa (Quintet) of Nizami of Ganja, dated 931 AH/1524\u201325 CE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446603",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "453069",
+  "crop": [
+   0,
+   106,
+   318
+  ],
+  "title": "\"The Poor Man Apprehends the Thief\", Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. \"The Poor Man Apprehends the Thief\", Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453069",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "455057",
+  "crop": [
+   0,
+   0,
+   410
+  ],
+  "title": "\"Bahram Gur and the Indian Princess in the Dark Palace on Saturday\", Folio 23v from a Haft Paikar (Seven Portraits) of the Khamsa (Quintet) of Nizami of Ganja",
+  "artist": "Nizami",
+  "date": "ca. 1430",
+  "credit": "Nizami. \"Bahram Gur and the Indian Princess in the Dark Palace on Saturday\", Folio 23v from a Haft Paikar (Seven Portraits) of the Khamsa (Quintet) of Nizami of Ganja, ca. 1430. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/455057",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "125567",
+  "crop": [
+   0,
+   375,
+   376
+  ],
+  "title": "Youth Holding a Pomegranate; Illustration from a Single Page Manuscript",
+  "artist": "Riza-yi Abbasi",
+  "date": "c.1600\u20131650",
+  "credit": "Riza-yi Abbasi. Youth Holding a Pomegranate; Illustration from a Single Page Manuscript, c.1600\u20131650. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1947.497",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "125575",
+  "crop": [
+   0,
+   0,
+   586
+  ],
+  "title": "An Episode from the Story of the Sasanian King Khusrau and His Beloved Shirin, from a Khamsa (Quintet) of Nizami (1141\u20131209) (verso)",
+  "artist": "Iran, probably Shiraz, Safavid period (1501-1722)",
+  "date": "1540\u201370",
+  "credit": "Iran, probably Shiraz, Safavid period (1501-1722). An Episode from the Story of the Sasanian King Khusrau and His Beloved Shirin, from a Khamsa (Quintet) of Nizami (1141\u20131209) (verso), 1540\u201370. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1947.500.b",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "62808",
+  "crop": [
+   0,
+   588,
+   590
+  ],
+  "title": "Khosrow and Shirin in a Garden, a Scene from the Khamsa of Nizami",
+  "artist": "Islamic",
+  "date": "Safavid Dynasty (1501-1736), late 16th/early 17th century",
+  "credit": "Islamic. Khosrow and Shirin in a Garden, a Scene from the Khamsa of Nizami, Safavid Dynasty (1501-1736), late 16th/early 17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/62808",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "124006",
+  "crop": [
+   314,
+   157,
+   471
+  ],
+  "title": "Persian Couplets (recto); Sleeping Youth (verso)",
+  "artist": "Riza-yi Abbasi",
+  "date": "late 1500s\u2013early 1600s",
+  "credit": "Riza-yi Abbasi. Persian Couplets (recto); Sleeping Youth (verso), late 1500s\u2013early 1600s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1944.494",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "453094",
+  "crop": [
+   0,
+   212,
+   320
+  ],
+  "title": "\"The Flight of the Tortoise\", Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. \"The Flight of the Tortoise\", Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453094",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "446602",
+  "crop": [
+   0,
+   0,
+   444
+  ],
+  "title": "\"Marriage of Khusrau and Shirin\", Folio 104 from a Khamsa (Quintet) of Nizami of Ganja",
+  "artist": "Nizami",
+  "date": "dated 931 AH/1524\u201325 CE",
+  "credit": "Nizami. \"Marriage of Khusrau and Shirin\", Folio 104 from a Khamsa (Quintet) of Nizami of Ganja, dated 931 AH/1524\u201325 CE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446602",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "453092",
+  "crop": [
+   0,
+   153,
+   461
+  ],
+  "title": "\"The Lion and the Elephant Fighting\", Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. \"The Lion and the Elephant Fighting\", Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453092",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "125577",
+  "crop": [
+   124,
+   372,
+   372
+  ],
+  "title": "Yusuf and Zulaykha (recto), from an Anthology of Persian Verses, including the Haft Awrang (Seven Thrones) of Jami: The Fifth Throne",
+  "artist": "Iran, Shiraz or Mashhad, Safavid period (1501\u20131722)",
+  "date": "c. 1556\u201365",
+  "credit": "Iran, Shiraz or Mashhad, Safavid period (1501\u20131722). Yusuf and Zulaykha (recto), from an Anthology of Persian Verses, including the Haft Awrang (Seven Thrones) of Jami: The Fifth Throne, c. 1556\u201365. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1947.501.a",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "452671",
+  "crop": [
+   0,
+   117,
+   353
+  ],
+  "title": "\"Interior Reception\", Folio 36r from a Bustan of Sa`di",
+  "artist": "Shaikh Zada",
+  "date": "ca. 1525\u201335",
+  "credit": "Shaikh Zada. \"Interior Reception\", Folio 36r from a Bustan of Sa`di, ca. 1525\u201335. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/452671",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "453144",
+  "crop": [
+   0,
+   107,
+   322
+  ],
+  "title": "\"The Dishonest Goldsmith is Hanged\", Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. \"The Dishonest Goldsmith is Hanged\", Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453144",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "446560",
+  "crop": [
+   0,
+   0,
+   424
+  ],
+  "title": "\"A King Offers to Make Amends to a Bereaved Mother\", Folio from a Khamsa (Quintet) of Amir Khusrau Dihlavi",
+  "artist": "Amir Khusrau Dihlavi",
+  "date": "1597\u201398",
+  "credit": "Amir Khusrau Dihlavi. \"A King Offers to Make Amends to a Bereaved Mother\", Folio from a Khamsa (Quintet) of Amir Khusrau Dihlavi, 1597\u201398. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446560",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "446563",
+  "crop": [
+   121,
+   0,
+   365
+  ],
+  "title": "\"A Muslim Pilgrim Learns a Lesson in Piety from a Brahman\", Folio from a Khamsa (Quintet) of Amir Khusrau Dihlavi",
+  "artist": "Amir Khusrau Dihlavi",
+  "date": "1597\u201398",
+  "credit": "Amir Khusrau Dihlavi. \"A Muslim Pilgrim Learns a Lesson in Piety from a Brahman\", Folio from a Khamsa (Quintet) of Amir Khusrau Dihlavi, 1597\u201398. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446563",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "455055",
+  "crop": [
+   0,
+   113,
+   341
+  ],
+  "title": "\"Bahram Gur on the Chase\", Folio 10r from a Haft Paikar (Seven Portraits) of the Khamsa (Quintet) of Nizami of Ganja",
+  "artist": "Nizami",
+  "date": "ca. 1430",
+  "credit": "Nizami. \"Bahram Gur on the Chase\", Folio 10r from a Haft Paikar (Seven Portraits) of the Khamsa (Quintet) of Nizami of Ganja, ca. 1430. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/455055",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "446558",
+  "crop": [
+   0,
+   114,
+   344
+  ],
+  "title": "Khamsa (Quintet) of Amir Khusrau Dihlavi",
+  "artist": "Amir Khusrau Dihlavi",
+  "date": "17th century",
+  "credit": "Amir Khusrau Dihlavi. Khamsa (Quintet) of Amir Khusrau Dihlavi, 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446558",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "446612",
+  "crop": [
+   0,
+   103,
+   310
+  ],
+  "title": "\"Alexander at a Banquet\", Folio 321b from a Khamsa (Quintet) of Nizami of Ganja",
+  "artist": "Nizami",
+  "date": "dated 931 AH/1524\u201325 CE",
+  "credit": "Nizami. \"Alexander at a Banquet\", Folio 321b from a Khamsa (Quintet) of Nizami of Ganja, dated 931 AH/1524\u201325 CE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446612",
+  "converter": "sandify_hi",
+  "colours": 6
+ }
+]
