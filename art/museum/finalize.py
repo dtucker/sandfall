@@ -10,5 +10,5 @@ T, cols = 150, 10; im = Image.new('RGB', (cols * (T + 6), ((len(sel) + cols - 1)
 for k, x in enumerate(sel):
     img = cv2.cvtColor(cv2.imread(x['img']), cv2.COLOR_BGR2RGB); idx, pal = Z.sandify_hi(img, tuple(x['crop']))
     im.paste(Image.fromarray(Z.render_sand(idx, pal, 1)).resize((T, T), Image.NEAREST), ((k % cols) * (T + 6), (k // cols) * (T + 6)))
-    out.append({kk: x[kk] for kk in ['src', 'id', 'crop', 'title', 'artist', 'date', 'credit', 'page']} | {'converter': 'sandify_hi', 'colours': len(pal)})
+    out.append({kk: x[kk] for kk in ['src', 'id', 'crop', 'title', 'artist', 'date', 'credit', 'page']} | ({'url': x['url']} if x.get('url') else {}) | {'converter': 'sandify_hi', 'colours': len(pal)})
 im.save(f'picks/{sys.argv[2]}.png'); json.dump(out, open(f'picks/{sys.argv[2]}.json', 'w'), indent=1); print(sys.argv[2], len(out))

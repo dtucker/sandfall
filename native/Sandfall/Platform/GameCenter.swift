@@ -1,4 +1,5 @@
 import GameKit
+import SandfallKit
 import UIKit
 
 /// Game Center (from the wrapper app): signs the player in quietly, reports the achievements and the "pictures
