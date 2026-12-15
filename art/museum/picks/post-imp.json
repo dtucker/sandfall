@@ -830,5 +830,347 @@
   "page": "https://www.artic.edu/artworks/109314",
   "converter": "sandify_hi",
   "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "459123",
+  "title": "Madame Roulin and Her Baby",
+  "artist": "Vincent van Gogh",
+  "date": "1888",
+  "credit": "Vincent van Gogh. Madame Roulin and Her Baby, 1888. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459123",
+  "crop": [
+   0,
+   708,
+   709
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "22740",
+  "title": "Interior with Hanging Lamp, plate four from Landscapes and Interiors",
+  "artist": "\u00c9douard Jean Vuillard",
+  "date": "1899",
+  "credit": "\u00c9douard Jean Vuillard. Interior with Hanging Lamp, plate four from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/22740",
+  "crop": [
+   468,
+   1404,
+   702
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "159069",
+  "title": "Portrait of the Artist\u2019s Mother (Eve)",
+  "artist": "Paul Gauguin",
+  "date": "1889/90",
+  "credit": "Paul Gauguin. Portrait of the Artist\u2019s Mother (Eve), 1889/90. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/159069",
+  "crop": [
+   195,
+   975,
+   586
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "436449",
+  "title": "The Siesta",
+  "artist": "Paul Gauguin",
+  "date": "ca. 1892\u201394",
+  "credit": "Paul Gauguin. The Siesta, ca. 1892\u201394. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436449",
+  "crop": [
+   675,
+   0,
+   677
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "86259",
+  "title": "The Artist's Mother Playing Checkers",
+  "artist": "\u00c9douard Jean Vuillard",
+  "date": "c. 1890\u201391",
+  "credit": "\u00c9douard Jean Vuillard. The Artist's Mother Playing Checkers, c. 1890\u201391. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/86259",
+  "crop": [
+   840,
+   840,
+   632
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "135310",
+  "title": "Two Poplars in the Alpilles near Saint-R\u00e9my",
+  "artist": "Vincent van Gogh",
+  "date": "1889",
+  "credit": "Vincent van Gogh. Two Poplars in the Alpilles near Saint-R\u00e9my, 1889. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1958.32",
+  "crop": [
+   440,
+   220,
+   660
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "337826",
+  "title": "Washerwomen, from the \"Volpini Suite: Dessins lithographiques\"",
+  "artist": "Paul Gauguin",
+  "date": "1889",
+  "credit": "Paul Gauguin. Washerwomen, from the \"Volpini Suite: Dessins lithographiques\", 1889. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/337826",
+  "crop": [
+   297,
+   0,
+   892
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "79484",
+  "title": "The Nymphs",
+  "artist": "\u00c9mile Bernard",
+  "date": "1890",
+  "credit": "\u00c9mile Bernard. The Nymphs, 1890. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2015.152",
+  "crop": [
+   1140,
+   228,
+   686
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "438001",
+  "title": "Two Women",
+  "artist": "Paul Gauguin",
+  "date": "1901 or 1902",
+  "credit": "Paul Gauguin. Two Women, 1901 or 1902. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/438001",
+  "crop": [
+   1264,
+   948,
+   949
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "437999",
+  "title": "Still Life with Teapot and Fruit",
+  "artist": "Paul Gauguin",
+  "date": "1896",
+  "credit": "Paul Gauguin. Still Life with Teapot and Fruit, 1896. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437999",
+  "crop": [
+   211,
+   211,
+   635
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "436532",
+  "title": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
+  "artist": "Vincent van Gogh",
+  "date": "1887",
+  "credit": "Vincent van Gogh. Self-Portrait with a Straw Hat (obverse: The Potato Peeler), 1887. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436532",
+  "crop": [
+   944,
+   0,
+   710
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "28560",
+  "title": "The Bedroom",
+  "artist": "Vincent van Gogh",
+  "date": "1889",
+  "credit": "Vincent van Gogh. The Bedroom, 1889. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/28560",
+  "crop": [
+   933,
+   311,
+   935
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "459100",
+  "title": "Tahitian Women Bathing",
+  "artist": "Paul Gauguin",
+  "date": "1892",
+  "credit": "Paul Gauguin. Tahitian Women Bathing, 1892. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459100",
+  "crop": [
+   435,
+   870,
+   1306
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "437984",
+  "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851\u20131930)",
+  "artist": "Vincent van Gogh",
+  "date": "1889",
+  "credit": "Vincent van Gogh. La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851\u20131930), 1889. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437984",
+  "crop": [
+   0,
+   1872,
+   702
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "436524",
+  "title": "Sunflowers",
+  "artist": "Vincent van Gogh",
+  "date": "1887",
+  "credit": "Vincent van Gogh. Sunflowers, 1887. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436524",
+  "crop": [
+   1456,
+   1040,
+   624
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "436529",
+  "title": "L'Arl\u00e9sienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848\u20131911)",
+  "artist": "Vincent van Gogh",
+  "date": "1888\u201389",
+  "credit": "Vincent van Gogh. L'Arl\u00e9sienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848\u20131911), 1888\u201389. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436529",
+  "crop": [
+   0,
+   1638,
+   702
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "27943",
+  "title": "Mahana no atua (Day of the God)",
+  "artist": "Paul Gauguin",
+  "date": "1894",
+  "credit": "Paul Gauguin. Mahana no atua (Day of the God), 1894. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/27943",
+  "crop": [
+   0,
+   1095,
+   659
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "438000",
+  "title": "Three Tahitian Women",
+  "artist": "Paul Gauguin",
+  "date": "1896",
+  "credit": "Paul Gauguin. Three Tahitian Women, 1896. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/438000",
+  "crop": [
+   676,
+   845,
+   509
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "19339",
+  "title": "Arl\u00e9siennes (Mistral)",
+  "artist": "Paul Gauguin",
+  "date": "1888",
+  "credit": "Paul Gauguin. Arl\u00e9siennes (Mistral), 1888. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/19339",
+  "crop": [
+   1272,
+   424,
+   1274
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
  }
 ]

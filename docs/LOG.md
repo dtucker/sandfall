@@ -1105,3 +1105,24 @@ Open / next:
   Audubon at the Met isn't free to use. Needs the Biodiversity Heritage Library (www.biodiversitylibrary.org,
   public-domain book plates) allowed by Dan, or swaps. Asked.
 - Status: 18 worlds at 71 (+ quilts). Batch 5 (posters, Post-Impressionism) runs after batch 4.
+
+## 2026-12-15  M5/M6  Museum art batches 4-6  (In progress)
+Done:
+- At 71 (picks/*.json + sheets): samplers (all close-ups), natural history (botanical + bird plates already in the
+  museum pools, no Biodiversity Heritage Library needed; mola textiles removed), American folk art + fraktur
+  (weakish: plain boxes), Arts and Crafts (Morris patterns), Belle Epoque posters, Post-Impressionism (Gauguin,
+  van Gogh, Cezanne; Volpini zincographs on yellow paper dropped), second poster world "posters2" (Art Nouveau +
+  Plakatstil + leftover Belle Epoque; Art Nouveau alone had 14, Plakatstil 3), Expressionism (Kandinsky, Munch,
+  Brücke; grim titles dropped), WPA arts & theatre, WPA everyday life (war/disease posters dropped).
+- Nabis pool built as the second Post-Impressionism world (31 picks, filling with close-ups).
+- Victorian chromolithographs: 5 pass. Dropped.
+- 29 worlds when Nabis lands. Candidates for the last 7 (pooling/converting, /tmp/b9.log): Impressionism,
+  Art Deco, Chinese bird-and-flower painting, Hudson River School, Dutch Golden Age still life, Fauvism.
+  Japonisme (30) and surimono (27) picks kept as spares (Japan-heavy).
+Decisions:
+- LoC hi-res fetch fails for WPA close-ups; WPA worlds topped up with the next-ranked whole posters instead.
+- Calm rule applied to picks: dropped titles about death, disease, war, raids, drugs.
+Open / next:
+- Finish the last 7 worlds, then show Dan the 36-world line-up with one contact sheet each.
+- Folk art and tapestry are the weakest worlds; revisit if a better source turns up.
+- Then M7 (world looks) and M8 (integration + artwork reveal).

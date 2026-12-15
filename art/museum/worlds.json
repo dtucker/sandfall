@@ -2889,5 +2889,1065 @@
     {}
    ]
   ]
+ },
+ "impressionism": {
+  "movement": "Impressionism",
+  "years": [
+   1860,
+   1910
+  ],
+  "artists": [
+   "Monet",
+   "Renoir",
+   "Pissarro",
+   "Sisley",
+   "Cassatt",
+   "Morisot",
+   "Degas",
+   "Caillebotte",
+   "Guillaumin",
+   "Boudin",
+   "Bazille"
+  ],
+  "must": "",
+  "skip_kinds": [],
+  "per_query": 150,
+  "queries": [
+   [
+    "aic",
+    "Monet",
+    {}
+   ],
+   [
+    "met",
+    "Monet",
+    {}
+   ],
+   [
+    "cma",
+    "Monet",
+    {}
+   ],
+   [
+    "aic",
+    "Renoir",
+    {}
+   ],
+   [
+    "met",
+    "Renoir",
+    {}
+   ],
+   [
+    "cma",
+    "Renoir",
+    {}
+   ],
+   [
+    "aic",
+    "Pissarro",
+    {}
+   ],
+   [
+    "met",
+    "Pissarro",
+    {}
+   ],
+   [
+    "cma",
+    "Pissarro",
+    {}
+   ],
+   [
+    "aic",
+    "Sisley",
+    {}
+   ],
+   [
+    "met",
+    "Sisley",
+    {}
+   ],
+   [
+    "cma",
+    "Sisley",
+    {}
+   ],
+   [
+    "aic",
+    "Cassatt",
+    {}
+   ],
+   [
+    "met",
+    "Cassatt",
+    {}
+   ],
+   [
+    "cma",
+    "Cassatt",
+    {}
+   ],
+   [
+    "aic",
+    "Morisot",
+    {}
+   ],
+   [
+    "met",
+    "Morisot",
+    {}
+   ],
+   [
+    "cma",
+    "Morisot",
+    {}
+   ],
+   [
+    "aic",
+    "Degas",
+    {}
+   ],
+   [
+    "met",
+    "Degas",
+    {}
+   ],
+   [
+    "cma",
+    "Degas",
+    {}
+   ],
+   [
+    "aic",
+    "Caillebotte",
+    {}
+   ],
+   [
+    "met",
+    "Caillebotte",
+    {}
+   ],
+   [
+    "cma",
+    "Caillebotte",
+    {}
+   ],
+   [
+    "aic",
+    "Guillaumin",
+    {}
+   ],
+   [
+    "met",
+    "Guillaumin",
+    {}
+   ],
+   [
+    "cma",
+    "Guillaumin",
+    {}
+   ],
+   [
+    "aic",
+    "Boudin",
+    {}
+   ],
+   [
+    "met",
+    "Boudin",
+    {}
+   ],
+   [
+    "cma",
+    "Boudin",
+    {}
+   ],
+   [
+    "aic",
+    "Bazille",
+    {}
+   ],
+   [
+    "met",
+    "Bazille",
+    {}
+   ],
+   [
+    "cma",
+    "Bazille",
+    {}
+   ]
+  ]
+ },
+ "art-deco": {
+  "movement": "Art Deco",
+  "years": [
+   1918,
+   1929
+  ],
+  "artists": [],
+  "must": "",
+  "skip_kinds": [],
+  "per_query": 200,
+  "queries": [
+   [
+    "aic",
+    "pochoir",
+    {}
+   ],
+   [
+    "met",
+    "pochoir",
+    {}
+   ],
+   [
+    "cma",
+    "pochoir",
+    {}
+   ],
+   [
+    "aic",
+    "art deco",
+    {}
+   ],
+   [
+    "met",
+    "art deco",
+    {}
+   ],
+   [
+    "cma",
+    "art deco",
+    {}
+   ],
+   [
+    "aic",
+    "Art D\u00e9co textile",
+    {}
+   ],
+   [
+    "met",
+    "Art D\u00e9co textile",
+    {}
+   ],
+   [
+    "cma",
+    "Art D\u00e9co textile",
+    {}
+   ],
+   [
+    "aic",
+    "Benito",
+    {}
+   ],
+   [
+    "met",
+    "Benito",
+    {}
+   ],
+   [
+    "cma",
+    "Benito",
+    {}
+   ],
+   [
+    "aic",
+    "Lepape",
+    {}
+   ],
+   [
+    "met",
+    "Lepape",
+    {}
+   ],
+   [
+    "cma",
+    "Lepape",
+    {}
+   ],
+   [
+    "aic",
+    "Barbier",
+    {}
+   ],
+   [
+    "met",
+    "Barbier",
+    {}
+   ],
+   [
+    "cma",
+    "Barbier",
+    {}
+   ],
+   [
+    "aic",
+    "Gazette du Bon Ton",
+    {}
+   ],
+   [
+    "met",
+    "Gazette du Bon Ton",
+    {}
+   ],
+   [
+    "cma",
+    "Gazette du Bon Ton",
+    {}
+   ],
+   [
+    "aic",
+    "Seguy",
+    {}
+   ],
+   [
+    "met",
+    "Seguy",
+    {}
+   ],
+   [
+    "cma",
+    "Seguy",
+    {}
+   ],
+   [
+    "aic",
+    "Martine",
+    {}
+   ],
+   [
+    "met",
+    "Martine",
+    {}
+   ],
+   [
+    "cma",
+    "Martine",
+    {}
+   ],
+   [
+    "aic",
+    "Sonia Delaunay",
+    {}
+   ],
+   [
+    "met",
+    "Sonia Delaunay",
+    {}
+   ],
+   [
+    "cma",
+    "Sonia Delaunay",
+    {}
+   ],
+   [
+    "aic",
+    "Dufy textile",
+    {}
+   ],
+   [
+    "met",
+    "Dufy textile",
+    {}
+   ],
+   [
+    "cma",
+    "Dufy textile",
+    {}
+   ]
+  ]
+ },
+ "chinese-painting": {
+  "movement": "Chinese bird-and-flower painting",
+  "years": [
+   1100,
+   1900
+  ],
+  "artists": [],
+  "must": "",
+  "skip_kinds": [],
+  "per_query": 200,
+  "queries": [
+   [
+    "aic",
+    "Chinese bird and flower painting",
+    {}
+   ],
+   [
+    "met",
+    "Chinese bird and flower painting",
+    {}
+   ],
+   [
+    "cma",
+    "Chinese bird and flower painting",
+    {}
+   ],
+   [
+    "aic",
+    "Chinese hanging scroll flowers",
+    {}
+   ],
+   [
+    "met",
+    "Chinese hanging scroll flowers",
+    {}
+   ],
+   [
+    "cma",
+    "Chinese hanging scroll flowers",
+    {}
+   ],
+   [
+    "aic",
+    "Chinese album leaf",
+    {}
+   ],
+   [
+    "met",
+    "Chinese album leaf",
+    {}
+   ],
+   [
+    "cma",
+    "Chinese album leaf",
+    {}
+   ],
+   [
+    "aic",
+    "Chinese handscroll landscape",
+    {}
+   ],
+   [
+    "met",
+    "Chinese handscroll landscape",
+    {}
+   ],
+   [
+    "cma",
+    "Chinese handscroll landscape",
+    {}
+   ],
+   [
+    "aic",
+    "Qing dynasty painting",
+    {}
+   ],
+   [
+    "met",
+    "Qing dynasty painting",
+    {}
+   ],
+   [
+    "cma",
+    "Qing dynasty painting",
+    {}
+   ],
+   [
+    "aic",
+    "Ming dynasty painting",
+    {}
+   ],
+   [
+    "met",
+    "Ming dynasty painting",
+    {}
+   ],
+   [
+    "cma",
+    "Ming dynasty painting",
+    {}
+   ]
+  ]
+ },
+ "hudson-river": {
+  "movement": "Hudson River School",
+  "years": [
+   1825,
+   1890
+  ],
+  "artists": [
+   "Cole",
+   "Church",
+   "Bierstadt",
+   "Kensett",
+   "Gifford",
+   "Cropsey",
+   "Durand",
+   "Heade",
+   "Moran",
+   "Inness",
+   "Hart",
+   "Whittredge"
+  ],
+  "must": "",
+  "skip_kinds": [],
+  "per_query": 150,
+  "queries": [
+   [
+    "aic",
+    "Thomas Cole",
+    {}
+   ],
+   [
+    "met",
+    "Thomas Cole",
+    {}
+   ],
+   [
+    "cma",
+    "Thomas Cole",
+    {}
+   ],
+   [
+    "aic",
+    "Frederic Edwin Church",
+    {}
+   ],
+   [
+    "met",
+    "Frederic Edwin Church",
+    {}
+   ],
+   [
+    "cma",
+    "Frederic Edwin Church",
+    {}
+   ],
+   [
+    "aic",
+    "Albert Bierstadt",
+    {}
+   ],
+   [
+    "met",
+    "Albert Bierstadt",
+    {}
+   ],
+   [
+    "cma",
+    "Albert Bierstadt",
+    {}
+   ],
+   [
+    "aic",
+    "John Frederick Kensett",
+    {}
+   ],
+   [
+    "met",
+    "John Frederick Kensett",
+    {}
+   ],
+   [
+    "cma",
+    "John Frederick Kensett",
+    {}
+   ],
+   [
+    "aic",
+    "Sanford Robinson Gifford",
+    {}
+   ],
+   [
+    "met",
+    "Sanford Robinson Gifford",
+    {}
+   ],
+   [
+    "cma",
+    "Sanford Robinson Gifford",
+    {}
+   ],
+   [
+    "aic",
+    "Jasper Francis Cropsey",
+    {}
+   ],
+   [
+    "met",
+    "Jasper Francis Cropsey",
+    {}
+   ],
+   [
+    "cma",
+    "Jasper Francis Cropsey",
+    {}
+   ],
+   [
+    "aic",
+    "Asher Brown Durand",
+    {}
+   ],
+   [
+    "met",
+    "Asher Brown Durand",
+    {}
+   ],
+   [
+    "cma",
+    "Asher Brown Durand",
+    {}
+   ],
+   [
+    "aic",
+    "Martin Johnson Heade",
+    {}
+   ],
+   [
+    "met",
+    "Martin Johnson Heade",
+    {}
+   ],
+   [
+    "cma",
+    "Martin Johnson Heade",
+    {}
+   ],
+   [
+    "aic",
+    "Thomas Moran",
+    {}
+   ],
+   [
+    "met",
+    "Thomas Moran",
+    {}
+   ],
+   [
+    "cma",
+    "Thomas Moran",
+    {}
+   ],
+   [
+    "aic",
+    "George Inness",
+    {}
+   ],
+   [
+    "met",
+    "George Inness",
+    {}
+   ],
+   [
+    "cma",
+    "George Inness",
+    {}
+   ],
+   [
+    "aic",
+    "Worthington Whittredge",
+    {}
+   ],
+   [
+    "met",
+    "Worthington Whittredge",
+    {}
+   ],
+   [
+    "cma",
+    "Worthington Whittredge",
+    {}
+   ]
+  ]
+ },
+ "dutch-flowers": {
+  "movement": "Dutch Golden Age still life",
+  "years": [
+   1600,
+   1750
+  ],
+  "artists": [
+   "Bosschaert",
+   "Ruysch",
+   "Huysum",
+   "Heem",
+   "Brueghel",
+   "Ast",
+   "Claesz",
+   "Kalf",
+   "Linard",
+   "Mignon",
+   "Spaendonck",
+   "Marrel",
+   "Weenix"
+  ],
+  "must": "",
+  "skip_kinds": [],
+  "per_query": 150,
+  "queries": [
+   [
+    "aic",
+    "Bosschaert",
+    {}
+   ],
+   [
+    "met",
+    "Bosschaert",
+    {}
+   ],
+   [
+    "cma",
+    "Bosschaert",
+    {}
+   ],
+   [
+    "aic",
+    "Rachel Ruysch",
+    {}
+   ],
+   [
+    "met",
+    "Rachel Ruysch",
+    {}
+   ],
+   [
+    "cma",
+    "Rachel Ruysch",
+    {}
+   ],
+   [
+    "aic",
+    "Jan van Huysum",
+    {}
+   ],
+   [
+    "met",
+    "Jan van Huysum",
+    {}
+   ],
+   [
+    "cma",
+    "Jan van Huysum",
+    {}
+   ],
+   [
+    "aic",
+    "de Heem",
+    {}
+   ],
+   [
+    "met",
+    "de Heem",
+    {}
+   ],
+   [
+    "cma",
+    "de Heem",
+    {}
+   ],
+   [
+    "aic",
+    "Jan Brueghel",
+    {}
+   ],
+   [
+    "met",
+    "Jan Brueghel",
+    {}
+   ],
+   [
+    "cma",
+    "Jan Brueghel",
+    {}
+   ],
+   [
+    "aic",
+    "Balthasar van der Ast",
+    {}
+   ],
+   [
+    "met",
+    "Balthasar van der Ast",
+    {}
+   ],
+   [
+    "cma",
+    "Balthasar van der Ast",
+    {}
+   ],
+   [
+    "aic",
+    "Willem Claesz",
+    {}
+   ],
+   [
+    "met",
+    "Willem Claesz",
+    {}
+   ],
+   [
+    "cma",
+    "Willem Claesz",
+    {}
+   ],
+   [
+    "aic",
+    "Willem Kalf",
+    {}
+   ],
+   [
+    "met",
+    "Willem Kalf",
+    {}
+   ],
+   [
+    "cma",
+    "Willem Kalf",
+    {}
+   ],
+   [
+    "aic",
+    "Abraham Mignon",
+    {}
+   ],
+   [
+    "met",
+    "Abraham Mignon",
+    {}
+   ],
+   [
+    "cma",
+    "Abraham Mignon",
+    {}
+   ],
+   [
+    "aic",
+    "van Spaendonck",
+    {}
+   ],
+   [
+    "met",
+    "van Spaendonck",
+    {}
+   ],
+   [
+    "cma",
+    "van Spaendonck",
+    {}
+   ],
+   [
+    "aic",
+    "Jacob Marrel",
+    {}
+   ],
+   [
+    "met",
+    "Jacob Marrel",
+    {}
+   ],
+   [
+    "cma",
+    "Jacob Marrel",
+    {}
+   ],
+   [
+    "aic",
+    "Dutch flower still life",
+    {}
+   ],
+   [
+    "met",
+    "Dutch flower still life",
+    {}
+   ],
+   [
+    "cma",
+    "Dutch flower still life",
+    {}
+   ]
+  ]
+ },
+ "fauvism": {
+  "movement": "Fauvism",
+  "years": [
+   1900,
+   1928
+  ],
+  "artists": [
+   "Derain",
+   "Vlaminck",
+   "Dufy",
+   "Marquet",
+   "Manguin",
+   "Camoin",
+   "Friesz",
+   "Braque",
+   "Matisse",
+   "Puy",
+   "Valtat",
+   "Dongen"
+  ],
+  "must": "",
+  "skip_kinds": [],
+  "per_query": 150,
+  "queries": [
+   [
+    "aic",
+    "Andr\u00e9 Derain",
+    {}
+   ],
+   [
+    "met",
+    "Andr\u00e9 Derain",
+    {}
+   ],
+   [
+    "cma",
+    "Andr\u00e9 Derain",
+    {}
+   ],
+   [
+    "aic",
+    "Maurice de Vlaminck",
+    {}
+   ],
+   [
+    "met",
+    "Maurice de Vlaminck",
+    {}
+   ],
+   [
+    "cma",
+    "Maurice de Vlaminck",
+    {}
+   ],
+   [
+    "aic",
+    "Raoul Dufy",
+    {}
+   ],
+   [
+    "met",
+    "Raoul Dufy",
+    {}
+   ],
+   [
+    "cma",
+    "Raoul Dufy",
+    {}
+   ],
+   [
+    "aic",
+    "Albert Marquet",
+    {}
+   ],
+   [
+    "met",
+    "Albert Marquet",
+    {}
+   ],
+   [
+    "cma",
+    "Albert Marquet",
+    {}
+   ],
+   [
+    "aic",
+    "Henri Manguin",
+    {}
+   ],
+   [
+    "met",
+    "Henri Manguin",
+    {}
+   ],
+   [
+    "cma",
+    "Henri Manguin",
+    {}
+   ],
+   [
+    "aic",
+    "Charles Camoin",
+    {}
+   ],
+   [
+    "met",
+    "Charles Camoin",
+    {}
+   ],
+   [
+    "cma",
+    "Charles Camoin",
+    {}
+   ],
+   [
+    "aic",
+    "Othon Friesz",
+    {}
+   ],
+   [
+    "met",
+    "Othon Friesz",
+    {}
+   ],
+   [
+    "cma",
+    "Othon Friesz",
+    {}
+   ],
+   [
+    "aic",
+    "Louis Valtat",
+    {}
+   ],
+   [
+    "met",
+    "Louis Valtat",
+    {}
+   ],
+   [
+    "cma",
+    "Louis Valtat",
+    {}
+   ],
+   [
+    "aic",
+    "Kees van Dongen",
+    {}
+   ],
+   [
+    "met",
+    "Kees van Dongen",
+    {}
+   ],
+   [
+    "cma",
+    "Kees van Dongen",
+    {}
+   ],
+   [
+    "aic",
+    "Henri Matisse",
+    {}
+   ],
+   [
+    "met",
+    "Henri Matisse",
+    {}
+   ],
+   [
+    "cma",
+    "Henri Matisse",
+    {}
+   ],
+   [
+    "aic",
+    "fauve",
+    {}
+   ],
+   [
+    "met",
+    "fauve",
+    {}
+   ],
+   [
+    "cma",
+    "fauve",
+    {}
+   ]
+  ]
  }
 }
