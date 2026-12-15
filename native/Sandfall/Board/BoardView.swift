@@ -8,6 +8,8 @@ import SwiftUI
 struct BoardView: View {
     let motion: BoardMotion
     var still = false
+    /// The real artwork first (M8), decided once when the board appears.
+    @State private var reveal: Bool?
 
     var body: some View {
         GeometryReader { geo in
@@ -29,10 +31,15 @@ struct BoardView: View {
                     }
                 }
                 .allowsHitTesting(false)
+                if reveal == true {
+                    ArtworkReveal(level: motion.board.level.n, side: L.P, theme: motion.scene.theme)
+                        .offset(x: L.picX, y: L.picY)
+                }
             }
             .frame(width: L.W, height: L.H, alignment: .topLeading)
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
+            .onAppear { if reveal == nil { reveal = ArtworkReveal.wanted(motion.board.level.n, still: still) } }
             // a trackpad or mouse pointer outlines what a click would move (N15)
             .onContinuousHover(coordinateSpace: .local) { phase in
                 switch phase {

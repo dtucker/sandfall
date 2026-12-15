@@ -63,7 +63,7 @@ public struct GameProgress: Sendable {
     /// Which set of levels the save's progress belongs to. Bump it when the levels themselves are replaced (the
     /// museum-art worlds, Dan 2026-12-14: "start it all over"); a save from another set keeps its settings and loses
     /// its progress. A save without the key is from set 1.
-    public static let contentVersion = 1
+    public static let contentVersion = 2
     static let progressKeys = ["sandfall-stars", "sandfall-order", "sandfall-offer", "sandfall-gates", "sandfall-keptOpen",
                                "sandfall-level", "sandfall-gemsGot", "sandfall-layout", "sandfall-unlockAll"]
     public static func forCurrentContent(_ save: Save) -> Save {

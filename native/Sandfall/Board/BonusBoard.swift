@@ -393,6 +393,8 @@ struct BonusChrome {
 /// A bonus level's board: the Metal sand (no frame, as the web lab draws it) with the chrome over it, centred in
 /// its room with space kept below for N9's tool bar.
 struct BonusBoardView: View {
+    /// The real artwork first (M8), decided once when the board appears.
+    @State private var reveal: Bool?
     let motion: BonusMotion
     var still = false
     /// Room under the board for N9's one row of buttons (Send back, Restart).
@@ -416,10 +418,12 @@ struct BonusBoardView: View {
                     }
                 }
                 .allowsHitTesting(false)
+                if reveal == true { ArtworkReveal(level: motion.n, side: L.P, theme: motion.theme) }
             }
             .frame(width: L.W, height: L.H, alignment: .topLeading)
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
+            .onAppear { if reveal == nil { reveal = ArtworkReveal.wanted(motion.n, still: still) } }
             .position(x: geo.size.width / 2, y: (geo.size.height - tools) / 2)
             .onAppear { if !still { Motion.shared.start { [weak motion] deg in motion?.sensorLean = Motion.lean(degrees: deg) } } }
             .onDisappear { Motion.shared.stop() }
