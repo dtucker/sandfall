@@ -55,8 +55,8 @@ struct ArtworkReveal: View {
 
     /// How long the artwork rests before it blends into sand.
     static let hold = 1.6
-    /// Debug `-noreveal`: straight to the sand (screenshots, UI tests).
-    static let off = SandfallApp.args.contains("-noreveal")
+    /// Debug `-noreveal` (and `-notips`, the App Store screenshots): straight to the sand.
+    static let off = SandfallApp.args.contains("-noreveal") || SandfallApp.args.contains("-notips")
     nonisolated(unsafe) static var seen = Set<Int>()
     /// Whether this level should open with its artwork.
     static func wanted(_ level: Int, still: Bool) -> Bool { !still && !off && !seen.contains(level) && image(level) != nil }
