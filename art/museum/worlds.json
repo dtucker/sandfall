@@ -3949,5 +3949,509 @@
     {}
    ]
   ]
+ },
+ "chinese-tex": {
+  "movement": "Chinese court textiles",
+  "years": [
+   1300,
+   1912
+  ],
+  "artists": [],
+  "must": "robe|badge|square|kesi|textile|embroider|panel|hanging|cover|valance|silk|satin|dragon|insignia|coat|jacket|skirt|collar|sleeve|frontal",
+  "skip_kinds": [],
+  "per_query": 200,
+  "queries": [
+   [
+    "aic",
+    "Chinese dragon robe",
+    {}
+   ],
+   [
+    "met",
+    "Chinese dragon robe",
+    {}
+   ],
+   [
+    "cma",
+    "Chinese dragon robe",
+    {}
+   ],
+   [
+    "aic",
+    "rank badge",
+    {}
+   ],
+   [
+    "met",
+    "rank badge",
+    {}
+   ],
+   [
+    "cma",
+    "rank badge",
+    {}
+   ],
+   [
+    "aic",
+    "mandarin square",
+    {}
+   ],
+   [
+    "met",
+    "mandarin square",
+    {}
+   ],
+   [
+    "cma",
+    "mandarin square",
+    {}
+   ],
+   [
+    "aic",
+    "kesi",
+    {}
+   ],
+   [
+    "met",
+    "kesi",
+    {}
+   ],
+   [
+    "cma",
+    "kesi",
+    {}
+   ],
+   [
+    "aic",
+    "Chinese embroidered textile",
+    {}
+   ],
+   [
+    "met",
+    "Chinese embroidered textile",
+    {}
+   ],
+   [
+    "cma",
+    "Chinese embroidered textile",
+    {}
+   ],
+   [
+    "aic",
+    "Qing dynasty textile",
+    {}
+   ],
+   [
+    "met",
+    "Qing dynasty textile",
+    {}
+   ],
+   [
+    "cma",
+    "Qing dynasty textile",
+    {}
+   ],
+   [
+    "aic",
+    "Chinese silk tapestry",
+    {}
+   ],
+   [
+    "met",
+    "Chinese silk tapestry",
+    {}
+   ],
+   [
+    "cma",
+    "Chinese silk tapestry",
+    {}
+   ],
+   [
+    "aic",
+    "Chinese embroidery panel",
+    {}
+   ],
+   [
+    "met",
+    "Chinese embroidery panel",
+    {}
+   ],
+   [
+    "cma",
+    "Chinese embroidery panel",
+    {}
+   ],
+   [
+    "aic",
+    "Chinese court robe",
+    {}
+   ],
+   [
+    "met",
+    "Chinese court robe",
+    {}
+   ],
+   [
+    "cma",
+    "Chinese court robe",
+    {}
+   ],
+   [
+    "aic",
+    "Chinese woven silk",
+    {}
+   ],
+   [
+    "met",
+    "Chinese woven silk",
+    {}
+   ],
+   [
+    "cma",
+    "Chinese woven silk",
+    {}
+   ]
+  ]
+ },
+ "carpets2": {
+  "movement": "Carpets of Persia, the Caucasus and Central Asia",
+  "years": [
+   1500,
+   1920
+  ],
+  "artists": [],
+  "must": "carpet|rug|kilim|suzani|bag|trapping|hanging|cover|panel|fragment",
+  "skip_kinds": [],
+  "per_query": 200,
+  "queries": [
+   [
+    "aic",
+    "Persian carpet",
+    {}
+   ],
+   [
+    "met",
+    "Persian carpet",
+    {}
+   ],
+   [
+    "cma",
+    "Persian carpet",
+    {}
+   ],
+   [
+    "aic",
+    "Caucasian rug",
+    {}
+   ],
+   [
+    "met",
+    "Caucasian rug",
+    {}
+   ],
+   [
+    "cma",
+    "Caucasian rug",
+    {}
+   ],
+   [
+    "aic",
+    "Kazak rug",
+    {}
+   ],
+   [
+    "met",
+    "Kazak rug",
+    {}
+   ],
+   [
+    "cma",
+    "Kazak rug",
+    {}
+   ],
+   [
+    "aic",
+    "Turkmen carpet",
+    {}
+   ],
+   [
+    "met",
+    "Turkmen carpet",
+    {}
+   ],
+   [
+    "cma",
+    "Turkmen carpet",
+    {}
+   ],
+   [
+    "aic",
+    "kilim",
+    {}
+   ],
+   [
+    "met",
+    "kilim",
+    {}
+   ],
+   [
+    "cma",
+    "kilim",
+    {}
+   ],
+   [
+    "aic",
+    "Anatolian carpet",
+    {}
+   ],
+   [
+    "met",
+    "Anatolian carpet",
+    {}
+   ],
+   [
+    "cma",
+    "Anatolian carpet",
+    {}
+   ],
+   [
+    "aic",
+    "Shirvan rug",
+    {}
+   ],
+   [
+    "met",
+    "Shirvan rug",
+    {}
+   ],
+   [
+    "cma",
+    "Shirvan rug",
+    {}
+   ],
+   [
+    "aic",
+    "prayer rug",
+    {}
+   ],
+   [
+    "met",
+    "prayer rug",
+    {}
+   ],
+   [
+    "cma",
+    "prayer rug",
+    {}
+   ],
+   [
+    "aic",
+    "Heriz",
+    {}
+   ],
+   [
+    "met",
+    "Heriz",
+    {}
+   ],
+   [
+    "cma",
+    "Heriz",
+    {}
+   ],
+   [
+    "aic",
+    "Kuba rug",
+    {}
+   ],
+   [
+    "met",
+    "Kuba rug",
+    {}
+   ],
+   [
+    "cma",
+    "Kuba rug",
+    {}
+   ],
+   [
+    "aic",
+    "suzani",
+    {}
+   ],
+   [
+    "met",
+    "suzani",
+    {}
+   ],
+   [
+    "cma",
+    "suzani",
+    {}
+   ]
+  ]
+ },
+ "indian-tex": {
+  "movement": "Indian chintz and textiles",
+  "years": [
+   1500,
+   1920
+  ],
+  "artists": [],
+  "must": "chintz|palampore|cotton|shawl|textile|embroider|panel|hanging|cover|fragment|coverlet|phulkari|kalamkari|sari|odhni|skirt|coat|jacket",
+  "skip_kinds": [],
+  "per_query": 200,
+  "queries": [
+   [
+    "aic",
+    "Indian chintz",
+    {}
+   ],
+   [
+    "met",
+    "Indian chintz",
+    {}
+   ],
+   [
+    "cma",
+    "Indian chintz",
+    {}
+   ],
+   [
+    "aic",
+    "palampore",
+    {}
+   ],
+   [
+    "met",
+    "palampore",
+    {}
+   ],
+   [
+    "cma",
+    "palampore",
+    {}
+   ],
+   [
+    "aic",
+    "Kalamkari",
+    {}
+   ],
+   [
+    "met",
+    "Kalamkari",
+    {}
+   ],
+   [
+    "cma",
+    "Kalamkari",
+    {}
+   ],
+   [
+    "aic",
+    "Indian painted cotton",
+    {}
+   ],
+   [
+    "met",
+    "Indian painted cotton",
+    {}
+   ],
+   [
+    "cma",
+    "Indian painted cotton",
+    {}
+   ],
+   [
+    "aic",
+    "Kashmir shawl",
+    {}
+   ],
+   [
+    "met",
+    "Kashmir shawl",
+    {}
+   ],
+   [
+    "cma",
+    "Kashmir shawl",
+    {}
+   ],
+   [
+    "aic",
+    "Indian block print",
+    {}
+   ],
+   [
+    "met",
+    "Indian block print",
+    {}
+   ],
+   [
+    "cma",
+    "Indian block print",
+    {}
+   ],
+   [
+    "aic",
+    "Indian embroidery",
+    {}
+   ],
+   [
+    "met",
+    "Indian embroidery",
+    {}
+   ],
+   [
+    "cma",
+    "Indian embroidery",
+    {}
+   ],
+   [
+    "aic",
+    "phulkari",
+    {}
+   ],
+   [
+    "met",
+    "phulkari",
+    {}
+   ],
+   [
+    "cma",
+    "phulkari",
+    {}
+   ],
+   [
+    "aic",
+    "Indian textile",
+    {}
+   ],
+   [
+    "met",
+    "Indian textile",
+    {}
+   ],
+   [
+    "cma",
+    "Indian textile",
+    {}
+   ],
+   [
+    "aic",
+    "Indian brocade",
+    {}
+   ],
+   [
+    "met",
+    "Indian brocade",
+    {}
+   ],
+   [
+    "cma",
+    "Indian brocade",
+    {}
+   ]
+  ]
  }
 }

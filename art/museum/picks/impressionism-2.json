@@ -1,0 +1,1206 @@
+[
+ {
+  "src": "met",
+  "id": "437428",
+  "crop": [
+   0,
+   0,
+   351
+  ],
+  "title": "Still Life with Peaches and Grapes",
+  "artist": "Auguste Renoir",
+  "date": "1881",
+  "credit": "Auguste Renoir. Still Life with Peaches and Grapes, 1881. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437428",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "437299",
+  "crop": [
+   0,
+   0,
+   388
+  ],
+  "title": "Jalais Hill, Pontoise",
+  "artist": "Camille Pissarro",
+  "date": "1867",
+  "credit": "Camille Pissarro. Jalais Hill, Pontoise, 1867. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437299",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "460052",
+  "crop": [
+   146,
+   0,
+   439
+  ],
+  "title": "Beach Scene",
+  "artist": "Eug\u00e8ne Boudin",
+  "date": "ca. 1882\u201383",
+  "credit": "Eug\u00e8ne Boudin. Beach Scene, ca. 1882\u201383. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/460052",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "met",
+  "id": "437317",
+  "crop": [
+   116,
+   116,
+   350
+  ],
+  "title": "Still Life with Apples and Pitcher",
+  "artist": "Camille Pissarro",
+  "date": "1872",
+  "credit": "Camille Pissarro. Still Life with Apples and Pitcher, 1872. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437317",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "437434",
+  "crop": [
+   0,
+   236,
+   355
+  ],
+  "title": "In the Meadow",
+  "artist": "Auguste Renoir",
+  "date": "1888\u201392",
+  "credit": "Auguste Renoir. In the Meadow, 1888\u201392. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437434",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "16633",
+  "crop": [
+   420,
+   140,
+   421
+  ],
+  "title": "The Seine at Port-Marly, Piles of Sand",
+  "artist": "Alfred Sisley",
+  "date": "1875",
+  "credit": "Alfred Sisley. The Seine at Port-Marly, Piles of Sand, 1875. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16633",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "37741",
+  "crop": [
+   196,
+   0,
+   590
+  ],
+  "title": "Watering Place at Marly",
+  "artist": "Alfred Sisley",
+  "date": "1875",
+  "credit": "Alfred Sisley. Watering Place at Marly, 1875. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/37741",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "58576",
+  "crop": [
+   0,
+   125,
+   375
+  ],
+  "title": "Twilight with Haystacks",
+  "artist": "Camille Pissarro",
+  "date": "1879",
+  "credit": "Camille Pissarro. Twilight with Haystacks, 1879. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/58576",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "met",
+  "id": "437314",
+  "crop": [
+   222,
+   111,
+   333
+  ],
+  "title": "The Garden of the Tuileries on a Winter Afternoon",
+  "artist": "Camille Pissarro",
+  "date": "1899",
+  "credit": "Camille Pissarro. The Garden of the Tuileries on a Winter Afternoon, 1899. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437314",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "185850",
+  "crop": [
+   0,
+   0,
+   634
+  ],
+  "title": "Landscape",
+  "artist": "Hilaire Germain Edgar Degas",
+  "date": "1892",
+  "credit": "Hilaire Germain Edgar Degas. Landscape, 1892. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/185850",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "14620",
+  "crop": [
+   314,
+   157,
+   472
+  ],
+  "title": "Cliff Walk at Pourville",
+  "artist": "Claude Monet",
+  "date": "1882",
+  "credit": "Claude Monet. Cliff Walk at Pourville, 1882. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/14620",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "81540",
+  "crop": [
+   188,
+   0,
+   565
+  ],
+  "title": "The Departure of the Boats, \u00c9tretat",
+  "artist": "Claude Monet",
+  "date": "1885",
+  "credit": "Claude Monet. The Departure of the Boats, \u00c9tretat, 1885. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/81540",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "87000",
+  "crop": [
+   0,
+   157,
+   473
+  ],
+  "title": "Haymaking at \u00c9ragny",
+  "artist": "Camille Pissarro",
+  "date": "1892",
+  "credit": "Camille Pissarro. Haymaking at \u00c9ragny, 1892. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/87000",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "437302",
+  "crop": [
+   115,
+   115,
+   347
+  ],
+  "title": "Barges at Pontoise",
+  "artist": "Camille Pissarro",
+  "date": "1876",
+  "credit": "Camille Pissarro. Barges at Pontoise, 1876. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437302",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "437439",
+  "crop": [
+   0,
+   0,
+   522
+  ],
+  "title": "A Young Girl with Daisies",
+  "artist": "Auguste Renoir",
+  "date": "1889",
+  "credit": "Auguste Renoir. A Young Girl with Daisies, 1889. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437439",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "cma",
+  "id": "92480",
+  "crop": [
+   0,
+   0,
+   475
+  ],
+  "title": "Seascape with Open Sky",
+  "artist": "Eug\u00e8ne Boudin",
+  "date": "1860",
+  "credit": "Eug\u00e8ne Boudin. Seascape with Open Sky, 1860. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.116",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "94398",
+  "crop": [
+   304,
+   152,
+   457
+  ],
+  "title": "Singers on the Stage",
+  "artist": "Hilaire Germain Edgar Degas",
+  "date": "1877/79",
+  "credit": "Hilaire Germain Edgar Degas. Singers on the Stage, 1877/79. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/94398",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "16549",
+  "crop": [
+   0,
+   0,
+   471
+  ],
+  "title": "Apples and Grapes",
+  "artist": "Claude Monet",
+  "date": "1880",
+  "credit": "Claude Monet. Apples and Grapes, 1880. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16549",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "146096",
+  "crop": [
+   0,
+   0,
+   658
+  ],
+  "title": "Children Playing Ball",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "1900",
+  "credit": "Pierre-Auguste Renoir. Children Playing Ball, 1900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1971.284",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "459098",
+  "crop": [
+   0,
+   0,
+   424
+  ],
+  "title": "View of Saint-Val\u00e9ry-sur-Somme",
+  "artist": "Edgar Degas",
+  "date": "1896\u201398",
+  "credit": "Edgar Degas. View of Saint-Val\u00e9ry-sur-Somme, 1896\u201398. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459098",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "26650",
+  "crop": [
+   0,
+   0,
+   590
+  ],
+  "title": "On a Balcony",
+  "artist": "Mary Cassatt",
+  "date": "1878\u201379",
+  "credit": "Mary Cassatt. On a Balcony, 1878\u201379. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/26650",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "81561",
+  "crop": [
+   0,
+   0,
+   572
+  ],
+  "title": "Street in Moret",
+  "artist": "Alfred Sisley",
+  "date": "c. 1890",
+  "credit": "Alfred Sisley. Street in Moret, c. 1890. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/81561",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "459113",
+  "crop": [
+   116,
+   116,
+   350
+  ],
+  "title": "Versailles",
+  "artist": "Auguste Renoir",
+  "date": "1900\u20131905",
+  "credit": "Auguste Renoir. Versailles, 1900\u20131905. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459113",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "87088",
+  "crop": [
+   175,
+   175,
+   525
+  ],
+  "title": "Water Lily Pond",
+  "artist": "Claude Monet",
+  "date": "1900",
+  "credit": "Claude Monet. Water Lily Pond, 1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/87088",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "81557",
+  "crop": [
+   0,
+   0,
+   664
+  ],
+  "title": "Seascape",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "1879",
+  "credit": "Pierre-Auguste Renoir. Seascape, 1879. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/81557",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "16502",
+  "crop": [
+   0,
+   157,
+   473
+  ],
+  "title": "Mill of Pont Maupuit",
+  "artist": "Jean Baptiste Armand Guillaumin",
+  "date": "c. 1900",
+  "credit": "Jean Baptiste Armand Guillaumin. Mill of Pont Maupuit, c. 1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16502",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "438815",
+  "crop": [
+   0,
+   0,
+   341
+  ],
+  "title": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848\u20131904) and Her Children, Georgette-Berthe (1872\u20131945) and Paul-Emile-Charles (1875\u20131895)",
+  "artist": "Auguste Renoir",
+  "date": "1878",
+  "credit": "Auguste Renoir. Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848\u20131904) and Her Children, Georgette-Berthe (1872\u20131945) and Paul-Emile-Charles (1875\u20131895), 1878. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/438815",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "20545",
+  "crop": [
+   157,
+   157,
+   472
+  ],
+  "title": "Rocks at Port-Goulphar, Belle-\u00cele",
+  "artist": "Claude Monet",
+  "date": "1886",
+  "credit": "Claude Monet. Rocks at Port-Goulphar, Belle-\u00cele, 1886. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/20545",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "437301",
+  "crop": [
+   0,
+   116,
+   349
+  ],
+  "title": "The Public Garden at Pontoise",
+  "artist": "Camille Pissarro",
+  "date": "1874",
+  "credit": "Camille Pissarro. The Public Garden at Pontoise, 1874. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437301",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "437300",
+  "crop": [
+   102,
+   0,
+   308
+  ],
+  "title": "A Cowherd at Valhermeil, Auvers-sur-Oise",
+  "artist": "Camille Pissarro",
+  "date": "1874",
+  "credit": "Camille Pissarro. A Cowherd at Valhermeil, Auvers-sur-Oise, 1874. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437300",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "437433",
+  "crop": [
+   117,
+   117,
+   352
+  ],
+  "title": "The Farm at Les Collettes, Cagnes",
+  "artist": "Auguste Renoir",
+  "date": "1908\u201314",
+  "credit": "Auguste Renoir. The Farm at Les Collettes, Cagnes, 1908\u201314. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437433",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "13520",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Afternoon Tea Party",
+  "artist": "Mary Cassatt",
+  "date": "1890\u201391",
+  "credit": "Mary Cassatt. Afternoon Tea Party, 1890\u201391. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/13520",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "96559",
+  "crop": [
+   156,
+   156,
+   470
+  ],
+  "title": "A Turn in the Road",
+  "artist": "Alfred Sisley",
+  "date": "1873",
+  "credit": "Alfred Sisley. A Turn in the Road, 1873. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/96559",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "142394",
+  "crop": [
+   253,
+   0,
+   759
+  ],
+  "title": "The Coast at Trouville",
+  "artist": "Eug\u00e8ne Boudin",
+  "date": "c. 1865\u20131900",
+  "credit": "Eug\u00e8ne Boudin. The Coast at Trouville, c. 1865\u20131900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1966.208",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "met",
+  "id": "459108",
+  "crop": [
+   0,
+   0,
+   348
+  ],
+  "title": "The Harvest, Pontoise (La R\u00e9colte, Pontoise)",
+  "artist": "Camille Pissarro",
+  "date": "1881",
+  "credit": "Camille Pissarro. The Harvest, Pontoise (La R\u00e9colte, Pontoise), 1881. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459108",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "met",
+  "id": "437684",
+  "crop": [
+   0,
+   0,
+   489
+  ],
+  "title": "The Road from Moret to Saint-Mamm\u00e8s",
+  "artist": "Alfred Sisley",
+  "date": "1883\u201385",
+  "credit": "Alfred Sisley. The Road from Moret to Saint-Mamm\u00e8s, 1883\u201385. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437684",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "53058",
+  "crop": [
+   198,
+   0,
+   595
+  ],
+  "title": "For\u00eat de Compi\u00e8gne",
+  "artist": "Berthe Morisot",
+  "date": "1885",
+  "credit": "Berthe Morisot. For\u00eat de Compi\u00e8gne, 1885. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/53058",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "met",
+  "id": "437428",
+  "title": "Still Life with Peaches and Grapes",
+  "artist": "Auguste Renoir",
+  "date": "1881",
+  "credit": "Auguste Renoir. Still Life with Peaches and Grapes, 1881. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437428",
+  "crop": [
+   738,
+   492,
+   740
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "58576",
+  "title": "Twilight with Haystacks",
+  "artist": "Camille Pissarro",
+  "date": "1879",
+  "credit": "Camille Pissarro. Twilight with Haystacks, 1879. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/58576",
+  "crop": [
+   0,
+   935,
+   561
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "437317",
+  "title": "Still Life with Apples and Pitcher",
+  "artist": "Camille Pissarro",
+  "date": "1872",
+  "credit": "Camille Pissarro. Still Life with Apples and Pitcher, 1872. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437317",
+  "crop": [
+   738,
+   1230,
+   739
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "16549",
+  "title": "Apples and Grapes",
+  "artist": "Claude Monet",
+  "date": "1880",
+  "credit": "Claude Monet. Apples and Grapes, 1880. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16549",
+  "crop": [
+   470,
+   470,
+   706
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "146096",
+  "title": "Children Playing Ball",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "1900",
+  "credit": "Pierre-Auguste Renoir. Children Playing Ball, 1900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1971.284",
+  "crop": [
+   759,
+   759,
+   760
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "437302",
+  "title": "Barges at Pontoise",
+  "artist": "Camille Pissarro",
+  "date": "1876",
+  "credit": "Camille Pissarro. Barges at Pontoise, 1876. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437302",
+  "crop": [
+   1220,
+   976,
+   733
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "13520",
+  "title": "Afternoon Tea Party",
+  "artist": "Mary Cassatt",
+  "date": "1890\u201391",
+  "credit": "Mary Cassatt. Afternoon Tea Party, 1890\u201391. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/13520",
+  "crop": [
+   414,
+   414,
+   622
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "459108",
+  "title": "The Harvest, Pontoise (La R\u00e9colte, Pontoise)",
+  "artist": "Camille Pissarro",
+  "date": "1881",
+  "credit": "Camille Pissarro. The Harvest, Pontoise (La R\u00e9colte, Pontoise), 1881. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459108",
+  "crop": [
+   0,
+   0,
+   734
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "437434",
+  "title": "In the Meadow",
+  "artist": "Auguste Renoir",
+  "date": "1888\u201392",
+  "credit": "Auguste Renoir. In the Meadow, 1888\u201392. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437434",
+  "crop": [
+   717,
+   1673,
+   719
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "14620",
+  "title": "Cliff Walk at Pourville",
+  "artist": "Claude Monet",
+  "date": "1882",
+  "credit": "Claude Monet. Cliff Walk at Pourville, 1882. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/14620",
+  "crop": [
+   1645,
+   705,
+   707
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "437300",
+  "title": "A Cowherd at Valhermeil, Auvers-sur-Oise",
+  "artist": "Camille Pissarro",
+  "date": "1874",
+  "credit": "Camille Pissarro. A Cowherd at Valhermeil, Auvers-sur-Oise, 1874. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437300",
+  "crop": [
+   1424,
+   356,
+   535
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "437299",
+  "title": "Jalais Hill, Pontoise",
+  "artist": "Camille Pissarro",
+  "date": "1867",
+  "credit": "Camille Pissarro. Jalais Hill, Pontoise, 1867. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437299",
+  "crop": [
+   672,
+   1120,
+   674
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "437684",
+  "title": "The Road from Moret to Saint-Mamm\u00e8s",
+  "artist": "Alfred Sisley",
+  "date": "1883\u201385",
+  "credit": "Alfred Sisley. The Road from Moret to Saint-Mamm\u00e8s, 1883\u201385. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437684",
+  "crop": [
+   240,
+   960,
+   721
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "437314",
+  "title": "The Garden of the Tuileries on a Winter Afternoon",
+  "artist": "Camille Pissarro",
+  "date": "1899",
+  "credit": "Camille Pissarro. The Garden of the Tuileries on a Winter Afternoon, 1899. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437314",
+  "crop": [
+   1264,
+   948,
+   949
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "16502",
+  "title": "Mill of Pont Maupuit",
+  "artist": "Jean Baptiste Armand Guillaumin",
+  "date": "c. 1900",
+  "credit": "Jean Baptiste Armand Guillaumin. Mill of Pont Maupuit, c. 1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16502",
+  "crop": [
+   472,
+   708,
+   709
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "437433",
+  "title": "The Farm at Les Collettes, Cagnes",
+  "artist": "Auguste Renoir",
+  "date": "1908\u201314",
+  "credit": "Auguste Renoir. The Farm at Les Collettes, Cagnes, 1908\u201314. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437433",
+  "crop": [
+   741,
+   1235,
+   742
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "81557",
+  "title": "Seascape",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "1879",
+  "credit": "Pierre-Auguste Renoir. Seascape, 1879. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/81557",
+  "crop": [
+   423,
+   423,
+   1270
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "87088",
+  "title": "Water Lily Pond",
+  "artist": "Claude Monet",
+  "date": "1900",
+  "credit": "Claude Monet. Water Lily Pond, 1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/87088",
+  "crop": [
+   786,
+   1310,
+   786
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "94398",
+  "title": "Singers on the Stage",
+  "artist": "Hilaire Germain Edgar Degas",
+  "date": "1877/79",
+  "credit": "Hilaire Germain Edgar Degas. Singers on the Stage, 1877/79. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/94398",
+  "crop": [
+   1824,
+   684,
+   685
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "87000",
+  "title": "Haymaking at \u00c9ragny",
+  "artist": "Camille Pissarro",
+  "date": "1892",
+  "credit": "Camille Pissarro. Haymaking at \u00c9ragny, 1892. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/87000",
+  "crop": [
+   1888,
+   1180,
+   708
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "16633",
+  "title": "The Seine at Port-Marly, Piles of Sand",
+  "artist": "Alfred Sisley",
+  "date": "1875",
+  "credit": "Alfred Sisley. The Seine at Port-Marly, Piles of Sand, 1875. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16633",
+  "crop": [
+   1420,
+   852,
+   853
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "81561",
+  "title": "Street in Moret",
+  "artist": "Alfred Sisley",
+  "date": "c. 1890",
+  "credit": "Alfred Sisley. Street in Moret, c. 1890. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/81561",
+  "crop": [
+   1175,
+   940,
+   705
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "81540",
+  "title": "The Departure of the Boats, \u00c9tretat",
+  "artist": "Claude Monet",
+  "date": "1885",
+  "credit": "Claude Monet. The Departure of the Boats, \u00c9tretat, 1885. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/81540",
+  "crop": [
+   1392,
+   464,
+   697
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "459098",
+  "title": "View of Saint-Val\u00e9ry-sur-Somme",
+  "artist": "Edgar Degas",
+  "date": "1896\u201398",
+  "credit": "Edgar Degas. View of Saint-Val\u00e9ry-sur-Somme, 1896\u201398. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459098",
+  "crop": [
+   1225,
+   490,
+   736
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "92480",
+  "title": "Seascape with Open Sky",
+  "artist": "Eug\u00e8ne Boudin",
+  "date": "1860",
+  "credit": "Eug\u00e8ne Boudin. Seascape with Open Sky, 1860. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.116",
+  "crop": [
+   0,
+   0,
+   1215
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "37741",
+  "title": "Watering Place at Marly",
+  "artist": "Alfred Sisley",
+  "date": "1875",
+  "credit": "Alfred Sisley. Watering Place at Marly, 1875. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/37741",
+  "crop": [
+   1854,
+   1030,
+   618
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "26650",
+  "title": "On a Balcony",
+  "artist": "Mary Cassatt",
+  "date": "1878\u201379",
+  "credit": "Mary Cassatt. On a Balcony, 1878\u201379. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/26650",
+  "crop": [
+   918,
+   0,
+   918
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "53058",
+  "title": "For\u00eat de Compi\u00e8gne",
+  "artist": "Berthe Morisot",
+  "date": "1885",
+  "credit": "Berthe Morisot. For\u00eat de Compi\u00e8gne, 1885. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/53058",
+  "crop": [
+   1324,
+   331,
+   993
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "437439",
+  "title": "A Young Girl with Daisies",
+  "artist": "Auguste Renoir",
+  "date": "1889",
+  "credit": "Auguste Renoir. A Young Girl with Daisies, 1889. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437439",
+  "crop": [
+   0,
+   898,
+   1347
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "96559",
+  "title": "A Turn in the Road",
+  "artist": "Alfred Sisley",
+  "date": "1873",
+  "credit": "Alfred Sisley. A Turn in the Road, 1873. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/96559",
+  "crop": [
+   468,
+   936,
+   704
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "438815",
+  "title": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848\u20131904) and Her Children, Georgette-Berthe (1872\u20131945) and Paul-Emile-Charles (1875\u20131895)",
+  "artist": "Auguste Renoir",
+  "date": "1878",
+  "credit": "Auguste Renoir. Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848\u20131904) and Her Children, Georgette-Berthe (1872\u20131945) and Paul-Emile-Charles (1875\u20131895), 1878. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/438815",
+  "crop": [
+   239,
+   717,
+   719
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "20545",
+  "title": "Rocks at Port-Goulphar, Belle-\u00cele",
+  "artist": "Claude Monet",
+  "date": "1886",
+  "credit": "Claude Monet. Rocks at Port-Goulphar, Belle-\u00cele, 1886. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/20545",
+  "crop": [
+   1175,
+   1175,
+   707
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "142394",
+  "title": "The Coast at Trouville",
+  "artist": "Eug\u00e8ne Boudin",
+  "date": "c. 1865\u20131900",
+  "credit": "Eug\u00e8ne Boudin. The Coast at Trouville, c. 1865\u20131900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1966.208",
+  "crop": [
+   1495,
+   897,
+   897
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "437301",
+  "title": "The Public Garden at Pontoise",
+  "artist": "Camille Pissarro",
+  "date": "1874",
+  "credit": "Camille Pissarro. The Public Garden at Pontoise, 1874. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437301",
+  "crop": [
+   735,
+   490,
+   736
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ }
+]
