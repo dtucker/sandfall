@@ -27,11 +27,10 @@ final class SaveStoreTests: XCTestCase {
         let cloud = MemoryCloud()
         let store = SaveStore(defaults: defaults, cloud: cloud)
         let p = store.progress
-        XCTAssertEqual(p.stars(of: 0), 3)
-        XCTAssertEqual(p.stars(of: 4), 2)
-        XCTAssertEqual(p.stars(of: 74), 1, "layout 2 L33 is world 2's level 3 today (71 + 3)")
-        XCTAssertEqual(p.level, 4)
-        XCTAssertTrue(p.isOpen(5))
+        // a save from before the museum pictures starts over (content 2, Dan 2026-12-14) and keeps its settings
+        XCTAssertEqual(p.stars(of: 0), 0)
+        XCTAssertEqual(p.stars(of: 74), 0)
+        XCTAssertEqual(p.level, 0)
         XCTAssertTrue(p.hasSeen("belt"))
         XCTAssertFalse(p.flag("sound", default: true))
         XCTAssertEqual(p.save["sandfall-gems"], "12", "legacy keys are kept")
@@ -47,14 +46,15 @@ final class SaveStoreTests: XCTestCase {
         // a new phone: nothing local, the wrapper app's iCloud copy is there
         let cloud = MemoryCloud([SaveStore.key: Self.wrapperSave])
         let store = SaveStore(defaults: defaults, cloud: cloud)
-        XCTAssertEqual(store.progress.stars(of: 3), 3)
+        XCTAssertEqual(store.progress.stars(of: 3), 0, "from before the museum pictures: starts over")
+        XCTAssertTrue(store.progress.hasSeen("belt"))
         XCTAssertEqual(defaults.dictionary(forKey: SaveStore.key) as? [String: String], store.progress.save)
     }
 
     func testTwoDevicesMergeWithoutLosingAnything() {
-        defaults.set(["sandfall-stars": "{\"L0\":1,\"L1\":1}", "sandfall-layout": "3", "sandfall-order": "[0]",
+        defaults.set(["sandfall-content": String(GameProgress.contentVersion), "sandfall-stars": "{\"L0\":1,\"L1\":1}", "sandfall-layout": "3", "sandfall-order": "[0]",
                       "sandfall-savedAt": "500"], forKey: SaveStore.key)
-        let cloud = MemoryCloud([SaveStore.key: ["sandfall-stars": "{\"L0\":3,\"L2\":1}", "sandfall-layout": "3",
+        let cloud = MemoryCloud([SaveStore.key: ["sandfall-content": String(GameProgress.contentVersion), "sandfall-stars": "{\"L0\":3,\"L2\":1}", "sandfall-layout": "3",
                                                  "sandfall-order": "[0,7]", "sandfall-savedAt": "900"]])
         let store = SaveStore(defaults: defaults, cloud: cloud)
         XCTAssertEqual([0, 1, 2].map(store.progress.stars(of:)), [3, 1, 1])
@@ -87,6 +87,7 @@ final class SaveStoreTests: XCTestCase {
     }
 
     func testLooseKeysFromDevelopmentBuildsAreFoldedIn() {
+        defaults.set(String(GameProgress.contentVersion), forKey: "sandfall-content")
         defaults.set("12", forKey: "sandfall-level")
         defaults.set("0", forKey: "sandfall-haptics")
         defaults.set("{\"slide\":true}", forKey: "sandfall-seen")

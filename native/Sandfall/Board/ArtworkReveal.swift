@@ -39,7 +39,6 @@ struct ArtworkReveal: View {
             .accessibilityHint("Tap to start")
             .accessibilityIdentifier("reveal")
             .task {
-                Self.seen.insert(level)
                 withAnimation(.easeOut(duration: 0.35)) { shown = true }
                 try? await Task.sleep(for: .seconds(Self.hold))
                 guard phase == 0 else { return }
@@ -58,6 +57,7 @@ struct ArtworkReveal: View {
     static let hold = 1.6
     /// Debug `-noreveal` (and `-notips`, the App Store screenshots): straight to the sand.
     static let off = SandfallApp.args.contains("-noreveal") || SandfallApp.args.contains("-notips")
+    /// Levels played in this launch (a move made): no artwork when they restart.
     nonisolated(unsafe) static var seen = Set<Int>()
     /// Whether this level should open with its artwork.
     static func wanted(_ level: Int, still: Bool) -> Bool { !still && !off && !seen.contains(level) && image(level) != nil }

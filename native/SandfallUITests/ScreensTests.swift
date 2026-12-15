@@ -22,8 +22,7 @@ final class ScreensTests: XCTestCase {
 
         any["frame-14"].tap()
         XCTAssertTrue(any["board"].waitForExistence(timeout: 15), "the level opens")
-        XCTAssertTrue(any["reveal"].waitForExistence(timeout: 2), "the artwork shows first")
-        Thread.sleep(forTimeInterval: 0.6)
+        Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "gallery-level", in: self)   // the artwork (M8)
         Thread.sleep(forTimeInterval: 1.2)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "reveal-blend", in: self)

@@ -424,6 +424,7 @@ struct BonusBoardView: View {
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
             .onAppear { if reveal == nil { reveal = ArtworkReveal.wanted(motion.n, still: still) } }
+            .onChange(of: motion.status.moved) { _, m in if m { ArtworkReveal.seen.insert(motion.n) } }
             .position(x: geo.size.width / 2, y: (geo.size.height - tools) / 2)
             .onAppear { if !still { Motion.shared.start { [weak motion] deg in motion?.sensorLean = Motion.lean(degrees: deg) } } }
             .onDisappear { Motion.shared.stop() }

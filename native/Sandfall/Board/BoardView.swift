@@ -40,6 +40,7 @@ struct BoardView: View {
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
             .onAppear { if reveal == nil { reveal = ArtworkReveal.wanted(motion.board.level.n, still: still) } }
+            .onChange(of: motion.status.moved) { _, m in if m { ArtworkReveal.seen.insert(motion.board.level.n) } }
             // a trackpad or mouse pointer outlines what a click would move (N15)
             .onContinuousHover(coordinateSpace: .local) { phase in
                 switch phase {
