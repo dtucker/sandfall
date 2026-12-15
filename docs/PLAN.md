@@ -43,13 +43,13 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N18 | TestFlight beta | 4 Launch | Done (2026-12-07: build 1.0 (1) installed from TestFlight) | Archive + upload in Xcode, invite testers | $5-10 |
 | N19 | Beta fixes + polish pass 2 | 4 Launch | In progress | Forward tester feedback | $15-30 |
 | N20 | Release + pitch | 4 Launch | Not started | Submit for review, send the pitch emails | $5-10 |
-| M1 | Museum art: sourcing + conversion tools; pilot world (Pointillism) | 5 Museum art | In progress | Review the pilot sheet, play it | $20-40 |
+| M1 | Museum art: sourcing + conversion tools; pilot world (Pointillism) | 5 Museum art | Done (36 worlds x 71 picks in art/museum/picks; see LOG 2026-12-15) | Review the pilot sheet, play it | $20-40 |
 | M1b | Worlds of any size (12+ levels each, more worlds): web lab, native engine, progress, gallery, Game Center | 5 Museum art | Done (in code, every world 71; app CI: build + all unit and screen tests pass) | Decide what happens to TestFlight progress | $25-50 |
-| M2 | Museum art: worlds batch 1 (Japanese worlds: Ukiyo-e landscapes, birds and flowers, surimono, Rinpa, stencils, Japonisme) | 5 Museum art | In progress (picks done; Rinpa and stencils dropped) | Review sheets | $25-50 |
-| M3 | Museum art: worlds batch 2 (ancient + medieval: Egypt, Greek vases, mosaics, manuscripts, bestiaries, stained glass, tapestry) | 5 Museum art | Not started | Review sheets | $25-50 |
-| M4 | Museum art: worlds batch 3 (Islamic tiles, Persian, Indian, blue-and-white, Andean, Chinese New Year prints) | 5 Museum art | Not started | Review sheets | $25-50 |
-| M5 | Museum art: worlds batch 4 (folk art, samplers, fraktur, picture books, natural history, Victorian, Arts and Crafts) | 5 Museum art | Not started | Review sheets | $25-50 |
-| M6 | Museum art: worlds batch 5 (posters and modern: Post-Impressionism, Art Nouveau, Belle Epoque, Vienna Secession, Plakatstil, Expressionist woodcut, Art Deco, Constructivism, WPA) | 5 Museum art | Not started | Review sheets | $25-50 |
+| M2 | Museum art: worlds batch 1 (Japanese worlds: Ukiyo-e landscapes, birds and flowers, surimono, Rinpa, stencils, Japonisme) | 5 Museum art | Done (36 worlds x 71 picks in art/museum/picks; see LOG 2026-12-15) | Review sheets | $25-50 |
+| M3 | Museum art: worlds batch 2 (ancient + medieval: Egypt, Greek vases, mosaics, manuscripts, bestiaries, stained glass, tapestry) | 5 Museum art | Done (36 worlds x 71 picks in art/museum/picks; see LOG 2026-12-15) | Review sheets | $25-50 |
+| M4 | Museum art: worlds batch 3 (Islamic tiles, Persian, Indian, blue-and-white, Andean, Chinese New Year prints) | 5 Museum art | Done (36 worlds x 71 picks in art/museum/picks; see LOG 2026-12-15) | Review sheets | $25-50 |
+| M5 | Museum art: worlds batch 4 (folk art, samplers, fraktur, picture books, natural history, Victorian, Arts and Crafts) | 5 Museum art | Done (36 worlds x 71 picks in art/museum/picks; see LOG 2026-12-15) | Review sheets | $25-50 |
+| M6 | Museum art: worlds batch 5 (posters and modern: Post-Impressionism, Art Nouveau, Belle Epoque, Vienna Secession, Plakatstil, Expressionist woodcut, Art Deco, Constructivism, WPA) | 5 Museum art | Done (36 worlds x 71 picks in art/museum/picks; see LOG 2026-12-15) | Review sheets | $25-50 |
 | M7 | World looks: names, order (Pointillism first), colours, fonts, posters for the new movements; Bauhaus menus | 5 Museum art | Not started | Approve the new looks (pictures first) | $20-40 |
 | M8 | Puzzles re-checked for every new picture, artwork reveal + credits, native export, TestFlight build | 5 Museum art | Not started | Play the new build | $15-30 |
 

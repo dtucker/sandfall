@@ -1133,3 +1133,11 @@ Open / next:
 - 5 spots open. Spares on hand: Ukiyo-e views (69), Ukiyo-e roads (40), Japonisme (30), surimono (27).
   Options with depth: a second Impressionism world (190 candidates), Chinese court textiles (robes, rank badges),
   a third Ukiyo-e world. Asked Dan.
+- Dan's picks for the last spots (Dec 15): second Impressionism, Chinese court textiles. Claude filled the other
+  three: quilts II (quilts + Navajo blankets), carpets (Persia, Caucasus, Turkmen), Indian chintz and textiles.
+- ALL 36 WORLDS AT 71 = 2,556 pictures (art/museum/picks/*.json + .png; overview.jpg, overview-new5.jpg).
+  M1-M6 done. Weakest: folk art, tapestry, Hudson River School (browner). Spares: Ukiyo-e views/roads, Japonisme,
+  surimono.
+- NEXT: M7 world looks (names, order with Pointillism first, posters/fonts per movement; needs Dan's approval with
+  pictures), then M8: pack picks into art/hi_all.json.gz, finish.sh, quality bots + level re-rolls, export,
+  golden fixtures, contentVersion 2, artwork reveal + credits, CI, TestFlight build.
