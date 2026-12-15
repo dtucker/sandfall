@@ -14,7 +14,7 @@ settings:
   base:
     SWIFT_VERSION: "6.0"
     MARKETING_VERSION: "1.0"  # the first App Store version (the wrapper app never shipped)
-    CURRENT_PROJECT_VERSION: "1"
+    CURRENT_PROJECT_VERSION: "2"
     CODE_SIGN_STYLE: Automatic
     DEVELOPMENT_TEAM: 3P957J84L7  # Dan's paid Apple Developer Program team (individual; active 2026-12-04, same ID as his old Personal Team)
     ENABLE_USER_SCRIPT_SANDBOXING: YES
