@@ -1126,3 +1126,10 @@ Open / next:
 - Finish the last 7 worlds, then show Dan the 36-world line-up with one contact sheet each.
 - Folk art and tapestry are the weakest worlds; revisit if a better source turns up.
 - Then M7 (world looks) and M8 (integration + artwork reveal).
+- Later Dec 15: Nabis, Impressionism (bathers/nudes left out), Hudson River School (32 + close-ups; browner, mid
+  quality) at 71. 31 worlds at 71 (overview: art/museum/overview.jpg).
+- Dropped: Art Deco (6 public-domain works), Fauvism (6), Dutch still life (45, dark), Chinese painting (the pool
+  is mostly other cultures; ink on silk converts poorly; a Chinese court textiles world needs its own search).
+- 5 spots open. Spares on hand: Ukiyo-e views (69), Ukiyo-e roads (40), Japonisme (30), surimono (27).
+  Options with depth: a second Impressionism world (190 candidates), Chinese court textiles (robes, rank badges),
+  a third Ukiyo-e world. Asked Dan.

@@ -6,7 +6,9 @@ session's closing message (Dan asked for this on 2026-12-02). Tick items off her
 | Item | Why it matters | What to do | Since |
 | --- | --- | --- | --- |
 | Support email for the App Store pages | Needed before any App Store submission; Settings' Send feedback row (N16b, built) appears once it's set | Tell Claude which address to use (replaces `YOUR-EMAIL-HERE` in `ios-wrapper/site/`; also where in-app Send feedback goes, N16b) | 2026-11-30 |
-| Review the 36-world sheets | N12's last check: every world's title, gallery and win in the native app | Look over the four "Sandfall worlds" images from the N12 message; name any world that looks off | 2026-12-03 |
+| Pick the last 5 museum worlds | 31 of 36 worlds are done at 71 pictures; 5 spots open | Choose from: second Impressionism, Chinese court textiles, a third Ukiyo-e world, Japonisme, surimono (see art/museum/overview.jpg) | 2026-12-15 |
+| TestFlight feedback screenshots | App Store Connect sign-in hit Apple's account unlock page | Send the screenshots here, or open them in Xcode Organizer, Feedback | 2026-12-10 |
+| Price, store screenshot style, home for support/privacy pages | Needed before App Store submission; Netlify is gone | Tell Claude the price, captions or plain screenshots, and where the two pages should live | 2026-12-14 |
 | Share a keepsake video, then add the widget | N14's device checks: the video plays in Messages and saves to Photos; the Home Screen widget shows the latest picture | Finish any level, tap the share button on the win card, send it to yourself and tap Save Video. The widget needs the paid account (App Group), so add it after the Team ID change: long-press the Home Screen, +, Sandfall | 2026-12-03 |
 | Try it on an iPad (optional) | N15's last check: the bigger board, landscape, ⌘ shortcuts (⌘Z ⌘P ⌘R ⌘G ⌘↩) and the pointer outline on jars | If he has an iPad: run from Xcode with the iPad selected, hold ⌘ to see the shortcuts | 2026-12-04 |
 
