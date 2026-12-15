@@ -39,7 +39,7 @@ final class UndoTests: XCTestCase {
                 }
             }
         }
-        XCTAssertEqual(fx.levels.count, 168)
+        XCTAssertEqual(fx.levels.count, 183)
         XCTAssertTrue(misses.isEmpty, "\(misses.count) differ; first: \(misses.prefix(5).joined(separator: "\n"))")
     }
 
