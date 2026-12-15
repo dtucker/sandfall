@@ -37,6 +37,7 @@ struct ArtworkReveal: View {
             .accessibilityElement(children: .combine)
             .accessibilityLabel(Self.credit(level).map { "\($0.title). \($0.line)" } ?? "Artwork")
             .accessibilityHint("Tap to start")
+            .accessibilityIdentifier("reveal")
             .task {
                 Self.seen.insert(level)
                 withAnimation(.easeOut(duration: 0.35)) { shown = true }

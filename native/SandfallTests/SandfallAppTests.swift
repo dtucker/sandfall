@@ -162,3 +162,16 @@ final class LevelScreenLogicTests: XCTestCase {
         XCTAssertGreaterThan(m.board.ticks, 100)
     }
 }
+
+
+/// M8: every level has its artwork and credit for the reveal.
+@MainActor
+final class ArtworkRevealTests: XCTestCase {
+    func testEveryLevelHasItsArtwork() {
+        for n in [0, 14, 70, 71, 1000, 2555] {
+            XCTAssertNotNil(ArtworkReveal.image(n), "artwork \(n) (\(ArtworkReveal.key(n)))")
+            XCTAssertNotNil(ArtworkReveal.credit(n), "credit \(n)")
+        }
+        XCTAssertTrue(ArtworkReveal.wanted(14, still: false), "level 14 opens with its artwork")
+    }
+}
