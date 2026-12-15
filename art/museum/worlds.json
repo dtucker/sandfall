@@ -2695,5 +2695,199 @@
     }
    ]
   ]
+ },
+ "nabis": {
+  "movement": "Post-Impressionism II: the Nabis",
+  "years": [
+   1886,
+   1915
+  ],
+  "artists": [
+   "Vuillard",
+   "Bonnard",
+   "Denis",
+   "Vallotton",
+   "rusier",
+   "Ranson",
+   "Roussel",
+   "Rivi",
+   "Bernard",
+   "Lacombe",
+   "Anquetin"
+  ],
+  "must": "",
+  "skip_kinds": [
+   "photograph",
+   "drawing",
+   "book"
+  ],
+  "per_query": 120,
+  "queries": [
+   [
+    "aic",
+    "Vuillard",
+    {}
+   ],
+   [
+    "met",
+    "Vuillard",
+    {}
+   ],
+   [
+    "cma",
+    "Vuillard",
+    {}
+   ],
+   [
+    "aic",
+    "Bonnard",
+    {}
+   ],
+   [
+    "met",
+    "Bonnard",
+    {}
+   ],
+   [
+    "cma",
+    "Bonnard",
+    {}
+   ],
+   [
+    "aic",
+    "Maurice Denis",
+    {}
+   ],
+   [
+    "met",
+    "Maurice Denis",
+    {}
+   ],
+   [
+    "cma",
+    "Maurice Denis",
+    {}
+   ],
+   [
+    "aic",
+    "Vallotton",
+    {}
+   ],
+   [
+    "met",
+    "Vallotton",
+    {}
+   ],
+   [
+    "cma",
+    "Vallotton",
+    {}
+   ],
+   [
+    "aic",
+    "S\u00e9rusier",
+    {}
+   ],
+   [
+    "met",
+    "S\u00e9rusier",
+    {}
+   ],
+   [
+    "cma",
+    "S\u00e9rusier",
+    {}
+   ],
+   [
+    "aic",
+    "Ranson",
+    {}
+   ],
+   [
+    "met",
+    "Ranson",
+    {}
+   ],
+   [
+    "cma",
+    "Ranson",
+    {}
+   ],
+   [
+    "aic",
+    "Ker-Xavier Roussel",
+    {}
+   ],
+   [
+    "met",
+    "Ker-Xavier Roussel",
+    {}
+   ],
+   [
+    "cma",
+    "Ker-Xavier Roussel",
+    {}
+   ],
+   [
+    "aic",
+    "Henri Rivi\u00e8re",
+    {}
+   ],
+   [
+    "met",
+    "Henri Rivi\u00e8re",
+    {}
+   ],
+   [
+    "cma",
+    "Henri Rivi\u00e8re",
+    {}
+   ],
+   [
+    "aic",
+    "\u00c9mile Bernard",
+    {}
+   ],
+   [
+    "met",
+    "\u00c9mile Bernard",
+    {}
+   ],
+   [
+    "cma",
+    "\u00c9mile Bernard",
+    {}
+   ],
+   [
+    "aic",
+    "Lacombe",
+    {}
+   ],
+   [
+    "met",
+    "Lacombe",
+    {}
+   ],
+   [
+    "cma",
+    "Lacombe",
+    {}
+   ],
+   [
+    "aic",
+    "Anquetin",
+    {}
+   ],
+   [
+    "met",
+    "Anquetin",
+    {}
+   ],
+   [
+    "cma",
+    "Anquetin",
+    {}
+   ]
+  ]
  }
 }

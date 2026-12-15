@@ -430,5 +430,797 @@
   "page": "https://www.metmuseum.org/art/collection/search/384021",
   "converter": "sandify_hi",
   "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "74713",
+  "title": "Wey",
+  "artist": "William Morris",
+  "date": "Design c. 1883",
+  "credit": "William Morris. Wey, Design c. 1883. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/74713",
+  "crop": [
+   0,
+   780,
+   469
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "39170",
+  "title": "Snakeshead",
+  "artist": "William Morris",
+  "date": "Design 1876, made 1925\u201340",
+  "credit": "William Morris. Snakeshead, Design 1876, made 1925\u201340. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/39170",
+  "crop": [
+   426,
+   852,
+   639
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "37104",
+  "title": "Kennet",
+  "artist": "William Morris",
+  "date": "Design 1883, made 1887",
+  "credit": "William Morris. Kennet, Design 1883, made 1887. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/37104",
+  "crop": [
+   0,
+   816,
+   612
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "179719",
+  "title": "Kennett",
+  "artist": "William Morris",
+  "date": "Design 1883, made 1887",
+  "credit": "William Morris. Kennett, Design 1883, made 1887. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/179719",
+  "crop": [
+   0,
+   772,
+   580
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "229381",
+  "title": "Panel of floral embroidery",
+  "artist": "William Morris",
+  "date": "ca. 1875\u201380",
+  "credit": "William Morris. Panel of floral embroidery, ca. 1875\u201380. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/229381",
+  "crop": [
+   594,
+   1782,
+   596
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "114728",
+  "title": "Violet and Columbine",
+  "artist": "William Morris",
+  "date": "1883",
+  "credit": "William Morris. Violet and Columbine, 1883. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1934.329",
+  "crop": [
+   221,
+   221,
+   664
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "47947",
+  "title": "\"Swan House\" Carpet",
+  "artist": "William Morris",
+  "date": "Design c. 1883, made 1887",
+  "credit": "William Morris. \"Swan House\" Carpet, Design c. 1883, made 1887. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/47947",
+  "crop": [
+   1648,
+   412,
+   620
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "384018",
+  "title": "Marigold",
+  "artist": "William Morris",
+  "date": "1875",
+  "credit": "William Morris. Marigold, 1875. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/384018",
+  "crop": [
+   0,
+   1652,
+   710
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "47661",
+  "title": "Cray",
+  "artist": "William Morris",
+  "date": "Design 1884, made 1884\u20131917",
+  "credit": "William Morris. Cray, Design 1884, made 1884\u20131917. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/47661",
+  "crop": [
+   159,
+   1590,
+   477
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "105102",
+  "title": "Oak",
+  "artist": "William Morris",
+  "date": "Designed 1881",
+  "credit": "William Morris. Oak, Designed 1881. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/105102",
+  "crop": [
+   412,
+   206,
+   618
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "145349",
+  "title": "Florence",
+  "artist": "John Henry Dearle",
+  "date": "Design c. 1890, made 1890\u20131917",
+  "credit": "John Henry Dearle. Florence, Design c. 1890, made 1890\u20131917. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/145349",
+  "crop": [
+   0,
+   1015,
+   435
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "222341",
+  "title": "Honeysuckle",
+  "artist": "William Morris",
+  "date": "design registered 1876, printed 1876\u201377",
+  "credit": "William Morris. Honeysuckle, design registered 1876, printed 1876\u201377. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/222341",
+  "crop": [
+   1315,
+   1315,
+   789
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "222347",
+  "title": "\"Peacock and Dragon\"",
+  "artist": "William Morris",
+  "date": "designed 1878",
+  "credit": "William Morris. \"Peacock and Dragon\", designed 1878. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/222347",
+  "crop": [
+   1631,
+   932,
+   701
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "149052",
+  "title": "Strawberry Thief",
+  "artist": "William Morris",
+  "date": "Design 1883, made 1883\u20131917",
+  "credit": "William Morris. Strawberry Thief, Design 1883, made 1883\u20131917. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/149052",
+  "crop": [
+   129,
+   903,
+   389
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "221483",
+  "title": "\"Flower Garden\"",
+  "artist": "William Morris",
+  "date": "designed 1879",
+  "credit": "William Morris. \"Flower Garden\", designed 1879. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/221483",
+  "crop": [
+   0,
+   1278,
+   640
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "384022",
+  "title": "Willow Bough",
+  "artist": "William Morris",
+  "date": "1887",
+  "credit": "William Morris. Willow Bough, 1887. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/384022",
+  "crop": [
+   0,
+   415,
+   1246
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "365338",
+  "title": "Fruit (or Pomegranate)",
+  "artist": "William Morris",
+  "date": "ca. 1866",
+  "credit": "William Morris. Fruit (or Pomegranate), ca. 1866. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/365338",
+  "crop": [
+   182,
+   182,
+   547
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "45884",
+  "title": "\"Lily\" Carpet",
+  "artist": "William Morris",
+  "date": "Design by 1877, made 1877\u20131940",
+  "credit": "William Morris. \"Lily\" Carpet, Design by 1877, made 1877\u20131940. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/45884",
+  "crop": [
+   388,
+   388,
+   583
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "230012",
+  "title": "Tulip and Lily",
+  "artist": "William Morris",
+  "date": "designed ca. 1875",
+  "credit": "William Morris. Tulip and Lily, designed ca. 1875. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/230012",
+  "crop": [
+   1005,
+   0,
+   604
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "383485",
+  "title": "Jasmine",
+  "artist": "William Morris",
+  "date": "1872",
+  "credit": "William Morris. Jasmine, 1872. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/383485",
+  "crop": [
+   618,
+   1030,
+   618
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "147092",
+  "title": "Textile Fragment",
+  "artist": "William Morris",
+  "date": "c 1900",
+  "credit": "William Morris. Textile Fragment, c 1900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1973.1001",
+  "crop": [
+   0,
+   0,
+   1605
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "102142",
+  "title": "Tulip and Rose",
+  "artist": "William Morris",
+  "date": "Design 1876",
+  "credit": "William Morris. Tulip and Rose, Design 1876. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/102142",
+  "crop": [
+   178,
+   1780,
+   534
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "103911",
+  "title": "Bird",
+  "artist": "William Morris",
+  "date": "Design 1878",
+  "credit": "William Morris. Bird, Design 1878. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/103911",
+  "crop": [
+   948,
+   1422,
+   712
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "74514",
+  "title": "Lotus",
+  "artist": "May Morris",
+  "date": "Design by 1888, made 1888",
+  "credit": "May Morris. Lotus, Design by 1888, made 1888. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/74514",
+  "crop": [
+   248,
+   744,
+   744
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "117034",
+  "title": "Tulip ",
+  "artist": "William Morris",
+  "date": "1875",
+  "credit": "William Morris. Tulip , 1875. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1937.579",
+  "crop": [
+   0,
+   936,
+   703
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "384021",
+  "title": "Larkspur",
+  "artist": "William Morris",
+  "date": "1875",
+  "credit": "William Morris. Larkspur, 1875. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/384021",
+  "crop": [
+   0,
+   1175,
+   706
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "74713",
+  "title": "Wey",
+  "artist": "William Morris",
+  "date": "Design c. 1883",
+  "credit": "William Morris. Wey, Design c. 1883. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/74713",
+  "crop": [
+   0,
+   211,
+   635
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "39170",
+  "title": "Snakeshead",
+  "artist": "William Morris",
+  "date": "Design 1876, made 1925\u201340",
+  "credit": "William Morris. Snakeshead, Design 1876, made 1925\u201340. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/39170",
+  "crop": [
+   1491,
+   0,
+   639
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "179719",
+  "title": "Kennett",
+  "artist": "William Morris",
+  "date": "Design 1883, made 1887",
+  "credit": "William Morris. Kennett, Design 1883, made 1887. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/179719",
+  "crop": [
+   0,
+   0,
+   1057
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "37104",
+  "title": "Kennet",
+  "artist": "William Morris",
+  "date": "Design 1883, made 1887",
+  "credit": "William Morris. Kennet, Design 1883, made 1887. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/37104",
+  "crop": [
+   0,
+   0,
+   1117
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "229381",
+  "title": "Panel of floral embroidery",
+  "artist": "William Morris",
+  "date": "ca. 1875\u201380",
+  "credit": "William Morris. Panel of floral embroidery, ca. 1875\u201380. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/229381",
+  "crop": [
+   990,
+   1386,
+   596
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "47661",
+  "title": "Cray",
+  "artist": "William Morris",
+  "date": "Design 1884, made 1884\u20131917",
+  "credit": "William Morris. Cray, Design 1884, made 1884\u20131917. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/47661",
+  "crop": [
+   159,
+   795,
+   477
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "114728",
+  "title": "Violet and Columbine",
+  "artist": "William Morris",
+  "date": "1883",
+  "credit": "William Morris. Violet and Columbine, 1883. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1934.329",
+  "crop": [
+   1768,
+   221,
+   664
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "384018",
+  "title": "Marigold",
+  "artist": "William Morris",
+  "date": "1875",
+  "credit": "William Morris. Marigold, 1875. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/384018",
+  "crop": [
+   944,
+   708,
+   710
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "47947",
+  "title": "\"Swan House\" Carpet",
+  "artist": "William Morris",
+  "date": "Design c. 1883, made 1887",
+  "credit": "William Morris. \"Swan House\" Carpet, Design c. 1883, made 1887. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/47947",
+  "crop": [
+   824,
+   824,
+   620
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "105102",
+  "title": "Oak",
+  "artist": "William Morris",
+  "date": "Designed 1881",
+  "credit": "William Morris. Oak, Designed 1881. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/105102",
+  "crop": [
+   1030,
+   206,
+   618
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "145349",
+  "title": "Florence",
+  "artist": "John Henry Dearle",
+  "date": "Design c. 1890, made 1890\u20131917",
+  "credit": "John Henry Dearle. Florence, Design c. 1890, made 1890\u20131917. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/145349",
+  "crop": [
+   0,
+   435,
+   435
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "222341",
+  "title": "Honeysuckle",
+  "artist": "William Morris",
+  "date": "design registered 1876, printed 1876\u201377",
+  "credit": "William Morris. Honeysuckle, design registered 1876, printed 1876\u201377. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/222341",
+  "crop": [
+   263,
+   526,
+   789
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "222347",
+  "title": "\"Peacock and Dragon\"",
+  "artist": "William Morris",
+  "date": "designed 1878",
+  "credit": "William Morris. \"Peacock and Dragon\", designed 1878. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/222347",
+  "crop": [
+   466,
+   932,
+   701
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "221483",
+  "title": "\"Flower Garden\"",
+  "artist": "William Morris",
+  "date": "designed 1879",
+  "credit": "William Morris. \"Flower Garden\", designed 1879. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/221483",
+  "crop": [
+   0,
+   639,
+   640
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "384022",
+  "title": "Willow Bough",
+  "artist": "William Morris",
+  "date": "1887",
+  "credit": "William Morris. Willow Bough, 1887. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/384022",
+  "crop": [
+   924,
+   616,
+   924
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "149052",
+  "title": "Strawberry Thief",
+  "artist": "William Morris",
+  "date": "Design 1883, made 1883\u20131917",
+  "credit": "William Morris. Strawberry Thief, Design 1883, made 1883\u20131917. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/149052",
+  "crop": [
+   350,
+   525,
+   527
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "45884",
+  "title": "\"Lily\" Carpet",
+  "artist": "William Morris",
+  "date": "Design by 1877, made 1877\u20131940",
+  "credit": "William Morris. \"Lily\" Carpet, Design by 1877, made 1877\u20131940. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/45884",
+  "crop": [
+   776,
+   970,
+   583
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "365338",
+  "title": "Fruit (or Pomegranate)",
+  "artist": "William Morris",
+  "date": "ca. 1866",
+  "credit": "William Morris. Fruit (or Pomegranate), ca. 1866. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/365338",
+  "crop": [
+   910,
+   182,
+   547
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
  }
 ]

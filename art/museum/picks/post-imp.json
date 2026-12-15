@@ -1,0 +1,834 @@
+[
+ {
+  "src": "met",
+  "id": "459123",
+  "crop": [
+   0,
+   0,
+   425
+  ],
+  "title": "Madame Roulin and Her Baby",
+  "artist": "Vincent van Gogh",
+  "date": "1888",
+  "credit": "Vincent van Gogh. Madame Roulin and Her Baby, 1888. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459123",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "135310",
+  "crop": [
+   0,
+   0,
+   471
+  ],
+  "title": "Two Poplars in the Alpilles near Saint-R\u00e9my",
+  "artist": "Vincent van Gogh",
+  "date": "1889",
+  "credit": "Vincent van Gogh. Two Poplars in the Alpilles near Saint-R\u00e9my, 1889. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1958.32",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "438001",
+  "crop": [
+   222,
+   111,
+   333
+  ],
+  "title": "Two Women",
+  "artist": "Paul Gauguin",
+  "date": "1901 or 1902",
+  "credit": "Paul Gauguin. Two Women, 1901 or 1902. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/438001",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "436449",
+  "crop": [
+   214,
+   0,
+   321
+  ],
+  "title": "The Siesta",
+  "artist": "Paul Gauguin",
+  "date": "ca. 1892\u201394",
+  "credit": "Paul Gauguin. The Siesta, ca. 1892\u201394. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436449",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "79484",
+  "crop": [
+   163,
+   0,
+   489
+  ],
+  "title": "The Nymphs",
+  "artist": "\u00c9mile Bernard",
+  "date": "1890",
+  "credit": "\u00c9mile Bernard. The Nymphs, 1890. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2015.152",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "337826",
+  "crop": [
+   224,
+   112,
+   336
+  ],
+  "title": "Washerwomen, from the \"Volpini Suite: Dessins lithographiques\"",
+  "artist": "Paul Gauguin",
+  "date": "1889",
+  "credit": "Paul Gauguin. Washerwomen, from the \"Volpini Suite: Dessins lithographiques\", 1889. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/337826",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "28560",
+  "crop": [
+   306,
+   0,
+   461
+  ],
+  "title": "The Bedroom",
+  "artist": "Vincent van Gogh",
+  "date": "1889",
+  "credit": "Vincent van Gogh. The Bedroom, 1889. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/28560",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "22740",
+  "crop": [
+   0,
+   392,
+   590
+  ],
+  "title": "Interior with Hanging Lamp, plate four from Landscapes and Interiors",
+  "artist": "\u00c9douard Jean Vuillard",
+  "date": "1899",
+  "credit": "\u00c9douard Jean Vuillard. Interior with Hanging Lamp, plate four from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/22740",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "459100",
+  "crop": [
+   0,
+   236,
+   354
+  ],
+  "title": "Tahitian Women Bathing",
+  "artist": "Paul Gauguin",
+  "date": "1892",
+  "credit": "Paul Gauguin. Tahitian Women Bathing, 1892. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459100",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "436529",
+  "crop": [
+   0,
+   0,
+   496
+  ],
+  "title": "L'Arl\u00e9sienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848\u20131911)",
+  "artist": "Vincent van Gogh",
+  "date": "1888\u201389",
+  "credit": "Vincent van Gogh. L'Arl\u00e9sienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848\u20131911), 1888\u201389. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436529",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "159069",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Portrait of the Artist\u2019s Mother (Eve)",
+  "artist": "Paul Gauguin",
+  "date": "1889/90",
+  "credit": "Paul Gauguin. Portrait of the Artist\u2019s Mother (Eve), 1889/90. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/159069",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "436524",
+  "crop": [
+   238,
+   0,
+   359
+  ],
+  "title": "Sunflowers",
+  "artist": "Vincent van Gogh",
+  "date": "1887",
+  "credit": "Vincent van Gogh. Sunflowers, 1887. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436524",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "436532",
+  "crop": [
+   117,
+   117,
+   351
+  ],
+  "title": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
+  "artist": "Vincent van Gogh",
+  "date": "1887",
+  "credit": "Vincent van Gogh. Self-Portrait with a Straw Hat (obverse: The Potato Peeler), 1887. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436532",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "86259",
+  "crop": [
+   0,
+   196,
+   590
+  ],
+  "title": "The Artist's Mother Playing Checkers",
+  "artist": "\u00c9douard Jean Vuillard",
+  "date": "c. 1890\u201391",
+  "credit": "\u00c9douard Jean Vuillard. The Artist's Mother Playing Checkers, c. 1890\u201391. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/86259",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "19339",
+  "crop": [
+   310,
+   0,
+   466
+  ],
+  "title": "Arl\u00e9siennes (Mistral)",
+  "artist": "Paul Gauguin",
+  "date": "1888",
+  "credit": "Paul Gauguin. Arl\u00e9siennes (Mistral), 1888. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/19339",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "115405",
+  "crop": [
+   0,
+   0,
+   723
+  ],
+  "title": "The Pigeon Tower at Bellevue",
+  "artist": "Paul Cezanne",
+  "date": "1890",
+  "credit": "Paul Cezanne. The Pigeon Tower at Bellevue, 1890. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1936.19",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "435883",
+  "crop": [
+   214,
+   107,
+   323
+  ],
+  "title": "Still Life with Apples and Pears",
+  "artist": "Paul C\u00e9zanne",
+  "date": "ca. 1891\u201392",
+  "credit": "Paul C\u00e9zanne. Still Life with Apples and Pears, ca. 1891\u201392. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/435883",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "438000",
+  "crop": [
+   230,
+   0,
+   346
+  ],
+  "title": "Three Tahitian Women",
+  "artist": "Paul Gauguin",
+  "date": "1896",
+  "credit": "Paul Gauguin. Three Tahitian Women, 1896. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/438000",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "27943",
+  "crop": [
+   292,
+   146,
+   440
+  ],
+  "title": "Mahana no atua (Day of the God)",
+  "artist": "Paul Gauguin",
+  "date": "1894",
+  "credit": "Paul Gauguin. Mahana no atua (Day of the God), 1894. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/27943",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "436446",
+  "crop": [
+   0,
+   137,
+   411
+  ],
+  "title": "Two Tahitian Women",
+  "artist": "Paul Gauguin",
+  "date": "1899",
+  "credit": "Paul Gauguin. Two Tahitian Women, 1899. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436446",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "437999",
+  "crop": [
+   0,
+   0,
+   301
+  ],
+  "title": "Still Life with Teapot and Fruit",
+  "artist": "Paul Gauguin",
+  "date": "1896",
+  "credit": "Paul Gauguin. Still Life with Teapot and Fruit, 1896. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437999",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "142659",
+  "crop": [
+   0,
+   0,
+   625
+  ],
+  "title": "The Cliffs at Beg-ar-Fry, Saint-Jean-du-Doigt",
+  "artist": "Maxime Maufra",
+  "date": "1895",
+  "credit": "Maxime Maufra. The Cliffs at Beg-ar-Fry, Saint-Jean-du-Doigt, 1895. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1966.382",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "437984",
+  "crop": [
+   115,
+   230,
+   347
+  ],
+  "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851\u20131930)",
+  "artist": "Vincent van Gogh",
+  "date": "1889",
+  "credit": "Vincent van Gogh. La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851\u20131930), 1889. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437984",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "117212",
+  "crop": [
+   196,
+   392,
+   590
+  ],
+  "title": "On the Pale Silver Sofa, plate ten from Love",
+  "artist": "Maurice Denis",
+  "date": "1898, published 1899",
+  "credit": "Maurice Denis. On the Pale Silver Sofa, plate ten from Love, 1898, published 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/117212",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "135185",
+  "crop": [
+   0,
+   0,
+   714
+  ],
+  "title": "Mount Sainte-Victoire",
+  "artist": "Paul Cezanne",
+  "date": "c. 1904",
+  "credit": "Paul Cezanne. Mount Sainte-Victoire, c. 1904. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1958.21",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "159071",
+  "crop": [
+   393,
+   131,
+   394
+  ],
+  "title": "Tahitian Hut",
+  "artist": "Paul Gauguin",
+  "date": "1891/93",
+  "credit": "Paul Gauguin. Tahitian Hut, 1891/93. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/159071",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "34461",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Polynesian Woman with Children",
+  "artist": "Paul Gauguin",
+  "date": "1901",
+  "credit": "Paul Gauguin. Polynesian Woman with Children, 1901. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/34461",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "80621",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "The Game of Checkers",
+  "artist": "\u00c9douard Jean Vuillard",
+  "date": "1899",
+  "credit": "\u00c9douard Jean Vuillard. The Game of Checkers, 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/80621",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "436530",
+  "crop": [
+   228,
+   0,
+   344
+  ],
+  "title": "Oleanders",
+  "artist": "Vincent van Gogh",
+  "date": "1888",
+  "credit": "Vincent van Gogh. Oleanders, 1888. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436530",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "149410",
+  "crop": [
+   163,
+   0,
+   489
+  ],
+  "title": "In the Waves (Dans les Vagues)",
+  "artist": "Paul Gauguin",
+  "date": "1889",
+  "credit": "Paul Gauguin. In the Waves (Dans les Vagues), 1889. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1978.63",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "117213",
+  "crop": [
+   183,
+   0,
+   549
+  ],
+  "title": "Our Souls, in Languorous Gestures, plate nine from Love",
+  "artist": "Maurice Denis",
+  "date": "1898, published 1899",
+  "credit": "Maurice Denis. Our Souls, in Languorous Gestures, plate nine from Love, 1898, published 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/117213",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "123168",
+  "crop": [
+   0,
+   171,
+   515
+  ],
+  "title": "The Call",
+  "artist": "Paul Gauguin",
+  "date": "1902",
+  "credit": "Paul Gauguin. The Call, 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1943.392",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "438821",
+  "crop": [
+   114,
+   228,
+   343
+  ],
+  "title": "Ia Orana Maria (Hail Mary)",
+  "artist": "Paul Gauguin",
+  "date": "1891",
+  "credit": "Paul Gauguin. Ia Orana Maria (Hail Mary), 1891. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/438821",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "435875",
+  "crop": [
+   0,
+   0,
+   497
+  ],
+  "title": "Madame C\u00e9zanne (Hortense Fiquet, 1850\u20131922) in the Conservatory",
+  "artist": "Paul C\u00e9zanne",
+  "date": "1891",
+  "credit": "Paul C\u00e9zanne. Madame C\u00e9zanne (Hortense Fiquet, 1850\u20131922) in the Conservatory, 1891. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/435875",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "62735",
+  "crop": [
+   0,
+   476,
+   716
+  ],
+  "title": "Still Life with Cat",
+  "artist": "Paul Gauguin",
+  "date": "c. 1899",
+  "credit": "Paul Gauguin. Still Life with Cat, c. 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/62735",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "117210",
+  "crop": [
+   0,
+   238,
+   716
+  ],
+  "title": "Attitudes are Easy and Chaste, plate two from Love",
+  "artist": "Maurice Denis",
+  "date": "1898, published 1899",
+  "credit": "Maurice Denis. Attitudes are Easy and Chaste, plate two from Love, 1898, published 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/117210",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "60812",
+  "crop": [
+   196,
+   0,
+   590
+  ],
+  "title": "Merahi metua no Tehamana (Tehamana Has Many Parents or The Ancestors of Tehamana)",
+  "artist": "Paul Gauguin",
+  "date": "1893",
+  "credit": "Paul Gauguin. Merahi metua no Tehamana (Tehamana Has Many Parents or The Ancestors of Tehamana), 1893. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/60812",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "159070",
+  "crop": [
+   505,
+   101,
+   305
+  ],
+  "title": "Design for a Fan Featuring a Landscape and a Statue of the Goddess Hina",
+  "artist": "Paul Gauguin",
+  "date": "1900/03",
+  "credit": "Paul Gauguin. Design for a Fan Featuring a Landscape and a Statue of the Goddess Hina, 1900/03. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/159070",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "159089",
+  "crop": [
+   196,
+   392,
+   590
+  ],
+  "title": "Tahitian Idol\u2014the Goddess Hina",
+  "artist": "Paul Gauguin",
+  "date": "1894/95",
+  "credit": "Paul Gauguin. Tahitian Idol\u2014the Goddess Hina, 1894/95. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/159089",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "met",
+  "id": "436535",
+  "crop": [
+   222,
+   111,
+   333
+  ],
+  "title": "Wheat Field with Cypresses",
+  "artist": "Vincent van Gogh",
+  "date": "1889",
+  "credit": "Vincent van Gogh. Wheat Field with Cypresses, 1889. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436535",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "27949",
+  "crop": [
+   0,
+   238,
+   716
+  ],
+  "title": "Madame Roulin Rocking the Cradle (La berceuse)",
+  "artist": "Vincent van Gogh",
+  "date": "1889",
+  "credit": "Vincent van Gogh. Madame Roulin Rocking the Cradle (La berceuse), 1889. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/27949",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "435874",
+  "crop": [
+   116,
+   116,
+   350
+  ],
+  "title": "The House with the Cracked Walls",
+  "artist": "Paul C\u00e9zanne",
+  "date": "1892\u201394",
+  "credit": "Paul C\u00e9zanne. The House with the Cracked Walls, 1892\u201394. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/435874",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "64957",
+  "crop": [
+   162,
+   162,
+   488
+  ],
+  "title": "Grapes, Lemons, Pears, and Apples",
+  "artist": "Vincent van Gogh",
+  "date": "1887",
+  "credit": "Vincent van Gogh. Grapes, Lemons, Pears, and Apples, 1887. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/64957",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "16496",
+  "crop": [
+   0,
+   0,
+   617
+  ],
+  "title": "No te aha oe riri (Why Are You Angry?)",
+  "artist": "Paul Gauguin",
+  "date": "1896",
+  "credit": "Paul Gauguin. No te aha oe riri (Why Are You Angry?), 1896. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16496",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "459092",
+  "crop": [
+   0,
+   105,
+   315
+  ],
+  "title": "Trees and Houses Near the Jas de Bouffan",
+  "artist": "Paul C\u00e9zanne",
+  "date": "1885\u201386",
+  "credit": "Paul C\u00e9zanne. Trees and Houses Near the Jas de Bouffan, 1885\u201386. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459092",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "55320",
+  "crop": [
+   236,
+   0,
+   356
+  ],
+  "title": "Te atua (The God), from the Noa Noa Suite",
+  "artist": "Paul Gauguin",
+  "date": "1894",
+  "credit": "Paul Gauguin. Te atua (The God), from the Noa Noa Suite, 1894. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/55320",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "met",
+  "id": "436448",
+  "crop": [
+   0,
+   111,
+   334
+  ],
+  "title": "A Farm in Brittany",
+  "artist": "Paul Gauguin",
+  "date": "ca. 1894",
+  "credit": "Paul Gauguin. A Farm in Brittany, ca. 1894. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436448",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "223856",
+  "crop": [
+   363,
+   121,
+   363
+  ],
+  "title": "Manao tupapau (She Thinks of the Ghost or The Ghost Thinks of Her), from the Noa Noa Suite",
+  "artist": "Paul Gauguin",
+  "date": "1893/94",
+  "credit": "Paul Gauguin. Manao tupapau (She Thinks of the Ghost or The Ghost Thinks of Her), from the Noa Noa Suite, 1893/94. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/223856",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "80336",
+  "crop": [
+   151,
+   151,
+   454
+  ],
+  "title": "The Three Skulls",
+  "artist": "Paul Cezanne",
+  "date": "1902/06",
+  "credit": "Paul Cezanne. The Three Skulls, 1902/06. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/80336",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "135299",
+  "crop": [
+   0,
+   209,
+   627
+  ],
+  "title": "Adeline Ravoux",
+  "artist": "Vincent van Gogh",
+  "date": "1890",
+  "credit": "Vincent van Gogh. Adeline Ravoux, 1890. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1958.31",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "436451",
+  "crop": [
+   107,
+   214,
+   323
+  ],
+  "title": "Tahitian Landscape",
+  "artist": "Paul Gauguin",
+  "date": "1892",
+  "credit": "Paul Gauguin. Tahitian Landscape, 1892. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436451",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "109314",
+  "crop": [
+   328,
+   164,
+   492
+  ],
+  "title": "Fishing in Spring, the Pont de Clichy (Asni\u00e8res)",
+  "artist": "Vincent van Gogh",
+  "date": "1887",
+  "credit": "Vincent van Gogh. Fishing in Spring, the Pont de Clichy (Asni\u00e8res), 1887. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/109314",
+  "converter": "sandify_hi",
+  "colours": 6
+ }
+]
