@@ -4770,6 +4770,33 @@ function applyTheme(w) {
       for (let x = 0; x < W; x += 6 * u) o += stepFret(x, H * .89, 1.6 * u, C.black);
       return o; } });
 
+  // Second worlds of a movement get their own poster (Dan 2026-12-15: every world its own poster), in the look's palette.
+  const SECOND_POSTER = {
+    impression2: (W, H) => { const C = { lilac: '#a99ccc', sky: '#8fb7d9', yellow: '#f0dc94', sage: '#8fb07a', rose: '#d98c8c', cream: '#e6e0d4', violet: '#4b4e7a' };
+      const r = mulberry32(29), u = Math.min(W, H) / 100; let o = rect(0, 0, W, H, '#cfdbe8');
+      const dab = (x, y, L, c, wd) => { const a = (r() - .5) * .9; return `<path d="M${f1(x)} ${f1(y)}l${f1(Math.cos(a) * L)} ${f1(Math.sin(a) * L)}" stroke="${c}" stroke-width="${f1(wd)}" stroke-linecap="round"/>`; };
+      for (let i = 0; i < 260; i++) o += dab(r() * W, r() * H * .5, (3 + r() * 4) * u, [C.sky, C.cream, C.lilac, '#dfe8f0'][i % 4], 1.6 * u);
+      o += `<path d="M0 ${f1(H * .5)}Q${f1(W * .3)} ${f1(H * .42)} ${f1(W * .55)} ${f1(H * .48)}T${W} ${f1(H * .46)}V${H}H0z" fill="${C.sage}"/>`;
+      for (let i = 0; i < 260; i++) o += dab(r() * W, H * (.5 + r() * .5), (3 + r() * 4) * u, [C.sage, '#a9c48f', C.yellow, '#7a9b6a'][i % 4], 1.6 * u);
+      const vx = W * .55, vy = H * .5; o += P([[vx - 1 * u, vy], [vx + 1 * u, vy], [W * .95, H], [W * .15, H]], C.yellow);
+      for (let i = 0; i < 70; i++) { const t = r(), y = vy + (H - vy) * t, half = (W * .4) * t + u; o += dab(vx + (r() - .5) * half * 1.6, y, (2 + 4 * t) * u, [C.cream, C.yellow, C.rose][i % 3], (.8 + 1.4 * t) * u); }
+      for (let k = 0; k < 7; k++) { const t = Math.pow(k / 6, 1.6), y = vy + (H - vy) * t, h = (8 + 50 * t) * u, w = (2 + 9 * t) * u;
+        [vx - (W * .45) * t - 2 * u, vx + (W * .42) * t + 2 * u].forEach((x, j) => { o += `<ellipse cx="${f1(x)}" cy="${f1(y - h / 2)}" rx="${f1(w)}" ry="${f1(h / 2)}" fill="${j ? C.violet : '#5f7a63'}"/>`;
+          for (let i = 0; i < 6; i++) o += dab(x + (r() - .5) * w, y - h * r(), (1.5 + 2 * t) * u, [C.sage, C.lilac][i % 2], (.5 + 1.2 * t) * u); }); }
+      return svgWrap('tposter', W, H, o, 'xMidYMid slice'); },
+    wpa2: (W, H) => { const C = { cream: '#f4e4c1', terra: '#c8553d', orange: '#e88d3a', teal: '#2a5d67', plum: '#6b4e71', sand: '#e9c46a', brown: '#3b2a26' };
+      const u = Math.min(W, H) / 100; let o = '';
+      [[C.plum, 0, .16], [C.terra, .16, .3], [C.orange, .3, .42], [C.sand, .42, .6]].forEach(([c, a, b]) => { o += rect(0, H * a, W, H * (b - a) + 1, c); });
+      o += circ(W * .72, H * .4, 16 * u, C.cream); [.36, .42, .48].forEach(k => { o += rect(W * .72 - 16 * u, H * k, 32 * u, 1.4 * u, C.sand); });
+      const gy = H * .62; o += rect(0, gy, W, H - gy, C.teal);
+      o += rect(W * .08, gy - 30 * u, 1.6 * u, 30 * u, C.brown) + rect(W * .14, gy - 30 * u, 1.6 * u, 30 * u, C.brown) + rect(W * .05, gy - 42 * u, W * .12, 13 * u, C.brown) + P([[W * .05, gy - 42 * u], [W * .11, gy - 48 * u], [W * .17, gy - 42 * u]], C.brown);
+      const house = (x, w, h, wall, roof) => rect(x, gy - h, w, h, wall) + P([[x - w * .08, gy - h], [x + w / 2, gy - h - w * .45], [x + w * 1.08, gy - h]], roof)
+        + rect(x + w * .2, gy - h * .7, w * .2, h * .25, C.sand) + rect(x + w * .6, gy - h * .7, w * .2, h * .25, C.sand) + rect(x + w * .4, gy - h * .4, w * .2, h * .4, C.brown);
+      o += house(W * .22, W * .18, 16 * u, C.cream, C.terra) + house(W * .44, W * .2, 20 * u, C.orange, C.brown) + house(W * .69, W * .16, 14 * u, C.cream, C.plum);
+      [W * .9, W * .4].forEach(x => { o += rect(x - .8 * u, gy - 14 * u, 1.6 * u, 14 * u, C.brown) + circ(x, gy - 16 * u, 6 * u, '#1f4650'); });
+      o += P([[W * .46, H], [W * .5, gy], [W * .54, gy], [W * .7, H]], C.sand); for (let y = gy + 6 * u; y < H; y += 9 * u) o += rect(W * .52 + (y - gy) * .1, y, 1.2 * u, 4 * u, C.cream);
+      return svgWrap('tposter', W, H, o, 'xMidYMid slice'); },
+  };
   // ---- The world list: order, fun name, look, movement and years. Pointillism opens the game; Bauhaus is the
   // menus' look only. Looks with a * id are copies of an approved look for a second world.
   const MUSEUM = [
@@ -4813,7 +4840,7 @@ function applyTheme(w) {
   Object.keys(WORLD_THEME).forEach(k => { delete WORLD_THEME[k]; });
   MUSEUM.forEach(([key, look, name, movement, years], w) => {
     let id = look;
-    if (look.endsWith('*')) { const src = look.slice(0, -1); id = src + '2'; addTheme(id, Object.assign({}, THEMES[src], { world: w })); }
+    if (look.endsWith('*')) { const src = look.slice(0, -1); id = src + '2'; addTheme(id, Object.assign({}, THEMES[src], { world: w }, SECOND_POSTER[id] ? { poster: SECOND_POSTER[id] } : {})); }
     if (!THEMES[id]) { console.error("no look", id); return; }
     THEMES[id].movement = movement; THEMES[id].years = years; WORLD_THEME[w] = id;
     if (WORLDS[w]) { WORLDS[w].name = name; WORLDS[w].museum = key; }
