@@ -1020,3 +1020,16 @@ Open / next:
 - Tools: `finalize.py RANKED WORLD keep:/drop:` records a world's final picks + sheet; autopick uses sandify_hi.
 - Lesson: keyword searches without an artist filter pull in unrelated works (the textiles pool was mostly
   paintings, though the Post-Impressionist ones in it look good: reuse for that world).
+- Dan (Dec 14, evening): not sure about variable-size worlds; keep every world the same size and crop the images
+  to fit instead. Back to 36 worlds x 71 pictures (2,556). Worlds short of 71 good works are filled with detail
+  crops of their best works (like Pointillism). The any-size code from M1b stays (every size is 71, so nothing
+  changes for players); Game Center, saves and the start-over switch are unaffected.
+- 36-world list (proposed to Dan): Pointillism; Ukiyo-e landscapes (views + roads merged); Ukiyo-e birds, flowers
+  and fish; Japonisme; Egyptian tomb painting; Greek vase painting; Roman and Byzantine mosaics; Coptic textiles;
+  Illuminated manuscripts; Gothic stained glass; Medieval tapestry; Islamic tile and ceramics; Ottoman textiles;
+  Persian miniatures; Mughal painting; Rajput and Pahari painting; Blue-and-white ceramics; Chinese New Year
+  prints; Paracas and Nasca textiles; Wari and Inca textiles; Andean painted pottery; Maya and Mesoamerican pottery;
+  Navajo textiles; American folk art; Needlework samplers; Pennsylvania German fraktur; Golden Age picture books;
+  Natural history illustration; Victorian chromolithographs; Arts and Crafts; Post-Impressionism; Art Nouveau;
+  Belle Epoque posters; Plakatstil; Expressionist woodcut; WPA posters. Left out: surimono, Rinpa, stencils and
+  textiles, bestiaries, Vienna Secession, Constructivism (thin or rights unclear).
