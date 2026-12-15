@@ -494,5 +494,725 @@
   "page": "https://clevelandart.org/art/2003.396.a",
   "converter": "sandify_hi",
   "colours": 4
+ },
+ {
+  "src": "cma",
+  "id": "169675",
+  "title": "Salute first...",
+  "artist": "F\u00e9lix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "F\u00e9lix Vallotton. Salute first..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.481",
+  "crop": [
+   0,
+   0,
+   1195
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "214315",
+  "title": "Untitled Drawing for Frame Cartouche (Salamander)",
+  "artist": "Theodore Roussel",
+  "date": "1899/1908",
+  "credit": "Theodore Roussel. Untitled Drawing for Frame Cartouche (Salamander), 1899/1908. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/214315",
+  "crop": [
+   444,
+   444,
+   444
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "12181",
+  "title": "Bicycle",
+  "artist": "\u00c9douard Jean Vuillard",
+  "date": "c. 1894",
+  "credit": "\u00c9douard Jean Vuillard. Bicycle, c. 1894. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/12181",
+  "crop": [
+   0,
+   1547,
+   663
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "52819",
+  "title": "Box Office",
+  "artist": "F\u00e9lix Edouard Vallotton",
+  "date": "1893, published 1894",
+  "credit": "F\u00e9lix Edouard Vallotton. Box Office, 1893, published 1894. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/52819",
+  "crop": [
+   768,
+   0,
+   1152
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "84662",
+  "title": "The Orange Christ",
+  "artist": "Maurice Denis",
+  "date": "1889",
+  "credit": "Maurice Denis. The Orange Christ, 1889. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.107",
+  "crop": [
+   963,
+   642,
+   964
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "116238",
+  "title": "France-Champagne",
+  "artist": "Pierre Bonnard",
+  "date": "1889\u201391",
+  "credit": "Pierre Bonnard. France-Champagne, 1889\u201391. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/116238",
+  "crop": [
+   387,
+   258,
+   387
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "75763",
+  "title": "Procession or Pardon at Perros-Guirec",
+  "artist": "Maurice Denis",
+  "date": "1891",
+  "credit": "Maurice Denis. Procession or Pardon at Perros-Guirec, 1891. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.108",
+  "crop": [
+   0,
+   0,
+   726
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "211031",
+  "title": "Chelsea Palaces (Color Version)",
+  "artist": "Theodore Roussel",
+  "date": "1890\u201397",
+  "credit": "Theodore Roussel. Chelsea Palaces (Color Version), 1890\u201397. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/211031",
+  "crop": [
+   1236,
+   824,
+   619
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "83462",
+  "title": "Corn Fields",
+  "artist": "F\u00e9lix Vallotton",
+  "date": "1900",
+  "credit": "F\u00e9lix Vallotton. Corn Fields, 1900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.115",
+  "crop": [
+   1130,
+   226,
+   678
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "162932",
+  "title": "The Progress of the Stars: Les P\u00eacheurs",
+  "artist": "Henri Rivi\u00e8re, C. Marpon & Flammarion",
+  "date": "1890",
+  "credit": "Henri Rivi\u00e8re, C. Marpon & Flammarion. The Progress of the Stars: Les P\u00eacheurs, 1890. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.395.n",
+  "crop": [
+   429,
+   429,
+   1288
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "211047",
+  "title": "Anemonies",
+  "artist": "Theodore Roussel",
+  "date": "1897",
+  "credit": "Theodore Roussel. Anemonies, 1897. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/211047",
+  "crop": [
+   392,
+   588,
+   590
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "222002",
+  "title": "A Woman at the \u00c9lys\u00e9e Montmartre (Femme \u00e0 l\u2019\u00c9lys\u00e9e Montmartre)",
+  "artist": "Louis Anquetin",
+  "date": "1888",
+  "credit": "Louis Anquetin. A Woman at the \u00c9lys\u00e9e Montmartre (Femme \u00e0 l\u2019\u00c9lys\u00e9e Montmartre), 1888. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/222002",
+  "crop": [
+   693,
+   1848,
+   695
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "211055",
+  "title": "A Window Seen Through a Window",
+  "artist": "Theodore Roussel",
+  "date": "1897",
+  "credit": "Theodore Roussel. A Window Seen Through a Window, 1897. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/211055",
+  "crop": [
+   258,
+   387,
+   387
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "169677",
+  "title": "You shall conjugate...",
+  "artist": "F\u00e9lix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "F\u00e9lix Vallotton. You shall conjugate..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.483",
+  "crop": [
+   843,
+   1124,
+   843
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "135518",
+  "title": "At the Caf\u00e9",
+  "artist": "\u00c9douard Vuillard",
+  "date": "c. 1897\u201399",
+  "credit": "\u00c9douard Vuillard. At the Caf\u00e9, c. 1897\u201399. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1958.57",
+  "crop": [
+   0,
+   280,
+   841
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "169674",
+  "title": "All right, so he's dead!...",
+  "artist": "F\u00e9lix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "F\u00e9lix Vallotton. All right, so he's dead!..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.480",
+  "crop": [
+   0,
+   770,
+   1156
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "448810",
+  "title": "Title Page",
+  "artist": "Maurice Denis, August Clot, Ambroise Vollard",
+  "date": "1899",
+  "credit": "Maurice Denis, August Clot, Ambroise Vollard. Title Page, 1899. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2021.170.1",
+  "crop": [
+   936,
+   624,
+   937
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "94241",
+  "title": "The Red Room, Etretat",
+  "artist": "F\u00e9lix Edouard Vallotton",
+  "date": "1899",
+  "credit": "F\u00e9lix Edouard Vallotton. The Red Room, Etretat, 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/94241",
+  "crop": [
+   385,
+   770,
+   1155
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "81391",
+  "title": "Drying the Linen, or Moonrise at the Priory",
+  "artist": "Maurice Denis",
+  "date": "1894",
+  "credit": "Maurice Denis. Drying the Linen, or Moonrise at the Priory, 1894. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.109",
+  "crop": [
+   774,
+   258,
+   775
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "133659",
+  "title": "Cover",
+  "artist": "Maurice Denis, Auguste Clot, Ambroise Vollard",
+  "date": "1898, published 1899",
+  "credit": "Maurice Denis, Auguste Clot, Ambroise Vollard. Cover, 1898, published 1899. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1956.278",
+  "crop": [
+   1135,
+   681,
+   682
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "212300",
+  "title": "The Beach of Les Grands Sables at Le Pouldu",
+  "artist": "Paul S\u00e9rusier",
+  "date": "1890",
+  "credit": "Paul S\u00e9rusier. The Beach of Les Grands Sables at Le Pouldu, 1890. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/212300",
+  "crop": [
+   0,
+   1260,
+   756
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "111862",
+  "title": "Across the Fields, plate three from Landscapes and Interiors",
+  "artist": "\u00c9douard Jean Vuillard",
+  "date": "1899",
+  "credit": "\u00c9douard Jean Vuillard. Across the Fields, plate three from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/111862",
+  "crop": [
+   616,
+   616,
+   924
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "22744",
+  "title": "The Cook, plate eleven from Landscapes and Interiors",
+  "artist": "\u00c9douard Jean Vuillard",
+  "date": "1899",
+  "credit": "\u00c9douard Jean Vuillard. The Cook, plate eleven from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/22744",
+  "crop": [
+   470,
+   705,
+   707
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "162397",
+  "title": "Eva Meurier in a Green Dress",
+  "artist": "Maurice Denis",
+  "date": "1891",
+  "credit": "Maurice Denis. Eva Meurier in a Green Dress, 1891. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2002.92",
+  "crop": [
+   816,
+   612,
+   613
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "162905",
+  "title": "The Woods, Winter",
+  "artist": "Henri Rivi\u00e8re, Eugene Verneau",
+  "date": "1898",
+  "credit": "Henri Rivi\u00e8re, Eugene Verneau. The Woods, Winter, 1898. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.383",
+  "crop": [
+   582,
+   388,
+   584
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "130457",
+  "title": "Under the Trees (from \"The Public Gardens\")",
+  "artist": "\u00c9douard Vuillard",
+  "date": "1894",
+  "credit": "\u00c9douard Vuillard. Under the Trees (from \"The Public Gardens\"), 1894. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1953.212",
+  "crop": [
+   0,
+   729,
+   729
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "214353",
+  "title": "The Sea at Bognor",
+  "artist": "Theodore Roussel",
+  "date": "1895",
+  "credit": "Theodore Roussel. The Sea at Bognor, 1895. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/214353",
+  "crop": [
+   364,
+   364,
+   1094
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "162940",
+  "title": "The Prodigal Son: Cover",
+  "artist": "Henri Rivi\u00e8re, E. Flammarion",
+  "date": "1895",
+  "credit": "Henri Rivi\u00e8re, E. Flammarion. The Prodigal Son: Cover, 1895. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.396.a",
+  "crop": [
+   0,
+   909,
+   910
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "130525",
+  "title": "The Boulevards",
+  "artist": "Pierre Bonnard, Insel Verlag",
+  "date": "1900",
+  "credit": "Pierre Bonnard, Insel Verlag. The Boulevards, 1900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1953.265",
+  "crop": [
+   924,
+   924,
+   924
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "36825",
+  "title": "Project for a Cover of a Printed Portfolio",
+  "artist": "\u00c9douard Jean Vuillard",
+  "date": "c. 1899",
+  "credit": "\u00c9douard Jean Vuillard. Project for a Cover of a Printed Portfolio, c. 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/36825",
+  "crop": [
+   0,
+   217,
+   652
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "448813",
+  "title": "Morning Bouquet, Tears",
+  "artist": "Maurice Denis, August Clot, Ambroise Vollard",
+  "date": "1899",
+  "credit": "Maurice Denis, August Clot, Ambroise Vollard. Morning Bouquet, Tears, 1899. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2021.170.4",
+  "crop": [
+   920,
+   230,
+   692
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "169675",
+  "title": "Salute first...",
+  "artist": "F\u00e9lix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "F\u00e9lix Vallotton. Salute first..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.481",
+  "crop": [
+   0,
+   1308,
+   655
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "214315",
+  "title": "Untitled Drawing for Frame Cartouche (Salamander)",
+  "artist": "Theodore Roussel",
+  "date": "1899/1908",
+  "credit": "Theodore Roussel. Untitled Drawing for Frame Cartouche (Salamander), 1899/1908. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/214315",
+  "crop": [
+   1924,
+   444,
+   444
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "52819",
+  "title": "Box Office",
+  "artist": "F\u00e9lix Edouard Vallotton",
+  "date": "1893, published 1894",
+  "credit": "F\u00e9lix Edouard Vallotton. Box Office, 1893, published 1894. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/52819",
+  "crop": [
+   420,
+   210,
+   632
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "116238",
+  "title": "France-Champagne",
+  "artist": "Pierre Bonnard",
+  "date": "1889\u201391",
+  "credit": "Pierre Bonnard. France-Champagne, 1889\u201391. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/116238",
+  "crop": [
+   0,
+   0,
+   522
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "84662",
+  "title": "The Orange Christ",
+  "artist": "Maurice Denis",
+  "date": "1889",
+  "credit": "Maurice Denis. The Orange Christ, 1889. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.107",
+  "crop": [
+   0,
+   0,
+   1299
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "211031",
+  "title": "Chelsea Palaces (Color Version)",
+  "artist": "Theodore Roussel",
+  "date": "1890\u201397",
+  "credit": "Theodore Roussel. Chelsea Palaces (Color Version), 1890\u201397. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/211031",
+  "crop": [
+   376,
+   376,
+   1129
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "75763",
+  "title": "Procession or Pardon at Perros-Guirec",
+  "artist": "Maurice Denis",
+  "date": "1891",
+  "credit": "Maurice Denis. Procession or Pardon at Perros-Guirec, 1891. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.108",
+  "crop": [
+   726,
+   242,
+   726
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "162932",
+  "title": "The Progress of the Stars: Les P\u00eacheurs",
+  "artist": "Henri Rivi\u00e8re, C. Marpon & Flammarion",
+  "date": "1890",
+  "credit": "Henri Rivi\u00e8re, C. Marpon & Flammarion. The Progress of the Stars: Les P\u00eacheurs, 1890. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.395.n",
+  "crop": [
+   1272,
+   636,
+   956
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "83462",
+  "title": "Corn Fields",
+  "artist": "F\u00e9lix Vallotton",
+  "date": "1900",
+  "credit": "F\u00e9lix Vallotton. Corn Fields, 1900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.115",
+  "crop": [
+   678,
+   452,
+   678
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
  }
 ]
