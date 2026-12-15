@@ -1112,5 +1112,629 @@
     {}
    ]
   ]
+ },
+ "islamic-tile": {
+  "movement": "Islamic tile and ceramics",
+  "years": [
+   900,
+   1800
+  ],
+  "artists": [],
+  "must": "tile|bowl|dish|plate|jar|ewer|panel|lusterware|iznik|kashan|ceramic|vase|fritware",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "tile",
+    {
+     "departmentId": "14"
+    }
+   ],
+   [
+    "met",
+    "Iznik",
+    {
+     "departmentId": "14"
+    }
+   ],
+   [
+    "met",
+    "bowl",
+    {
+     "departmentId": "14"
+    }
+   ],
+   [
+    "met",
+    "dish",
+    {
+     "departmentId": "14"
+    }
+   ],
+   [
+    "aic",
+    "Iznik",
+    {}
+   ],
+   [
+    "aic",
+    "Islamic tile",
+    {}
+   ],
+   [
+    "cma",
+    "Iznik",
+    {}
+   ],
+   [
+    "cma",
+    "tile Iran",
+    {}
+   ],
+   [
+    "cma",
+    "lusterware",
+    {}
+   ]
+  ]
+ },
+ "ottoman-tex": {
+  "movement": "Ottoman textiles",
+  "years": [
+   1400,
+   1850
+  ],
+  "artists": [],
+  "must": "textile|velvet|kaftan|embroider|silk|cover|panel|fragment|carpet|rug|cushion",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "Ottoman textile",
+    {
+     "departmentId": "14"
+    }
+   ],
+   [
+    "met",
+    "velvet",
+    {
+     "departmentId": "14"
+    }
+   ],
+   [
+    "met",
+    "embroidered cover",
+    {
+     "departmentId": "14"
+    }
+   ],
+   [
+    "met",
+    "carpet",
+    {
+     "departmentId": "14"
+    }
+   ],
+   [
+    "cma",
+    "Ottoman",
+    {}
+   ],
+   [
+    "cma",
+    "Turkey textile",
+    {}
+   ],
+   [
+    "aic",
+    "Ottoman textile",
+    {}
+   ],
+   [
+    "aic",
+    "Turkish carpet",
+    {}
+   ]
+  ]
+ },
+ "persian": {
+  "movement": "Persian miniatures",
+  "years": [
+   1300,
+   1750
+  ],
+  "artists": [],
+  "must": "shahnama|folio|painting|page|manuscript|khamsa|divan|miniature",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "Shahnama",
+    {
+     "departmentId": "14"
+    }
+   ],
+   [
+    "met",
+    "Khamsa",
+    {
+     "departmentId": "14"
+    }
+   ],
+   [
+    "met",
+    "folio",
+    {
+     "departmentId": "14"
+    }
+   ],
+   [
+    "cma",
+    "Shahnama",
+    {}
+   ],
+   [
+    "cma",
+    "Iran painting",
+    {}
+   ],
+   [
+    "cma",
+    "Khamsa",
+    {}
+   ],
+   [
+    "aic",
+    "Persian manuscript",
+    {}
+   ],
+   [
+    "aic",
+    "Shahnama",
+    {}
+   ]
+  ]
+ },
+ "mughal": {
+  "movement": "Mughal painting",
+  "years": [
+   1550,
+   1860
+  ],
+  "artists": [],
+  "must": "mughal|akbar|jahangir|shah jahan|folio|painting|album|hamzanama|babur",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "Mughal",
+    {
+     "departmentId": "6"
+    }
+   ],
+   [
+    "met",
+    "Mughal",
+    {
+     "departmentId": "14"
+    }
+   ],
+   [
+    "cma",
+    "Mughal",
+    {}
+   ],
+   [
+    "cma",
+    "Hamzanama",
+    {}
+   ],
+   [
+    "aic",
+    "Mughal",
+    {}
+   ]
+  ]
+ },
+ "rajput": {
+  "movement": "Rajput and Pahari painting",
+  "years": [
+   1550,
+   1900
+  ],
+  "artists": [],
+  "must": "rajasthan|pahari|mewar|bundi|kota|kangra|basohli|guler|ragamala|rajput|jaipur|kishangarh|mandi|bikaner|malwa",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "Rajasthan",
+    {
+     "departmentId": "6"
+    }
+   ],
+   [
+    "met",
+    "Pahari",
+    {
+     "departmentId": "6"
+    }
+   ],
+   [
+    "met",
+    "Ragamala",
+    {
+     "departmentId": "6"
+    }
+   ],
+   [
+    "cma",
+    "Rajasthan",
+    {}
+   ],
+   [
+    "cma",
+    "Pahari",
+    {}
+   ],
+   [
+    "cma",
+    "Ragamala",
+    {}
+   ],
+   [
+    "cma",
+    "Mewar",
+    {}
+   ],
+   [
+    "aic",
+    "Rajasthan",
+    {}
+   ],
+   [
+    "aic",
+    "Ragamala",
+    {}
+   ]
+  ]
+ },
+ "blue-white": {
+  "movement": "Blue-and-white ceramics",
+  "years": [
+   1300,
+   1850
+  ],
+  "artists": [],
+  "must": "porcelain|delft|dish|plate|jar|vase|bowl|tile|charger|ewer",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "blue and white porcelain",
+    {
+     "departmentId": "6"
+    }
+   ],
+   [
+    "met",
+    "Delftware",
+    {}
+   ],
+   [
+    "aic",
+    "blue and white porcelain",
+    {}
+   ],
+   [
+    "aic",
+    "Delftware",
+    {}
+   ],
+   [
+    "cma",
+    "blue and white",
+    {}
+   ],
+   [
+    "cma",
+    "Delft",
+    {}
+   ]
+  ]
+ },
+ "chinese-ny": {
+  "movement": "Chinese New Year prints",
+  "years": [
+   1700,
+   1930
+  ],
+  "artists": [],
+  "must": "print|nianhua|new year|woodblock",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "aic",
+    "Chinese New Year print",
+    {}
+   ],
+   [
+    "aic",
+    "nianhua",
+    {}
+   ],
+   [
+    "cma",
+    "New Year print China",
+    {}
+   ],
+   [
+    "met",
+    "New Year picture",
+    {
+     "departmentId": "6"
+    }
+   ],
+   [
+    "met",
+    "nianhua",
+    {
+     "departmentId": "6"
+    }
+   ]
+  ]
+ },
+ "andean-tex": {
+  "movement": "Andean textiles",
+  "years": [
+   -600,
+   1600
+  ],
+  "artists": [],
+  "must": "textile|tunic|mantle|fragment|panel|band|bag|border|cloth|tapestry",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "cma",
+    "Paracas",
+    {}
+   ],
+   [
+    "cma",
+    "Nasca textile",
+    {}
+   ],
+   [
+    "cma",
+    "Wari",
+    {}
+   ],
+   [
+    "cma",
+    "Inca textile",
+    {}
+   ],
+   [
+    "cma",
+    "Chancay",
+    {}
+   ],
+   [
+    "cma",
+    "Peru textile",
+    {}
+   ],
+   [
+    "met",
+    "Paracas",
+    {
+     "departmentId": "5"
+    }
+   ],
+   [
+    "met",
+    "Wari tunic",
+    {
+     "departmentId": "5"
+    }
+   ],
+   [
+    "met",
+    "Inca",
+    {
+     "departmentId": "5"
+    }
+   ],
+   [
+    "aic",
+    "Paracas",
+    {}
+   ],
+   [
+    "aic",
+    "Wari",
+    {}
+   ],
+   [
+    "aic",
+    "Nasca textile",
+    {}
+   ],
+   [
+    "aic",
+    "Chancay",
+    {}
+   ]
+  ]
+ },
+ "andean-pot": {
+  "movement": "Andean painted pottery",
+  "years": [
+   -500,
+   1550
+  ],
+  "artists": [],
+  "must": "vessel|bottle|jar|bowl|cup|pot|figure|effigy",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "cma",
+    "Nasca vessel",
+    {}
+   ],
+   [
+    "cma",
+    "Moche",
+    {}
+   ],
+   [
+    "met",
+    "Nasca",
+    {
+     "departmentId": "5"
+    }
+   ],
+   [
+    "met",
+    "Moche",
+    {
+     "departmentId": "5"
+    }
+   ],
+   [
+    "aic",
+    "Nasca",
+    {}
+   ],
+   [
+    "aic",
+    "Moche",
+    {}
+   ]
+  ]
+ },
+ "maya-pot": {
+  "movement": "Maya and Mesoamerican pottery",
+  "years": [
+   -500,
+   1550
+  ],
+  "artists": [],
+  "must": "vessel|vase|bowl|cylinder|jar|plate|tripod|cup",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "cma",
+    "Maya vessel",
+    {}
+   ],
+   [
+    "cma",
+    "Mixtec",
+    {}
+   ],
+   [
+    "cma",
+    "Mexico vessel",
+    {}
+   ],
+   [
+    "met",
+    "Maya vessel",
+    {
+     "departmentId": "5"
+    }
+   ],
+   [
+    "met",
+    "Mixtec",
+    {
+     "departmentId": "5"
+    }
+   ],
+   [
+    "aic",
+    "Maya vessel",
+    {}
+   ],
+   [
+    "aic",
+    "Mixteca-Puebla",
+    {}
+   ]
+  ]
+ },
+ "navajo": {
+  "movement": "Navajo textiles",
+  "years": [
+   1840,
+   1930
+  ],
+  "artists": [],
+  "must": "navajo|blanket|rug|serape|weaving|textile",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "aic",
+    "Navajo blanket",
+    {}
+   ],
+   [
+    "aic",
+    "Navajo textile",
+    {}
+   ],
+   [
+    "cma",
+    "Navajo",
+    {}
+   ],
+   [
+    "met",
+    "Navajo blanket",
+    {
+     "departmentId": "5"
+    }
+   ],
+   [
+    "met",
+    "Navajo",
+    {}
+   ]
+  ]
  }
 }

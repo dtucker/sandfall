@@ -1050,3 +1050,7 @@ Open / next:
 - NEXT: Medieval tapestry (pooled + converting), then batch 3 (Islamic tile, Ottoman textiles, Persian, Mughal,
   Rajput and Pahari, blue-and-white, Chinese New Year prints, Andean textiles x2, Andean and Maya pottery, Navajo).
   App CI run 49426753357 still in progress (M1b + GameCenter import fix).
+- M1b app CI (run 49426753357): builds; all app unit tests and ScreensTests pass. ThemeSheetTests (36 sheets)
+  didn't finish inside the 20-minute cap that run; it only screenshots, re-run it on its own later.
+- Medieval tapestry: whole tapestries are too detailed (muddy at 192); 16 kept + filling with close-ups, then judge.
+  Batch 3 queued (pools + conversion run unattended, /tmp/b3.log).
