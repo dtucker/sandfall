@@ -1100,3 +1100,8 @@ Open / next:
   museums hold the books, not digitized pages): drop.
 - Open spots now: Dan's 36th + picture books + (fraktur merged) = 3. Ask Dan; candidates to survey: Japanese
   surimono (270), third WPA, Belle Epoque/Post-Imp already doubled.
+  (picks/samplers.json currently holds the 36 base samplers used as fill sources: empty it before addfill, then add ~71 details.)
+- Natural history (both worlds): the museum searches return painted plates and dishes, not the printed plates;
+  Audubon at the Met isn't free to use. Needs the Biodiversity Heritage Library (www.biodiversitylibrary.org,
+  public-domain book plates) allowed by Dan, or swaps. Asked.
+- Status: 18 worlds at 71 (+ quilts). Batch 5 (posters, Post-Impressionism) runs after batch 4.
