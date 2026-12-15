@@ -11,6 +11,7 @@
 		0A87786C9E642853BB18606A /* IPadTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFFF79623D90D6BC6ECC84BD /* IPadTests.swift */; };
 		0CA8AA037385BE632BA4DC73 /* WidgetPublisher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 235A35DDA1342E74AE712FB5 /* WidgetPublisher.swift */; };
 		1135043C7C2DD9575BCD16A6 /* TitleScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1DB2F64A10290BEBAAF0E53 /* TitleScreen.swift */; };
+		184D660E94EFC4F338066879 /* WorldSizes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6379C4200DE024EDCE6869BD /* WorldSizes.swift */; };
 		1E014692FF072D297F68E780 /* BonusBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AE4681C25B07A5F72A992F4 /* BonusBoard.swift */; };
 		2080516FA3E188F6FBD15E81 /* ThemeStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD5F6DD11714965AB6C3628F /* ThemeStyle.swift */; };
 		2306A5F1442BD7D1A1160EAE /* LevelScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88C0AFEE0CF9D86C99A387B2 /* LevelScreen.swift */; };
@@ -131,6 +132,7 @@
 		5A4648FB9B79E475F876BFE0 /* BonusLookTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonusLookTests.swift; sourceTree = "<group>"; };
 		6028C1836BA16F0E4C62C74E /* GameCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCenter.swift; sourceTree = "<group>"; };
 		6253846F0491A80B270E4091 /* BoardAccessibility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardAccessibility.swift; sourceTree = "<group>"; };
+		6379C4200DE024EDCE6869BD /* WorldSizes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldSizes.swift; sourceTree = "<group>"; };
 		654976CE029E33D733CA5C58 /* Thumbs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Thumbs.swift; sourceTree = "<group>"; };
 		695EE9F46334F9F36288483B /* SandfallWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = SandfallWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		6B5267129388289ECC1DFFEC /* Sandfall.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Sandfall.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -260,6 +262,7 @@
 				F23AB09AC180864097B53DC9 /* ScreensTests.swift */,
 				E6BEAE672CB3ED72F171234B /* ThemeSheetTests.swift */,
 				181B3ECBB0BA8537C3FE174E /* TouchScreenshotTests.swift */,
+				6379C4200DE024EDCE6869BD /* WorldSizes.swift */,
 			);
 			path = SandfallUITests;
 			sourceTree = "<group>";
@@ -599,6 +602,7 @@
 				FF63FEF9D7E04C9184F66F8C /* ScreenshotTests.swift in Sources */,
 				EC749F44A03A26A464E8F84B /* ThemeSheetTests.swift in Sources */,
 				D73DC0C9630CBC494771E2C2 /* TouchScreenshotTests.swift in Sources */,
+				184D660E94EFC4F338066879 /* WorldSizes.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
