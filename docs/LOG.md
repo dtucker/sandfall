@@ -1141,3 +1141,19 @@ Open / next:
 - NEXT: M7 world looks (names, order with Pointillism first, posters/fonts per movement; needs Dan's approval with
   pictures), then M8: pack picks into art/hi_all.json.gz, finish.sh, quality bots + level re-rolls, export,
   golden fixtures, contentVersion 2, artwork reveal + credits, CI, TestFlight build.
+
+## 2026-12-15  M7  World looks for the museum worlds  (In progress)
+Done:
+- Pilot (art/looks/pilot-3-worlds.png): drawn poster vs real artwork for Greek vases, Persian, quilts. Dan chose
+  drawn posters (A), keep the 14 approved posters, fun names + art style, and the pilot's colours and fonts.
+- lab/museum_themes.js (also pasted into lab/sandfall.html before /MOVEMENTS): 22 new looks (palette from the
+  world's art, bundled fonts only, drawn poster, map motifs, emblem) and MUSEUM, the 36-world list: order
+  (Pointillism first), fun name, look, movement, years. impression2 and wpa2 are copies of approved looks.
+- Sheet of all 36 posters: art/looks/posters-36-v1.png. finish.sh bad []. themes.js + styles.js exported
+  (needs `pip install brotli`; re-encoded font TTFs were reverted, unchanged otherwise).
+Decisions:
+- Bauhaus is no longer any world's look; menus still take the last world's look (open: Dan asked for Bauhaus menus).
+- Second worlds (Impressionism II, WPA everyday life) show the same poster as their first world.
+Open / next:
+- CI run 49622949869 (unit tests + ScreensTests on iPhone 16 and SE): review title/gallery shots.
+- Pictures in the app are still the old ones until M8.

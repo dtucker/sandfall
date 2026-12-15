@@ -50,7 +50,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | M4 | Museum art: worlds batch 3 (Islamic tiles, Persian, Indian, blue-and-white, Andean, Chinese New Year prints) | 5 Museum art | Done (36 worlds x 71 picks in art/museum/picks; see LOG 2026-12-15) | Review sheets | $25-50 |
 | M5 | Museum art: worlds batch 4 (folk art, samplers, fraktur, picture books, natural history, Victorian, Arts and Crafts) | 5 Museum art | Done (36 worlds x 71 picks in art/museum/picks; see LOG 2026-12-15) | Review sheets | $25-50 |
 | M6 | Museum art: worlds batch 5 (posters and modern: Post-Impressionism, Art Nouveau, Belle Epoque, Vienna Secession, Plakatstil, Expressionist woodcut, Art Deco, Constructivism, WPA) | 5 Museum art | Done (36 worlds x 71 picks in art/museum/picks; see LOG 2026-12-15) | Review sheets | $25-50 |
-| M7 | World looks: names, order (Pointillism first), colours, fonts, posters for the new movements; Bauhaus menus | 5 Museum art | Not started | Approve the new looks (pictures first) | $20-40 |
+| M7 | World looks: names, order (Pointillism first), colours, fonts, posters for the new movements; Bauhaus menus | 5 Museum art | In progress (22 looks built, exported; CI review) | Approve the new looks (pictures first) | $20-40 |
 | M8 | Puzzles re-checked for every new picture, artwork reveal + credits, native export, TestFlight build | 5 Museum art | Not started | Play the new build | $15-30 |
 
 ## Sessions in detail
