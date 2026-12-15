@@ -1040,3 +1040,13 @@ Open / next:
   picks kept in `picks/` in case.
 - `autopick.py` now scores every work cheaply first and only converts the best 170 (TOP), so big pools take
   minutes, not hours.
+- Batch 2 so far (all 71, whole works + details, `autofill.py` picks the best detail per work, best works first):
+  Egyptian tomb painting (50 + 21), Greek vase painting (26 whole vases + 45 painted-scene details, which read
+  much better than photos of whole vases), Coptic textiles (38 + 33), Illuminated manuscripts (56 + 15; Indian and
+  Persian leaves left out, they belong to their own worlds), Gothic stained glass (25 + 46).
+- Roman and Byzantine mosaics: only ~12 real mosaics among 37 (the rest are glass vessels and photos). Replaced by
+  splitting Natural history illustration into two worlds (botanical; birds and animals). World list: LOG above,
+  with that swap and Japonisme -> second WPA.
+- NEXT: Medieval tapestry (pooled + converting), then batch 3 (Islamic tile, Ottoman textiles, Persian, Mughal,
+  Rajput and Pahari, blue-and-white, Chinese New Year prints, Andean textiles x2, Andean and Maya pottery, Navajo).
+  App CI run 49426753357 still in progress (M1b + GameCenter import fix).

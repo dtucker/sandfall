@@ -1,0 +1,1230 @@
+[
+ {
+  "src": "cma",
+  "id": "125890",
+  "crop": [
+   207,
+   207,
+   621
+  ],
+  "title": "Heraldic Roundel",
+  "artist": "England, 16th century",
+  "date": "1500s",
+  "credit": "England, 16th century. Heraldic Roundel, 1500s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1948.132",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "467263",
+  "crop": [
+   0,
+   108,
+   324
+  ],
+  "title": "Glass Fragment of a Devil",
+  "artist": "French",
+  "date": "1200\u20131215",
+  "credit": "French. Glass Fragment of a Devil, 1200\u20131215. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467263",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "cma",
+  "id": "128378",
+  "crop": [
+   145,
+   435,
+   437
+  ],
+  "title": "Elijah and the Widow of Zarephath",
+  "artist": "North Netherlands, 16th century",
+  "date": "c. 1525",
+  "credit": "North Netherlands, 16th century. Elijah and the Widow of Zarephath, c. 1525. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1951.337",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "682089",
+  "crop": [
+   143,
+   286,
+   430
+  ],
+  "title": "The Annunciation from the Parish Church of Maria am Waasen in Leoben",
+  "artist": "Austria, Styria, 15th century",
+  "date": "c. 1410\u201320",
+  "credit": "Austria, Styria, 15th century. The Annunciation from the Parish Church of Maria am Waasen in Leoben, c. 1410\u201320. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2024.171.1",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "463648",
+  "crop": [
+   0,
+   240,
+   361
+  ],
+  "title": "Stained Glass Panel with the Visitation",
+  "artist": "German",
+  "date": "1444",
+  "credit": "German. Stained Glass Panel with the Visitation, 1444. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/463648",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "100054",
+  "crop": [
+   0,
+   400,
+   300
+  ],
+  "title": "Panel",
+  "artist": "France",
+  "date": "c.1200\u20131225",
+  "credit": "France. Panel, c.1200\u20131225. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1919.592.1",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "131372",
+  "crop": [
+   0,
+   338,
+   508
+  ],
+  "title": "The Arms of Heinrich Bodmer of Baden",
+  "artist": "Switzerland, Baden, 16th century",
+  "date": "c. 1530",
+  "credit": "Switzerland, Baden, 16th century. The Arms of Heinrich Bodmer of Baden, c. 1530. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1954.150",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "143744",
+  "crop": [
+   0,
+   276,
+   415
+  ],
+  "title": "The Judgment of Solomon",
+  "artist": "Dirk Vellert",
+  "date": "c. 1530",
+  "credit": "Dirk Vellert. The Judgment of Solomon, c. 1530. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1968.188.1",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "682088",
+  "crop": [
+   153,
+   153,
+   459
+  ],
+  "title": "Two Windows Depicting the Annunciation and Adoration of the Magi",
+  "artist": "Austria, Styria, 15th century",
+  "date": "c. 1410\u201320",
+  "credit": "Austria, Styria, 15th century. Two Windows Depicting the Annunciation and Adoration of the Magi, c. 1410\u201320. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2024.171",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "469988",
+  "crop": [
+   117,
+   117,
+   352
+  ],
+  "title": "Armorial Roundel",
+  "artist": "German",
+  "date": "ca. 1500",
+  "credit": "German. Armorial Roundel, ca. 1500. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/469988",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "130548",
+  "crop": [
+   0,
+   320,
+   482
+  ],
+  "title": "Arms of Ueberlingen",
+  "artist": "Switzerland",
+  "date": "1559",
+  "credit": "Switzerland. Arms of Ueberlingen, 1559. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1953.283",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "682090",
+  "crop": [
+   0,
+   420,
+   422
+  ],
+  "title": "The Adoration of the Magi from the Parish Church of Maria am Waasen in Leoben",
+  "artist": "Austria, Styria, 15th century",
+  "date": "c. 1410\u201320",
+  "credit": "Austria, Styria, 15th century. The Adoration of the Magi from the Parish Church of Maria am Waasen in Leoben, c. 1410\u201320. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2024.171.2",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "471215",
+  "crop": [
+   111,
+   222,
+   335
+  ],
+  "title": "Heraldic Panel with Arms of the House of Hapsburg",
+  "artist": "South Netherlandish",
+  "date": "ca. 1504\u20136",
+  "credit": "South Netherlandish. Heraldic Panel with Arms of the House of Hapsburg, ca. 1504\u20136. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/471215",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "143745",
+  "crop": [
+   140,
+   140,
+   420
+  ],
+  "title": "Esther before Ahasuerus",
+  "artist": "Dirk Vellert",
+  "date": "c. 1530",
+  "credit": "Dirk Vellert. Esther before Ahasuerus, c. 1530. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1968.188.2",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "133347",
+  "crop": [
+   206,
+   206,
+   618
+  ],
+  "title": "Heraldic Roundel with Arms of the Canton of Z\u00fcrich",
+  "artist": "Hans R\u00fctter",
+  "date": "1593",
+  "credit": "Hans R\u00fctter. Heraldic Roundel with Arms of the Canton of Z\u00fcrich, 1593. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1955.71",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "128376",
+  "crop": [
+   144,
+   288,
+   433
+  ],
+  "title": "The Story of Lucretia",
+  "artist": "Master of the \"Kanis Triptych\"",
+  "date": "c. 1530",
+  "credit": "Master of the \"Kanis Triptych\". The Story of Lucretia, c. 1530. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1951.335",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "131810",
+  "crop": [
+   152,
+   0,
+   456
+  ],
+  "title": "Arms of the Cistercian Order",
+  "artist": "Switzerland, Fribourg, 16th century",
+  "date": "1547",
+  "credit": "Switzerland, Fribourg, 16th century. Arms of the Cistercian Order, 1547. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1954.384",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "133358",
+  "crop": [
+   163,
+   326,
+   491
+  ],
+  "title": "Heraldic Panel Depicting a Knight and a Lady with the Arms of the Archduchy of Austria",
+  "artist": "Switzerland, Germany, or Austria, 16th century",
+  "date": "c. 1515",
+  "credit": "Switzerland, Germany, or Austria, 16th century. Heraldic Panel Depicting a Knight and a Lady with the Arms of the Archduchy of Austria, c. 1515. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1955.72",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "117259",
+  "crop": [
+   195,
+   195,
+   587
+  ],
+  "title": "A Nun Kneeling before Saint John the Evangelist",
+  "artist": "",
+  "date": "c. 1500",
+  "credit": "Unknown. A Nun Kneeling before Saint John the Evangelist, c. 1500. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/117259",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "102406",
+  "crop": [
+   0,
+   0,
+   875
+  ],
+  "title": "Stained Glass Roundel with an Angel Holding a Scroll",
+  "artist": "France",
+  "date": "c. 1425\u201350",
+  "credit": "France. Stained Glass Roundel with an Angel Holding a Scroll, c. 1425\u201350. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1921.105",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "102417",
+  "crop": [
+   0,
+   444,
+   333
+  ],
+  "title": "Saint Catherine with a Kneeling Male Donor",
+  "artist": "France, Poitou, Melle, 15th century",
+  "date": "1400s",
+  "credit": "France, Poitou, Melle, 15th century. Saint Catherine with a Kneeling Male Donor, 1400s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1921.106",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "463974",
+  "crop": [
+   0,
+   120,
+   361
+  ],
+  "title": "Glass Panel with Profanation of Jerusalem and the Sacred Rites of The Temple",
+  "artist": "German or South Netherlandish",
+  "date": "16th century",
+  "credit": "German or South Netherlandish. Glass Panel with Profanation of Jerusalem and the Sacred Rites of The Temple, 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/463974",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "119454",
+  "crop": [
+   114,
+   114,
+   343
+  ],
+  "title": "Christ in the Garden of Gethsemane and The Kiss of Judas (pair)",
+  "artist": "Everhard Rensig, Gerhard Remisch",
+  "date": "1522\u20131526",
+  "credit": "Everhard Rensig, Gerhard Remisch. Christ in the Garden of Gethsemane and The Kiss of Judas (pair), 1522\u20131526. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1940.340",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "467269",
+  "crop": [
+   0,
+   0,
+   379
+  ],
+  "title": "Stained Glass Fragment",
+  "artist": "French",
+  "date": "1200\u20131215",
+  "credit": "French. Stained Glass Fragment, 1200\u20131215. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467269",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "cma",
+  "id": "99416",
+  "crop": [
+   189,
+   189,
+   567
+  ],
+  "title": "Pair of Stained Glass Panels with Male and Female Donor",
+  "artist": "France",
+  "date": "c. 1480",
+  "credit": "France. Pair of Stained Glass Panels with Male and Female Donor, c. 1480. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1919.1",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "467263",
+  "title": "Glass Fragment of a Devil",
+  "artist": "French",
+  "date": "1200\u20131215",
+  "credit": "French. Glass Fragment of a Devil, 1200\u20131215. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467263",
+  "crop": [
+   256,
+   896,
+   386
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "125890",
+  "title": "Heraldic Roundel",
+  "artist": "England, 16th century",
+  "date": "1500s",
+  "credit": "England, 16th century. Heraldic Roundel, 1500s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1948.132",
+  "crop": [
+   876,
+   584,
+   878
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "128378",
+  "title": "Elijah and the Widow of Zarephath",
+  "artist": "North Netherlands, 16th century",
+  "date": "c. 1525",
+  "credit": "North Netherlands, 16th century. Elijah and the Widow of Zarephath, c. 1525. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1951.337",
+  "crop": [
+   1030,
+   1854,
+   618
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "682089",
+  "title": "The Annunciation from the Parish Church of Maria am Waasen in Leoben",
+  "artist": "Austria, Styria, 15th century",
+  "date": "c. 1410\u201320",
+  "credit": "Austria, Styria, 15th century. The Annunciation from the Parish Church of Maria am Waasen in Leoben, c. 1410\u201320. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2024.171.1",
+  "crop": [
+   1005,
+   1407,
+   604
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "463648",
+  "title": "Stained Glass Panel with the Visitation",
+  "artist": "German",
+  "date": "1444",
+  "credit": "German. Stained Glass Panel with the Visitation, 1444. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/463648",
+  "crop": [
+   400,
+   1600,
+   601
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "682090",
+  "title": "The Adoration of the Magi from the Parish Church of Maria am Waasen in Leoben",
+  "artist": "Austria, Styria, 15th century",
+  "date": "c. 1410\u201320",
+  "credit": "Austria, Styria, 15th century. The Adoration of the Magi from the Parish Church of Maria am Waasen in Leoben, c. 1410\u201320. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2024.171.2",
+  "crop": [
+   197,
+   1773,
+   593
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "100054",
+  "title": "Panel",
+  "artist": "France",
+  "date": "c.1200\u20131225",
+  "credit": "France. Panel, c.1200\u20131225. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1919.592.1",
+  "crop": [
+   156,
+   1560,
+   469
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "131372",
+  "title": "The Arms of Heinrich Bodmer of Baden",
+  "artist": "Switzerland, Baden, 16th century",
+  "date": "c. 1530",
+  "credit": "Switzerland, Baden, 16th century. The Arms of Heinrich Bodmer of Baden, c. 1530. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1954.150",
+  "crop": [
+   788,
+   985,
+   592
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "682088",
+  "title": "Two Windows Depicting the Annunciation and Adoration of the Magi",
+  "artist": "Austria, Styria, 15th century",
+  "date": "c. 1410\u201320",
+  "credit": "Austria, Styria, 15th century. Two Windows Depicting the Annunciation and Adoration of the Magi, c. 1410\u201320. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2024.171",
+  "crop": [
+   1070,
+   1070,
+   643
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "143744",
+  "title": "The Judgment of Solomon",
+  "artist": "Dirk Vellert",
+  "date": "c. 1530",
+  "credit": "Dirk Vellert. The Judgment of Solomon, c. 1530. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1968.188.1",
+  "crop": [
+   308,
+   924,
+   462
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "143745",
+  "title": "Esther before Ahasuerus",
+  "artist": "Dirk Vellert",
+  "date": "c. 1530",
+  "credit": "Dirk Vellert. Esther before Ahasuerus, c. 1530. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1968.188.2",
+  "crop": [
+   620,
+   465,
+   467
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "130548",
+  "title": "Arms of Ueberlingen",
+  "artist": "Switzerland",
+  "date": "1559",
+  "credit": "Switzerland. Arms of Ueberlingen, 1559. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1953.283",
+  "crop": [
+   681,
+   908,
+   682
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "102406",
+  "title": "Stained Glass Roundel with an Angel Holding a Scroll",
+  "artist": "France",
+  "date": "c. 1425\u201350",
+  "credit": "France. Stained Glass Roundel with an Angel Holding a Scroll, c. 1425\u201350. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1921.105",
+  "crop": [
+   864,
+   1728,
+   866
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "471215",
+  "title": "Heraldic Panel with Arms of the House of Hapsburg",
+  "artist": "South Netherlandish",
+  "date": "ca. 1504\u20136",
+  "credit": "South Netherlandish. Heraldic Panel with Arms of the House of Hapsburg, ca. 1504\u20136. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/471215",
+  "crop": [
+   450,
+   900,
+   677
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "133347",
+  "title": "Heraldic Roundel with Arms of the Canton of Z\u00fcrich",
+  "artist": "Hans R\u00fctter",
+  "date": "1593",
+  "credit": "Hans R\u00fctter. Heraldic Roundel with Arms of the Canton of Z\u00fcrich, 1593. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1955.71",
+  "crop": [
+   873,
+   582,
+   874
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "128376",
+  "title": "The Story of Lucretia",
+  "artist": "Master of the \"Kanis Triptych\"",
+  "date": "c. 1530",
+  "credit": "Master of the \"Kanis Triptych\". The Story of Lucretia, c. 1530. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1951.335",
+  "crop": [
+   408,
+   1020,
+   612
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "463974",
+  "title": "Glass Panel with Profanation of Jerusalem and the Sacred Rites of The Temple",
+  "artist": "German or South Netherlandish",
+  "date": "16th century",
+  "credit": "German or South Netherlandish. Glass Panel with Profanation of Jerusalem and the Sacred Rites of The Temple, 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/463974",
+  "crop": [
+   1000,
+   1400,
+   601
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "133358",
+  "title": "Heraldic Panel Depicting a Knight and a Lady with the Arms of the Archduchy of Austria",
+  "artist": "Switzerland, Germany, or Austria, 16th century",
+  "date": "c. 1515",
+  "credit": "Switzerland, Germany, or Austria, 16th century. Heraldic Panel Depicting a Knight and a Lady with the Arms of the Archduchy of Austria, c. 1515. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1955.72",
+  "crop": [
+   462,
+   1155,
+   694
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "131810",
+  "title": "Arms of the Cistercian Order",
+  "artist": "Switzerland, Fribourg, 16th century",
+  "date": "1547",
+  "credit": "Switzerland, Fribourg, 16th century. Arms of the Cistercian Order, 1547. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1954.384",
+  "crop": [
+   426,
+   213,
+   639
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "117259",
+  "title": "A Nun Kneeling before Saint John the Evangelist",
+  "artist": "",
+  "date": "c. 1500",
+  "credit": "Unknown. A Nun Kneeling before Saint John the Evangelist, c. 1500. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/117259",
+  "crop": [
+   1275,
+   255,
+   765
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "102417",
+  "title": "Saint Catherine with a Kneeling Male Donor",
+  "artist": "France, Poitou, Melle, 15th century",
+  "date": "1400s",
+  "credit": "France, Poitou, Melle, 15th century. Saint Catherine with a Kneeling Male Donor, 1400s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1921.106",
+  "crop": [
+   387,
+   2064,
+   387
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "119454",
+  "title": "Christ in the Garden of Gethsemane and The Kiss of Judas (pair)",
+  "artist": "Everhard Rensig, Gerhard Remisch",
+  "date": "1522\u20131526",
+  "credit": "Everhard Rensig, Gerhard Remisch. Christ in the Garden of Gethsemane and The Kiss of Judas (pair), 1522\u20131526. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1940.340",
+  "crop": [
+   640,
+   640,
+   482
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "99416",
+  "title": "Pair of Stained Glass Panels with Male and Female Donor",
+  "artist": "France",
+  "date": "c. 1480",
+  "credit": "France. Pair of Stained Glass Panels with Male and Female Donor, c. 1480. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1919.1",
+  "crop": [
+   265,
+   1325,
+   796
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "467269",
+  "title": "Stained Glass Fragment",
+  "artist": "French",
+  "date": "1200\u20131215",
+  "credit": "French. Stained Glass Fragment, 1200\u20131215. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467269",
+  "crop": [
+   534,
+   0,
+   534
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "125890",
+  "title": "Heraldic Roundel",
+  "artist": "England, 16th century",
+  "date": "1500s",
+  "credit": "England, 16th century. Heraldic Roundel, 1500s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1948.132",
+  "crop": [
+   584,
+   1168,
+   878
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "467263",
+  "title": "Glass Fragment of a Devil",
+  "artist": "French",
+  "date": "1200\u20131215",
+  "credit": "French. Glass Fragment of a Devil, 1200\u20131215. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467263",
+  "crop": [
+   512,
+   768,
+   386
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "128378",
+  "title": "Elijah and the Widow of Zarephath",
+  "artist": "North Netherlands, 16th century",
+  "date": "c. 1525",
+  "credit": "North Netherlands, 16th century. Elijah and the Widow of Zarephath, c. 1525. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1951.337",
+  "crop": [
+   824,
+   1442,
+   618
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "463648",
+  "title": "Stained Glass Panel with the Visitation",
+  "artist": "German",
+  "date": "1444",
+  "credit": "German. Stained Glass Panel with the Visitation, 1444. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/463648",
+  "crop": [
+   600,
+   1200,
+   601
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "100054",
+  "title": "Panel",
+  "artist": "France",
+  "date": "c.1200\u20131225",
+  "credit": "France. Panel, c.1200\u20131225. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1919.592.1",
+  "crop": [
+   468,
+   1716,
+   469
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "682089",
+  "title": "The Annunciation from the Parish Church of Maria am Waasen in Leoben",
+  "artist": "Austria, Styria, 15th century",
+  "date": "c. 1410\u201320",
+  "credit": "Austria, Styria, 15th century. The Annunciation from the Parish Church of Maria am Waasen in Leoben, c. 1410\u201320. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2024.171.1",
+  "crop": [
+   402,
+   402,
+   604
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "131372",
+  "title": "The Arms of Heinrich Bodmer of Baden",
+  "artist": "Switzerland, Baden, 16th century",
+  "date": "c. 1530",
+  "credit": "Switzerland, Baden, 16th century. The Arms of Heinrich Bodmer of Baden, c. 1530. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1954.150",
+  "crop": [
+   0,
+   1970,
+   592
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "143744",
+  "title": "The Judgment of Solomon",
+  "artist": "Dirk Vellert",
+  "date": "c. 1530",
+  "credit": "Dirk Vellert. The Judgment of Solomon, c. 1530. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1968.188.1",
+  "crop": [
+   616,
+   616,
+   462
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "682088",
+  "title": "Two Windows Depicting the Annunciation and Adoration of the Magi",
+  "artist": "Austria, Styria, 15th century",
+  "date": "c. 1410\u201320",
+  "credit": "Austria, Styria, 15th century. Two Windows Depicting the Annunciation and Adoration of the Magi, c. 1410\u201320. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2024.171",
+  "crop": [
+   642,
+   856,
+   643
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "682090",
+  "title": "The Adoration of the Magi from the Parish Church of Maria am Waasen in Leoben",
+  "artist": "Austria, Styria, 15th century",
+  "date": "c. 1410\u201320",
+  "credit": "Austria, Styria, 15th century. The Adoration of the Magi from the Parish Church of Maria am Waasen in Leoben, c. 1410\u201320. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2024.171.2",
+  "crop": [
+   197,
+   591,
+   593
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "130548",
+  "title": "Arms of Ueberlingen",
+  "artist": "Switzerland",
+  "date": "1559",
+  "credit": "Switzerland. Arms of Ueberlingen, 1559. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1953.283",
+  "crop": [
+   454,
+   1362,
+   682
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "133347",
+  "title": "Heraldic Roundel with Arms of the Canton of Z\u00fcrich",
+  "artist": "Hans R\u00fctter",
+  "date": "1593",
+  "credit": "Hans R\u00fctter. Heraldic Roundel with Arms of the Canton of Z\u00fcrich, 1593. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1955.71",
+  "crop": [
+   291,
+   1164,
+   874
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "471215",
+  "title": "Heraldic Panel with Arms of the House of Hapsburg",
+  "artist": "South Netherlandish",
+  "date": "ca. 1504\u20136",
+  "credit": "South Netherlandish. Heraldic Panel with Arms of the House of Hapsburg, ca. 1504\u20136. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/471215",
+  "crop": [
+   450,
+   1575,
+   677
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "143745",
+  "title": "Esther before Ahasuerus",
+  "artist": "Dirk Vellert",
+  "date": "c. 1530",
+  "credit": "Dirk Vellert. Esther before Ahasuerus, c. 1530. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1968.188.2",
+  "crop": [
+   210,
+   630,
+   632
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "128376",
+  "title": "The Story of Lucretia",
+  "artist": "Master of the \"Kanis Triptych\"",
+  "date": "c. 1530",
+  "credit": "Master of the \"Kanis Triptych\". The Story of Lucretia, c. 1530. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1951.335",
+  "crop": [
+   1020,
+   1020,
+   612
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "133358",
+  "title": "Heraldic Panel Depicting a Knight and a Lady with the Arms of the Archduchy of Austria",
+  "artist": "Switzerland, Germany, or Austria, 16th century",
+  "date": "c. 1515",
+  "credit": "Switzerland, Germany, or Austria, 16th century. Heraldic Panel Depicting a Knight and a Lady with the Arms of the Archduchy of Austria, c. 1515. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1955.72",
+  "crop": [
+   693,
+   1617,
+   694
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "102417",
+  "title": "Saint Catherine with a Kneeling Male Donor",
+  "artist": "France, Poitou, Melle, 15th century",
+  "date": "1400s",
+  "credit": "France, Poitou, Melle, 15th century. Saint Catherine with a Kneeling Male Donor, 1400s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1921.106",
+  "crop": [
+   387,
+   1548,
+   387
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "131810",
+  "title": "Arms of the Cistercian Order",
+  "artist": "Switzerland, Fribourg, 16th century",
+  "date": "1547",
+  "credit": "Switzerland, Fribourg, 16th century. Arms of the Cistercian Order, 1547. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1954.384",
+  "crop": [
+   852,
+   426,
+   639
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "463974",
+  "title": "Glass Panel with Profanation of Jerusalem and the Sacred Rites of The Temple",
+  "artist": "German or South Netherlandish",
+  "date": "16th century",
+  "credit": "German or South Netherlandish. Glass Panel with Profanation of Jerusalem and the Sacred Rites of The Temple, 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/463974",
+  "crop": [
+   400,
+   600,
+   601
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "119454",
+  "title": "Christ in the Garden of Gethsemane and The Kiss of Judas (pair)",
+  "artist": "Everhard Rensig, Gerhard Remisch",
+  "date": "1522\u20131526",
+  "credit": "Everhard Rensig, Gerhard Remisch. Christ in the Garden of Gethsemane and The Kiss of Judas (pair), 1522\u20131526. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1940.340",
+  "crop": [
+   960,
+   480,
+   482
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "117259",
+  "title": "A Nun Kneeling before Saint John the Evangelist",
+  "artist": "",
+  "date": "c. 1500",
+  "credit": "Unknown. A Nun Kneeling before Saint John the Evangelist, c. 1500. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/117259",
+  "crop": [
+   765,
+   0,
+   765
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true
+ },
+ {
+  "src": "cma",
+  "id": "99416",
+  "title": "Pair of Stained Glass Panels with Male and Female Donor",
+  "artist": "France",
+  "date": "c. 1480",
+  "credit": "France. Pair of Stained Glass Panels with Male and Female Donor, c. 1480. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1919.1",
+  "crop": [
+   1325,
+   1060,
+   796
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ }
+]
