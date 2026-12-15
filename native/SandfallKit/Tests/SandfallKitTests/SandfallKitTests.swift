@@ -48,7 +48,7 @@ final class SandfallKitTests: XCTestCase {
         XCTAssertNil(s["sandfall-stars"]); XCTAssertNil(s["sandfall-level"])
         XCTAssertEqual(s["sandfall-sound"], "false")
         XCTAssertEqual(s["sandfall-content"], String(GameProgress.contentVersion))
-        let same: Save = ["sandfall-stars": "{\"L3\":2}"]
+        let same: Save = ["sandfall-content": String(GameProgress.contentVersion), "sandfall-stars": "{\"L3\":2}"]
         XCTAssertEqual(GameProgress.forCurrentContent(same), same)
     }
 }
