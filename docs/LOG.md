@@ -1155,5 +1155,8 @@ Decisions:
 - Bauhaus is no longer any world's look; menus still take the last world's look (open: Dan asked for Bauhaus menus).
 - Second worlds (Impressionism II, WPA everyday life) show the same poster as their first world.
 Open / next:
-- CI run 49622949869 (unit tests + ScreensTests on iPhone 16 and SE): review title/gallery shots.
+- CI run 49622949869: build + unit tests + ScreensTests pass on iPhone 16 and SE. Title, Your worlds, Pick a world
+  and gallery show the new names and looks (e.g. Cross-Stitch, Flying Carpets cards); no clipping at SE.
+- Waiting on Dan: look over posters-36-v1.png and the names; Bauhaus for menus (title/worlds) or keep
+  last-world looks.
 - Pictures in the app are still the old ones until M8.
