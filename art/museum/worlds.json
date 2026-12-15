@@ -777,5 +777,340 @@
     {}
    ]
   ]
+ },
+ "egypt": {
+  "movement": "Egyptian tomb painting",
+  "years": [
+   -3000,
+   -30
+  ],
+  "artists": [],
+  "must": "painting|facsimile|tomb|stela|coffin|papyrus|relief",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "tomb painting facsimile",
+    {
+     "departmentId": "10"
+    }
+   ],
+   [
+    "met",
+    "facsimile",
+    {
+     "departmentId": "10"
+    }
+   ],
+   [
+    "met",
+    "papyrus",
+    {
+     "departmentId": "10"
+    }
+   ],
+   [
+    "met",
+    "painted coffin",
+    {
+     "departmentId": "10"
+    }
+   ],
+   [
+    "aic",
+    "Egyptian painted",
+    {}
+   ],
+   [
+    "cma",
+    "Egyptian painted",
+    {}
+   ],
+   [
+    "cma",
+    "Book of the Dead",
+    {}
+   ]
+  ]
+ },
+ "greek-vases": {
+  "movement": "Greek vase painting",
+  "years": [
+   -750,
+   -250
+  ],
+  "artists": [],
+  "must": "amphora|kylix|krater|lekythos|hydria|vase|oinochoe|pelike|cup|skyphos|figure",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "black-figure",
+    {
+     "departmentId": "13"
+    }
+   ],
+   [
+    "met",
+    "red-figure",
+    {
+     "departmentId": "13"
+    }
+   ],
+   [
+    "aic",
+    "black-figure",
+    {}
+   ],
+   [
+    "aic",
+    "red-figure",
+    {}
+   ],
+   [
+    "cma",
+    "black-figure",
+    {}
+   ],
+   [
+    "cma",
+    "red-figure",
+    {}
+   ],
+   [
+    "cma",
+    "amphora",
+    {}
+   ]
+  ]
+ },
+ "mosaics": {
+  "movement": "Roman and Byzantine mosaics",
+  "years": [
+   -300,
+   900
+  ],
+  "artists": [],
+  "must": "mosaic",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 300,
+  "queries": [
+   [
+    "met",
+    "mosaic",
+    {
+     "departmentId": "13"
+    }
+   ],
+   [
+    "met",
+    "mosaic",
+    {
+     "departmentId": "17"
+    }
+   ],
+   [
+    "aic",
+    "mosaic",
+    {}
+   ],
+   [
+    "cma",
+    "mosaic",
+    {}
+   ]
+  ]
+ },
+ "coptic": {
+  "movement": "Coptic textiles",
+  "years": [
+   200,
+   1000
+  ],
+  "artists": [],
+  "must": "textile|tunic|fragment|tapestry|band|roundel|cloth|panel",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "cma",
+    "Coptic",
+    {}
+   ],
+   [
+    "cma",
+    "Egypt textile",
+    {}
+   ],
+   [
+    "met",
+    "Coptic textile",
+    {}
+   ],
+   [
+    "met",
+    "tapestry roundel",
+    {
+     "departmentId": "17"
+    }
+   ],
+   [
+    "aic",
+    "Coptic",
+    {}
+   ]
+  ]
+ },
+ "manuscripts": {
+  "movement": "Illuminated manuscripts",
+  "years": [
+   1000,
+   1550
+  ],
+  "artists": [],
+  "must": "leaf|initial|miniature|manuscript|book of hours|antiphonary|gradual|psalter|bible|folio",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "cma",
+    "initial",
+    {}
+   ],
+   [
+    "cma",
+    "leaf from a book of hours",
+    {}
+   ],
+   [
+    "cma",
+    "antiphonary",
+    {}
+   ],
+   [
+    "cma",
+    "miniature",
+    {}
+   ],
+   [
+    "met",
+    "manuscript illumination",
+    {
+     "departmentId": "17"
+    }
+   ],
+   [
+    "met",
+    "book of hours",
+    {}
+   ],
+   [
+    "aic",
+    "manuscript leaf",
+    {}
+   ],
+   [
+    "aic",
+    "initial",
+    {}
+   ]
+  ]
+ },
+ "stained-glass": {
+  "movement": "Gothic stained glass",
+  "years": [
+   1150,
+   1600
+  ],
+  "artists": [],
+  "must": "glass|window|roundel",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 300,
+  "queries": [
+   [
+    "met",
+    "stained glass",
+    {
+     "departmentId": "17"
+    }
+   ],
+   [
+    "met",
+    "stained glass",
+    {
+     "departmentId": "7"
+    }
+   ],
+   [
+    "aic",
+    "stained glass",
+    {}
+   ],
+   [
+    "cma",
+    "stained glass",
+    {}
+   ]
+  ]
+ },
+ "tapestry": {
+  "movement": "Medieval tapestry",
+  "years": [
+   1350,
+   1600
+  ],
+  "artists": [],
+  "must": "tapestry",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 300,
+  "queries": [
+   [
+    "met",
+    "tapestry",
+    {
+     "departmentId": "17"
+    }
+   ],
+   [
+    "met",
+    "tapestry",
+    {
+     "departmentId": "7"
+    }
+   ],
+   [
+    "met",
+    "unicorn",
+    {
+     "departmentId": "7"
+    }
+   ],
+   [
+    "aic",
+    "tapestry",
+    {}
+   ],
+   [
+    "cma",
+    "tapestry",
+    {}
+   ]
+  ]
  }
 }

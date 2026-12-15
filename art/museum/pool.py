@@ -16,6 +16,9 @@ def gather(key):
             y = r.get('year') or S.year_of(r.get('date'))
             if y is None or not (lo <= y <= hi): continue
             if w.get('artists') and not any(a.lower() in (r['artist'] or '').lower() for a in w['artists']): continue
+            if w.get('must'):
+                import re
+                if not re.search(w['must'], ' '.join([r.get('title') or '', r.get('kind') or '', r.get('artist') or '']), re.I): continue
             kind = (r.get('kind') or '').lower()
             if any(x in kind for x in w.get('skip_kinds', [])): continue
             seen.add(k); out.append(r); n += 1

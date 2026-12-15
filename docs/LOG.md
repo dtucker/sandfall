@@ -1033,3 +1033,10 @@ Open / next:
   Natural history illustration; Victorian chromolithographs; Arts and Crafts; Post-Impressionism; Art Nouveau;
   Belle Epoque posters; Plakatstil; Expressionist woodcut; WPA posters. Left out: surimono, Rinpa, stencils and
   textiles, bestiaries, Vienna Secession, Constructivism (thin or rights unclear).
+- Worlds filled to 71: Pointillism (40 + 31 details), Ukiyo-e landscapes (views + roads merged, 71 whole prints),
+  Ukiyo-e birds, flowers and fish (49 + 22 details). `fill.py` (detail candidates) + `addfill.py` (append chosen).
+- Japonisme: only ~30 good works and ~30 good details, so it can't reach 71 without weak pictures. Replaced by a
+  second WPA world (WPA had 944 posters: "WPA travel and parks" + "WPA health, safety and the arts"); Japonisme
+  picks kept in `picks/` in case.
+- `autopick.py` now scores every work cheaply first and only converts the best 170 (TOP), so big pools take
+  minutes, not hours.
