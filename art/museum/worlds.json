@@ -1736,5 +1736,418 @@
     {}
    ]
   ]
+ },
+ "quilts": {
+  "movement": "American quilts",
+  "years": [
+   1780,
+   1930
+  ],
+  "artists": [],
+  "must": "quilt|coverlet",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "quilt",
+    {
+     "departmentId": "1"
+    }
+   ],
+   [
+    "aic",
+    "quilt",
+    {}
+   ],
+   [
+    "cma",
+    "quilt",
+    {}
+   ]
+  ]
+ },
+ "folk-art": {
+  "movement": "American folk art",
+  "years": [
+   1750,
+   1910
+  ],
+  "artists": [],
+  "must": "weathervane|portrait|painting|sign|decoy|box|chest|fireboard|overmantel|theorem|still life|landscape|carving|figure|whirligig|carousel",
+  "skip_kinds": [
+   "photograph",
+   "quilt",
+   "textile"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "folk",
+    {
+     "departmentId": "1"
+    }
+   ],
+   [
+    "met",
+    "weathervane",
+    {
+     "departmentId": "1"
+    }
+   ],
+   [
+    "aic",
+    "folk art",
+    {}
+   ],
+   [
+    "aic",
+    "American naive painting",
+    {}
+   ],
+   [
+    "cma",
+    "folk art",
+    {}
+   ]
+  ]
+ },
+ "samplers": {
+  "movement": "Needlework samplers",
+  "years": [
+   1650,
+   1880
+  ],
+  "artists": [],
+  "must": "sampler|needlework|embroider",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "sampler",
+    {}
+   ],
+   [
+    "aic",
+    "sampler",
+    {}
+   ],
+   [
+    "cma",
+    "sampler",
+    {}
+   ]
+  ]
+ },
+ "fraktur": {
+  "movement": "Pennsylvania German fraktur",
+  "years": [
+   1750,
+   1880
+  ],
+  "artists": [],
+  "must": "fraktur|taufschein|vorschrift|birth|baptismal|bookplate|house blessing|drawing|valentine",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "fraktur",
+    {}
+   ],
+   [
+    "met",
+    "Taufschein",
+    {}
+   ],
+   [
+    "met",
+    "Pennsylvania German",
+    {
+     "departmentId": "1"
+    }
+   ],
+   [
+    "aic",
+    "fraktur",
+    {}
+   ],
+   [
+    "cma",
+    "fraktur",
+    {}
+   ]
+  ]
+ },
+ "picture-books": {
+  "movement": "Golden Age picture books",
+  "years": [
+   1860,
+   1925
+  ],
+  "artists": [
+   "Crane",
+   "Caldecott",
+   "Greenaway",
+   "Evans",
+   "Boutet",
+   "Jessie Willcox",
+   "Smith",
+   "Rackham",
+   "Dulac",
+   "Nielsen",
+   "Parrish",
+   "Denslow",
+   "Wyeth",
+   "Pyle"
+  ],
+  "must": "book|illustration|plate|toy book|nursery|alphabet|page|design|print",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "Walter Crane",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Randolph Caldecott",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Kate Greenaway",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "toy book",
+    {}
+   ],
+   [
+    "aic",
+    "Walter Crane",
+    {}
+   ],
+   [
+    "aic",
+    "Caldecott",
+    {}
+   ],
+   [
+    "cma",
+    "Walter Crane",
+    {}
+   ]
+  ]
+ },
+ "nat-plants": {
+  "movement": "Botanical illustration",
+  "years": [
+   1700,
+   1910
+  ],
+  "artists": [],
+  "must": "plate|botanical|flower|plant|rose|lily|fruit|tulip",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "Redout\u00e9",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "botanical",
+    {
+     "departmentId": "9"
+    }
+   ],
+   [
+    "aic",
+    "Redoute",
+    {}
+   ],
+   [
+    "aic",
+    "botanical",
+    {}
+   ],
+   [
+    "cma",
+    "botanical",
+    {}
+   ],
+   [
+    "cma",
+    "Redoute",
+    {}
+   ]
+  ]
+ },
+ "nat-animals": {
+  "movement": "Natural history: birds and animals",
+  "years": [
+   1700,
+   1910
+  ],
+  "artists": [],
+  "must": "plate|bird|birds|animal|butterfl|insect|fish|shell|parrot|owl|heron|eagle",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "Audubon",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "ornithology",
+    {
+     "departmentId": "9"
+    }
+   ],
+   [
+    "aic",
+    "Audubon",
+    {}
+   ],
+   [
+    "aic",
+    "birds plate",
+    {}
+   ],
+   [
+    "cma",
+    "Audubon",
+    {}
+   ],
+   [
+    "cma",
+    "birds of",
+    {}
+   ]
+  ]
+ },
+ "victorian": {
+  "movement": "Victorian chromolithographs",
+  "years": [
+   1850,
+   1905
+  ],
+  "artists": [],
+  "must": "chromolithograph|trade card|card|valentine|lithograph|label|advertis|poster",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "trade card",
+    {}
+   ],
+   [
+    "met",
+    "chromolithograph",
+    {}
+   ],
+   [
+    "aic",
+    "chromolithograph",
+    {}
+   ],
+   [
+    "cma",
+    "chromolithograph",
+    {}
+   ],
+   [
+    "cma",
+    "trade card",
+    {}
+   ]
+  ]
+ },
+ "arts-crafts": {
+  "movement": "Arts and Crafts",
+  "years": [
+   1855,
+   1920
+  ],
+  "artists": [],
+  "must": "textile|wallpaper|design|tile|furnishing|fabric|printed|woven|panel|book|stained",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 400,
+  "queries": [
+   [
+    "met",
+    "William Morris",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Voysey",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Morris & Co",
+    {}
+   ],
+   [
+    "aic",
+    "William Morris",
+    {}
+   ],
+   [
+    "aic",
+    "Voysey",
+    {}
+   ],
+   [
+    "cma",
+    "William Morris",
+    {}
+   ],
+   [
+    "cma",
+    "Arts and Crafts",
+    {}
+   ]
+  ]
  }
 }

@@ -1083,3 +1083,6 @@ Open / next:
   Dan: American quilts (the Navajo pool showed many strong quilts; AIC + Met hold hundreds), Japanese surimono, and
   two poster/painting worlds with deep supply (e.g. a second Post-Impressionism or Belle Epoque world, or a third
   WPA). Waiting for his pick before building those.
+- Dan picked for the open spots: American quilts, a second poster world, a second Post-Impressionism world.
+  That's 3 of 4: the 36th spot is still open (ask in the next closing message; suggest a second quilts world or
+  third WPA only if he wants).
