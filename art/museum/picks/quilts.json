@@ -926,5 +926,239 @@
   "page": "https://www.artic.edu/artworks/76033",
   "converter": "sandify_hi",
   "colours": 3
+ },
+ {
+  "src": "cma",
+  "id": "161699",
+  "title": "Crazy Quilt",
+  "artist": "Louisa Joiner",
+  "date": "c. 1887\u20131900",
+  "credit": "Louisa Joiner. Crazy Quilt, c. 1887\u20131900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2000.63",
+  "crop": [
+   867,
+   1445,
+   867
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "16294",
+  "title": "Quilt, Spiderweb pattern",
+  "artist": "American",
+  "date": "ca. 1870",
+  "credit": "American. Quilt, Spiderweb pattern, ca. 1870. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/16294",
+  "crop": [
+   1028,
+   514,
+   773
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "16295",
+  "title": "Tulip Quilt",
+  "artist": "American",
+  "date": "ca. 1850\u201380",
+  "credit": "American. Tulip Quilt, ca. 1850\u201380. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/16295",
+  "crop": [
+   289,
+   867,
+   867
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "202546",
+  "title": "\"Sawtooth\" or \"Jagged Square\" Quilt",
+  "artist": "",
+  "date": "c. 1890",
+  "credit": "Unknown. \"Sawtooth\" or \"Jagged Square\" Quilt, c. 1890. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/202546",
+  "crop": [
+   258,
+   387,
+   387
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "120458",
+  "title": "Unfinished Cigar or Tobacco Rectangles Quilt",
+  "artist": "",
+  "date": "1900/10",
+  "credit": "Unknown. Unfinished Cigar or Tobacco Rectangles Quilt, 1900/10. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/120458",
+  "crop": [
+   129,
+   774,
+   387
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "158436",
+  "title": "\"Wool-Drawings\" Quilt",
+  "artist": "",
+  "date": "c. 1900",
+  "credit": "Unknown. \"Wool-Drawings\" Quilt, c. 1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/158436",
+  "crop": [
+   253,
+   253,
+   761
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "281767",
+  "title": "\u201cLog Cabin\u201d Quilt, \u201cCourthouse Steps\u201d Variation",
+  "artist": "",
+  "date": "c. 1850-90",
+  "credit": "Unknown. \u201cLog Cabin\u201d Quilt, \u201cCourthouse Steps\u201d Variation, c. 1850-90. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/281767",
+  "crop": [
+   368,
+   0,
+   1106
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "201796",
+  "title": "\"Ocean Wave\" Quilt Bedcover",
+  "artist": "Frances Brooks Wyld",
+  "date": "c. 1883",
+  "credit": "Frances Brooks Wyld. \"Ocean Wave\" Quilt Bedcover, c. 1883. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/201796",
+  "crop": [
+   0,
+   1420,
+   1065
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "16292",
+  "title": "Tablecover: \"Crazy\"",
+  "artist": "American",
+  "date": "ca. 1885",
+  "credit": "American. Tablecover: \"Crazy\", ca. 1885. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/16292",
+  "crop": [
+   1698,
+   0,
+   849
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "202552",
+  "title": "\"Jacobs Ladder\" Quilt",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. \"Jacobs Ladder\" Quilt, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/202552",
+  "crop": [
+   387,
+   387,
+   387
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true
+ },
+ {
+  "src": "aic",
+  "id": "11789",
+  "title": "Square from a 'Crazy Quilt'",
+  "artist": "",
+  "date": "c. 1884",
+  "credit": "Unknown. Square from a 'Crazy Quilt', c. 1884. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/11789",
+  "crop": [
+   670,
+   0,
+   1006
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "717635",
+  "title": "Rose Wreath Quilt",
+  "artist": "Unknown",
+  "date": "ca. 1850",
+  "credit": "Unknown. Rose Wreath Quilt, ca. 1850. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/717635",
+  "crop": [
+   294,
+   588,
+   882
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true
+ },
+ {
+  "src": "met",
+  "id": "16293",
+  "title": "Star of Bethlehem Quilt",
+  "artist": "American",
+  "date": "ca. 1845",
+  "credit": "American. Star of Bethlehem Quilt, ca. 1845. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/16293",
+  "crop": [
+   1156,
+   578,
+   868
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true
  }
 ]

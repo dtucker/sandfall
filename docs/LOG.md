@@ -1094,3 +1094,9 @@ Open / next:
   tighter source (Met American Wing objects: weathervanes, decoys, fireboards, theorem paintings) or a swap.
 - World count if all land: 17 done + quilts + 7 (batch 4) + 9 (batch 5: WPA x2, Belle Epoque x2, Post-Imp x2,
   Art Nouveau, Plakatstil, Expressionist) = 34, + folk art = 35, + Dan's open 36th spot.
+- Batch 4 results: samplers pool 403 but only 8 pass whole (large plain linen grounds fail the 65% rule), so the
+  world will be close-ups of the embroidered motifs (fill.py on the 36 best samplers, running). Fraktur only 35
+  works: fold into American folk art (fraktur is American folk art). Golden Age picture books: 8 works (the
+  museums hold the books, not digitized pages): drop.
+- Open spots now: Dan's 36th + picture books + (fraktur merged) = 3. Ask Dan; candidates to survey: Japanese
+  surimono (270), third WPA, Belle Epoque/Post-Imp already doubled.
