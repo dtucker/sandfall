@@ -82,6 +82,7 @@ def hires(rec):
     if os.path.exists(f) and os.path.getsize(f) > 1000: return f
     if rec['src'] == 'aic': url = rec['url'].replace('/full/843,/', '/full/3000,/')
     elif rec['src'] == 'cma': url = rec['url'].replace('_web.jpg', '_print.jpg')
+    elif rec['src'] == 'loc': url = rec.get('hi') or rec['url']
     elif rec['src'] == 'met': url = jget(f"https://collectionapi.metmuseum.org/public/collection/v1/objects/{rec['id']}").get('primaryImage') or rec['url']
     else: url = rec['url']
     data = get(url)
@@ -90,3 +91,28 @@ def hires(rec):
     h, w = im.shape[:2]
     if max(h, w) > 2600: im = cv2.resize(im, (int(w * 2600 / max(h, w)), int(h * 2600 / max(h, w))), interpolation=cv2.INTER_AREA)
     cv2.imwrite(f, im, [cv2.IMWRITE_JPEG_QUALITY, 92]); return f
+
+def loc(q, limit=200, collection=None):
+    """Library of Congress prints and photographs (posters). `collection` = a loc.gov collection slug, e.g.
+    'works-progress-administration-posters' (US government work: public domain). Other posters: checked one by one
+    for 'no known restrictions' before they're used (see picks)."""
+    out, page = [], 1
+    while len(out) < limit:
+        if collection:
+            d = jget(f'https://www.loc.gov/collections/{collection}/?' + urllib.parse.urlencode({'fo': 'json', 'c': 100, 'sp': page, **({'q': q} if q else {})}))
+            rows = [(r.get('title') or '', r.get('date') or '', next((u for u in r.get('image_url') or [] if '_150px' in u), None), r.get('url')) for r in d.get('results', [])]
+            more = d.get('pagination', {}).get('next')
+        else:
+            d = jget('https://www.loc.gov/pictures/search/?' + urllib.parse.urlencode({'q': q, 'fo': 'json', 'c': 100, 'sp': page}))
+            rows = [(r.get('title') or '', r.get('created_published_date') or '', (r.get('image') or {}).get('full'), (r.get('links') or {}).get('item')) for r in d.get('results', [])]
+            more = d.get('pages', {}).get('next') if isinstance(d.get('pages'), dict) else None
+        for t, date, img, page_url in rows:
+            if not img or '_150px' not in img: continue
+            base = img.split('#')[0].replace('_150px.jpg', '')
+            who = t.split(' / ')[-1] if ' / ' in t else ''
+            out.append(dict(src='loc', id=base.rsplit('/', 1)[-1], title=t.split(' / ')[0], artist=who, date=date, year=year_of(date),
+                            kind='poster', url=base + 'r.jpg', hi=base + 'v.jpg', page=page_url,
+                            credit=f"{who or 'Unknown'}. {t.split(' / ')[0]}, {date}. Library of Congress."))
+        if not rows or not more: break
+        page += 1
+    return out[:limit]

@@ -1086,3 +1086,11 @@ Open / next:
 - Dan picked for the open spots: American quilts, a second poster world, a second Post-Impressionism world.
   That's 3 of 4: the 36th spot is still open (ask in the next closing message; suggest a second quilts world or
   third WPA only if he wants).
+- M5: American quilts picked (58 whole quilts + close-ups to 71; excellent). Library of Congress added to
+  sources.py (`loc(q, collection=...)`; WPA collection = US government work). Batch 4 + 5 run unattended
+  (/tmp/b4.log, /tmp/b5.log): samplers, fraktur, picture books, botanical, natural history animals, Victorian,
+  Arts and Crafts; then WPA, Belle Epoque, Post-Impressionism, Art Nouveau, Plakatstil, Expressionist woodcut.
+- American folk art: the pool is mostly ordinary American and French paintings (keyword searches), so it needs a
+  tighter source (Met American Wing objects: weathervanes, decoys, fireboards, theorem paintings) or a swap.
+- World count if all land: 17 done + quilts + 7 (batch 4) + 9 (batch 5: WPA x2, Belle Epoque x2, Post-Imp x2,
+  Art Nouveau, Plakatstil, Expressionist) = 34, + folk art = 35, + Dan's open 36th spot.

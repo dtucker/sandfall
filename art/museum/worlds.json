@@ -2149,5 +2149,551 @@
     {}
    ]
   ]
+ },
+ "wpa": {
+  "movement": "WPA posters",
+  "years": [
+   1934,
+   1945
+  ],
+  "artists": [],
+  "must": "",
+  "skip_kinds": [],
+  "per_query": 1000,
+  "queries": [
+   [
+    "loc",
+    "",
+    {
+     "collection": "works-progress-administration-posters"
+    }
+   ]
+  ]
+ },
+ "belle-epoque": {
+  "movement": "Belle Epoque posters",
+  "years": [
+   1870,
+   1914
+  ],
+  "artists": [
+   "Ch\u00e9ret",
+   "Cheret",
+   "Toulouse",
+   "Steinlen",
+   "Grasset",
+   "Bonnard",
+   "Villon",
+   "Ibels",
+   "Guillaume",
+   "Misti",
+   "Choubrac",
+   "Pal",
+   "Meunier",
+   "Cappiello",
+   "Gray",
+   "Berthon",
+   "Orazi",
+   "Leandre",
+   "L\u00e9andre",
+   "Mucha"
+  ],
+  "must": "poster|affiche|lithograph|print",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 1000,
+  "queries": [
+   [
+    "aic",
+    "Cheret",
+    {}
+   ],
+   [
+    "aic",
+    "Toulouse-Lautrec poster",
+    {}
+   ],
+   [
+    "aic",
+    "Steinlen",
+    {}
+   ],
+   [
+    "cma",
+    "Cheret",
+    {}
+   ],
+   [
+    "cma",
+    "Toulouse-Lautrec",
+    {}
+   ],
+   [
+    "cma",
+    "Steinlen",
+    {}
+   ],
+   [
+    "loc",
+    "Cheret",
+    {}
+   ],
+   [
+    "loc",
+    "Steinlen",
+    {}
+   ],
+   [
+    "loc",
+    "Toulouse-Lautrec",
+    {}
+   ],
+   [
+    "met",
+    "Jules Ch\u00e9ret",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Toulouse-Lautrec",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Steinlen",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "loc",
+    "French poster 1895",
+    {}
+   ]
+  ]
+ },
+ "post-imp": {
+  "movement": "Post-Impressionism",
+  "years": [
+   1885,
+   1912
+  ],
+  "artists": [
+   "Gogh",
+   "Gauguin",
+   "zanne",
+   "Bernard",
+   "Vuillard",
+   "Bonnard",
+   "Denis",
+   "rusier",
+   "Ranson",
+   "Vallotton",
+   "Toulouse",
+   "Anquetin",
+   "Filiger",
+   "S\u00e9rusier",
+   "Lacombe",
+   "Roussel",
+   "Maufra",
+   "Moret"
+  ],
+  "must": "",
+  "skip_kinds": [
+   "photograph",
+   "drawing",
+   "book"
+  ],
+  "per_query": 1000,
+  "queries": [
+   [
+    "aic",
+    "Van Gogh",
+    {}
+   ],
+   [
+    "aic",
+    "Gauguin",
+    {}
+   ],
+   [
+    "aic",
+    "Cezanne",
+    {}
+   ],
+   [
+    "aic",
+    "Emile Bernard",
+    {}
+   ],
+   [
+    "aic",
+    "Vuillard",
+    {}
+   ],
+   [
+    "aic",
+    "Bonnard",
+    {}
+   ],
+   [
+    "aic",
+    "Maurice Denis",
+    {}
+   ],
+   [
+    "aic",
+    "Serusier",
+    {}
+   ],
+   [
+    "cma",
+    "Van Gogh",
+    {}
+   ],
+   [
+    "cma",
+    "Gauguin",
+    {}
+   ],
+   [
+    "cma",
+    "Cezanne",
+    {}
+   ],
+   [
+    "cma",
+    "Vuillard",
+    {}
+   ],
+   [
+    "cma",
+    "Bonnard",
+    {}
+   ],
+   [
+    "met",
+    "Gauguin",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Van Gogh",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "C\u00e9zanne",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Vuillard",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Bonnard",
+    {
+     "artistOrCulture": "true"
+    }
+   ]
+  ]
+ },
+ "art-nouveau": {
+  "movement": "Art Nouveau",
+  "years": [
+   1890,
+   1914
+  ],
+  "artists": [
+   "Mucha",
+   "Grasset",
+   "Privat",
+   "Berthon",
+   "Bradley",
+   "Penfield",
+   "Rhead",
+   "Livemont",
+   "Meunier",
+   "Toorop",
+   "Combaz",
+   "Orazi",
+   "Jossot",
+   "Parrish",
+   "Hardy",
+   "Beardsley"
+  ],
+  "must": "",
+  "skip_kinds": [
+   "photograph",
+   "sculpture"
+  ],
+  "per_query": 1000,
+  "queries": [
+   [
+    "aic",
+    "Mucha",
+    {}
+   ],
+   [
+    "aic",
+    "Grasset",
+    {}
+   ],
+   [
+    "aic",
+    "Privat-Livemont",
+    {}
+   ],
+   [
+    "aic",
+    "art nouveau poster",
+    {}
+   ],
+   [
+    "cma",
+    "Mucha",
+    {}
+   ],
+   [
+    "cma",
+    "Grasset",
+    {}
+   ],
+   [
+    "loc",
+    "Mucha",
+    {}
+   ],
+   [
+    "loc",
+    "Privat-Livemont",
+    {}
+   ],
+   [
+    "loc",
+    "Grasset",
+    {}
+   ],
+   [
+    "met",
+    "Alphonse Mucha",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Eug\u00e8ne Grasset",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "loc",
+    "Will Bradley",
+    {}
+   ],
+   [
+    "aic",
+    "Will Bradley",
+    {}
+   ]
+  ]
+ },
+ "plakatstil": {
+  "movement": "Plakatstil",
+  "years": [
+   1900,
+   1930
+  ],
+  "artists": [
+   "Hohlwein",
+   "Bernhard",
+   "Klinger",
+   "Erdt",
+   "Gipkens",
+   "Edel",
+   "Deutsch",
+   "Scheurich",
+   "Zietara",
+   "Matejko",
+   "Plakat",
+   "Schnackenberg",
+   "Engelhard",
+   "Gerhard",
+   "Wolfe",
+   "K\u00fchn"
+  ],
+  "must": "",
+  "skip_kinds": [
+   "photograph"
+  ],
+  "per_query": 1000,
+  "queries": [
+   [
+    "loc",
+    "Hohlwein",
+    {}
+   ],
+   [
+    "loc",
+    "Lucian Bernhard",
+    {}
+   ],
+   [
+    "loc",
+    "German poster",
+    {}
+   ],
+   [
+    "loc",
+    "Klinger poster",
+    {}
+   ],
+   [
+    "loc",
+    "Plakat",
+    {}
+   ],
+   [
+    "aic",
+    "Hohlwein",
+    {}
+   ],
+   [
+    "aic",
+    "Lucian Bernhard",
+    {}
+   ],
+   [
+    "met",
+    "Ludwig Hohlwein",
+    {
+     "artistOrCulture": "true"
+    }
+   ]
+  ]
+ },
+ "expressionist": {
+  "movement": "Expressionist woodcut",
+  "years": [
+   1900,
+   1930
+  ],
+  "artists": [
+   "Kirchner",
+   "Heckel",
+   "Nolde",
+   "Pechstein",
+   "Rottluff",
+   "Munch",
+   "Mueller",
+   "Kandinsky",
+   "Marc",
+   "Feininger",
+   "Kollwitz",
+   "Beckmann",
+   "Macke",
+   "Jawlensky",
+   "Klee",
+   "Campendonk"
+  ],
+  "must": "",
+  "skip_kinds": [
+   "photograph",
+   "drawing"
+  ],
+  "per_query": 1000,
+  "queries": [
+   [
+    "aic",
+    "Kirchner",
+    {}
+   ],
+   [
+    "aic",
+    "Heckel",
+    {}
+   ],
+   [
+    "aic",
+    "Nolde",
+    {}
+   ],
+   [
+    "aic",
+    "Pechstein",
+    {}
+   ],
+   [
+    "aic",
+    "Schmidt-Rottluff",
+    {}
+   ],
+   [
+    "aic",
+    "Munch woodcut",
+    {}
+   ],
+   [
+    "cma",
+    "Kirchner",
+    {}
+   ],
+   [
+    "cma",
+    "Heckel",
+    {}
+   ],
+   [
+    "cma",
+    "Nolde",
+    {}
+   ],
+   [
+    "cma",
+    "Pechstein",
+    {}
+   ],
+   [
+    "cma",
+    "Munch",
+    {}
+   ],
+   [
+    "loc",
+    "Kirchner",
+    {}
+   ],
+   [
+    "met",
+    "Kirchner",
+    {
+     "artistOrCulture": "true"
+    }
+   ],
+   [
+    "met",
+    "Munch",
+    {
+     "artistOrCulture": "true"
+    }
+   ]
+  ]
  }
 }

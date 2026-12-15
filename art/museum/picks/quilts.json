@@ -1,0 +1,930 @@
+[
+ {
+  "src": "met",
+  "id": "16294",
+  "crop": [
+   127,
+   0,
+   382
+  ],
+  "title": "Quilt, Spiderweb pattern",
+  "artist": "American",
+  "date": "ca. 1870",
+  "credit": "American. Quilt, Spiderweb pattern, ca. 1870. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/16294",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "120458",
+  "crop": [
+   0,
+   588,
+   590
+  ],
+  "title": "Unfinished Cigar or Tobacco Rectangles Quilt",
+  "artist": "",
+  "date": "1900/10",
+  "credit": "Unknown. Unfinished Cigar or Tobacco Rectangles Quilt, 1900/10. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/120458",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "202546",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "\"Sawtooth\" or \"Jagged Square\" Quilt",
+  "artist": "",
+  "date": "c. 1890",
+  "credit": "Unknown. \"Sawtooth\" or \"Jagged Square\" Quilt, c. 1890. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/202546",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "met",
+  "id": "16292",
+  "crop": [
+   0,
+   0,
+   576
+  ],
+  "title": "Tablecover: \"Crazy\"",
+  "artist": "American",
+  "date": "ca. 1885",
+  "credit": "American. Tablecover: \"Crazy\", ca. 1885. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/16292",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "cma",
+  "id": "161699",
+  "crop": [
+   0,
+   206,
+   618
+  ],
+  "title": "Crazy Quilt",
+  "artist": "Louisa Joiner",
+  "date": "c. 1887\u20131900",
+  "credit": "Louisa Joiner. Crazy Quilt, c. 1887\u20131900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2000.63",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "202551",
+  "crop": [
+   0,
+   281,
+   843
+  ],
+  "title": "Crib Quilt",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. Crib Quilt, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/202551",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "16293",
+  "crop": [
+   139,
+   139,
+   419
+  ],
+  "title": "Star of Bethlehem Quilt",
+  "artist": "American",
+  "date": "ca. 1845",
+  "credit": "American. Star of Bethlehem Quilt, ca. 1845. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/16293",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "16295",
+  "crop": [
+   140,
+   140,
+   420
+  ],
+  "title": "Tulip Quilt",
+  "artist": "American",
+  "date": "ca. 1850\u201380",
+  "credit": "American. Tulip Quilt, ca. 1850\u201380. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/16295",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "158431",
+  "crop": [
+   0,
+   0,
+   584
+  ],
+  "title": "\"Garfield and Arthur\" Quilt",
+  "artist": "Annie Ensminger Kready",
+  "date": "c.  1880",
+  "credit": "Annie Ensminger Kready. \"Garfield and Arthur\" Quilt, c.  1880. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/158431",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "5610",
+  "crop": [
+   158,
+   0,
+   476
+  ],
+  "title": "'Crazy Quilt' Parlor Throw",
+  "artist": "",
+  "date": "1887/88",
+  "credit": "Unknown. 'Crazy Quilt' Parlor Throw, 1887/88. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/5610",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "158436",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "\"Wool-Drawings\" Quilt",
+  "artist": "",
+  "date": "c. 1900",
+  "credit": "Unknown. \"Wool-Drawings\" Quilt, c. 1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/158436",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "11789",
+  "crop": [
+   196,
+   0,
+   590
+  ],
+  "title": "Square from a 'Crazy Quilt'",
+  "artist": "",
+  "date": "c. 1884",
+  "credit": "Unknown. Square from a 'Crazy Quilt', c. 1884. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/11789",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "201796",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "\"Ocean Wave\" Quilt Bedcover",
+  "artist": "Frances Brooks Wyld",
+  "date": "c. 1883",
+  "credit": "Frances Brooks Wyld. \"Ocean Wave\" Quilt Bedcover, c. 1883. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/201796",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "281767",
+  "crop": [
+   0,
+   196,
+   590
+  ],
+  "title": "\u201cLog Cabin\u201d Quilt, \u201cCourthouse Steps\u201d Variation",
+  "artist": "",
+  "date": "c. 1850-90",
+  "credit": "Unknown. \u201cLog Cabin\u201d Quilt, \u201cCourthouse Steps\u201d Variation, c. 1850-90. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/281767",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "aic",
+  "id": "182679",
+  "crop": [
+   0,
+   190,
+   572
+  ],
+  "title": "Mennonite 'Crazy Quilt'",
+  "artist": "",
+  "date": "about 1890-1900",
+  "credit": "Unknown. Mennonite 'Crazy Quilt', about 1890-1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/182679",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "121949",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Quilt Top",
+  "artist": "",
+  "date": "1900/20",
+  "credit": "Unknown. Quilt Top, 1900/20. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/121949",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "700692",
+  "crop": [
+   0,
+   0,
+   420
+  ],
+  "title": "Signature Quilt",
+  "artist": "Julianna Diehl Fenstermacher",
+  "date": "1855",
+  "credit": "Julianna Diehl Fenstermacher. Signature Quilt, 1855. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/700692",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "202547",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "\"Crossroads\" Quilt",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. \"Crossroads\" Quilt, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/202547",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "181720",
+  "crop": [
+   187,
+   187,
+   563
+  ],
+  "title": "'Crazy Quilt' with Animals",
+  "artist": "Florence Elizabeth Marvin",
+  "date": "1886",
+  "credit": "Florence Elizabeth Marvin. 'Crazy Quilt' with Animals, 1886. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/181720",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "202552",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "\"Jacobs Ladder\" Quilt",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. \"Jacobs Ladder\" Quilt, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/202552",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "met",
+  "id": "13863",
+  "crop": [
+   128,
+   128,
+   386
+  ],
+  "title": "George Washington Quilt",
+  "artist": "American",
+  "date": "about 1876",
+  "credit": "American. George Washington Quilt, about 1876. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/13863",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "179676",
+  "crop": [
+   220,
+   110,
+   332
+  ],
+  "title": "Fragment from a Mosaic or Honeycomb Quilt",
+  "artist": "",
+  "date": "1876",
+  "credit": "Unknown. Fragment from a Mosaic or Honeycomb Quilt, 1876. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/179676",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "814560",
+  "crop": [
+   140,
+   140,
+   420
+  ],
+  "title": "Thirteen-patch block quilt with Japanesque backing fabric",
+  "artist": "Unknown",
+  "date": "ca. 1886",
+  "credit": "Unknown. Thirteen-patch block quilt with Japanesque backing fabric, ca. 1886. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/814560",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "13906",
+  "crop": [
+   0,
+   124,
+   373
+  ],
+  "title": "Star of Lemoyne Quilt",
+  "artist": "Rebecca Davis",
+  "date": "ca. 1846",
+  "credit": "Rebecca Davis. Star of Lemoyne Quilt, ca. 1846. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/13906",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "39202",
+  "crop": [
+   0,
+   0,
+   548
+  ],
+  "title": "Unifinished 'Friendship Offering' Quilt",
+  "artist": "",
+  "date": "1848",
+  "credit": "Unknown. Unifinished 'Friendship Offering' Quilt, 1848. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/39202",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "71736",
+  "crop": [
+   411,
+   0,
+   411
+  ],
+  "title": "\"Feathered Edge Star\" Quilt",
+  "artist": "",
+  "date": "1875/1900",
+  "credit": "Unknown. \"Feathered Edge Star\" Quilt, 1875/1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/71736",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "158430",
+  "crop": [
+   190,
+   190,
+   571
+  ],
+  "title": "Quilt with Buildings, Animals, and Coats of Arms",
+  "artist": "",
+  "date": "c.  1890",
+  "credit": "Unknown. Quilt with Buildings, Animals, and Coats of Arms, c.  1890. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/158430",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "48018",
+  "crop": [
+   0,
+   0,
+   571
+  ],
+  "title": "\"Log Cabin\" Quilt Block",
+  "artist": "",
+  "date": "1875-1900",
+  "credit": "Unknown. \"Log Cabin\" Quilt Block, 1875-1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/48018",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "21101",
+  "crop": [
+   0,
+   0,
+   409
+  ],
+  "title": "Woman\u2019s Rights Quilt",
+  "artist": "Emma Civey Stahl",
+  "date": "ca. 1875",
+  "credit": "Emma Civey Stahl. Woman\u2019s Rights Quilt, ca. 1875. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/21101",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "51335",
+  "crop": [
+   196,
+   392,
+   590
+  ],
+  "title": "Fragments from a Mosaic or Honeycomb Quilt",
+  "artist": "",
+  "date": "1876",
+  "credit": "Unknown. Fragments from a Mosaic or Honeycomb Quilt, 1876. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/51335",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "13878",
+  "crop": [
+   132,
+   132,
+   396
+  ],
+  "title": "Honeycomb Quilt",
+  "artist": "Elizabeth Van Horne Clarkson",
+  "date": "ca. 1830",
+  "credit": "Elizabeth Van Horne Clarkson. Honeycomb Quilt, ca. 1830. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/13878",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "66028",
+  "crop": [
+   0,
+   0,
+   543
+  ],
+  "title": "Bedcover",
+  "artist": "",
+  "date": "1820/50",
+  "credit": "Unknown. Bedcover, 1820/50. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/66028",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "202553",
+  "crop": [
+   194,
+   194,
+   584
+  ],
+  "title": "\"Nine Patch\" Quilt",
+  "artist": "",
+  "date": "late 19th century",
+  "credit": "Unknown. \"Nine Patch\" Quilt, late 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/202553",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "669875",
+  "crop": [
+   0,
+   0,
+   378
+  ],
+  "title": "Whole cloth quilt",
+  "artist": "Unknown",
+  "date": "ca. 1885",
+  "credit": "Unknown. Whole cloth quilt, ca. 1885. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/669875",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "834757",
+  "crop": [
+   0,
+   0,
+   457
+  ],
+  "title": "Cat quilt",
+  "artist": "Unknown",
+  "date": "ca. 1850",
+  "credit": "Unknown. Cat quilt, ca. 1850. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/834757",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "met",
+  "id": "13854",
+  "crop": [
+   140,
+   140,
+   420
+  ],
+  "title": "Mariner's Compass Quilt",
+  "artist": "Barbara Ann Miller",
+  "date": "1847",
+  "credit": "Barbara Ann Miller. Mariner's Compass Quilt, 1847. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/13854",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "met",
+  "id": "19818",
+  "crop": [
+   124,
+   124,
+   372
+  ],
+  "title": "Floral Applique Quilt",
+  "artist": "Emeline Travis Ludington",
+  "date": "ca. 1850",
+  "credit": "Emeline Travis Ludington. Floral Applique Quilt, ca. 1850. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/19818",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "met",
+  "id": "13874",
+  "crop": [
+   0,
+   0,
+   599
+  ],
+  "title": "Chintz appliqu\u00e9d quilt",
+  "artist": "American",
+  "date": "ca. 1820\u201330",
+  "credit": "American. Chintz appliqu\u00e9d quilt, ca. 1820\u201330. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/13874",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "76067",
+  "crop": [
+   0,
+   0,
+   811
+  ],
+  "title": "\"Princess Feather\" or \"Ostrich Plume\" Quilt",
+  "artist": "",
+  "date": "c. 1850",
+  "credit": "Unknown. \"Princess Feather\" or \"Ostrich Plume\" Quilt, c. 1850. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/76067",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "aic",
+  "id": "49691",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "Bed Rug",
+  "artist": "Hannah Johnson",
+  "date": "1796",
+  "credit": "Hannah Johnson. Bed Rug, 1796. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/49691",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "aic",
+  "id": "120144",
+  "crop": [
+   196,
+   0,
+   590
+  ],
+  "title": "Fragment of a Quilt",
+  "artist": "",
+  "date": "1880s",
+  "credit": "Unknown. Fragment of a Quilt, 1880s. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/120144",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "96634",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Sunburst Quilt",
+  "artist": "",
+  "date": "c. 1850",
+  "credit": "Unknown. Sunburst Quilt, c. 1850. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/96634",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "aic",
+  "id": "158421",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "\"Honeycomb Centre\" Quilt",
+  "artist": "",
+  "date": "1877",
+  "credit": "Unknown. \"Honeycomb Centre\" Quilt, 1877. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/158421",
+  "converter": "sandify_hi",
+  "colours": 6
+ },
+ {
+  "src": "aic",
+  "id": "68812",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Bride's Quilt",
+  "artist": "Kate Strother McClanahan",
+  "date": "1868",
+  "credit": "Kate Strother McClanahan. Bride's Quilt, 1868. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/68812",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "met",
+  "id": "717635",
+  "crop": [
+   139,
+   139,
+   419
+  ],
+  "title": "Rose Wreath Quilt",
+  "artist": "Unknown",
+  "date": "ca. 1850",
+  "credit": "Unknown. Rose Wreath Quilt, ca. 1850. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/717635",
+  "converter": "sandify_hi",
+  "colours": 3
+ },
+ {
+  "src": "aic",
+  "id": "76056",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "\"Cherry Tree and Robin\" Quilt",
+  "artist": "",
+  "date": "1820/50",
+  "credit": "Unknown. \"Cherry Tree and Robin\" Quilt, 1820/50. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/76056",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "met",
+  "id": "625591",
+  "crop": [
+   139,
+   139,
+   419
+  ],
+  "title": "Branches and Vines Quilt",
+  "artist": "Ernestine Eberhardt Zaumseil",
+  "date": "ca. 1875",
+  "credit": "Ernestine Eberhardt Zaumseil. Branches and Vines Quilt, ca. 1875. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/625591",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "10483",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "\"Feather-Edged Star\" Quilt",
+  "artist": "Nancy Margaret Crow Mooney",
+  "date": "1880",
+  "credit": "Nancy Margaret Crow Mooney. \"Feather-Edged Star\" Quilt, 1880. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/10483",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "aic",
+  "id": "76062",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "\"Pincushion and Burrs\" or \"Square and Swallows\" Quilt",
+  "artist": "",
+  "date": "c.  1830",
+  "credit": "Unknown. \"Pincushion and Burrs\" or \"Square and Swallows\" Quilt, c.  1830. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/76062",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "aic",
+  "id": "9763",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "Unfinished Quilt Top",
+  "artist": "",
+  "date": "1825/50",
+  "credit": "Unknown. Unfinished Quilt Top, 1825/50. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/9763",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "aic",
+  "id": "202545",
+  "crop": [
+   0,
+   0,
+   842
+  ],
+  "title": "\"Star and Crescent\" Quilt",
+  "artist": "",
+  "date": "early 19th century",
+  "credit": "Unknown. \"Star and Crescent\" Quilt, early 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/202545",
+  "converter": "sandify_hi",
+  "colours": 3
+ },
+ {
+  "src": "aic",
+  "id": "78976",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "\"Touching Star\" or \"Star of Bethlehem\" Quilt",
+  "artist": "Almira Dudley Clay",
+  "date": "c. 1830",
+  "credit": "Almira Dudley Clay. \"Touching Star\" or \"Star of Bethlehem\" Quilt, c. 1830. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/78976",
+  "converter": "sandify_hi",
+  "colours": 3
+ },
+ {
+  "src": "aic",
+  "id": "76078",
+  "crop": [
+   0,
+   174,
+   523
+  ],
+  "title": "\"Lend and Borrow\" Quilt",
+  "artist": "",
+  "date": "1835",
+  "credit": "Unknown. \"Lend and Borrow\" Quilt, 1835. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/76078",
+  "converter": "sandify_hi",
+  "colours": 5
+ },
+ {
+  "src": "aic",
+  "id": "27230",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "Mosaic or Honeycomb Quilt",
+  "artist": "",
+  "date": "1855/60",
+  "credit": "Unknown. Mosaic or Honeycomb Quilt, 1855/60. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/27230",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "aic",
+  "id": "91250",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "\"Poinsetta\" or \"Flower of Christmas\" Quilt",
+  "artist": "",
+  "date": "c. 1850",
+  "credit": "Unknown. \"Poinsetta\" or \"Flower of Christmas\" Quilt, c. 1850. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/91250",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "aic",
+  "id": "76036",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "\"Harvest Rose\" or \"Rose of Sharon\" Quilt",
+  "artist": "",
+  "date": "c. 1850",
+  "credit": "Unknown. \"Harvest Rose\" or \"Rose of Sharon\" Quilt, c. 1850. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/76036",
+  "converter": "sandify_hi",
+  "colours": 4
+ },
+ {
+  "src": "aic",
+  "id": "91248",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "\"Double Irish Chain\" Quilt",
+  "artist": "",
+  "date": "c. 1850",
+  "credit": "Unknown. \"Double Irish Chain\" Quilt, c. 1850. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/91248",
+  "converter": "sandify_hi",
+  "colours": 3
+ },
+ {
+  "src": "aic",
+  "id": "76033",
+  "crop": [
+   196,
+   0,
+   590
+  ],
+  "title": "\"Sunburst\" or \"Modern Star\" Quilt",
+  "artist": "",
+  "date": "c. 1850",
+  "credit": "Unknown. \"Sunburst\" or \"Modern Star\" Quilt, c. 1850. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/76033",
+  "converter": "sandify_hi",
+  "colours": 3
+ }
+]
