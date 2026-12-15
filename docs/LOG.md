@@ -1075,3 +1075,11 @@ Open / next:
 - NEXT: Maya + Navajo sheets; batch 4 (American folk art, samplers, fraktur, picture books, natural history x2,
   Victorian chromolithographs, Arts and Crafts); batch 5 needs a Library of Congress source in sources.py
   (WPA x2, Plakatstil, Belle Epoque, Art Nouveau, Expressionist woodcut) plus Post-Impressionism.
+- Andean textiles and Andean painted pottery at 71. 17 worlds done.
+- Maya pottery: only ~19 real painted Maya pieces (pool mixed with Islamic, Chinese, Greek); Navajo textiles: ~15
+  real blankets (pool full of quilts and lace). Both too thin. Andean pottery world becomes "Pre-Columbian painted
+  pottery" (Andean only for now).
+- Worlds still to replace: Chinese New Year prints, second Andean textiles, Maya pottery, Navajo = 4. Proposed to
+  Dan: American quilts (the Navajo pool showed many strong quilts; AIC + Met hold hundreds), Japanese surimono, and
+  two poster/painting worlds with deep supply (e.g. a second Post-Impressionism or Belle Epoque world, or a third
+  WPA). Waiting for his pick before building those.
