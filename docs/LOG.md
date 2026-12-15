@@ -1054,3 +1054,24 @@ Open / next:
   didn't finish inside the 20-minute cap that run; it only screenshots, re-run it on its own later.
 - Medieval tapestry: whole tapestries are too detailed (muddy at 192); 16 kept + filling with close-ups, then judge.
   Batch 3 queued (pools + conversion run unattended, /tmp/b3.log).
+
+## 2026-12-14 (late)  M3/M4  Museum art batches 2-3  (In progress)
+- Worlds at 71 (picks/*.json + sheets): Pointillism, Ukiyo-e landscapes, Ukiyo-e birds/flowers/fish, Egyptian
+  tomb painting, Greek vase painting, Coptic textiles, Illuminated manuscripts, Gothic stained glass, Medieval
+  tapestry (weakest: tapestries are busy; mostly close-ups), Islamic tile and ceramics, Ottoman textiles (pool also
+  had Persian/Caucasian carpets; kept the Islamic ones), Persian miniatures, Mughal painting, Rajput and Pahari
+  painting (Mughal and Rajput split by title terms), Blue-and-white ceramics (16 whole + 55 painted-pattern
+  close-ups). 15 worlds done.
+- Filling (background, /tmp/f-an.log): Andean textiles (32 + details), Andean painted pottery (29 + details).
+  Converting (/tmp/b3.log): Maya pottery, Navajo textiles.
+- Problems / swaps for Dan:
+  - Chinese New Year prints: the museums' "New Year" prints are almost all Japanese surimono; real Chinese
+    nianhua are nearly absent. Drop.
+  - Andean textiles: only ~117 good, so one world, not two.
+  - So 2 worlds needed. Candidates: Japanese surimono (270 candidates + close-ups; but a third Japanese world),
+    a second Post-Impressionism or Belle Epoque world, or a third WPA world. Ask Dan.
+  - Pottery photos (Greek, Andean, Maya) have grey studio backgrounds; close-ups of the painted surface read
+    better than whole pots, so those worlds lean on close-ups.
+- NEXT: Maya + Navajo sheets; batch 4 (American folk art, samplers, fraktur, picture books, natural history x2,
+  Victorian chromolithographs, Arts and Crafts); batch 5 needs a Library of Congress source in sources.py
+  (WPA x2, Plakatstil, Belle Epoque, Art Nouveau, Expressionist woodcut) plus Post-Impressionism.
