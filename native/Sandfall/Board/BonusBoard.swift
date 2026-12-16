@@ -393,8 +393,9 @@ struct BonusChrome {
 /// A bonus level's board: the Metal sand (no frame, as the web lab draws it) with the chrome over it, centred in
 /// its room with space kept below for N9's tool bar.
 struct BonusBoardView: View {
-    /// The real artwork first (M8), decided once when the board appears.
-    @State private var reveal: Bool?
+    /// The real artwork first (M8): drawn in the chrome canvas; the tap catcher is up while it shows.
+    @State private var art: ArtworkReveal?
+    @State private var artActive = false
     let motion: BonusMotion
     var still = false
     /// Room under the board for N9's one row of buttons (Send back, Restart).
@@ -414,16 +415,17 @@ struct BonusBoardView: View {
                         _ = tl.date
                         let t0 = CACurrentMediaTime()
                         chrome.draw(&g)
+                        art?.draw(&g, rect: CGRect(x: 0, y: 0, width: L.P, height: L.P), theme: motion.theme, now: tl.date)
                         motion.stats.addDraw(CACurrentMediaTime() - t0)
                     }
                 }
                 .allowsHitTesting(false)
-                if reveal == true { ArtworkReveal(level: motion.n, side: L.P, theme: motion.theme) }
+                if artActive, let art { RevealTapCatcher(reveal: art, side: L.P, active: $artActive) }
             }
             .frame(width: L.W, height: L.H, alignment: .topLeading)
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
-            .onAppear { if reveal == nil { reveal = ArtworkReveal.wanted(motion.n, still: still) } }
+            .onAppear { if art == nil, ArtworkReveal.wanted(motion.n, still: still) { art = ArtworkReveal(level: motion.n); artActive = art != nil } }
             .onChange(of: motion.status.moved) { _, m in if m { ArtworkReveal.seen.insert(motion.n) } }
             .position(x: geo.size.width / 2, y: (geo.size.height - tools) / 2)
             .onAppear { if !still { Motion.shared.start { [weak motion] deg in motion?.sensorLean = Motion.lean(degrees: deg) } } }

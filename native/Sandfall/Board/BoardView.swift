@@ -8,8 +8,9 @@ import SwiftUI
 struct BoardView: View {
     let motion: BoardMotion
     var still = false
-    /// The real artwork first (M8), decided once when the board appears.
-    @State private var reveal: Bool?
+    /// The real artwork first (M8): drawn in the chrome canvas; the tap catcher is up while it shows.
+    @State private var art: ArtworkReveal?
+    @State private var artActive = false
 
     var body: some View {
         GeometryReader { geo in
@@ -27,19 +28,19 @@ struct BoardView: View {
                         _ = tl.date
                         let t0 = CACurrentMediaTime()
                         chrome.over(&g)
+                        art?.draw(&g, rect: CGRect(x: L.picX, y: L.picY, width: L.P, height: L.P), theme: motion.scene.theme, now: tl.date)
                         motion.stats.addDraw(CACurrentMediaTime() - t0)
                     }
                 }
                 .allowsHitTesting(false)
-                if reveal == true {
-                    ArtworkReveal(level: motion.board.level.n, side: L.P, theme: motion.scene.theme)
-                        .offset(x: L.picX, y: L.picY)
+                if artActive, let art {
+                    RevealTapCatcher(reveal: art, side: L.P, active: $artActive).offset(x: L.picX, y: L.picY)
                 }
             }
             .frame(width: L.W, height: L.H, alignment: .topLeading)
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
-            .onAppear { if reveal == nil { reveal = ArtworkReveal.wanted(motion.board.level.n, still: still) } }
+            .onAppear { if art == nil, ArtworkReveal.wanted(motion.board.level.n, still: still) { art = ArtworkReveal(level: motion.board.level.n); artActive = art != nil } }
             .onChange(of: motion.status.moved) { _, m in if m { ArtworkReveal.seen.insert(motion.board.level.n) } }
             // a trackpad or mouse pointer outlines what a click would move (N15)
             .onContinuousHover(coordinateSpace: .local) { phase in
