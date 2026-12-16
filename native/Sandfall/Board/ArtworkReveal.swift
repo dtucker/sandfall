@@ -20,7 +20,7 @@ final class ArtworkReveal {
 
     static let fadeIn = 0.35, blend = 1.1, skipBlend = 0.35
     /// How long the artwork rests before it blends into sand (debug `-revealHold <seconds>` for UI tests).
-    static let hold = SandfallApp.arg("-revealHold").flatMap(Double.init) ?? 1.6
+    static let hold = SandfallApp.arg("-revealHold").flatMap(Double.init) ?? 2.4
     static var total: Double { fadeIn + hold + blend }
 
     func begin() { if start == nil { start = Date() } }
