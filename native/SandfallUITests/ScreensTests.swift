@@ -8,7 +8,7 @@ final class ScreensTests: XCTestCase {
     @MainActor
     func testTitleGalleryAndWorlds() {
         let app = XCUIApplication()
-        app.launchArguments = ["-fresh", "-done", "0-13"]
+        app.launchArguments = ["-fresh", "-done", "0-13", "-revealHold", "30"]
         app.launch()
         let any = app.descendants(matching: .any)
         XCTAssertTrue(any["title"].waitForExistence(timeout: 15))
@@ -24,9 +24,9 @@ final class ScreensTests: XCTestCase {
         XCTAssertTrue(any["board"].waitForExistence(timeout: 15), "the level opens")
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "gallery-level", in: self)   // the artwork (M8)
-        Thread.sleep(forTimeInterval: 1.2)
-        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "reveal-blend", in: self)
-        Thread.sleep(forTimeInterval: 2.0)
+        // a tap on the picture skips to the sand
+        any["board"].coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.3)).tap()
+        Thread.sleep(forTimeInterval: 1.0)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "reveal-sand", in: self)
         app.buttons["Gallery"].tap()
         XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "back in the gallery")

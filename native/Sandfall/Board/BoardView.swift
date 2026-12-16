@@ -28,9 +28,6 @@ struct BoardView: View {
                         _ = tl.date
                         let t0 = CACurrentMediaTime()
                         chrome.over(&g)
-                        #if DEBUG
-                        if art != nil { g.fill(Path(CGRect(x: 2, y: 2, width: 6, height: 6)), with: .color(.red)) }
-                        #endif
                         art?.draw(&g, rect: CGRect(x: L.picX, y: L.picY, width: L.P, height: L.P), theme: motion.scene.theme, now: tl.date)
                         motion.stats.addDraw(CACurrentMediaTime() - t0)
                     }
