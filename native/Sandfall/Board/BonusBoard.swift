@@ -415,6 +415,9 @@ struct BonusBoardView: View {
                         _ = tl.date
                         let t0 = CACurrentMediaTime()
                         chrome.draw(&g)
+                        #if DEBUG
+                        if art != nil { g.fill(Path(CGRect(x: 2, y: 2, width: 6, height: 6)), with: .color(.red)) }
+                        #endif
                         art?.draw(&g, rect: CGRect(x: 0, y: 0, width: L.P, height: L.P), theme: motion.theme, now: tl.date)
                         motion.stats.addDraw(CACurrentMediaTime() - t0)
                     }
@@ -425,7 +428,11 @@ struct BonusBoardView: View {
             .frame(width: L.W, height: L.H, alignment: .topLeading)
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
-            .onAppear { if art == nil, ArtworkReveal.wanted(motion.n, still: still) { art = ArtworkReveal(level: motion.n); artActive = art != nil } }
+            .onAppear {
+                guard art == nil, ArtworkReveal.wanted(motion.n, still: still), let a = ArtworkReveal(level: motion.n) else { return }
+                a.begin(); art = a; artActive = true
+                DispatchQueue.main.asyncAfter(deadline: .now() + ArtworkReveal.total + 0.05) { artActive = false }
+            }
             .onChange(of: motion.status.moved) { _, m in if m { ArtworkReveal.seen.insert(motion.n) } }
             .position(x: geo.size.width / 2, y: (geo.size.height - tools) / 2)
             .onAppear { if !still { Motion.shared.start { [weak motion] deg in motion?.sensorLean = Motion.lean(degrees: deg) } } }

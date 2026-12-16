@@ -97,7 +97,6 @@ struct RevealTapCatcher: View {
     var body: some View {
         Color.clear.frame(width: side, height: side).contentShape(Rectangle())
             .onTapGesture { reveal.skip(); finish(after: ArtworkReveal.skipBlend) }
-            .onAppear { reveal.begin(); finish(after: ArtworkReveal.total + 0.05) }
             .accessibilityElement()
             .accessibilityLabel(reveal.credit.map { "\($0.title). \($0.line)" } ?? "Artwork")
             .accessibilityHint("Tap to start")

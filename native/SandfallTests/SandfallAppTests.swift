@@ -1,4 +1,5 @@
 import XCTest
+import SwiftUI
 import SandfallKit
 @testable import Sandfall
 
@@ -173,5 +174,18 @@ final class ArtworkRevealTests: XCTestCase {
             XCTAssertNotNil(ArtworkReveal.credit(n), "credit \(n)")
         }
         XCTAssertTrue(ArtworkReveal.wanted(14, still: false), "level 14 opens with its artwork")
+    }
+
+    func testTheArtworkIsDrawn() throws {
+        let a = try XCTUnwrap(ArtworkReveal(level: 14)); a.begin()
+        let theme = GameData.shared.theme(level: 14), now = Date().addingTimeInterval(1)
+        let r = ImageRenderer(content: Canvas { g, _ in a.draw(&g, rect: CGRect(x: 0, y: 0, width: 200, height: 200), theme: theme, now: now) }
+            .frame(width: 200, height: 200))
+        let cg = try XCTUnwrap(r.cgImage)
+        let ctx = CGContext(data: nil, width: 1, height: 1, bitsPerComponent: 8, bytesPerRow: 4, space: CGColorSpaceCreateDeviceRGB(),
+                            bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
+        ctx.draw(cg, in: CGRect(x: -100, y: -100, width: cg.width, height: cg.height))
+        let alpha = ctx.data!.load(fromByteOffset: 3, as: UInt8.self)
+        XCTAssertGreaterThan(alpha, 200, "the artwork covers the picture a second in")
     }
 }

@@ -28,6 +28,9 @@ struct BoardView: View {
                         _ = tl.date
                         let t0 = CACurrentMediaTime()
                         chrome.over(&g)
+                        #if DEBUG
+                        if art != nil { g.fill(Path(CGRect(x: 2, y: 2, width: 6, height: 6)), with: .color(.red)) }
+                        #endif
                         art?.draw(&g, rect: CGRect(x: L.picX, y: L.picY, width: L.P, height: L.P), theme: motion.scene.theme, now: tl.date)
                         motion.stats.addDraw(CACurrentMediaTime() - t0)
                     }
@@ -40,7 +43,11 @@ struct BoardView: View {
             .frame(width: L.W, height: L.H, alignment: .topLeading)
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
-            .onAppear { if art == nil, ArtworkReveal.wanted(motion.board.level.n, still: still) { art = ArtworkReveal(level: motion.board.level.n); artActive = art != nil } }
+            .onAppear {
+                guard art == nil, ArtworkReveal.wanted(motion.board.level.n, still: still), let a = ArtworkReveal(level: motion.board.level.n) else { return }
+                a.begin(); art = a; artActive = true
+                DispatchQueue.main.asyncAfter(deadline: .now() + ArtworkReveal.total + 0.05) { artActive = false }
+            }
             .onChange(of: motion.status.moved) { _, m in if m { ArtworkReveal.seen.insert(motion.board.level.n) } }
             // a trackpad or mouse pointer outlines what a click would move (N15)
             .onContinuousHover(coordinateSpace: .local) { phase in
