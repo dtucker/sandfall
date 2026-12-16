@@ -9,48 +9,49 @@ import UIKit
 struct ArtworkReveal: View {
     let level: Int, side: Double, theme: WorldTheme
 
-    @State private var phase = 0   // 0 artwork, 1 blending into sand, 2 gone
-    @State private var shown = false
+    @State private var start = Date()
+    @State private var skipped: Date?
+    @State private var finished = false
 
     var body: some View {
-        if phase < 2, let art = Self.image(level) {
-            ZStack(alignment: .bottomLeading) {
-                Image(uiImage: art).resizable().interpolation(.high).aspectRatio(contentMode: .fill)
-                    .frame(width: side, height: side).clipped()
-                    .blur(radius: phase == 1 ? side / 40 : 0)
-                if let c = Self.credit(level) {
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(c.title).font(theme.body(weight: 700, size: 13)).lineLimit(2)
-                        Text(c.line).font(theme.body(weight: 400, size: 11)).lineLimit(2)
+        if !finished, let art = Self.image(level) {
+            TimelineView(.animation) { tl in
+                let t = tl.date.timeIntervalSince(start), fadeIn = 0.35, blendAt = fadeIn + Self.hold, blend = 1.1
+                // after a tap, the blend starts right away and lasts a third as long
+                let sk = skipped.map { tl.date.timeIntervalSince($0) }
+                let b = sk.map { min(1, max(0, $0 / 0.35)) } ?? min(1, max(0, (t - blendAt) / blend))
+                let alpha = min(1, t / fadeIn) * (1 - b)
+                ZStack(alignment: .bottomLeading) {
+                    Image(uiImage: art).resizable().interpolation(.high).aspectRatio(contentMode: .fill)
+                        .frame(width: side, height: side).clipped()
+                        .blur(radius: b * side / 40)
+                    if let c = Self.credit(level) {
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(c.title).font(theme.body(weight: 700, size: 13)).lineLimit(2)
+                            Text(c.line).font(theme.body(weight: 400, size: 11)).lineLimit(2)
+                        }
+                        .foregroundStyle(.white)
+                        .padding(.horizontal, 10).padding(.vertical, 7)
+                        .background(.black.opacity(0.55), in: RoundedRectangle(cornerRadius: 8))
+                        .padding(8)
+                        .opacity(1 - min(1, b * 2))
                     }
-                    .foregroundStyle(.white)
-                    .padding(.horizontal, 10).padding(.vertical, 7)
-                    .background(.black.opacity(0.55), in: RoundedRectangle(cornerRadius: 8))
-                    .padding(8)
-                    .opacity(phase == 0 ? 1 : 0)
                 }
+                .frame(width: side, height: side)
+                .opacity(alpha)
             }
             .frame(width: side, height: side)
-            .opacity(phase == 0 ? (shown ? 1 : 0) : 0)
             .contentShape(Rectangle())
-            .onTapGesture { skip() }
+            .onTapGesture { if skipped == nil { skipped = Date(); after(0.4) } }
+            .onAppear { start = Date(); after(0.35 + Self.hold + 1.15) }
             .accessibilityElement(children: .combine)
             .accessibilityLabel(Self.credit(level).map { "\($0.title). \($0.line)" } ?? "Artwork")
             .accessibilityHint("Tap to start")
             .accessibilityIdentifier("reveal")
-            .task {
-                Self.debug += " | task"
-                withAnimation(.easeOut(duration: 0.35)) { shown = true }
-                try? await Task.sleep(for: .seconds(Self.hold))
-                guard phase == 0 else { return }
-                withAnimation(.easeInOut(duration: 1.1)) { phase = 1 }
-                try? await Task.sleep(for: .seconds(1.1))
-                phase = 2
-            }
         }
     }
 
-    private func skip() { withAnimation(.easeInOut(duration: 0.35)) { phase = 1 }; Task { try? await Task.sleep(for: .seconds(0.35)); phase = 2 } }
+    private func after(_ s: Double) { DispatchQueue.main.asyncAfter(deadline: .now() + s) { finished = true } }
 
     // MARK: - data
 
