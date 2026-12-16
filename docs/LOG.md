@@ -1186,3 +1186,10 @@ Done:
 Open:
 - Quality bots (fun/looks scoring and re-rolls) not yet run on the museum levels.
 - Menus: Bauhaus or last world's look (Dan hasn't said; kept last world's).
+
+## 2026-12-16  M8  Quality bots on the museum levels  (In progress)
+Done:
+- Start-pot audit (quality/startpot.js) on the museum set: 0 levels without a usable pot at the start.
+- CI quality run 49933323910 started (all 2,556 levels, search/greedy/random).
+Next: fetchci.sh, score.js, report.py --list fun, re-roll fun < 35 and hard fails (reroll.js), finish.sh, re-export.
+
