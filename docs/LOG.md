@@ -1176,7 +1176,13 @@ Done:
   artwork with its credit over the picture for 1.6 s, then blurs away into the sand; tap to skip; not after a
   restart once you've moved; off with -noreveal/-notips. Resources/Reveal: 2,556 WebP (q72, 57 MB) + credits.json.
 - Tests updated for the new set (save tests, counts).
+- Reveal is drawn in the board's chrome canvas (a SwiftUI view over the Metal sand view is never shown), with a
+  clear tap catcher on top; rests 2.4 s, blends 1.1 s. "Missing" in earlier CI shots was XCUITest waiting for idle
+  after the tap (the whole reveal had already played): ScreensTests now pass -revealHold 30 and tap to skip.
+  Verified run 49695269682: Seurat + credit, then sand after the tap.
+- Build 1.0 (3) ready (xcodeproj regenerated, 2b23e9f). CI: unit tests, Screens, LevelScreen, Accessibility pass on
+  iPhone 16 and SE. LifecycleTests fails only after other tests (a level left open from an earlier test); alone it
+  passes except testLaunchTime's metric flake.
 Open:
-- First CI shots showed no artwork: likely the level is drawn once offscreen (gallery zoom) and that marked it
-  seen. Fixed (seen = first move); confirming on CI.
 - Quality bots (fun/looks scoring and re-rolls) not yet run on the museum levels.
+- Menus: Bauhaus or last world's look (Dan hasn't said; kept last world's).
