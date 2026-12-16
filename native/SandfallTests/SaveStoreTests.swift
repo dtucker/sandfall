@@ -87,12 +87,11 @@ final class SaveStoreTests: XCTestCase {
     }
 
     func testLooseKeysFromDevelopmentBuildsAreFoldedIn() {
-        defaults.set(String(GameProgress.contentVersion), forKey: "sandfall-content")
         defaults.set("12", forKey: "sandfall-level")
         defaults.set("0", forKey: "sandfall-haptics")
         defaults.set("{\"slide\":true}", forKey: "sandfall-seen")
         let store = SaveStore(defaults: defaults, cloud: nil)
-        XCTAssertEqual(store.progress.level, 12)
+        XCTAssertEqual(store.progress.level, 0, "progress from before the museum pictures starts over")
         XCTAssertFalse(store.progress.flag("haptics", default: true))
         XCTAssertTrue(store.progress.hasSeen("slide"))
         XCTAssertNil(defaults.string(forKey: "sandfall-level"))

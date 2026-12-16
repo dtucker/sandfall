@@ -24,6 +24,8 @@ final class ScreensTests: XCTestCase {
         XCTAssertTrue(any["board"].waitForExistence(timeout: 15), "the level opens")
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "gallery-level", in: self)   // the artwork (M8)
+        let st = any["reveal-state"]
+        XCTAssertEqual(st.exists ? st.label : "missing", "(diagnostics)")
         Thread.sleep(forTimeInterval: 1.2)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "reveal-blend", in: self)
         Thread.sleep(forTimeInterval: 2.0)

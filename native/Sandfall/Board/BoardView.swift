@@ -52,7 +52,13 @@ struct BoardView: View {
             .accessibilityIdentifier("board")
             .accessibilityLabel("Level board")
             .accessibilityHidden(A11y.shared.voiceOver)
-            .overlay(alignment: .topLeading) { BoardAccessibility(motion: motion, L: L) }
+            .overlay(alignment: .topLeading) {
+                BoardAccessibility(motion: motion, L: L)
+                #if DEBUG
+                Color.clear.frame(width: 1, height: 1).accessibilityElement()
+                    .accessibilityIdentifier("reveal-state").accessibilityLabel("reveal=\(String(describing: reveal)) \(ArtworkReveal.debug)")
+                #endif
+            }
             .position(x: geo.size.width / 2, y: geo.size.height - L.H / 2)
         }
     }

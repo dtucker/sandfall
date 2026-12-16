@@ -39,6 +39,7 @@ struct ArtworkReveal: View {
             .accessibilityHint("Tap to start")
             .accessibilityIdentifier("reveal")
             .task {
+                Self.debug += " | task"
                 withAnimation(.easeOut(duration: 0.35)) { shown = true }
                 try? await Task.sleep(for: .seconds(Self.hold))
                 guard phase == 0 else { return }
@@ -60,7 +61,13 @@ struct ArtworkReveal: View {
     /// Levels played in this launch (a move made): no artwork when they restart.
     nonisolated(unsafe) static var seen = Set<Int>()
     /// Whether this level should open with its artwork.
-    static func wanted(_ level: Int, still: Bool) -> Bool { !still && !off && !seen.contains(level) && image(level) != nil }
+    static func wanted(_ level: Int, still: Bool) -> Bool {
+        let w = !still && !off && !seen.contains(level) && image(level) != nil
+        debug = "wanted \(level) still=\(still) off=\(off) seen=\(seen.contains(level)) image=\(image(level) != nil) -> \(w)"
+        return w
+    }
+    /// What the last decision was (UI test diagnostics, M8).
+    nonisolated(unsafe) static var debug = "not asked"
 
     static func key(_ level: Int) -> String { let p = Game.place(of: level); return "\(p.world + 1)-\(p.index + 1)" }
     static func image(_ level: Int) -> UIImage? {
