@@ -1187,7 +1187,7 @@ Open:
 - Quality bots (fun/looks scoring and re-rolls) not yet run on the museum levels.
 - Menus: Bauhaus or last world's look (Dan hasn't said; kept last world's).
 
-## 2026-12-16  M8  Quality bots on the museum levels  (In progress)
+## 2026-12-16  M8  Quality bots on the museum levels  (Fun pass done)
 Done:
 - Start-pot audit (quality/startpot.js): 0 levels without a usable pot at the start.
 - Full bot run, CI quality 49933323910 (all 2,367 main levels). Median fun unchanged from the old art (belt 57,
@@ -1205,3 +1205,10 @@ Open:
   Crafts; Two Birds on Hibiscus in Natural history + Ukiyo-e nature); ~30 title pairs across worlds (Lautrec
   posters in two poster worlds). Ask Dan whether to swap the second copies.
 - Looks pass on the museum pictures (richness / eye review) not done; Dan already approved the picks by sheets.
+  Seen in CI shots: 1245 Yodogawa keeps the print's paper margin and frame line; look for more like it.
+- Golden merge mistake caught by engine CI (merge without keepgolden.js drops every other fixture); fixed, and
+  DATA.md now says so. Undo fixture for 1277 re-recorded.
+- CI: engine 49956854428 green. App 49949074171: 190 tests pass; only LifecycleTests.testLevelComesBackAfterTermination
+  fails (known: a level left open by earlier tests). Screens and new names checked on SE and iPhone 16.
+- Build number stays 1.0 (3): Dan hasn't uploaded it yet, so his archive picks up these levels.
+Next: looks pass on the museum pictures (margins, frame lines, eye review of sheets), then N19.

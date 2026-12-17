@@ -7,6 +7,7 @@ session's closing message (Dan asked for this on 2026-12-02). Tick items off her
 | --- | --- | --- | --- |
 | Support email for the App Store pages | Needed before any App Store submission; Settings' Send feedback row (N16b, built) appears once it's set | Tell Claude which address to use (replaces `YOUR-EMAIL-HERE` in `ios-wrapper/site/`; also where in-app Send feedback goes, N16b) | 2026-11-30 |
 | Menus: Bauhaus, or the last world's look | Dan asked for Bauhaus menus earlier; the app follows the last world today | Say which | 2026-12-15 |
+| Same artwork in two worlds | 8 artworks appear in two worlds (mostly carpets in Carpets and Ottoman textiles); about 30 titles repeat across worlds (Lautrec posters) | Say whether to swap the second copies for new art | 2026-12-16 |
 | Upload build 1.0 (3) to TestFlight | The museum build: real pictures, artwork reveal, progress starts over | Pull, Any iOS Device, Product > Archive, Distribute > App Store Connect > Upload | 2026-12-15 |
 | TestFlight feedback screenshots | App Store Connect sign-in hit Apple's account unlock page | Send the screenshots here, or open them in Xcode Organizer, Feedback | 2026-12-10 |
 | Price, store screenshot style, home for support/privacy pages | Needed before App Store submission; Netlify is gone | Tell Claude the price, captions or plain screenshots, and where the two pages should live | 2026-12-14 |
