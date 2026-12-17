@@ -17,7 +17,7 @@ permissions:
 jobs:
   build:
     runs-on: macos-26
-    timeout-minutes: 90
+    timeout-minutes: 130
     env:
       DEVICES: ${{ inputs.devices || 'iPhone SE (3rd generation)|iPhone 16|iPhone 16 Pro Max|iPad Pro 13-inch (M4)' }}
     steps:
@@ -52,7 +52,7 @@ jobs:
       - name: Test on each device
         working-directory: native
         # leaves time for the screenshot steps below, which run whatever happens here
-        timeout-minutes: 78
+        timeout-minutes: 110
         run: |
           set -o pipefail
           mkdir -p ../screenshots
