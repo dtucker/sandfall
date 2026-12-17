@@ -1233,6 +1233,12 @@ Done:
   plates in natural history, figures in bird prints), applied (apply.py), only those 91 rebuilt (rebuild_slots.py:
   hi_all.json.gz, Reveal webp q72, credits.json). After: dupes.py 0, sameimage.py game 0 pairs. No level removed.
 - names.py + put_names.py, packart.py (from an unzipped copy of hi_all.json.gz), finish.sh bad [].
-- Reroll CI on the 91 new levels x salts 0-4: runs 50000759493, 50000776929.
-Next: fetchroll both runs, pickroll --write, finish.sh, golden for the 91 (keepgolden first!), undo fixtures,
-levels.js export, verify.py, engine + app CI. Then the looks pass.
+- Reroll CI on the 91 new levels x salts 0-4 (runs 50000759493, 50000776929): 16 re-rolled (pickroll --write).
+- Looks pass, margins (art/museum/margins.py + trim.py): sand pictures with a flat strip on a side (paper margin,
+  scanner bar, empty museum backdrop) re-cut in the source image inside the strips, centred. Applied where a strip is
+  >= 10 of 192 px: 691 pictures (build/trimmed.json) + 52 Library of Congress posters (trimmed-loc.json; LoC image
+  URL built from the id). Pictures with a 12+ px strip: 629 -> 50. Each pick that moved has "trimmed": true.
+  Before/after sheets reviewed: fuller pictures, a few zoom closer into objects.
+- Full quality CI run 50005004301 (all levels, after the 691) and reroll 50005515408 (the 52 LoC levels, salts 0-3).
+Next: fetchci + score.js; reroll fun < 35 and hard fails; pickroll --write; finish.sh; full golden (golden.yml, no
+`only`: ~800 levels changed); undo.js; levels.js export; verify.py; engine + app CI; screenshots.
