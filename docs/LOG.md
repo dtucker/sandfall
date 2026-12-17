@@ -1240,5 +1240,10 @@ Done:
   URL built from the id). Pictures with a 12+ px strip: 629 -> 50. Each pick that moved has "trimmed": true.
   Before/after sheets reviewed: fuller pictures, a few zoom closer into objects.
 - Full quality CI run 50005004301 (all levels, after the 691) and reroll 50005515408 (the 52 LoC levels, salts 0-3).
-Next: fetchci + score.js; reroll fun < 35 and hard fails; pickroll --write; finish.sh; full golden (golden.yml, no
-`only`: ~800 levels changed); undo.js; levels.js export; verify.py; engine + app CI; screenshots.
+- LoC reroll: 12 re-rolled. Full run scored (fun medians belt 57, slide 57, blocks 58, tilt 74: unchanged);
+  19 to look at (12 hard fails, mostly the full run's time cap); reroll 50017495340: 7 re-rolled (2539 was
+  unwinnable). finish.sh bad [].
+- Export: levels.js + verify.py bad []; full golden CI 50021519467 merged (2,367); undo.js re-recorded.
+- Engine CI 50028756006 and app CI 50028753546 started.
+Open: eye review of the rest of the pictures' looks (sheets per world); 29 titles still repeat across worlds (different
+artworks, same title, e.g. "Carpet").
