@@ -1212,3 +1212,27 @@ Open:
   fails (known: a level left open by earlier tests). Screens and new names checked on SE and iPhone 16.
 - Build number stays 1.0 (3): Dan hasn't uploaded it yet, so his archive picks up these levels.
 Next: looks pass on the museum pictures (margins, frame lines, eye review of sheets), then N19.
+
+## 2026-12-17  M8  Dan's two decisions: Bauhaus menus, no duplicate art  (In progress)
+Dan (2026-12-16 evening): "No duplicate art, find new or just kill the level. Start with Bauhaus but then on continue
+use the current level the user is on."
+Done:
+- Menus: Title, Your worlds and Pick a world use the approved Bauhaus look until the first picture is finished, then
+  the look of the current level's world. Files restored unchanged from history: theme 326db1b (old world 0),
+  styles 3553ef0, posters world-01-* at 326db1b -> Themes/menu-bauhaus.json + posters/menu-bauhaus-*.
+  AppModel.menuTheme; GameData.menu (world index 36 = GameData.menuWorld, never level data). App CI 49986059389:
+  builds, 190 pass, only the known LifecycleTests failure; fresh title (Bauhaus) and played title (Pointillism)
+  checked on SE.
+- Duplicates (art/museum/dupes.py): same object in two worlds (25), another museum's print by title (1), the same
+  view twice in a world (crop IoU > 0.5: 46), and the same image as two museum objects found by ORB feature
+  matching of the artwork crops (sameimage.py game, same-artist pairs: 19 more: Lautrec prints across Belle
+  Epoque/Posters II, stained-glass panels, tapestry records, Hokusai prints). 91 in all. Detail crops of one work
+  inside its world stay (Dan's Dec 14 fill rule).
+- Replacements: fresh pools (pool.py, unused.py drops works already in the game, autopick.py), candidate sheets
+  (candsheet.py, IN GAME marked by sameimage.py cand), picked by eye (choices.json; many pools drifted off-topic:
+  plates in natural history, figures in bird prints), applied (apply.py), only those 91 rebuilt (rebuild_slots.py:
+  hi_all.json.gz, Reveal webp q72, credits.json). After: dupes.py 0, sameimage.py game 0 pairs. No level removed.
+- names.py + put_names.py, packart.py (from an unzipped copy of hi_all.json.gz), finish.sh bad [].
+- Reroll CI on the 91 new levels x salts 0-4: runs 50000759493, 50000776929.
+Next: fetchroll both runs, pickroll --write, finish.sh, golden for the 91 (keepgolden first!), undo fixtures,
+levels.js export, verify.py, engine + app CI. Then the looks pass.
