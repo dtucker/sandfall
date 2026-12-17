@@ -1189,7 +1189,19 @@ Open:
 
 ## 2026-12-16  M8  Quality bots on the museum levels  (In progress)
 Done:
-- Start-pot audit (quality/startpot.js) on the museum set: 0 levels without a usable pot at the start.
-- CI quality run 49933323910 started (all 2,556 levels, search/greedy/random).
-Next: fetchci.sh, score.js, report.py --list fun, re-roll fun < 35 and hard fails (reroll.js), finish.sh, re-export.
-
+- Start-pot audit (quality/startpot.js): 0 levels without a usable pot at the start.
+- Full bot run, CI quality 49933323910 (all 2,367 main levels). Median fun unchanged from the old art (belt 57,
+  slide 58 vs 60, blocks 58 vs 59; tilt 79 vs 71). Under 35: belt 5, slide 0, blocks 18. 15 "hard fails", all
+  blocks: the full run's time cap; with more time (reroll run) 9 of them win as they are.
+- Re-rolls, CI reroll 49943500910 (23 levels x salts 0-5): 13 kept (belt 760, 794, 1277, 1304, 1442; blocks 917,
+  1420, 1429, 1593, 1800, 2159, 2217, 2530). pickroll.py now always takes a winnable salt when search can't win
+  today's puzzle (2159, 1800, 1429). fetchroll.sh pages past 100 jobs.
+- Level names (art/museum/names.py): a repeated title gets the maker, else a 4-digit AD year, then I, II, III...
+  (Samplers were "Sampler X" x32). Name repeats in the game 120 -> 60; the rest are the same title in two worlds.
+- Old claude-flags (about the old pictures) retired; kept in quality/out/claude-flags-before-museum.csv (not committed).
+- finish.sh bad []; levels.js exported, verify.py bad []; golden for the 13 (CI 49945640358, all win on replay).
+Open:
+- 8 artworks appear in two worlds (mostly carpets in Carpets + Ottoman textiles; Swan House carpet in Arts and
+  Crafts; Two Birds on Hibiscus in Natural history + Ukiyo-e nature); ~30 title pairs across worlds (Lautrec
+  posters in two poster worlds). Ask Dan whether to swap the second copies.
+- Looks pass on the museum pictures (richness / eye review) not done; Dan already approved the picks by sheets.
