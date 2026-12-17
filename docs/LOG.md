@@ -1257,3 +1257,18 @@ artworks, same title, e.g. "Carpet").
 Next: Dan uploads build 1.0 (3) (it now carries all of this). Then N19 (beta fixes and polish 2), with an eye review
 of each world's pictures (sheets) as its first step.
 
+## 2026-12-17  N19  Beta fixes + polish pass 2  (In progress)
+Done:
+- Eye review of all 36 worlds' pictures (art/museum/worldsheet.py -> build/sheet-WW.png). Most read well. Real
+  defects: thin frame lines left at an edge in 1-57, 2-12, 3-10, 10-66 (the automatic line finder flags 445, almost
+  all pattern borders that belong to the art). Left for the next picture batch (each change costs a full
+  bots + fixtures cycle). Some detail crops are abstract; Dan approved those sheets, so not re-picked unasked.
+- Erase Progress (Settings, destructive, with a confirmation): GameProgress.erased + `sandfall-erasedAt`; merge drops
+  the progress of any copy saved at or before the erase (settings stay), so another device's old copy can't bring it
+  back. SaveStore.erase, AppModel.eraseProgress (back to the title). Tests: ProgressTests (kit), SaveStoreTests (app).
+- QUALITY.md: the listing line now says public-domain museum art, credited in the game.
+- Engine CI 50106292318 and app CI 50106285406 started (app run includes ThemeSheetTests: 36 worlds x title,
+  gallery, win on iPhone 16).
+Next: review the 36-world sheet from the app run; then the rest of N19 (support/privacy pages need Dan's email and
+where the pages live; screenshots with the new name).
+
