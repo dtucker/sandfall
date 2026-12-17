@@ -33,19 +33,20 @@
  },
  {
   "src": "aic",
-  "id": "37104",
+  "id": "39146",
   "crop": [
    0,
    0,
-   843
+   419
   ],
-  "title": "Kennet",
+  "title": "Windrush",
   "artist": "William Morris",
-  "date": "Design 1883, made 1887",
-  "credit": "William Morris. Kennet, Design 1883, made 1887. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37104",
+  "date": "Design 1883, made 1917–25",
+  "credit": "William Morris. Windrush, Design 1883, made 1917–25. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/39146",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/ccbdf402-408d-5e53-ab9c-653ebab3edaf/full/843,/0/default.jpg"
  },
  {
   "src": "met",
@@ -57,8 +58,8 @@
   ],
   "title": "Panel of floral embroidery",
   "artist": "William Morris",
-  "date": "ca. 1875\u201380",
-  "credit": "William Morris. Panel of floral embroidery, ca. 1875\u201380. The Metropolitan Museum of Art.",
+  "date": "ca. 1875–80",
+  "credit": "William Morris. Panel of floral embroidery, ca. 1875–80. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/229381",
   "converter": "sandify_hi",
   "colours": 6
@@ -73,8 +74,8 @@
   ],
   "title": "Cray",
   "artist": "William Morris",
-  "date": "Design 1884, made 1884\u20131917",
-  "credit": "William Morris. Cray, Design 1884, made 1884\u20131917. The Art Institute of Chicago.",
+  "date": "Design 1884, made 1884–1917",
+  "credit": "William Morris. Cray, Design 1884, made 1884–1917. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/47661",
   "converter": "sandify_hi",
   "colours": 5
@@ -137,8 +138,8 @@
   ],
   "title": "Honeysuckle",
   "artist": "William Morris",
-  "date": "design registered 1876, printed 1876\u201377",
-  "credit": "William Morris. Honeysuckle, design registered 1876, printed 1876\u201377. The Metropolitan Museum of Art.",
+  "date": "design registered 1876, printed 1876–77",
+  "credit": "William Morris. Honeysuckle, design registered 1876, printed 1876–77. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/222341",
   "converter": "sandify_hi",
   "colours": 6
@@ -153,8 +154,8 @@
   ],
   "title": "Snakeshead",
   "artist": "William Morris",
-  "date": "Design 1876, made 1925\u201340",
-  "credit": "William Morris. Snakeshead, Design 1876, made 1925\u201340. The Art Institute of Chicago.",
+  "date": "Design 1876, made 1925–40",
+  "credit": "William Morris. Snakeshead, Design 1876, made 1925–40. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/39170",
   "converter": "sandify_hi",
   "colours": 6
@@ -169,8 +170,8 @@
   ],
   "title": "Florence",
   "artist": "John Henry Dearle",
-  "date": "Design c. 1890, made 1890\u20131917",
-  "credit": "John Henry Dearle. Florence, Design c. 1890, made 1890\u20131917. The Art Institute of Chicago.",
+  "date": "Design c. 1890, made 1890–1917",
+  "credit": "John Henry Dearle. Florence, Design c. 1890, made 1890–1917. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/145349",
   "converter": "sandify_hi",
   "colours": 5
@@ -185,8 +186,8 @@
   ],
   "title": "Strawberry Thief",
   "artist": "William Morris",
-  "date": "Design 1883, made 1883\u20131917",
-  "credit": "William Morris. Strawberry Thief, Design 1883, made 1883\u20131917. The Art Institute of Chicago.",
+  "date": "Design 1883, made 1883–1917",
+  "credit": "William Morris. Strawberry Thief, Design 1883, made 1883–1917. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/149052",
   "converter": "sandify_hi",
   "colours": 6
@@ -393,8 +394,8 @@
   ],
   "title": "\"Lily\" Carpet",
   "artist": "William Morris",
-  "date": "Design by 1877, made 1877\u20131940",
-  "credit": "William Morris. \"Lily\" Carpet, Design by 1877, made 1877\u20131940. The Art Institute of Chicago.",
+  "date": "Design by 1877, made 1877–1940",
+  "credit": "William Morris. \"Lily\" Carpet, Design by 1877, made 1877–1940. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/45884",
   "converter": "sandify_hi",
   "colours": 4
@@ -454,8 +455,8 @@
   "id": "39170",
   "title": "Snakeshead",
   "artist": "William Morris",
-  "date": "Design 1876, made 1925\u201340",
-  "credit": "William Morris. Snakeshead, Design 1876, made 1925\u201340. The Art Institute of Chicago.",
+  "date": "Design 1876, made 1925–40",
+  "credit": "William Morris. Snakeshead, Design 1876, made 1925–40. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/39170",
   "crop": [
    426,
@@ -486,30 +487,29 @@
   "detail": true
  },
  {
-  "src": "aic",
-  "id": "179719",
-  "title": "Kennett",
-  "artist": "William Morris",
-  "date": "Design 1883, made 1887",
-  "credit": "William Morris. Kennett, Design 1883, made 1887. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/179719",
+  "src": "met",
+  "id": "384020",
   "crop": [
-   0,
-   772,
-   580
+   115,
+   115,
+   347
   ],
-  "hires": true,
+  "title": "Trellis",
+  "artist": "William Morris",
+  "date": "1864",
+  "credit": "William Morris. Trellis, 1864. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/384020",
   "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP306738.jpg"
  },
  {
   "src": "met",
   "id": "229381",
   "title": "Panel of floral embroidery",
   "artist": "William Morris",
-  "date": "ca. 1875\u201380",
-  "credit": "William Morris. Panel of floral embroidery, ca. 1875\u201380. The Metropolitan Museum of Art.",
+  "date": "ca. 1875–80",
+  "credit": "William Morris. Panel of floral embroidery, ca. 1875–80. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/229381",
   "crop": [
    594,
@@ -580,8 +580,8 @@
   "id": "47661",
   "title": "Cray",
   "artist": "William Morris",
-  "date": "Design 1884, made 1884\u20131917",
-  "credit": "William Morris. Cray, Design 1884, made 1884\u20131917. The Art Institute of Chicago.",
+  "date": "Design 1884, made 1884–1917",
+  "credit": "William Morris. Cray, Design 1884, made 1884–1917. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/47661",
   "crop": [
    159,
@@ -616,8 +616,8 @@
   "id": "145349",
   "title": "Florence",
   "artist": "John Henry Dearle",
-  "date": "Design c. 1890, made 1890\u20131917",
-  "credit": "John Henry Dearle. Florence, Design c. 1890, made 1890\u20131917. The Art Institute of Chicago.",
+  "date": "Design c. 1890, made 1890–1917",
+  "credit": "John Henry Dearle. Florence, Design c. 1890, made 1890–1917. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/145349",
   "crop": [
    0,
@@ -634,8 +634,8 @@
   "id": "222341",
   "title": "Honeysuckle",
   "artist": "William Morris",
-  "date": "design registered 1876, printed 1876\u201377",
-  "credit": "William Morris. Honeysuckle, design registered 1876, printed 1876\u201377. The Metropolitan Museum of Art.",
+  "date": "design registered 1876, printed 1876–77",
+  "credit": "William Morris. Honeysuckle, design registered 1876, printed 1876–77. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/222341",
   "crop": [
    1315,
@@ -670,8 +670,8 @@
   "id": "149052",
   "title": "Strawberry Thief",
   "artist": "William Morris",
-  "date": "Design 1883, made 1883\u20131917",
-  "credit": "William Morris. Strawberry Thief, Design 1883, made 1883\u20131917. The Art Institute of Chicago.",
+  "date": "Design 1883, made 1883–1917",
+  "credit": "William Morris. Strawberry Thief, Design 1883, made 1883–1917. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/149052",
   "crop": [
    129,
@@ -742,8 +742,8 @@
   "id": "45884",
   "title": "\"Lily\" Carpet",
   "artist": "William Morris",
-  "date": "Design by 1877, made 1877\u20131940",
-  "credit": "William Morris. \"Lily\" Carpet, Design by 1877, made 1877\u20131940. The Art Institute of Chicago.",
+  "date": "Design by 1877, made 1877–1940",
+  "credit": "William Morris. \"Lily\" Carpet, Design by 1877, made 1877–1940. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/45884",
   "crop": [
    388,
@@ -900,30 +900,29 @@
   "detail": true
  },
  {
-  "src": "aic",
-  "id": "74713",
-  "title": "Wey",
-  "artist": "William Morris",
-  "date": "Design c. 1883",
-  "credit": "William Morris. Wey, Design c. 1883. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/74713",
+  "src": "cma",
+  "id": "130607",
   "crop": [
-   0,
-   211,
-   635
+   432,
+   144,
+   434
   ],
-  "hires": true,
+  "title": "Violet and Columbine",
+  "artist": "William Morris",
+  "date": "1883",
+  "credit": "William Morris. Violet and Columbine, 1883. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1953.329",
   "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1953.329/1953.329_web.jpg"
  },
  {
   "src": "aic",
   "id": "39170",
   "title": "Snakeshead",
   "artist": "William Morris",
-  "date": "Design 1876, made 1925\u201340",
-  "credit": "William Morris. Snakeshead, Design 1876, made 1925\u201340. The Art Institute of Chicago.",
+  "date": "Design 1876, made 1925–40",
+  "credit": "William Morris. Snakeshead, Design 1876, made 1925–40. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/39170",
   "crop": [
    1491,
@@ -937,47 +936,45 @@
  },
  {
   "src": "aic",
-  "id": "179719",
-  "title": "Kennett",
-  "artist": "William Morris",
-  "date": "Design 1883, made 1887",
-  "credit": "William Morris. Kennett, Design 1883, made 1887. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/179719",
+  "id": "39157",
   "crop": [
    0,
    0,
-   1057
+   505
   ],
-  "hires": true,
+  "title": "Corncockle",
+  "artist": "William Morris",
+  "date": "Design 1883, made 1917–25",
+  "credit": "William Morris. Corncockle, Design 1883, made 1917–25. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/39157",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://www.artic.edu/iiif/2/2a87a9c0-970a-d5e4-45e0-40c572652386/full/843,/0/default.jpg"
  },
  {
-  "src": "aic",
-  "id": "37104",
-  "title": "Kennet",
-  "artist": "William Morris",
-  "date": "Design 1883, made 1887",
-  "credit": "William Morris. Kennet, Design 1883, made 1887. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37104",
+  "src": "cma",
+  "id": "117128",
   "crop": [
+   358,
    0,
-   0,
-   1117
+   537
   ],
-  "hires": true,
+  "title": "Snakeshead",
+  "artist": "William Morris",
+  "date": "Early 20th century",
+  "credit": "William Morris. Snakeshead, Early 20th century. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1937.695",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://openaccess-cdn.clevelandart.org/1937.695/1937.695_web.jpg"
  },
  {
   "src": "met",
   "id": "229381",
   "title": "Panel of floral embroidery",
   "artist": "William Morris",
-  "date": "ca. 1875\u201380",
-  "credit": "William Morris. Panel of floral embroidery, ca. 1875\u201380. The Metropolitan Museum of Art.",
+  "date": "ca. 1875–80",
+  "credit": "William Morris. Panel of floral embroidery, ca. 1875–80. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/229381",
   "crop": [
    990,
@@ -994,8 +991,8 @@
   "id": "47661",
   "title": "Cray",
   "artist": "William Morris",
-  "date": "Design 1884, made 1884\u20131917",
-  "credit": "William Morris. Cray, Design 1884, made 1884\u20131917. The Art Institute of Chicago.",
+  "date": "Design 1884, made 1884–1917",
+  "credit": "William Morris. Cray, Design 1884, made 1884–1917. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/47661",
   "crop": [
    159,
@@ -1080,30 +1077,29 @@
   "detail": true
  },
  {
-  "src": "aic",
-  "id": "145349",
-  "title": "Florence",
-  "artist": "John Henry Dearle",
-  "date": "Design c. 1890, made 1890\u20131917",
-  "credit": "John Henry Dearle. Florence, Design c. 1890, made 1890\u20131917. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/145349",
+  "src": "met",
+  "id": "222094",
   "crop": [
    0,
-   435,
-   435
+   0,
+   489
   ],
-  "hires": true,
+  "title": "Holland Park carpet",
+  "artist": "William Morris",
+  "date": "late 19th century",
+  "credit": "William Morris. Holland Park carpet, late 19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/222094",
   "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP245936.jpg"
  },
  {
   "src": "met",
   "id": "222341",
   "title": "Honeysuckle",
   "artist": "William Morris",
-  "date": "design registered 1876, printed 1876\u201377",
-  "credit": "William Morris. Honeysuckle, design registered 1876, printed 1876\u201377. The Metropolitan Museum of Art.",
+  "date": "design registered 1876, printed 1876–77",
+  "credit": "William Morris. Honeysuckle, design registered 1876, printed 1876–77. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/222341",
   "crop": [
    263,
@@ -1174,8 +1170,8 @@
   "id": "149052",
   "title": "Strawberry Thief",
   "artist": "William Morris",
-  "date": "Design 1883, made 1883\u20131917",
-  "credit": "William Morris. Strawberry Thief, Design 1883, made 1883\u20131917. The Art Institute of Chicago.",
+  "date": "Design 1883, made 1883–1917",
+  "credit": "William Morris. Strawberry Thief, Design 1883, made 1883–1917. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/149052",
   "crop": [
    350,
@@ -1192,8 +1188,8 @@
   "id": "45884",
   "title": "\"Lily\" Carpet",
   "artist": "William Morris",
-  "date": "Design by 1877, made 1877\u20131940",
-  "credit": "William Morris. \"Lily\" Carpet, Design by 1877, made 1877\u20131940. The Art Institute of Chicago.",
+  "date": "Design by 1877, made 1877–1940",
+  "credit": "William Morris. \"Lily\" Carpet, Design by 1877, made 1877–1940. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/45884",
   "crop": [
    776,

@@ -25,8 +25,8 @@
   ],
   "title": "Chateau de Chaumont Set",
   "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u20131515",
-  "credit": "France, Lyon(?), early 16th century. Chateau de Chaumont Set, 1512\u20131515. The Cleveland Museum of Art.",
+  "date": "1512–1515",
+  "credit": "France, Lyon(?), early 16th century. Chateau de Chaumont Set, 1512–1515. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.176",
   "converter": "sandify_hi",
   "colours": 6
@@ -73,8 +73,8 @@
   ],
   "title": "Youth (from Chateau de Chaumont set)",
   "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u201315",
-  "credit": "France, Lyon(?), early 16th century. Youth (from Chateau de Chaumont set), 1512\u201315. The Cleveland Museum of Art.",
+  "date": "1512–15",
+  "credit": "France, Lyon(?), early 16th century. Youth (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.176.2",
   "converter": "sandify_hi",
   "colours": 6
@@ -121,8 +121,8 @@
   ],
   "title": "Time (from Chateau de Chaumont set)",
   "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u201315",
-  "credit": "France, Lyon(?), early 16th century. Time (from Chateau de Chaumont set), 1512\u201315. The Cleveland Museum of Art.",
+  "date": "1512–15",
+  "credit": "France, Lyon(?), early 16th century. Time (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.176.3",
   "converter": "sandify_hi",
   "colours": 6
@@ -176,20 +176,21 @@
   "colours": 6
  },
  {
-  "src": "cma",
-  "id": "136289",
+  "src": "met",
+  "id": "468106",
   "crop": [
-   208,
-   0,
-   625
+   120,
+   120,
+   361
   ],
-  "title": "The Triumph of Eternity (from Chateau de Chaumont set)",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u201315",
-  "credit": "France, Lyon(?), early 16th century. The Triumph of Eternity (from Chateau de Chaumont set), 1512\u201315. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176.1",
+  "title": "Tapestry with the Annunciation",
+  "artist": "South Netherlandish",
+  "date": "ca. 1410–20",
+  "credit": "South Netherlandish. Tapestry with the Annunciation, ca. 1410–20. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/468106",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/DP-41344-001.jpg"
  },
  {
   "src": "aic",
@@ -249,8 +250,8 @@
   ],
   "title": "Fragment of a Tapestry or Wall Hanging",
   "artist": "Upper Rhenish",
-  "date": "ca. 1420\u201330",
-  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420\u201330. The Metropolitan Museum of Art.",
+  "date": "ca. 1420–30",
+  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/466178",
   "converter": "sandify_hi",
   "colours": 6
@@ -350,8 +351,8 @@
   "id": "136288",
   "title": "Chateau de Chaumont Set",
   "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u20131515",
-  "credit": "France, Lyon(?), early 16th century. Chateau de Chaumont Set, 1512\u20131515. The Cleveland Museum of Art.",
+  "date": "1512–1515",
+  "credit": "France, Lyon(?), early 16th century. Chateau de Chaumont Set, 1512–1515. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.176",
   "crop": [
    1265,
@@ -368,8 +369,8 @@
   "id": "136288",
   "title": "Chateau de Chaumont Set",
   "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u20131515",
-  "credit": "France, Lyon(?), early 16th century. Chateau de Chaumont Set, 1512\u20131515. The Cleveland Museum of Art.",
+  "date": "1512–1515",
+  "credit": "France, Lyon(?), early 16th century. Chateau de Chaumont Set, 1512–1515. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.176",
   "crop": [
    462,
@@ -386,8 +387,8 @@
   "id": "136288",
   "title": "Chateau de Chaumont Set",
   "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u20131515",
-  "credit": "France, Lyon(?), early 16th century. Chateau de Chaumont Set, 1512\u20131515. The Cleveland Museum of Art.",
+  "date": "1512–1515",
+  "credit": "France, Lyon(?), early 16th century. Chateau de Chaumont Set, 1512–1515. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.176",
   "crop": [
    1771,
@@ -476,8 +477,8 @@
   "id": "136290",
   "title": "Youth (from Chateau de Chaumont set)",
   "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u201315",
-  "credit": "France, Lyon(?), early 16th century. Youth (from Chateau de Chaumont set), 1512\u201315. The Cleveland Museum of Art.",
+  "date": "1512–15",
+  "credit": "France, Lyon(?), early 16th century. Youth (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.176.2",
   "crop": [
    848,
@@ -494,8 +495,8 @@
   "id": "136290",
   "title": "Youth (from Chateau de Chaumont set)",
   "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u201315",
-  "credit": "France, Lyon(?), early 16th century. Youth (from Chateau de Chaumont set), 1512\u201315. The Cleveland Museum of Art.",
+  "date": "1512–15",
+  "credit": "France, Lyon(?), early 16th century. Youth (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.176.2",
   "crop": [
    287,
@@ -512,8 +513,8 @@
   "id": "136290",
   "title": "Youth (from Chateau de Chaumont set)",
   "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u201315",
-  "credit": "France, Lyon(?), early 16th century. Youth (from Chateau de Chaumont set), 1512\u201315. The Cleveland Museum of Art.",
+  "date": "1512–15",
+  "credit": "France, Lyon(?), early 16th century. Youth (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.176.2",
   "crop": [
    0,
@@ -656,8 +657,8 @@
   "id": "136291",
   "title": "Time (from Chateau de Chaumont set)",
   "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u201315",
-  "credit": "France, Lyon(?), early 16th century. Time (from Chateau de Chaumont set), 1512\u201315. The Cleveland Museum of Art.",
+  "date": "1512–15",
+  "credit": "France, Lyon(?), early 16th century. Time (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.176.3",
   "crop": [
    0,
@@ -887,57 +888,54 @@
  },
  {
   "src": "cma",
-  "id": "136289",
-  "title": "The Triumph of Eternity (from Chateau de Chaumont set)",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u201315",
-  "credit": "France, Lyon(?), early 16th century. The Triumph of Eternity (from Chateau de Chaumont set), 1512\u201315. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176.1",
+  "id": "130167",
   "crop": [
-   1518,
-   759,
-   761
+   0,
+   0,
+   885
   ],
-  "hires": true,
+  "title": "Summer: Harvest Scene",
+  "artist": "Gobelins Manufactory",
+  "date": "designed c. 1535, woven mid- to late 1600s",
+  "credit": "Gobelins Manufactory. Summer: Harvest Scene, designed c. 1535, woven mid- to late 1600s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1952.544.2",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://openaccess-cdn.clevelandart.org/1952.544.2/1952.544.2_web.jpg"
  },
  {
   "src": "cma",
-  "id": "136289",
-  "title": "The Triumph of Eternity (from Chateau de Chaumont set)",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u201315",
-  "credit": "France, Lyon(?), early 16th century. The Triumph of Eternity (from Chateau de Chaumont set), 1512\u201315. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176.1",
+  "id": "130169",
   "crop": [
-   759,
-   1012,
-   761
+   272,
+   136,
+   408
   ],
-  "hires": true,
+  "title": "Winter: Skating Scene",
+  "artist": "Gobelins Manufactory",
+  "date": "designed c. 1535, woven mid- to late 1600s",
+  "credit": "Gobelins Manufactory. Winter: Skating Scene, designed c. 1535, woven mid- to late 1600s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1952.544.4",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://openaccess-cdn.clevelandart.org/1952.544.4/1952.544.4_web.jpg"
  },
  {
-  "src": "cma",
-  "id": "136289",
-  "title": "The Triumph of Eternity (from Chateau de Chaumont set)",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u201315",
-  "credit": "France, Lyon(?), early 16th century. The Triumph of Eternity (from Chateau de Chaumont set), 1512\u201315. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176.1",
+  "src": "aic",
+  "id": "6792",
   "crop": [
-   1265,
-   1265,
-   761
+   310,
+   155,
+   467
   ],
-  "hires": true,
+  "title": "A Falconer with Two Ladies and a Foot Soldier",
+  "artist": "",
+  "date": "c. 1500",
+  "credit": "Unknown. A Falconer with Two Ladies and a Foot Soldier, c. 1500. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/6792",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://www.artic.edu/iiif/2/cd0f60d9-2f55-d570-ba9b-fc74f31b0ef3/full/843,/0/default.jpg"
  },
  {
   "src": "aic",
@@ -1124,8 +1122,8 @@
   "id": "466178",
   "title": "Fragment of a Tapestry or Wall Hanging",
   "artist": "Upper Rhenish",
-  "date": "ca. 1420\u201330",
-  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420\u201330. The Metropolitan Museum of Art.",
+  "date": "ca. 1420–30",
+  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/466178",
   "crop": [
    1315,
@@ -1142,8 +1140,8 @@
   "id": "466178",
   "title": "Fragment of a Tapestry or Wall Hanging",
   "artist": "Upper Rhenish",
-  "date": "ca. 1420\u201330",
-  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420\u201330. The Metropolitan Museum of Art.",
+  "date": "ca. 1420–30",
+  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/466178",
   "crop": [
    263,
@@ -1160,8 +1158,8 @@
   "id": "466178",
   "title": "Fragment of a Tapestry or Wall Hanging",
   "artist": "Upper Rhenish",
-  "date": "ca. 1420\u201330",
-  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420\u201330. The Metropolitan Museum of Art.",
+  "date": "ca. 1420–30",
+  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/466178",
   "crop": [
    1052,
@@ -1178,8 +1176,8 @@
   "id": "466178",
   "title": "Fragment of a Tapestry or Wall Hanging",
   "artist": "Upper Rhenish",
-  "date": "ca. 1420\u201330",
-  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420\u201330. The Metropolitan Museum of Art.",
+  "date": "ca. 1420–30",
+  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/466178",
   "crop": [
    356,
@@ -1196,8 +1194,8 @@
   "id": "466178",
   "title": "Fragment of a Tapestry or Wall Hanging",
   "artist": "Upper Rhenish",
-  "date": "ca. 1420\u201330",
-  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420\u201330. The Metropolitan Museum of Art.",
+  "date": "ca. 1420–30",
+  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/466178",
   "crop": [
    1578,
@@ -1214,8 +1212,8 @@
   "id": "466178",
   "title": "Fragment of a Tapestry or Wall Hanging",
   "artist": "Upper Rhenish",
-  "date": "ca. 1420\u201330",
-  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420\u201330. The Metropolitan Museum of Art.",
+  "date": "ca. 1420–30",
+  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/466178",
   "crop": [
    1578,
@@ -1232,8 +1230,8 @@
   "id": "136291",
   "title": "Time (from Chateau de Chaumont set)",
   "artist": "France, Lyon(?), early 16th century",
-  "date": "1512\u201315",
-  "credit": "France, Lyon(?), early 16th century. Time (from Chateau de Chaumont set), 1512\u201315. The Cleveland Museum of Art.",
+  "date": "1512–15",
+  "credit": "France, Lyon(?), early 16th century. Time (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.176.3",
   "crop": [
    225,

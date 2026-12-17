@@ -16,20 +16,21 @@
   "colours": 5
  },
  {
-  "src": "met",
-  "id": "334094",
+  "src": "cma",
+  "id": "312102",
   "crop": [
    0,
-   112,
-   336
+   0,
+   475
   ],
-  "title": "The Seated Clowness (Mademoiselle Cha-u-ka-o), from \"Elles\"",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1896",
-  "credit": "Henri de Toulouse-Lautrec. The Seated Clowness (Mademoiselle Cha-u-ka-o), from \"Elles\", 1896. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/334094",
+  "title": "Morphine Addict",
+  "artist": "Eugène Grasset, Auguste Clot, Ambroise Vollard",
+  "date": "1897",
+  "credit": "Eugène Grasset, Auguste Clot, Ambroise Vollard. Morphine Addict, 1897. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.31",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/2018.31/2018.31_web.jpg"
  },
  {
   "src": "aic",
@@ -56,9 +57,9 @@
    443
   ],
   "title": "Andalusia at the Time of the Moors (right side)",
-  "artist": "Eug\u00e8ne Grasset",
+  "artist": "Eugène Grasset",
   "date": "c. 1900",
-  "credit": "Eug\u00e8ne Grasset. Andalusia at the Time of the Moors (right side), c. 1900. The Cleveland Museum of Art.",
+  "credit": "Eugène Grasset. Andalusia at the Time of the Moors (right side), c. 1900. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1976.1071.b",
   "converter": "sandify_hi",
   "colours": 6
@@ -72,9 +73,9 @@
    329
   ],
   "title": "Vitrioleuse, from \"L'Estampe Originale\"",
-  "artist": "Eug\u00e8ne-Samuel Grasset",
+  "artist": "Eugène-Samuel Grasset",
   "date": "1894",
-  "credit": "Eug\u00e8ne-Samuel Grasset. Vitrioleuse, from \"L'Estampe Originale\", 1894. The Metropolitan Museum of Art.",
+  "credit": "Eugène-Samuel Grasset. Vitrioleuse, from \"L'Estampe Originale\", 1894. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/633554",
   "converter": "sandify_hi",
   "colours": 5
@@ -96,36 +97,38 @@
   "colours": 3
  },
  {
-  "src": "aic",
-  "id": "11136",
+  "src": "cma",
+  "id": "144597",
   "crop": [
-   0,
-   152,
-   456
+   148,
+   148,
+   444
   ],
-  "title": "The Photographer Sescau",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1896",
-  "credit": "Henri de Toulouse-Lautrec. The Photographer Sescau, 1896. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/11136",
+  "title": "Documents Decoratifs:  Sweet Peas",
+  "artist": "Alphonse Mucha",
+  "date": "1901–2",
+  "credit": "Alphonse Mucha. Documents Decoratifs:  Sweet Peas, 1901–2. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1969.238",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1969.238/1969.238_web.jpg"
  },
  {
-  "src": "aic",
-  "id": "63616",
+  "src": "cma",
+  "id": "144598",
   "crop": [
    0,
    0,
-   843
+   552
   ],
-  "title": "Reine de Joie",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1892",
-  "credit": "Henri de Toulouse-Lautrec. Reine de Joie, 1892. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/63616",
+  "title": "Documents Decoratifs:  Plate 41",
+  "artist": "Alphonse Mucha",
+  "date": "1901–2",
+  "credit": "Alphonse Mucha. Documents Decoratifs:  Plate 41, 1901–2. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1969.239",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1969.239/1969.239_web.jpg"
  },
  {
   "src": "loc",
@@ -135,29 +138,30 @@
    0,
    465
   ],
-  "title": "Weltausstellung, Br\u00fcssel, April-Novemb. 1910",
+  "title": "Weltausstellung, Brüssel, April-Novemb. 1910",
   "artist": "Ludwig Hohlwein",
   "date": "1910.",
-  "credit": "Ludwig Hohlwein. Weltausstellung, Br\u00fcssel, April-Novemb. 1910, 1910.. Library of Congress.",
+  "credit": "Ludwig Hohlwein. Weltausstellung, Brüssel, April-Novemb. 1910, 1910.. Library of Congress.",
   "page": "https://www.loc.gov/pictures/item/2002721240/",
   "converter": "sandify_hi",
   "colours": 6
  },
  {
-  "src": "met",
-  "id": "334379",
+  "src": "cma",
+  "id": "144596",
   "crop": [
-   117,
+   150,
    0,
-   352
+   451
   ],
-  "title": "The Englishman at the Moulin Rouge",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1892",
-  "credit": "Henri de Toulouse-Lautrec. The Englishman at the Moulin Rouge, 1892. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/334379",
+  "title": "Documents Decoratifs:  Plate 38",
+  "artist": "Alphonse Mucha",
+  "date": "1901–2",
+  "credit": "Alphonse Mucha. Documents Decoratifs:  Plate 38, 1901–2. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1969.237",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1969.237/1969.237_web.jpg"
  },
  {
   "src": "cma",
@@ -168,9 +172,9 @@
    443
   ],
   "title": "Sculptress",
-  "artist": "Eug\u00e8ne Grasset",
+  "artist": "Eugène Grasset",
   "date": "1897",
-  "credit": "Eug\u00e8ne Grasset. Sculptress, 1897. The Cleveland Museum of Art.",
+  "credit": "Eugène Grasset. Sculptress, 1897. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1986.136",
   "converter": "sandify_hi",
   "colours": 5
@@ -201,8 +205,8 @@
   ],
   "title": "Documents Decoratifs:  Oriental Poppies",
   "artist": "Alphonse Mucha",
-  "date": "1901\u20132",
-  "credit": "Alphonse Mucha. Documents Decoratifs:  Oriental Poppies, 1901\u20132. The Cleveland Museum of Art.",
+  "date": "1901–2",
+  "credit": "Alphonse Mucha. Documents Decoratifs:  Oriental Poppies, 1901–2. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1969.236",
   "converter": "sandify_hi",
   "colours": 6
@@ -216,9 +220,9 @@
    547
   ],
   "title": "Dans les Bois",
-  "artist": "Eug\u00e8ne Grasset, Imprimerie Champenois",
+  "artist": "Eugène Grasset, Imprimerie Champenois",
   "date": "1899",
-  "credit": "Eug\u00e8ne Grasset, Imprimerie Champenois. Dans les Bois, 1899. The Cleveland Museum of Art.",
+  "credit": "Eugène Grasset, Imprimerie Champenois. Dans les Bois, 1899. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2014.695.pp",
   "converter": "sandify_hi",
   "colours": 6
@@ -256,20 +260,21 @@
   "colours": 5
  },
  {
-  "src": "met",
-  "id": "334381",
+  "src": "aic",
+  "id": "198859",
   "crop": [
+   164,
    0,
-   114,
-   344
+   492
   ],
-  "title": "The Box with the Gilded Mask",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1894",
-  "credit": "Henri de Toulouse-Lautrec. The Box with the Gilded Mask, 1894. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/334381",
+  "title": "The Arrival of the Muses of Art at Architecture",
+  "artist": "Jan Toorop",
+  "date": "1890",
+  "credit": "Jan Toorop. The Arrival of the Muses of Art at Architecture, 1890. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/198859",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 5,
+  "url": "https://www.artic.edu/iiif/2/4e1f3924-354e-3b92-c2ab-952a67da8936/full/843,/0/default.jpg"
  },
  {
   "src": "cma",
@@ -328,9 +333,9 @@
    475
   ],
   "title": "Summer: Cat on a Balustrade",
-  "artist": "Th\u00e9ophile-Alexandre Pierre Steinlen",
+  "artist": "Théophile-Alexandre Pierre Steinlen",
   "date": "1909",
-  "credit": "Th\u00e9ophile-Alexandre Pierre Steinlen. Summer: Cat on a Balustrade, 1909. The Art Institute of Chicago.",
+  "credit": "Théophile-Alexandre Pierre Steinlen. Summer: Cat on a Balustrade, 1909. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/51724",
   "converter": "sandify_hi",
   "colours": 5
@@ -361,8 +366,8 @@
   ],
   "title": "Ornament",
   "artist": "Alphonse Mucha",
-  "date": "1901\u20132",
-  "credit": "Alphonse Mucha. Ornament, 1901\u20132. The Cleveland Museum of Art.",
+  "date": "1901–2",
+  "credit": "Alphonse Mucha. Ornament, 1901–2. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1992.35",
   "converter": "sandify_hi",
   "colours": 6
@@ -440,9 +445,9 @@
    331
   ],
   "title": "Kunstgewerbehaus : Gebreuder Wollweber, Hoflieferanten",
-  "artist": "Ludwig Hohlwein. -- Weisbaden, Ecke Langgasse & B\u00e4renstr. Munchen",
+  "artist": "Ludwig Hohlwein. -- Weisbaden, Ecke Langgasse & Bärenstr. Munchen",
   "date": "1908.",
-  "credit": "Ludwig Hohlwein. -- Weisbaden, Ecke Langgasse & B\u00e4renstr. Munchen. Kunstgewerbehaus : Gebreuder Wollweber, Hoflieferanten, 1908.. Library of Congress.",
+  "credit": "Ludwig Hohlwein. -- Weisbaden, Ecke Langgasse & Bärenstr. Munchen. Kunstgewerbehaus : Gebreuder Wollweber, Hoflieferanten, 1908.. Library of Congress.",
   "page": "https://www.loc.gov/pictures/item/2002721252/",
   "converter": "sandify_hi",
   "colours": 5
@@ -456,9 +461,9 @@
    716
   ],
   "title": "French art Exhibition in Krefeld",
-  "artist": "Th\u00e9ophile-Alexandre Pierre Steinlen",
+  "artist": "Théophile-Alexandre Pierre Steinlen",
   "date": "1907",
-  "credit": "Th\u00e9ophile-Alexandre Pierre Steinlen. French art Exhibition in Krefeld, 1907. The Art Institute of Chicago.",
+  "credit": "Théophile-Alexandre Pierre Steinlen. French art Exhibition in Krefeld, 1907. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/51730",
   "converter": "sandify_hi",
   "colours": 5
@@ -555,9 +560,9 @@
   "src": "cma",
   "id": "148501",
   "title": "Andalusia at the Time of the Moors (right side)",
-  "artist": "Eug\u00e8ne Grasset",
+  "artist": "Eugène Grasset",
   "date": "c. 1900",
-  "credit": "Eug\u00e8ne Grasset. Andalusia at the Time of the Moors (right side), c. 1900. The Cleveland Museum of Art.",
+  "credit": "Eugène Grasset. Andalusia at the Time of the Moors (right side), c. 1900. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1976.1071.b",
   "crop": [
    414,
@@ -573,9 +578,9 @@
   "src": "met",
   "id": "633554",
   "title": "Vitrioleuse, from \"L'Estampe Originale\"",
-  "artist": "Eug\u00e8ne-Samuel Grasset",
+  "artist": "Eugène-Samuel Grasset",
   "date": "1894",
-  "credit": "Eug\u00e8ne-Samuel Grasset. Vitrioleuse, from \"L'Estampe Originale\", 1894. The Metropolitan Museum of Art.",
+  "credit": "Eugène-Samuel Grasset. Vitrioleuse, from \"L'Estampe Originale\", 1894. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/633554",
   "crop": [
    404,
@@ -610,8 +615,8 @@
   "id": "144595",
   "title": "Documents Decoratifs:  Oriental Poppies",
   "artist": "Alphonse Mucha",
-  "date": "1901\u20132",
-  "credit": "Alphonse Mucha. Documents Decoratifs:  Oriental Poppies, 1901\u20132. The Cleveland Museum of Art.",
+  "date": "1901–2",
+  "credit": "Alphonse Mucha. Documents Decoratifs:  Oriental Poppies, 1901–2. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1969.236",
   "crop": [
    1035,
@@ -642,48 +647,46 @@
   "detail": true
  },
  {
-  "src": "met",
-  "id": "334379",
-  "title": "The Englishman at the Moulin Rouge",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1892",
-  "credit": "Henri de Toulouse-Lautrec. The Englishman at the Moulin Rouge, 1892. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/334379",
+  "src": "cma",
+  "id": "171586",
   "crop": [
-   963,
-   321,
-   965
+   172,
+   172,
+   518
   ],
-  "hires": true,
+  "title": "Gil Blas Illustré: Une Curiosité, par Alexandre Hepp",
+  "artist": "Théophile Alexandre Steinlen",
+  "date": "1897",
+  "credit": "Théophile Alexandre Steinlen. Gil Blas Illustré: Une Curiosité, par Alexandre Hepp, 1897. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2014.371",
   "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/2014.371/2014.371_web.jpg"
  },
  {
-  "src": "met",
-  "id": "334381",
-  "title": "The Box with the Gilded Mask",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1894",
-  "credit": "Henri de Toulouse-Lautrec. The Box with the Gilded Mask, 1894. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/334381",
+  "src": "cma",
+  "id": "147115",
   "crop": [
-   382,
-   382,
-   573
+   153,
+   0,
+   461
   ],
-  "hires": true,
+  "title": "Lorenzaccio",
+  "artist": "Alphonse Mucha",
+  "date": "1896–1900",
+  "credit": "Alphonse Mucha. Lorenzaccio, 1896–1900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1973.1018",
   "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1973.1018/1973.1018_web.jpg"
  },
  {
   "src": "cma",
   "id": "153129",
   "title": "Sculptress",
-  "artist": "Eug\u00e8ne Grasset",
+  "artist": "Eugène Grasset",
   "date": "1897",
-  "credit": "Eug\u00e8ne Grasset. Sculptress, 1897. The Cleveland Museum of Art.",
+  "credit": "Eugène Grasset. Sculptress, 1897. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1986.136",
   "crop": [
    378,
@@ -861,9 +864,9 @@
   "src": "cma",
   "id": "172131",
   "title": "Dans les Bois",
-  "artist": "Eug\u00e8ne Grasset, Imprimerie Champenois",
+  "artist": "Eugène Grasset, Imprimerie Champenois",
   "date": "1899",
-  "credit": "Eug\u00e8ne Grasset, Imprimerie Champenois. Dans les Bois, 1899. The Cleveland Museum of Art.",
+  "credit": "Eugène Grasset, Imprimerie Champenois. Dans les Bois, 1899. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2014.695.pp",
   "crop": [
    512,
@@ -879,9 +882,9 @@
   "src": "aic",
   "id": "51724",
   "title": "Summer: Cat on a Balustrade",
-  "artist": "Th\u00e9ophile-Alexandre Pierre Steinlen",
+  "artist": "Théophile-Alexandre Pierre Steinlen",
   "date": "1909",
-  "credit": "Th\u00e9ophile-Alexandre Pierre Steinlen. Summer: Cat on a Balustrade, 1909. The Art Institute of Chicago.",
+  "credit": "Théophile-Alexandre Pierre Steinlen. Summer: Cat on a Balustrade, 1909. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/51724",
   "crop": [
    1659,
@@ -916,8 +919,8 @@
   "id": "156752",
   "title": "Ornament",
   "artist": "Alphonse Mucha",
-  "date": "1901\u20132",
-  "credit": "Alphonse Mucha. Ornament, 1901\u20132. The Cleveland Museum of Art.",
+  "date": "1901–2",
+  "credit": "Alphonse Mucha. Ornament, 1901–2. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1992.35",
   "crop": [
    824,
@@ -949,21 +952,20 @@
  },
  {
   "src": "aic",
-  "id": "51730",
-  "title": "French art Exhibition in Krefeld",
-  "artist": "Th\u00e9ophile-Alexandre Pierre Steinlen",
-  "date": "1907",
-  "credit": "Th\u00e9ophile-Alexandre Pierre Steinlen. French art Exhibition in Krefeld, 1907. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/51730",
+  "id": "227485",
   "crop": [
    0,
-   174,
-   522
+   0,
+   843
   ],
-  "hires": true,
+  "title": "Street Scene with Two Couples",
+  "artist": "Théophile-Alexandre Pierre Steinlen",
+  "date": "n.d.",
+  "credit": "Théophile-Alexandre Pierre Steinlen. Street Scene with Two Couples, n.d.. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/227485",
   "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/331f315e-96e0-ab0c-1140-2e6246d2509c/full/843,/0/default.jpg"
  },
  {
   "src": "aic",
@@ -1005,9 +1007,9 @@
   "src": "cma",
   "id": "148501",
   "title": "Andalusia at the Time of the Moors (right side)",
-  "artist": "Eug\u00e8ne Grasset",
+  "artist": "Eugène Grasset",
   "date": "c. 1900",
-  "credit": "Eug\u00e8ne Grasset. Andalusia at the Time of the Moors (right side), c. 1900. The Cleveland Museum of Art.",
+  "credit": "Eugène Grasset. Andalusia at the Time of the Moors (right side), c. 1900. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1976.1071.b",
   "crop": [
    621,
@@ -1077,9 +1079,9 @@
   "src": "met",
   "id": "633554",
   "title": "Vitrioleuse, from \"L'Estampe Originale\"",
-  "artist": "Eug\u00e8ne-Samuel Grasset",
+  "artist": "Eugène-Samuel Grasset",
   "date": "1894",
-  "credit": "Eug\u00e8ne-Samuel Grasset. Vitrioleuse, from \"L'Estampe Originale\", 1894. The Metropolitan Museum of Art.",
+  "credit": "Eugène-Samuel Grasset. Vitrioleuse, from \"L'Estampe Originale\", 1894. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/633554",
   "crop": [
    888,
@@ -1092,30 +1094,29 @@
   "detail": true
  },
  {
-  "src": "met",
-  "id": "334381",
-  "title": "The Box with the Gilded Mask",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1894",
-  "credit": "Henri de Toulouse-Lautrec. The Box with the Gilded Mask, 1894. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/334381",
+  "src": "aic",
+  "id": "44268",
   "crop": [
-   764,
-   573,
-   573
+   0,
+   238,
+   716
   ],
-  "hires": true,
+  "title": "Frontal Portrait from the Waist Up of Maxime Gorki",
+  "artist": "Théophile-Alexandre Pierre Steinlen",
+  "date": "1905",
+  "credit": "Théophile-Alexandre Pierre Steinlen. Frontal Portrait from the Waist Up of Maxime Gorki, 1905. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/44268",
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "url": "https://www.artic.edu/iiif/2/8cac5d00-b952-6d89-ccf9-7de3a01b6581/full/843,/0/default.jpg"
  },
  {
   "src": "cma",
   "id": "153129",
   "title": "Sculptress",
-  "artist": "Eug\u00e8ne Grasset",
+  "artist": "Eugène Grasset",
   "date": "1897",
-  "credit": "Eug\u00e8ne Grasset. Sculptress, 1897. The Cleveland Museum of Art.",
+  "credit": "Eugène Grasset. Sculptress, 1897. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1986.136",
   "crop": [
    560,
@@ -1150,8 +1151,8 @@
   "id": "144595",
   "title": "Documents Decoratifs:  Oriental Poppies",
   "artist": "Alphonse Mucha",
-  "date": "1901\u20132",
-  "credit": "Alphonse Mucha. Documents Decoratifs:  Oriental Poppies, 1901\u20132. The Cleveland Museum of Art.",
+  "date": "1901–2",
+  "credit": "Alphonse Mucha. Documents Decoratifs:  Oriental Poppies, 1901–2. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1969.236",
   "crop": [
    1035,

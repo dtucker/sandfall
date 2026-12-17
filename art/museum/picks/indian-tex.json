@@ -57,8 +57,8 @@
   ],
   "title": "Band",
   "artist": "Han-Chinese",
-  "date": "Qing dynasty (1644\u20131911), 1875/1900",
-  "credit": "Han-Chinese. Band, Qing dynasty (1644\u20131911), 1875/1900. The Art Institute of Chicago.",
+  "date": "Qing dynasty (1644–1911), 1875/1900",
+  "credit": "Han-Chinese. Band, Qing dynasty (1644–1911), 1875/1900. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/156158",
   "converter": "sandify_hi",
   "colours": 6
@@ -89,8 +89,8 @@
   ],
   "title": "Sash",
   "artist": "Leo Madjarski",
-  "date": "1767\u201380",
-  "credit": "Leo Madjarski. Sash, 1767\u201380. The Metropolitan Museum of Art.",
+  "date": "1767–80",
+  "credit": "Leo Madjarski. Sash, 1767–80. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/227446",
   "converter": "sandify_hi",
   "colours": 6
@@ -201,8 +201,8 @@
   ],
   "title": "Kalamkari Hanging with Figures in an Architectural Setting",
   "artist": "",
-  "date": "ca. 1640\u201350",
-  "credit": "Unknown. Kalamkari Hanging with Figures in an Architectural Setting, ca. 1640\u201350. The Metropolitan Museum of Art.",
+  "date": "ca. 1640–50",
+  "credit": "Unknown. Kalamkari Hanging with Figures in an Architectural Setting, ca. 1640–50. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/447118",
   "converter": "sandify_hi",
   "colours": 6
@@ -329,8 +329,8 @@
   ],
   "title": "Fragments of a Carpet",
   "artist": "Imperial Manufactory",
-  "date": "1600\u20131650",
-  "credit": "Imperial Manufactory. Fragments of a Carpet, 1600\u20131650. The Cleveland Museum of Art.",
+  "date": "1600–1650",
+  "credit": "Imperial Manufactory. Fragments of a Carpet, 1600–1650. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1928.205",
   "converter": "sandify_hi",
   "colours": 6
@@ -345,8 +345,8 @@
   ],
   "title": "Kalamkari Rumal (Cover)",
   "artist": "",
-  "date": "1640\u201350",
-  "credit": "Unknown. Kalamkari Rumal (Cover), 1640\u201350. The Metropolitan Museum of Art.",
+  "date": "1640–50",
+  "credit": "Unknown. Kalamkari Rumal (Cover), 1640–50. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/448212",
   "converter": "sandify_hi",
   "colours": 4
@@ -409,8 +409,8 @@
   ],
   "title": "Panel of a Tent Lining",
   "artist": "",
-  "date": "1700\u20131740",
-  "credit": "Unknown. Panel of a Tent Lining, 1700\u20131740. The Metropolitan Museum of Art.",
+  "date": "1700–1740",
+  "credit": "Unknown. Panel of a Tent Lining, 1700–1740. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/455064",
   "converter": "sandify_hi",
   "colours": 5
@@ -425,8 +425,8 @@
   ],
   "title": "Textile Fragment with a Repeating Pattern of Interlocked Tulips and Poppies",
   "artist": "",
-  "date": "ca. 1628\u201358",
-  "credit": "Unknown. Textile Fragment with a Repeating Pattern of Interlocked Tulips and Poppies, ca. 1628\u201358. The Metropolitan Museum of Art.",
+  "date": "ca. 1628–58",
+  "credit": "Unknown. Textile Fragment with a Repeating Pattern of Interlocked Tulips and Poppies, ca. 1628–58. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/453195",
   "converter": "sandify_hi",
   "colours": 5
@@ -457,8 +457,8 @@
   ],
   "title": "Textile Fragment",
   "artist": "",
-  "date": "16th\u201317th century",
-  "credit": "Unknown. Textile Fragment, 16th\u201317th century. The Metropolitan Museum of Art.",
+  "date": "16th–17th century",
+  "credit": "Unknown. Textile Fragment, 16th–17th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/448525",
   "converter": "sandify_hi",
   "colours": 4
@@ -473,8 +473,8 @@
   ],
   "title": "Cushion Cover",
   "artist": "",
-  "date": "1575\u20121625",
-  "credit": "Unknown. Cushion Cover, 1575\u20121625. The Art Institute of Chicago.",
+  "date": "1575‒1625",
+  "credit": "Unknown. Cushion Cover, 1575‒1625. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/5529",
   "converter": "sandify_hi",
   "colours": 4
@@ -497,21 +497,20 @@
  },
  {
   "src": "cma",
-  "id": "97697",
+  "id": "134089",
+  "crop": [
+   333,
+   0,
+   334
+  ],
   "title": "Shawl",
   "artist": "India, Punjab, 19th century",
   "date": "1800s",
   "credit": "India, Punjab, 19th century. Shawl, 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1917.34",
-  "crop": [
-   0,
-   0,
-   530
-  ],
-  "hires": true,
+  "page": "https://clevelandart.org/art/1956.594",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://openaccess-cdn.clevelandart.org/1956.594/1956.594_web.jpg"
  },
  {
   "src": "aic",
@@ -536,8 +535,8 @@
   "id": "227446",
   "title": "Sash",
   "artist": "Leo Madjarski",
-  "date": "1767\u201380",
-  "credit": "Leo Madjarski. Sash, 1767\u201380. The Metropolitan Museum of Art.",
+  "date": "1767–80",
+  "credit": "Leo Madjarski. Sash, 1767–80. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/227446",
   "crop": [
    651,
@@ -590,8 +589,8 @@
   "id": "156158",
   "title": "Band",
   "artist": "Han-Chinese",
-  "date": "Qing dynasty (1644\u20131911), 1875/1900",
-  "credit": "Han-Chinese. Band, Qing dynasty (1644\u20131911), 1875/1900. The Art Institute of Chicago.",
+  "date": "Qing dynasty (1644–1911), 1875/1900",
+  "credit": "Han-Chinese. Band, Qing dynasty (1644–1911), 1875/1900. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/156158",
   "crop": [
    1600,
@@ -712,22 +711,21 @@
   "detail": true
  },
  {
-  "src": "met",
-  "id": "453195",
-  "title": "Textile Fragment with a Repeating Pattern of Interlocked Tulips and Poppies",
-  "artist": "",
-  "date": "ca. 1628\u201358",
-  "credit": "Unknown. Textile Fragment with a Repeating Pattern of Interlocked Tulips and Poppies, ca. 1628\u201358. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/453195",
+  "src": "aic",
+  "id": "95587",
   "crop": [
    0,
-   0,
-   626
+   281,
+   843
   ],
-  "hires": true,
+  "title": "Long Shawl",
+  "artist": "",
+  "date": "1825/35",
+  "credit": "Unknown. Long Shawl, 1825/35. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/95587",
   "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/b3f45520-8427-996b-a18f-a323ca3c6d3a/full/843,/0/default.jpg"
  },
  {
   "src": "cma",
@@ -752,8 +750,8 @@
   "id": "109571",
   "title": "Fragments of a Carpet",
   "artist": "Imperial Manufactory",
-  "date": "1600\u20131650",
-  "credit": "Imperial Manufactory. Fragments of a Carpet, 1600\u20131650. The Cleveland Museum of Art.",
+  "date": "1600–1650",
+  "credit": "Imperial Manufactory. Fragments of a Carpet, 1600–1650. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1928.205",
   "crop": [
    0,
@@ -770,8 +768,8 @@
   "id": "448525",
   "title": "Textile Fragment",
   "artist": "",
-  "date": "16th\u201317th century",
-  "credit": "Unknown. Textile Fragment, 16th\u201317th century. The Metropolitan Museum of Art.",
+  "date": "16th–17th century",
+  "credit": "Unknown. Textile Fragment, 16th–17th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/448525",
   "crop": [
    274,
@@ -838,30 +836,29 @@
   "detail": true
  },
  {
-  "src": "met",
-  "id": "447118",
-  "title": "Kalamkari Hanging with Figures in an Architectural Setting",
-  "artist": "",
-  "date": "ca. 1640\u201350",
-  "credit": "Unknown. Kalamkari Hanging with Figures in an Architectural Setting, ca. 1640\u201350. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447118",
+  "src": "cma",
+  "id": "95469",
   "crop": [
+   142,
    0,
-   0,
-   728
+   427
   ],
-  "hires": true,
+  "title": "Indian Textile",
+  "artist": "India, 19th - early 20th century",
+  "date": "1800s - early 1900s",
+  "credit": "India, 19th - early 20th century. Indian Textile, 1800s - early 1900s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1916.1207",
   "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1916.1207/1916.1207_web.jpg"
  },
  {
   "src": "met",
   "id": "448212",
   "title": "Kalamkari Rumal (Cover)",
   "artist": "",
-  "date": "1640\u201350",
-  "credit": "Unknown. Kalamkari Rumal (Cover), 1640\u201350. The Metropolitan Museum of Art.",
+  "date": "1640–50",
+  "credit": "Unknown. Kalamkari Rumal (Cover), 1640–50. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/448212",
   "crop": [
    424,
@@ -896,8 +893,8 @@
   "id": "5529",
   "title": "Cushion Cover",
   "artist": "",
-  "date": "1575\u20121625",
-  "credit": "Unknown. Cushion Cover, 1575\u20121625. The Art Institute of Chicago.",
+  "date": "1575‒1625",
+  "credit": "Unknown. Cushion Cover, 1575‒1625. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/5529",
   "crop": [
    0,
@@ -914,8 +911,8 @@
   "id": "455064",
   "title": "Panel of a Tent Lining",
   "artist": "",
-  "date": "1700\u20131740",
-  "credit": "Unknown. Panel of a Tent Lining, 1700\u20131740. The Metropolitan Museum of Art.",
+  "date": "1700–1740",
+  "credit": "Unknown. Panel of a Tent Lining, 1700–1740. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/455064",
   "crop": [
    784,
@@ -964,22 +961,21 @@
   "detail": true
  },
  {
-  "src": "aic",
-  "id": "16569",
-  "title": "The Flowering Cornucopia (La Corne Fleurie)",
-  "artist": "J. P. Meillier et Cie.",
-  "date": "After 1789",
-  "credit": "J. P. Meillier et Cie.. The Flowering Cornucopia (La Corne Fleurie), After 1789. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/16569",
+  "src": "met",
+  "id": "445233",
   "crop": [
+   119,
    0,
-   0,
-   427
+   358
   ],
-  "hires": true,
+  "title": "Shawl",
+  "artist": "",
+  "date": "mid-19th century",
+  "credit": "Unknown. Shawl, mid-19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/445233",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-08.91.2.JPG"
  },
  {
   "src": "aic",
@@ -1058,8 +1054,8 @@
   "id": "227446",
   "title": "Sash",
   "artist": "Leo Madjarski",
-  "date": "1767\u201380",
-  "credit": "Leo Madjarski. Sash, 1767\u201380. The Metropolitan Museum of Art.",
+  "date": "1767–80",
+  "credit": "Leo Madjarski. Sash, 1767–80. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/227446",
   "crop": [
    217,
@@ -1094,8 +1090,8 @@
   "id": "156158",
   "title": "Band",
   "artist": "Han-Chinese",
-  "date": "Qing dynasty (1644\u20131911), 1875/1900",
-  "credit": "Han-Chinese. Band, Qing dynasty (1644\u20131911), 1875/1900. The Art Institute of Chicago.",
+  "date": "Qing dynasty (1644–1911), 1875/1900",
+  "credit": "Han-Chinese. Band, Qing dynasty (1644–1911), 1875/1900. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/156158",
   "crop": [
    1200,

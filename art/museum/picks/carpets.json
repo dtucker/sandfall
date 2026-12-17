@@ -1,19 +1,20 @@
 [
  {
   "src": "met",
-  "id": "447571",
+  "id": "456980",
   "crop": [
-   210,
-   105,
-   315
+   0,
+   0,
+   331
   ],
-  "title": "Lotto Carpet",
+  "title": "Prayer Rug with Triple Arch Design",
   "artist": "",
-  "date": "17th century",
-  "credit": "Unknown. Lotto Carpet, 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447571",
+  "date": "probably late 18th century",
+  "credit": "Unknown. Prayer Rug with Triple Arch Design, probably late 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/456980",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/Met_011.JPG"
  },
  {
   "src": "met",
@@ -32,20 +33,21 @@
   "colours": 5
  },
  {
-  "src": "aic",
-  "id": "65990",
+  "src": "met",
+  "id": "447573",
   "crop": [
    0,
-   194,
-   583
+   117,
+   353
   ],
-  "title": "Ushak Carpet",
+  "title": "Carpet with Quatrefoil Design",
   "artist": "",
-  "date": "1775\u20121825",
-  "credit": "Unknown. Ushak Carpet, 1775\u20121825. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/65990",
+  "date": "late 18th–early 19th century",
+  "credit": "Unknown. Carpet with Quatrefoil Design, late 18th–early 19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447573",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/SC44796.jpg"
  },
  {
   "src": "met",
@@ -121,8 +123,8 @@
   ],
   "title": "Yamut Main Carpet",
   "artist": "",
-  "date": "late 18th\u2013early 19th century",
-  "credit": "Unknown. Yamut Main Carpet, late 18th\u2013early 19th century. The Metropolitan Museum of Art.",
+  "date": "late 18th–early 19th century",
+  "credit": "Unknown. Yamut Main Carpet, late 18th–early 19th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/447503",
   "converter": "sandify_hi",
   "colours": 6
@@ -144,20 +146,21 @@
   "colours": 6
  },
  {
-  "src": "met",
-  "id": "787769",
+  "src": "aic",
+  "id": "103083",
   "crop": [
-   0,
-   0,
-   450
+   351,
+   117,
+   353
   ],
-  "title": "Shahsevan Small Bag",
+  "title": "Rug",
   "artist": "",
-  "date": "ca. 1870",
-  "credit": "Unknown. Shahsevan Small Bag, ca. 1870. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/787769",
+  "date": "19th century",
+  "credit": "Unknown. Rug, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/103083",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/b55683c1-9b04-c99d-8ca8-58ce73cbfd04/full/843,/0/default.jpg"
  },
  {
   "src": "met",
@@ -224,20 +227,21 @@
   "colours": 6
  },
  {
-  "src": "aic",
-  "id": "30627",
+  "src": "met",
+  "id": "446956",
   "crop": [
    0,
-   0,
-   843
+   234,
+   353
   ],
-  "title": "Carpet known as a \"Ryijy\" or \"Rya\"",
+  "title": "Carpet",
   "artist": "",
-  "date": "1798",
-  "credit": "Unknown. Carpet known as a \"Ryijy\" or \"Rya\", 1798. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/30627",
+  "date": "19th century",
+  "credit": "Unknown. Carpet, 19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446956",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/SC32765.jpg"
  },
  {
   "src": "met",
@@ -425,8 +429,8 @@
   ],
   "title": "Carpet with Triple-Arch Design",
   "artist": "",
-  "date": "ca. 1575\u201390",
-  "credit": "Unknown. Carpet with Triple-Arch Design, ca. 1575\u201390. The Metropolitan Museum of Art.",
+  "date": "ca. 1575–90",
+  "credit": "Unknown. Carpet with Triple-Arch Design, ca. 1575–90. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/447509",
   "converter": "sandify_hi",
   "colours": 6
@@ -505,8 +509,8 @@
   ],
   "title": "Portion of a Carpet",
   "artist": "",
-  "date": "1575\u20121625",
-  "credit": "Unknown. Portion of a Carpet, 1575\u20121625. The Art Institute of Chicago.",
+  "date": "1575‒1625",
+  "credit": "Unknown. Portion of a Carpet, 1575‒1625. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/21019",
   "converter": "sandify_hi",
   "colours": 6
@@ -521,8 +525,8 @@
   ],
   "title": "Prayer Rug with Inscription in Niche",
   "artist": "",
-  "date": "dated 1210 AH/1795\u201396 CE",
-  "credit": "Unknown. Prayer Rug with Inscription in Niche, dated 1210 AH/1795\u201396 CE. The Metropolitan Museum of Art.",
+  "date": "dated 1210 AH/1795–96 CE",
+  "credit": "Unknown. Prayer Rug with Inscription in Niche, dated 1210 AH/1795–96 CE. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/447554",
   "converter": "sandify_hi",
   "colours": 6
@@ -545,19 +549,20 @@
  },
  {
   "src": "aic",
-  "id": "94608",
+  "id": "155968",
   "crop": [
-   363,
-   121,
-   364
+   0,
+   392,
+   590
   ],
-  "title": "Table Carpet (Depicting Scenes from the Life of Christ)",
-  "artist": "",
-  "date": "1600/50",
-  "credit": "Unknown. Table Carpet (Depicting Scenes from the Life of Christ), 1600/50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/94608",
+  "title": "\"Germantown Eye-Dazzler\" Rug",
+  "artist": "Navajo (Diné)",
+  "date": "c. 1800/90",
+  "credit": "Navajo (Diné). \"Germantown Eye-Dazzler\" Rug, c. 1800/90. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/155968",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/3f96e27c-a75d-af79-1615-252dee332787/full/843,/0/default.jpg"
  },
  {
   "src": "met",
@@ -617,8 +622,8 @@
   ],
   "title": "Incomplete Carpet",
   "artist": "",
-  "date": "Qing dynasty (1644\u20131911), 1730s",
-  "credit": "Unknown. Incomplete Carpet, Qing dynasty (1644\u20131911), 1730s. The Art Institute of Chicago.",
+  "date": "Qing dynasty (1644–1911), 1730s",
+  "credit": "Unknown. Incomplete Carpet, Qing dynasty (1644–1911), 1730s. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/73197",
   "converter": "sandify_hi",
   "colours": 5
@@ -697,8 +702,8 @@
   ],
   "title": "Wall Hanging",
   "artist": "Uzbekistan, Bukhara or Shahr-i Sabz, 19th century",
-  "date": "1850\u20131899",
-  "credit": "Uzbekistan, Bukhara or Shahr-i Sabz, 19th century. Wall Hanging, 1850\u20131899. The Cleveland Museum of Art.",
+  "date": "1850–1899",
+  "credit": "Uzbekistan, Bukhara or Shahr-i Sabz, 19th century. Wall Hanging, 1850–1899. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1940.602",
   "converter": "sandify_hi",
   "colours": 6
@@ -721,19 +726,20 @@
  },
  {
   "src": "aic",
-  "id": "49691",
+  "id": "156597",
   "crop": [
+   196,
    0,
-   0,
-   843
+   590
   ],
-  "title": "Bed Rug",
-  "artist": "Hannah Johnson",
-  "date": "1796",
-  "credit": "Hannah Johnson. Bed Rug, 1796. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/49691",
+  "title": "Rug",
+  "artist": "",
+  "date": "1875‒1900",
+  "credit": "Unknown. Rug, 1875‒1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/156597",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/5125164d-7f9e-0a1b-cfd2-1dca0faf5fae/full/843,/0/default.jpg"
  },
  {
   "src": "met",
@@ -777,27 +783,28 @@
   ],
   "title": "Prayer Rug with Niche Design",
   "artist": "",
-  "date": "late 18th\u2013early 19th century",
-  "credit": "Unknown. Prayer Rug with Niche Design, late 18th\u2013early 19th century. The Metropolitan Museum of Art.",
+  "date": "late 18th–early 19th century",
+  "credit": "Unknown. Prayer Rug with Niche Design, late 18th–early 19th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/458739",
   "converter": "sandify_hi",
   "colours": 5
  },
  {
   "src": "aic",
-  "id": "47947",
+  "id": "77973",
   "crop": [
-   276,
-   138,
-   414
+   0,
+   109,
+   329
   ],
-  "title": "\"Swan House\" Carpet",
-  "artist": "William Morris",
-  "date": "Design c. 1883, made 1887",
-  "credit": "William Morris. \"Swan House\" Carpet, Design c. 1883, made 1887. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/47947",
+  "title": "Rug",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. Rug, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77973",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/a4f89f36-e686-1b14-d4c5-c5320a69c413/full/843,/0/default.jpg"
  },
  {
   "src": "met",
@@ -832,22 +839,21 @@
   "colours": 4
  },
  {
-  "src": "met",
-  "id": "447571",
-  "title": "Lotto Carpet",
-  "artist": "",
-  "date": "17th century",
-  "credit": "Unknown. Lotto Carpet, 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447571",
+  "src": "aic",
+  "id": "12821",
   "crop": [
-   434,
-   434,
-   652
+   196,
+   392,
+   590
   ],
-  "hires": true,
+  "title": "Carpet (Known as a \"Ryijy\" or \"Rya\")",
+  "artist": "",
+  "date": "1701/25",
+  "credit": "Unknown. Carpet (Known as a \"Ryijy\" or \"Rya\"), 1701/25. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/12821",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://www.artic.edu/iiif/2/d1094a3f-a494-6017-a818-18bb7be7c74f/full/843,/0/default.jpg"
  },
  {
   "src": "met",
@@ -887,21 +893,20 @@
  },
  {
   "src": "aic",
-  "id": "65990",
-  "title": "Ushak Carpet",
-  "artist": "",
-  "date": "1775\u20121825",
-  "credit": "Unknown. Ushak Carpet, 1775\u20121825. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/65990",
+  "id": "103056",
   "crop": [
    0,
-   381,
-   383
+   101,
+   303
   ],
-  "hires": true,
+  "title": "Rug",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. Rug, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/103056",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://www.artic.edu/iiif/2/c0cb992f-4846-b774-7eda-0919f4c9c46e/full/843,/0/default.jpg"
  },
  {
   "src": "aic",
@@ -1031,21 +1036,20 @@
  },
  {
   "src": "aic",
-  "id": "94608",
-  "title": "Table Carpet (Depicting Scenes from the Life of Christ)",
-  "artist": "",
-  "date": "1600/50",
-  "credit": "Unknown. Table Carpet (Depicting Scenes from the Life of Christ), 1600/50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/94608",
+  "id": "103057",
   "crop": [
-   2002,
-   546,
-   546
+   464,
+   116,
+   349
   ],
-  "hires": true,
+  "title": "Rug",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. Rug, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/103057",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://www.artic.edu/iiif/2/61eed5ba-ec38-11e6-1675-1c20a6370df7/full/843,/0/default.jpg"
  },
  {
   "src": "met",
@@ -1120,22 +1124,21 @@
   "detail": true
  },
  {
-  "src": "cma",
-  "id": "95575",
-  "title": "Tent Wall Panel(?)",
-  "artist": "Iran, Rasht, Qajar period (1779-1925)",
-  "date": "1800s",
-  "credit": "Iran, Rasht, Qajar period (1779-1925). Tent Wall Panel(?), 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1916.1297",
+  "src": "met",
+  "id": "446957",
   "crop": [
    0,
-   0,
-   619
+   108,
+   326
   ],
-  "hires": true,
+  "title": "Carpet",
+  "artist": "",
+  "date": "17th century",
+  "credit": "Unknown. Carpet, 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446957",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-17.120.137.JPG"
  },
  {
   "src": "met",
@@ -1157,20 +1160,19 @@
  },
  {
   "src": "aic",
-  "id": "30627",
-  "title": "Carpet known as a \"Ryijy\" or \"Rya\"",
-  "artist": "",
-  "date": "1798",
-  "credit": "Unknown. Carpet known as a \"Ryijy\" or \"Rya\", 1798. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/30627",
+  "id": "249354",
   "crop": [
-   387,
-   645,
-   387
+   0,
+   0,
+   833
   ],
-  "hires": true,
+  "title": "Needlework Rug",
+  "artist": "",
+  "date": "18th century",
+  "credit": "Unknown. Needlework Rug, 18th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/249354",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://www.artic.edu/iiif/2/747456ba-a3e7-19e1-03ee-9d91f8a9b174/full/843,/0/default.jpg"
  }
 ]

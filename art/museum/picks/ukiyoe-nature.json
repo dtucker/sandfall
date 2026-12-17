@@ -57,8 +57,8 @@
   ],
   "title": "Chrysanthemum and Horsefly, from an untitled series of Large Flowers",
   "artist": "Katsushika Hokusai",
-  "date": "c. 1831\u201333",
-  "credit": "Katsushika Hokusai. Chrysanthemum and Horsefly, from an untitled series of Large Flowers, c. 1831\u201333. The Art Institute of Chicago.",
+  "date": "c. 1831–33",
+  "credit": "Katsushika Hokusai. Chrysanthemum and Horsefly, from an untitled series of Large Flowers, c. 1831–33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/25110",
   "converter": "sandify_hi",
   "colours": 6
@@ -121,8 +121,8 @@
   ],
   "title": "Japanese white-eye on flowering branch",
   "artist": "Utagawa Hiroshige",
-  "date": "1830s\u20131840s",
-  "credit": "Utagawa Hiroshige. Japanese white-eye on flowering branch, 1830s\u20131840s. The Art Institute of Chicago.",
+  "date": "1830s–1840s",
+  "credit": "Utagawa Hiroshige. Japanese white-eye on flowering branch, 1830s–1840s. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/19018",
   "converter": "sandify_hi",
   "colours": 6
@@ -137,8 +137,8 @@
   ],
   "title": "A Red Plum Branch against the Summer Moon",
   "artist": "Utagawa Hiroshige",
-  "date": "c. mid\u20131840s",
-  "credit": "Utagawa Hiroshige. A Red Plum Branch against the Summer Moon, c. mid\u20131840s. The Art Institute of Chicago.",
+  "date": "c. mid–1840s",
+  "credit": "Utagawa Hiroshige. A Red Plum Branch against the Summer Moon, c. mid–1840s. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/47686",
   "converter": "sandify_hi",
   "colours": 6
@@ -160,20 +160,21 @@
   "colours": 6
  },
  {
-  "src": "aic",
-  "id": "21184",
+  "src": "met",
+  "id": "55583",
   "crop": [
-   196,
-   0,
-   590
+   123,
+   123,
+   370
   ],
-  "title": "Two Birds on Hibiscus Tree",
-  "artist": "Isoda Koryusai",
-  "date": "c. 1770",
-  "credit": "Isoda Koryusai. Two Birds on Hibiscus Tree, c. 1770. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/21184",
+  "title": "Hooded Gulls and Cherry Blossoms",
+  "artist": "Utagawa Hiroshige",
+  "date": "probably 1850–62",
+  "credit": "Utagawa Hiroshige. Hooded Gulls and Cherry Blossoms, probably 1850–62. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/55583",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP121466.jpg"
  },
  {
   "src": "aic",
@@ -265,8 +266,8 @@
   ],
   "title": "Bird-and-Flower Paintings",
   "artist": "Katsushika Hokusai",
-  "date": "ca. 1816\u201320",
-  "credit": "Katsushika Hokusai. Bird-and-Flower Paintings, ca. 1816\u201320. The Metropolitan Museum of Art.",
+  "date": "ca. 1816–20",
+  "credit": "Katsushika Hokusai. Bird-and-Flower Paintings, ca. 1816–20. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/45028",
   "converter": "sandify_hi",
   "colours": 5
@@ -391,10 +392,10 @@
    246,
    369
   ],
-  "title": "Mystical Bird (Kary\u014dbinga)",
+  "title": "Mystical Bird (Karyōbinga)",
   "artist": "Katsushika Hokusai",
-  "date": "1820\u201333",
-  "credit": "Katsushika Hokusai. Mystical Bird (Kary\u014dbinga), 1820\u201333. The Metropolitan Museum of Art.",
+  "date": "1820–33",
+  "credit": "Katsushika Hokusai. Mystical Bird (Karyōbinga), 1820–33. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/54433",
   "converter": "sandify_hi",
   "colours": 6
@@ -457,8 +458,8 @@
   ],
   "title": "Rooster on a hillside in winter",
   "artist": "Utagawa Hiroshige",
-  "date": "mid\u20131830s",
-  "credit": "Utagawa Hiroshige. Rooster on a hillside in winter, mid\u20131830s. The Art Institute of Chicago.",
+  "date": "mid–1830s",
+  "credit": "Utagawa Hiroshige. Rooster on a hillside in winter, mid–1830s. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/19020",
   "converter": "sandify_hi",
   "colours": 5
@@ -569,8 +570,8 @@
   ],
   "title": "Basket of Flowers with Bamboo Blind",
   "artist": "Katsushika Hokusai",
-  "date": "ca. 1799\u20131810",
-  "credit": "Katsushika Hokusai. Basket of Flowers with Bamboo Blind, ca. 1799\u20131810. The Metropolitan Museum of Art.",
+  "date": "ca. 1799–1810",
+  "credit": "Katsushika Hokusai. Basket of Flowers with Bamboo Blind, ca. 1799–1810. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/54303",
   "converter": "sandify_hi",
   "colours": 6
@@ -632,9 +633,9 @@
    404
   ],
   "title": "Sea Bream (Tai) on Nabeshima Porcelain Dish, Sake Cup on Stand, and Painting of a Peony",
-  "artist": "Ry\u016bry\u016bkyo Shinsai",
+  "artist": "Ryūryūkyo Shinsai",
   "date": "ca. 1820",
-  "credit": "Ry\u016bry\u016bkyo Shinsai. Sea Bream (Tai) on Nabeshima Porcelain Dish, Sake Cup on Stand, and Painting of a Peony, ca. 1820. The Metropolitan Museum of Art.",
+  "credit": "Ryūryūkyo Shinsai. Sea Bream (Tai) on Nabeshima Porcelain Dish, Sake Cup on Stand, and Painting of a Peony, ca. 1820. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/54961",
   "converter": "sandify_hi",
   "colours": 6
@@ -713,8 +714,8 @@
   ],
   "title": "Egrets amid Irises and Grasses",
   "artist": "Utagawa Hiroshige",
-  "date": "ca. 1830s\u20131842",
-  "credit": "Utagawa Hiroshige. Egrets amid Irises and Grasses, ca. 1830s\u20131842. The Metropolitan Museum of Art.",
+  "date": "ca. 1830s–1842",
+  "credit": "Utagawa Hiroshige. Egrets amid Irises and Grasses, ca. 1830s–1842. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36720",
   "converter": "sandify_hi",
   "colours": 5
@@ -806,8 +807,8 @@
   "id": "25110",
   "title": "Chrysanthemum and Horsefly, from an untitled series of Large Flowers",
   "artist": "Katsushika Hokusai",
-  "date": "c. 1831\u201333",
-  "credit": "Katsushika Hokusai. Chrysanthemum and Horsefly, from an untitled series of Large Flowers, c. 1831\u201333. The Art Institute of Chicago.",
+  "date": "c. 1831–33",
+  "credit": "Katsushika Hokusai. Chrysanthemum and Horsefly, from an untitled series of Large Flowers, c. 1831–33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/25110",
   "crop": [
    1010,
@@ -838,30 +839,29 @@
   "detail": true
  },
  {
-  "src": "aic",
-  "id": "47522",
-  "title": "A Golden Pheasant Perched on a Steep Snowy Hillside amid Small Pine Saplings",
-  "artist": "Utagawa Hiroshige",
-  "date": "c. 1833",
-  "credit": "Utagawa Hiroshige. A Golden Pheasant Perched on a Steep Snowy Hillside amid Small Pine Saplings, c. 1833. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/47522",
+  "src": "met",
+  "id": "56138",
   "crop": [
-   310,
-   465,
-   467
+   230,
+   0,
+   345
   ],
-  "hires": true,
+  "title": "Cherry Blossoms at Yoshino (Yoshino), from the series Snow, Moon, and Flowers (Setsugekka)",
+  "artist": "Katsushika Hokusai",
+  "date": "ca. 1833",
+  "credit": "Katsushika Hokusai. Cherry Blossoms at Yoshino (Yoshino), from the series Snow, Moon, and Flowers (Setsugekka), ca. 1833. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/56138",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP141242.jpg"
  },
  {
   "src": "aic",
   "id": "47686",
   "title": "A Red Plum Branch against the Summer Moon",
   "artist": "Utagawa Hiroshige",
-  "date": "c. mid\u20131840s",
-  "credit": "Utagawa Hiroshige. A Red Plum Branch against the Summer Moon, c. mid\u20131840s. The Art Institute of Chicago.",
+  "date": "c. mid–1840s",
+  "credit": "Utagawa Hiroshige. A Red Plum Branch against the Summer Moon, c. mid–1840s. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/47686",
   "crop": [
    1120,
@@ -874,22 +874,21 @@
   "detail": true
  },
  {
-  "src": "aic",
-  "id": "21184",
-  "title": "Two Birds on Hibiscus Tree",
-  "artist": "Isoda Koryusai",
-  "date": "c. 1770",
-  "credit": "Isoda Koryusai. Two Birds on Hibiscus Tree, c. 1770. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/21184",
+  "src": "met",
+  "id": "44981",
   "crop": [
-   884,
    0,
-   665
+   0,
+   409
   ],
-  "hires": true,
+  "title": "Snow on the Sumida River (Sumida), from the series, Snow, Moon, and Flowers (Setsugekka)",
+  "artist": "Katsushika Hokusai",
+  "date": "ca. 1833",
+  "credit": "Katsushika Hokusai. Snow on the Sumida River (Sumida), from the series, Snow, Moon, and Flowers (Setsugekka), ca. 1833. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/44981",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP141240.jpg"
  },
  {
   "src": "met",

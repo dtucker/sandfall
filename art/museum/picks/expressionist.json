@@ -55,10 +55,10 @@
    0,
    590
   ],
-  "title": "Kl\u00e4nge",
+  "title": "Klänge",
   "artist": "Vasily Kandinsky",
-  "date": "1907\u201312, published 1913",
-  "credit": "Vasily Kandinsky. Kl\u00e4nge, 1907\u201312, published 1913. The Art Institute of Chicago.",
+  "date": "1907–12, published 1913",
+  "credit": "Vasily Kandinsky. Klänge, 1907–12, published 1913. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/44014",
   "converter": "sandify_hi",
   "colours": 6
@@ -151,10 +151,10 @@
    0,
    843
   ],
-  "title": "Poster for Die Br\u00fccke",
+  "title": "Poster for Die Brücke",
   "artist": "Ernst Ludwig Kirchner",
   "date": "1907",
-  "credit": "Ernst Ludwig Kirchner. Poster for Die Br\u00fccke, 1907. The Art Institute of Chicago.",
+  "credit": "Ernst Ludwig Kirchner. Poster for Die Brücke, 1907. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/29979",
   "converter": "sandify_hi",
   "colours": 3
@@ -265,8 +265,8 @@
   ],
   "title": "Self-Portrait in Moonlight",
   "artist": "Edvard Munch",
-  "date": "1904\u201306",
-  "credit": "Edvard Munch. Self-Portrait in Moonlight, 1904\u201306. The Art Institute of Chicago.",
+  "date": "1904–06",
+  "credit": "Edvard Munch. Self-Portrait in Moonlight, 1904–06. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/17251",
   "converter": "sandify_hi",
   "colours": 5
@@ -281,8 +281,8 @@
   ],
   "title": "Village Street",
   "artist": "Ernst Ludwig Kirchner",
-  "date": "1906\u201309",
-  "credit": "Ernst Ludwig Kirchner. Village Street, 1906\u201309. The Art Institute of Chicago.",
+  "date": "1906–09",
+  "credit": "Ernst Ludwig Kirchner. Village Street, 1906–09. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/83832",
   "converter": "sandify_hi",
   "colours": 5
@@ -402,10 +402,10 @@
  {
   "src": "aic",
   "id": "44014",
-  "title": "Kl\u00e4nge",
+  "title": "Klänge",
   "artist": "Vasily Kandinsky",
-  "date": "1907\u201312, published 1913",
-  "credit": "Vasily Kandinsky. Kl\u00e4nge, 1907\u201312, published 1913. The Art Institute of Chicago.",
+  "date": "1907–12, published 1913",
+  "credit": "Vasily Kandinsky. Klänge, 1907–12, published 1913. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/44014",
   "crop": [
    294,
@@ -455,21 +455,20 @@
  },
  {
   "src": "aic",
-  "id": "29979",
-  "title": "Poster for Die Br\u00fccke",
-  "artist": "Ernst Ludwig Kirchner",
-  "date": "1907",
-  "credit": "Ernst Ludwig Kirchner. Poster for Die Br\u00fccke, 1907. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/29979",
+  "id": "129849",
   "crop": [
-   0,
-   0,
-   1006
+   302,
+   151,
+   454
   ],
-  "hires": true,
+  "title": "Houses at Murnau",
+  "artist": "Vasily Kandinsky",
+  "date": "1909",
+  "credit": "Vasily Kandinsky. Houses at Murnau, 1909. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/129849",
   "converter": "sandify_hi",
-  "colours": 3,
-  "detail": true
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/3f732b69-0ae7-7d1e-ad53-e20b0cc2de72/full/843,/0/default.jpg"
  },
  {
   "src": "aic",
@@ -674,8 +673,8 @@
   "id": "17251",
   "title": "Self-Portrait in Moonlight",
   "artist": "Edvard Munch",
-  "date": "1904\u201306",
-  "credit": "Edvard Munch. Self-Portrait in Moonlight, 1904\u201306. The Art Institute of Chicago.",
+  "date": "1904–06",
+  "credit": "Edvard Munch. Self-Portrait in Moonlight, 1904–06. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/17251",
   "crop": [
    0,
@@ -692,8 +691,8 @@
   "id": "83832",
   "title": "Village Street",
   "artist": "Ernst Ludwig Kirchner",
-  "date": "1906\u201309",
-  "credit": "Ernst Ludwig Kirchner. Village Street, 1906\u201309. The Art Institute of Chicago.",
+  "date": "1906–09",
+  "credit": "Ernst Ludwig Kirchner. Village Street, 1906–09. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/83832",
   "crop": [
    651,
@@ -834,10 +833,10 @@
  {
   "src": "aic",
   "id": "44014",
-  "title": "Kl\u00e4nge",
+  "title": "Klänge",
   "artist": "Vasily Kandinsky",
-  "date": "1907\u201312, published 1913",
-  "credit": "Vasily Kandinsky. Kl\u00e4nge, 1907\u201312, published 1913. The Art Institute of Chicago.",
+  "date": "1907–12, published 1913",
+  "credit": "Vasily Kandinsky. Klänge, 1907–12, published 1913. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/44014",
   "crop": [
    882,
@@ -1067,21 +1066,20 @@
  },
  {
   "src": "aic",
-  "id": "17251",
-  "title": "Self-Portrait in Moonlight",
-  "artist": "Edvard Munch",
-  "date": "1904\u201306",
-  "credit": "Edvard Munch. Self-Portrait in Moonlight, 1904\u201306. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/17251",
+  "id": "17287",
   "crop": [
-   185,
-   370,
-   555
+   0,
+   0,
+   602
   ],
-  "hires": true,
+  "title": "The Smell of Death",
+  "artist": "Edvard Munch",
+  "date": "1915",
+  "credit": "Edvard Munch. The Smell of Death, 1915. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/17287",
   "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true
+  "colours": 3,
+  "url": "https://www.artic.edu/iiif/2/78cd98eb-6b72-f03b-0644-52db0b24cf9a/full/843,/0/default.jpg"
  },
  {
   "src": "cma",
@@ -1106,8 +1104,8 @@
   "id": "83832",
   "title": "Village Street",
   "artist": "Ernst Ludwig Kirchner",
-  "date": "1906\u201309",
-  "credit": "Ernst Ludwig Kirchner. Village Street, 1906\u201309. The Art Institute of Chicago.",
+  "date": "1906–09",
+  "credit": "Ernst Ludwig Kirchner. Village Street, 1906–09. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/83832",
   "crop": [
    434,

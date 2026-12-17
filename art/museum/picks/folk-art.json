@@ -41,8 +41,8 @@
   ],
   "title": "Ship Figurehead, Male Figure",
   "artist": "Artist unknown",
-  "date": "1830\u201340",
-  "credit": "Artist unknown. Ship Figurehead, Male Figure, 1830\u201340. The Art Institute of Chicago.",
+  "date": "1830–40",
+  "credit": "Artist unknown. Ship Figurehead, Male Figure, 1830–40. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/108740",
   "converter": "sandify_hi",
   "q": 5.28
@@ -103,10 +103,10 @@
    140,
    422
   ],
-  "title": "Still Life\u2014Strawberries, Nuts, &c.",
+  "title": "Still Life—Strawberries, Nuts, &c.",
   "artist": "Raphaelle Peale",
   "date": "1822",
-  "credit": "Raphaelle Peale. Still Life\u2014Strawberries, Nuts, &c., 1822. The Art Institute of Chicago.",
+  "credit": "Raphaelle Peale. Still Life—Strawberries, Nuts, &c., 1822. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/120154",
   "converter": "sandify_hi",
   "q": 4.98
@@ -136,9 +136,9 @@
    442
   ],
   "title": "Chest",
-  "artist": "Vald\u00e9s family",
-  "date": "1780\u20131830",
-  "credit": "Vald\u00e9s family. Chest, 1780\u20131830. The Art Institute of Chicago.",
+  "artist": "Valdés family",
+  "date": "1780–1830",
+  "credit": "Valdés family. Chest, 1780–1830. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/109694",
   "converter": "sandify_hi",
   "q": 4.9
@@ -153,8 +153,8 @@
   ],
   "title": "Figure of a Lion",
   "artist": "John Bell",
-  "date": "1845\u201355",
-  "credit": "John Bell. Figure of a Lion, 1845\u201355. The Metropolitan Museum of Art.",
+  "date": "1845–55",
+  "credit": "John Bell. Figure of a Lion, 1845–55. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/701639",
   "converter": "sandify_hi",
   "q": 4.88
@@ -169,8 +169,8 @@
   ],
   "title": "Peaceable Kingdom",
   "artist": "Edward Hicks",
-  "date": "ca. 1830\u201332",
-  "credit": "Edward Hicks. Peaceable Kingdom, ca. 1830\u201332. The Metropolitan Museum of Art.",
+  "date": "ca. 1830–32",
+  "credit": "Edward Hicks. Peaceable Kingdom, ca. 1830–32. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/11081",
   "converter": "sandify_hi",
   "q": 4.84
@@ -201,8 +201,8 @@
   ],
   "title": "Fraktur",
   "artist": "Johann Heinrich Otto",
-  "date": "ca. 1770\u20131800",
-  "credit": "Johann Heinrich Otto. Fraktur, ca. 1770\u20131800. The Metropolitan Museum of Art.",
+  "date": "ca. 1770–1800",
+  "credit": "Johann Heinrich Otto. Fraktur, ca. 1770–1800. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/3410",
   "converter": "sandify_hi",
   "q": 4.77
@@ -264,9 +264,9 @@
    588
   ],
   "title": "Cigar Box",
-  "artist": "Feodor Ivanovich R\u00fcckert, House of Faberg\u00e9",
-  "date": "c. 1896\u20131908",
-  "credit": "Feodor Ivanovich R\u00fcckert, House of Faberg\u00e9. Cigar Box, c. 1896\u20131908. The Cleveland Museum of Art.",
+  "artist": "Feodor Ivanovich Rückert, House of Fabergé",
+  "date": "c. 1896–1908",
+  "credit": "Feodor Ivanovich Rückert, House of Fabergé. Cigar Box, c. 1896–1908. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.28",
   "converter": "sandify_hi",
   "q": 4.63
@@ -329,8 +329,8 @@
   ],
   "title": "Drawing of Tree with Birds and Fruit",
   "artist": "American",
-  "date": "1770\u20131800",
-  "credit": "American. Drawing of Tree with Birds and Fruit, 1770\u20131800. The Metropolitan Museum of Art.",
+  "date": "1770–1800",
+  "credit": "American. Drawing of Tree with Birds and Fruit, 1770–1800. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/8806",
   "converter": "sandify_hi",
   "q": 4.27
@@ -377,8 +377,8 @@
   ],
   "title": "Chest of Drawers",
   "artist": "John Dunlap",
-  "date": "1780\u20131810",
-  "credit": "John Dunlap. Chest of Drawers, 1780\u20131810. The Art Institute of Chicago.",
+  "date": "1780–1810",
+  "credit": "John Dunlap. Chest of Drawers, 1780–1810. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/189131",
   "converter": "sandify_hi",
   "q": 4.09
@@ -468,10 +468,10 @@
  {
   "src": "aic",
   "id": "120154",
-  "title": "Still Life\u2014Strawberries, Nuts, &c.",
+  "title": "Still Life—Strawberries, Nuts, &c.",
   "artist": "Raphaelle Peale",
   "date": "1822",
-  "credit": "Raphaelle Peale. Still Life\u2014Strawberries, Nuts, &c., 1822. The Art Institute of Chicago.",
+  "credit": "Raphaelle Peale. Still Life—Strawberries, Nuts, &c., 1822. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/120154",
   "crop": [
    844,
@@ -521,21 +521,20 @@
  },
  {
   "src": "aic",
-  "id": "196439",
-  "title": "Oval Box",
-  "artist": "Shaker",
-  "date": "c. 1850",
-  "credit": "Shaker. Oval Box, c. 1850. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/196439",
+  "id": "107939",
   "crop": [
-   130,
-   130,
-   392
+   153,
+   153,
+   461
   ],
-  "hires": true,
+  "title": "Mrs. Noah Smith and Family",
+  "artist": "Ezra Ames",
+  "date": "c. 1830",
+  "credit": "Ezra Ames. Mrs. Noah Smith and Family, c. 1830. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/107939",
   "converter": "sandify_hi",
-  "colours": 3,
-  "detail": true
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/68415b1d-baec-303a-1c09-4c6b7ccb575c/full/843,/0/default.jpg"
  },
  {
   "src": "met",
@@ -560,8 +559,8 @@
   "id": "108740",
   "title": "Ship Figurehead, Male Figure",
   "artist": "Artist unknown",
-  "date": "1830\u201340",
-  "credit": "Artist unknown. Ship Figurehead, Male Figure, 1830\u201340. The Art Institute of Chicago.",
+  "date": "1830–40",
+  "credit": "Artist unknown. Ship Figurehead, Male Figure, 1830–40. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/108740",
   "crop": [
    258,
@@ -577,9 +576,9 @@
   "src": "aic",
   "id": "109694",
   "title": "Chest",
-  "artist": "Vald\u00e9s family",
-  "date": "1780\u20131830",
-  "credit": "Vald\u00e9s family. Chest, 1780\u20131830. The Art Institute of Chicago.",
+  "artist": "Valdés family",
+  "date": "1780–1830",
+  "credit": "Valdés family. Chest, 1780–1830. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/109694",
   "crop": [
    880,
@@ -650,8 +649,8 @@
   "id": "701639",
   "title": "Figure of a Lion",
   "artist": "John Bell",
-  "date": "1845\u201355",
-  "credit": "John Bell. Figure of a Lion, 1845\u201355. The Metropolitan Museum of Art.",
+  "date": "1845–55",
+  "credit": "John Bell. Figure of a Lion, 1845–55. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/701639",
   "crop": [
    678,
@@ -685,9 +684,9 @@
   "src": "cma",
   "id": "300130",
   "title": "Cigar Box",
-  "artist": "Feodor Ivanovich R\u00fcckert, House of Faberg\u00e9",
-  "date": "c. 1896\u20131908",
-  "credit": "Feodor Ivanovich R\u00fcckert, House of Faberg\u00e9. Cigar Box, c. 1896\u20131908. The Cleveland Museum of Art.",
+  "artist": "Feodor Ivanovich Rückert, House of Fabergé",
+  "date": "c. 1896–1908",
+  "credit": "Feodor Ivanovich Rückert, House of Fabergé. Cigar Box, c. 1896–1908. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.28",
   "crop": [
    550,
@@ -722,8 +721,8 @@
   "id": "3410",
   "title": "Fraktur",
   "artist": "Johann Heinrich Otto",
-  "date": "ca. 1770\u20131800",
-  "credit": "Johann Heinrich Otto. Fraktur, ca. 1770\u20131800. The Metropolitan Museum of Art.",
+  "date": "ca. 1770–1800",
+  "credit": "Johann Heinrich Otto. Fraktur, ca. 1770–1800. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/3410",
   "crop": [
    235,
@@ -754,30 +753,29 @@
   "detail": true
  },
  {
-  "src": "aic",
-  "id": "56199",
-  "title": "Box",
-  "artist": "Artist unknown",
-  "date": "1789",
-  "credit": "Artist unknown. Box, 1789. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/56199",
+  "src": "met",
+  "id": "11764",
   "crop": [
-   260,
-   130,
-   392
+   0,
+   133,
+   401
   ],
-  "hires": true,
+  "title": "Mrs. Mayer and Daughter",
+  "artist": "Ammi Phillips",
+  "date": "1835–40",
+  "credit": "Ammi Phillips. Mrs. Mayer and Daughter, 1835–40. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/11764",
   "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT2063.jpg"
  },
  {
   "src": "met",
   "id": "11081",
   "title": "Peaceable Kingdom",
   "artist": "Edward Hicks",
-  "date": "ca. 1830\u201332",
-  "credit": "Edward Hicks. Peaceable Kingdom, ca. 1830\u201332. The Metropolitan Museum of Art.",
+  "date": "ca. 1830–32",
+  "credit": "Edward Hicks. Peaceable Kingdom, ca. 1830–32. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/11081",
   "crop": [
    663,
@@ -848,8 +846,8 @@
   "id": "189131",
   "title": "Chest of Drawers",
   "artist": "John Dunlap",
-  "date": "1780\u20131810",
-  "credit": "John Dunlap. Chest of Drawers, 1780\u20131810. The Art Institute of Chicago.",
+  "date": "1780–1810",
+  "credit": "John Dunlap. Chest of Drawers, 1780–1810. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/189131",
   "crop": [
    387,
@@ -898,40 +896,38 @@
   "detail": true
  },
  {
-  "src": "met",
-  "id": "524",
-  "title": "Birth and Baptismal Certificate",
-  "artist": "American",
-  "date": "1789",
-  "credit": "American. Birth and Baptismal Certificate, 1789. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/524",
+  "src": "aic",
+  "id": "61117",
   "crop": [
+   304,
    0,
-   0,
-   632
+   457
   ],
-  "hires": true,
+  "title": "Emblems for Royal Crown Lodge No. 22",
+  "artist": "Artist unknown",
+  "date": "1810–15",
+  "credit": "Artist unknown. Emblems for Royal Crown Lodge No. 22, 1810–15. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/61117",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://www.artic.edu/iiif/2/5da9b6e8-6ef8-d408-3261-2097eb0561e2/full/843,/0/default.jpg"
  },
  {
-  "src": "met",
-  "id": "8806",
-  "title": "Drawing of Tree with Birds and Fruit",
-  "artist": "American",
-  "date": "1770\u20131800",
-  "credit": "American. Drawing of Tree with Birds and Fruit, 1770\u20131800. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/8806",
+  "src": "aic",
+  "id": "70008",
   "crop": [
-   123,
-   123,
-   371
+   381,
+   0,
+   382
   ],
-  "hires": true,
+  "title": "General Andrew Jackson",
+  "artist": "Miner Kilbourne Kellogg",
+  "date": "c. 1840",
+  "credit": "Miner Kilbourne Kellogg. General Andrew Jackson, c. 1840. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/70008",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "url": "https://www.artic.edu/iiif/2/5dea894d-9d91-f917-0257-22efdc84c18d/full/843,/0/default.jpg"
  },
  {
   "src": "aic",
@@ -1027,9 +1023,9 @@
   "src": "aic",
   "id": "109694",
   "title": "Chest",
-  "artist": "Vald\u00e9s family",
-  "date": "1780\u20131830",
-  "credit": "Vald\u00e9s family. Chest, 1780\u20131830. The Art Institute of Chicago.",
+  "artist": "Valdés family",
+  "date": "1780–1830",
+  "credit": "Valdés family. Chest, 1780–1830. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/109694",
   "crop": [
    440,
@@ -1044,10 +1040,10 @@
  {
   "src": "aic",
   "id": "120154",
-  "title": "Still Life\u2014Strawberries, Nuts, &c.",
+  "title": "Still Life—Strawberries, Nuts, &c.",
   "artist": "Raphaelle Peale",
   "date": "1822",
-  "credit": "Raphaelle Peale. Still Life\u2014Strawberries, Nuts, &c., 1822. The Art Institute of Chicago.",
+  "credit": "Raphaelle Peale. Still Life—Strawberries, Nuts, &c., 1822. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/120154",
   "crop": [
    1140,
@@ -1064,8 +1060,8 @@
   "id": "108740",
   "title": "Ship Figurehead, Male Figure",
   "artist": "Artist unknown",
-  "date": "1830\u201340",
-  "credit": "Artist unknown. Ship Figurehead, Male Figure, 1830\u201340. The Art Institute of Chicago.",
+  "date": "1830–40",
+  "credit": "Artist unknown. Ship Figurehead, Male Figure, 1830–40. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/108740",
   "crop": [
    387,
@@ -1118,8 +1114,8 @@
   "id": "3410",
   "title": "Fraktur",
   "artist": "Johann Heinrich Otto",
-  "date": "ca. 1770\u20131800",
-  "credit": "Johann Heinrich Otto. Fraktur, ca. 1770\u20131800. The Metropolitan Museum of Art.",
+  "date": "ca. 1770–1800",
+  "credit": "Johann Heinrich Otto. Fraktur, ca. 1770–1800. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/3410",
   "crop": [
    235,
@@ -1172,8 +1168,8 @@
   "id": "701639",
   "title": "Figure of a Lion",
   "artist": "John Bell",
-  "date": "1845\u201355",
-  "credit": "John Bell. Figure of a Lion, 1845\u201355. The Metropolitan Museum of Art.",
+  "date": "1845–55",
+  "credit": "John Bell. Figure of a Lion, 1845–55. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/701639",
   "crop": [
    1356,
@@ -1207,9 +1203,9 @@
   "src": "cma",
   "id": "300130",
   "title": "Cigar Box",
-  "artist": "Feodor Ivanovich R\u00fcckert, House of Faberg\u00e9",
-  "date": "c. 1896\u20131908",
-  "credit": "Feodor Ivanovich R\u00fcckert, House of Faberg\u00e9. Cigar Box, c. 1896\u20131908. The Cleveland Museum of Art.",
+  "artist": "Feodor Ivanovich Rückert, House of Fabergé",
+  "date": "c. 1896–1908",
+  "credit": "Feodor Ivanovich Rückert, House of Fabergé. Cigar Box, c. 1896–1908. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.28",
   "crop": [
    1100,
