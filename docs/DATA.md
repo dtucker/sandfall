@@ -102,3 +102,11 @@ their own seeded mulberry32 streams, but the native app never builds a level, so
   built different belt and slide jar plans from the browser. `lab/vol.json` (Chromium's numbers) now feeds it.
 - Tray drink spans come out the same in grain columns at every screen size (checked at 375, 393, 440, 1024 wide).
 - `sweepScraps`' counter `scrapT` used to carry over between levels; it now resets at level start.
+
+## After pictures or puzzles change (M8 lesson)
+
+Every fixture below depends on the pictures: re-record all of them, then push (engine CI checks them).
+`node tools/export/levels.js` + `python3 tools/export/verify.py`; golden (CI golden.yml, full or `only` with
+keepgolden.js first); `python3 lab/quality/mkq.py` then `node tools/export/undo.js`, `bonus.js`, `drags.js`;
+`python3 lab/mkhook.py` then `node tools/export/board.js`.
+
