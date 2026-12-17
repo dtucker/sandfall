@@ -1,0 +1,642 @@
+{
+ "replaced": [
+  {
+   "world": "pointillism",
+   "index": 42,
+   "old": "A Sunday on La Grande Jatte — 1884",
+   "new": "Valley with Fir (Shade on the Mountain)",
+   "img": "/root/museum-cache/met/459094.jpg"
+  },
+  {
+   "world": "pointillism",
+   "index": 43,
+   "old": "A Sunday on La Grande Jatte — 1884",
+   "new": "Chromatic Circle",
+   "img": "/root/museum-cache/aic/104912.jpg"
+  },
+  {
+   "world": "pointillism",
+   "index": 48,
+   "old": "The Port of St. Tropez II, from the seventh album of L'Estampe originale",
+   "new": "Portrait of the Artist's Sister",
+   "img": "/root/museum-cache/aic/12888.jpg"
+  },
+  {
+   "world": "pointillism",
+   "index": 49,
+   "old": "Beach at Cabasson (Baigne-Cul)",
+   "new": "Harmonious Times",
+   "img": "/root/museum-cache/cma/107057.jpg"
+  },
+  {
+   "world": "pointillism",
+   "index": 55,
+   "old": "Study for \"A Sunday on La Grande Jatte\"",
+   "new": "Study for \"A Sunday on La Grande Jatte\"",
+   "img": "/root/museum-cache/met/459117.jpg"
+  },
+  {
+   "world": "pointillism",
+   "index": 57,
+   "old": "Gray Weather, Grande Jatte",
+   "new": "Poplars, Eragny",
+   "img": "/root/museum-cache/met/437307.jpg"
+  },
+  {
+   "world": "pointillism",
+   "index": 60,
+   "old": "St. Tropez (The Port of St. Tropez)",
+   "new": "The Promenade (Landscape with Cypresses)",
+   "img": "/root/museum-cache/cma/129371.jpg"
+  },
+  {
+   "world": "pointillism",
+   "index": 61,
+   "old": "St. Tropez (The Port of St. Tropez)",
+   "new": "Two Young Peasant Women",
+   "img": "/root/museum-cache/met/437304.jpg"
+  },
+  {
+   "world": "pointillism",
+   "index": 65,
+   "old": "Saint-Tropez",
+   "new": "On the River",
+   "img": "/root/museum-cache/cma/170737.jpg"
+  },
+  {
+   "world": "pointillism",
+   "index": 66,
+   "old": "The Pink Cloud",
+   "new": "Rue Reamur",
+   "img": "/root/museum-cache/cma/129373.jpg"
+  },
+  {
+   "world": "pointillism",
+   "index": 67,
+   "old": "The Pink Cloud",
+   "new": "Woman Mending",
+   "img": "/root/museum-cache/aic/11312.jpg"
+  },
+  {
+   "world": "nabis",
+   "index": 37,
+   "old": "Procession or Pardon at Perros-Guirec",
+   "new": "Interior with Pink Wallpaper II, plate six from Landscapes and Interiors",
+   "img": "/root/museum-cache/aic/22729.jpg"
+  },
+  {
+   "world": "nabis",
+   "index": 60,
+   "old": "Project for a Cover of a Printed Portfolio",
+   "new": "The Singers",
+   "img": "/root/museum-cache/aic/52817.jpg"
+  },
+  {
+   "world": "nabis",
+   "index": 65,
+   "old": "France-Champagne",
+   "new": "The Accident",
+   "img": "/root/museum-cache/aic/52821.jpg"
+  },
+  {
+   "world": "belle-epoque",
+   "index": 12,
+   "old": "Jane Avril",
+   "new": "May Belfort",
+   "img": "/root/museum-cache/aic/45334.jpg"
+  },
+  {
+   "world": "belle-epoque",
+   "index": 15,
+   "old": "Summer: Cat on a Balustrade",
+   "new": "Confetti",
+   "img": "/root/museum-cache/aic/35853.jpg"
+  },
+  {
+   "world": "belle-epoque",
+   "index": 22,
+   "old": "Reine de Joie",
+   "new": "Au Bal des Etudiants",
+   "img": "/root/museum-cache/met/340099.jpg"
+  },
+  {
+   "world": "belle-epoque",
+   "index": 30,
+   "old": "Divan Japonais",
+   "new": "Napoleon",
+   "img": "/root/museum-cache/cma/131950.jpg"
+  },
+  {
+   "world": "belle-epoque",
+   "index": 32,
+   "old": "The Box with the Gilded Mask",
+   "new": "Woman with a Tub, plate four from Elles",
+   "img": "/root/museum-cache/aic/36007.jpg"
+  },
+  {
+   "world": "belle-epoque",
+   "index": 33,
+   "old": "Portrait Bust of Mademoiselle Marcelle Lender",
+   "new": "The Jockey",
+   "img": "/root/museum-cache/cma/143299.jpg"
+  },
+  {
+   "world": "belle-epoque",
+   "index": 38,
+   "old": "May Milton",
+   "new": "The Little Box",
+   "img": "/root/museum-cache/aic/39398.jpg"
+  },
+  {
+   "world": "belle-epoque",
+   "index": 41,
+   "old": "Moulin Rouge, La Goulue",
+   "new": "Cover for Au pied du Sinaï",
+   "img": "/root/museum-cache/aic/134558.jpg"
+  },
+  {
+   "world": "belle-epoque",
+   "index": 49,
+   "old": "Aux Ambassadeurs",
+   "new": "Aristide Bruant, in His Cabaret",
+   "img": "/root/museum-cache/aic/23671.jpg"
+  },
+  {
+   "world": "belle-epoque",
+   "index": 54,
+   "old": "La revue blanche",
+   "new": "Musée Grévin, Black Magic",
+   "img": "/root/museum-cache/cma/153491.jpg"
+  },
+  {
+   "world": "belle-epoque",
+   "index": 65,
+   "old": "Jane Avril",
+   "new": "The Tramp",
+   "img": "/root/museum-cache/aic/51739.jpg"
+  },
+  {
+   "world": "belle-epoque",
+   "index": 66,
+   "old": "Reine de Joie",
+   "new": "Le Tocsin",
+   "img": "/root/museum-cache/aic/7629.jpg"
+  },
+  {
+   "world": "posters2",
+   "index": 1,
+   "old": "The Seated Clowness (Mademoiselle Cha-u-ka-o), from \"Elles\"",
+   "new": "Morphine Addict",
+   "img": "/root/museum-cache/cma/312102.jpg"
+  },
+  {
+   "world": "posters2",
+   "index": 6,
+   "old": "The Photographer Sescau",
+   "new": "Documents Decoratifs:  Sweet Peas",
+   "img": "/root/museum-cache/cma/144597.jpg"
+  },
+  {
+   "world": "posters2",
+   "index": 7,
+   "old": "Reine de Joie",
+   "new": "Documents Decoratifs:  Plate 41",
+   "img": "/root/museum-cache/cma/144598.jpg"
+  },
+  {
+   "world": "posters2",
+   "index": 9,
+   "old": "The Englishman at the Moulin Rouge",
+   "new": "Documents Decoratifs:  Plate 38",
+   "img": "/root/museum-cache/cma/144596.jpg"
+  },
+  {
+   "world": "posters2",
+   "index": 16,
+   "old": "The Box with the Gilded Mask",
+   "new": "The Arrival of the Muses of Art at Architecture",
+   "img": "/root/museum-cache/aic/198859.jpg"
+  },
+  {
+   "world": "posters2",
+   "index": 39,
+   "old": "The Englishman at the Moulin Rouge",
+   "new": "Gil Blas Illustré: Une Curiosité, par Alexandre Hepp",
+   "img": "/root/museum-cache/cma/171586.jpg"
+  },
+  {
+   "world": "posters2",
+   "index": 40,
+   "old": "The Box with the Gilded Mask",
+   "new": "Lorenzaccio",
+   "img": "/root/museum-cache/cma/147115.jpg"
+  },
+  {
+   "world": "posters2",
+   "index": 56,
+   "old": "French art Exhibition in Krefeld",
+   "new": "Street Scene with Two Couples",
+   "img": "/root/museum-cache/aic/227485.jpg"
+  },
+  {
+   "world": "posters2",
+   "index": 64,
+   "old": "The Box with the Gilded Mask",
+   "new": "Frontal Portrait from the Waist Up of Maxime Gorki",
+   "img": "/root/museum-cache/aic/44268.jpg"
+  },
+  {
+   "world": "arts-crafts",
+   "index": 2,
+   "old": "Kennet",
+   "new": "Windrush",
+   "img": "/root/museum-cache/aic/39146.jpg"
+  },
+  {
+   "world": "arts-crafts",
+   "index": 30,
+   "old": "Kennett",
+   "new": "Trellis",
+   "img": "/root/museum-cache/met/384020.jpg"
+  },
+  {
+   "world": "arts-crafts",
+   "index": 53,
+   "old": "Wey",
+   "new": "Violet and Columbine",
+   "img": "/root/museum-cache/cma/130607.jpg"
+  },
+  {
+   "world": "arts-crafts",
+   "index": 55,
+   "old": "Kennett",
+   "new": "Corncockle",
+   "img": "/root/museum-cache/aic/39157.jpg"
+  },
+  {
+   "world": "arts-crafts",
+   "index": 56,
+   "old": "Kennet",
+   "new": "Snakeshead",
+   "img": "/root/museum-cache/cma/117128.jpg"
+  },
+  {
+   "world": "arts-crafts",
+   "index": 63,
+   "old": "Florence",
+   "new": "Holland Park carpet",
+   "img": "/root/museum-cache/met/222094.jpg"
+  },
+  {
+   "world": "expressionist",
+   "index": 28,
+   "old": "Poster for Die Brücke",
+   "new": "Houses at Murnau",
+   "img": "/root/museum-cache/aic/129849.jpg"
+  },
+  {
+   "world": "expressionist",
+   "index": 62,
+   "old": "Self-Portrait in Moonlight",
+   "new": "The Smell of Death",
+   "img": "/root/museum-cache/aic/17287.jpg"
+  },
+  {
+   "world": "folk-art",
+   "index": 32,
+   "old": "Oval Box",
+   "new": "Mrs. Noah Smith and Family",
+   "img": "/root/museum-cache/aic/107939.jpg"
+  },
+  {
+   "world": "folk-art",
+   "index": 45,
+   "old": "Box",
+   "new": "Mrs. Mayer and Daughter",
+   "img": "/root/museum-cache/met/11764.jpg"
+  },
+  {
+   "world": "folk-art",
+   "index": 53,
+   "old": "Birth and Baptismal Certificate",
+   "new": "Emblems for Royal Crown Lodge No. 22",
+   "img": "/root/museum-cache/aic/61117.jpg"
+  },
+  {
+   "world": "folk-art",
+   "index": 54,
+   "old": "Drawing of Tree with Birds and Fruit",
+   "new": "General Andrew Jackson",
+   "img": "/root/museum-cache/aic/70008.jpg"
+  },
+  {
+   "world": "quilts-2",
+   "index": 65,
+   "old": "Bedcover",
+   "new": "Quilt, Eagle pattern",
+   "img": "/root/museum-cache/met/13899.jpg"
+  },
+  {
+   "world": "nat-history",
+   "index": 67,
+   "old": "Polyanthus or Cluster Narcissus (Botanical: Narcissus tazetta)",
+   "new": "The Botanical Magazine or Flower Garden Displayed:  Umbel-Flowering Bulb-Bearing Orange-Lily",
+   "img": "/root/museum-cache/cma/132620.jpg"
+  },
+  {
+   "world": "nat-history",
+   "index": 68,
+   "old": "Iris (Iris Germanica), from the Flowers series for Old Judge Cigarettes",
+   "new": "The Botanical Magazine or Flower Garden Displayed:  The Mountain Lake Lily",
+   "img": "/root/museum-cache/cma/132622.jpg"
+  },
+  {
+   "world": "nat-history",
+   "index": 69,
+   "old": "The Botanical Magazine or Flower Garden Displayed: Plate 892, Althaea Flexuosa. Seringapatam A Hollyhock . [Althea rosea] ",
+   "new": "The Botanical Magazine or Flower Garden Displayed:  Stately Crinum",
+   "img": "/root/museum-cache/cma/132623.jpg"
+  },
+  {
+   "world": "ukiyoe-landscapes",
+   "index": 6,
+   "old": "At Sea off Kazusa (Kazusa no kairo), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
+   "new": "Evening Cherries on Gotem Yama",
+   "img": "/root/museum-cache/met/36510.jpg"
+  },
+  {
+   "world": "ukiyoe-landscapes",
+   "index": 13,
+   "old": "The Tea Plantation of Katakura in Suruga Province (Sunshu Katakura chaen no Fuji), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\"",
+   "new": "Ancient View of Yatsuhashi in Mikawa Province (Mikawa no Yatsuhashi no kozu), from the series Remarkable Views of Bridges in Various Provinces (Shokoku meikyō kiran)",
+   "img": "/root/museum-cache/met/45026.jpg"
+  },
+  {
+   "world": "ukiyoe-landscapes",
+   "index": 47,
+   "old": "Seashore at Nobutoura (Nobutoura), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\"",
+   "new": "Hara",
+   "img": "/root/museum-cache/met/36558.jpg"
+  },
+  {
+   "world": "ukiyoe-nature",
+   "index": 10,
+   "old": "Two Birds on Hibiscus Tree",
+   "new": "Hooded Gulls and Cherry Blossoms",
+   "img": "/root/museum-cache/met/55583.jpg"
+  },
+  {
+   "world": "ukiyoe-nature",
+   "index": 52,
+   "old": "A Golden Pheasant Perched on a Steep Snowy Hillside amid Small Pine Saplings",
+   "new": "Cherry Blossoms at Yoshino (Yoshino), from the series Snow, Moon, and Flowers (Setsugekka)",
+   "img": "/root/museum-cache/met/56138.jpg"
+  },
+  {
+   "world": "ukiyoe-nature",
+   "index": 54,
+   "old": "Two Birds on Hibiscus Tree",
+   "new": "Snow on the Sumida River (Sumida), from the series, Snow, Moon, and Flowers (Setsugekka)",
+   "img": "/root/museum-cache/met/44981.jpg"
+  },
+  {
+   "world": "chinese-tex",
+   "index": 30,
+   "old": "Bridal Long Pao (Dragon Robe)",
+   "new": "Panel (Dress Fabric)",
+   "img": "/root/museum-cache/aic/22090.jpg"
+  },
+  {
+   "world": "indian-tex",
+   "index": 31,
+   "old": "Shawl",
+   "new": "Shawl",
+   "img": "/root/museum-cache/cma/134089.jpg"
+  },
+  {
+   "world": "indian-tex",
+   "index": 43,
+   "old": "Textile Fragment with a Repeating Pattern of Interlocked Tulips and Poppies",
+   "new": "Long Shawl",
+   "img": "/root/museum-cache/aic/95587.jpg"
+  },
+  {
+   "world": "indian-tex",
+   "index": 50,
+   "old": "Kalamkari Hanging with Figures in an Architectural Setting",
+   "new": "Indian Textile",
+   "img": "/root/museum-cache/cma/95469.jpg"
+  },
+  {
+   "world": "indian-tex",
+   "index": 57,
+   "old": "The Flowering Cornucopia (La Corne Fleurie)",
+   "new": "Shawl",
+   "img": "/root/museum-cache/met/445233.jpg"
+  },
+  {
+   "world": "ottoman-tex",
+   "index": 46,
+   "old": "Cover",
+   "new": "Textile Fragment",
+   "img": "/root/museum-cache/met/452093.jpg"
+  },
+  {
+   "world": "ottoman-tex",
+   "index": 53,
+   "old": "Embroidered Square",
+   "new": "Cover or Hanging",
+   "img": "/root/museum-cache/met/443025.jpg"
+  },
+  {
+   "world": "ottoman-tex",
+   "index": 62,
+   "old": "Fragment of Velvet",
+   "new": "Carpet",
+   "img": "/root/museum-cache/met/452566.jpg"
+  },
+  {
+   "world": "carpets",
+   "index": 0,
+   "old": "Lotto Carpet",
+   "new": "Prayer Rug with Triple Arch Design",
+   "img": "/root/museum-cache/met/456980.jpg"
+  },
+  {
+   "world": "carpets",
+   "index": 2,
+   "old": "Ushak Carpet",
+   "new": "Carpet with Quatrefoil Design",
+   "img": "/root/museum-cache/met/447573.jpg"
+  },
+  {
+   "world": "carpets",
+   "index": 9,
+   "old": "Shahsevan Small Bag",
+   "new": "Rug",
+   "img": "/root/museum-cache/aic/103083.jpg"
+  },
+  {
+   "world": "carpets",
+   "index": 14,
+   "old": "Carpet known as a \"Ryijy\" or \"Rya\"",
+   "new": "Carpet",
+   "img": "/root/museum-cache/met/446956.jpg"
+  },
+  {
+   "world": "carpets",
+   "index": 34,
+   "old": "Table Carpet (Depicting Scenes from the Life of Christ)",
+   "new": "\"Germantown Eye-Dazzler\" Rug",
+   "img": "/root/museum-cache/aic/155968.jpg"
+  },
+  {
+   "world": "carpets",
+   "index": 45,
+   "old": "Bed Rug",
+   "new": "Rug",
+   "img": "/root/museum-cache/aic/156597.jpg"
+  },
+  {
+   "world": "carpets",
+   "index": 49,
+   "old": "\"Swan House\" Carpet",
+   "new": "Rug",
+   "img": "/root/museum-cache/aic/77973.jpg"
+  },
+  {
+   "world": "carpets",
+   "index": 52,
+   "old": "Lotto Carpet",
+   "new": "Carpet (Known as a \"Ryijy\" or \"Rya\")",
+   "img": "/root/museum-cache/aic/12821.jpg"
+  },
+  {
+   "world": "carpets",
+   "index": 55,
+   "old": "Ushak Carpet",
+   "new": "Rug",
+   "img": "/root/museum-cache/aic/103056.jpg"
+  },
+  {
+   "world": "carpets",
+   "index": 63,
+   "old": "Table Carpet (Depicting Scenes from the Life of Christ)",
+   "new": "Rug",
+   "img": "/root/museum-cache/aic/103057.jpg"
+  },
+  {
+   "world": "carpets",
+   "index": 68,
+   "old": "Tent Wall Panel(?)",
+   "new": "Carpet",
+   "img": "/root/museum-cache/met/446957.jpg"
+  },
+  {
+   "world": "carpets",
+   "index": 70,
+   "old": "Carpet known as a \"Ryijy\" or \"Rya\"",
+   "new": "Needlework Rug",
+   "img": "/root/museum-cache/aic/249354.jpg"
+  },
+  {
+   "world": "greek-vases",
+   "index": 46,
+   "old": "Terracotta hydria: kalpis (water jar)",
+   "new": "Terracotta neck-amphora (jar)",
+   "img": "/root/museum-cache/met/254360.jpg"
+  },
+  {
+   "world": "coptic",
+   "index": 55,
+   "old": "Square Ornament from a Tunic",
+   "new": "Four Segmenta from a Tunic",
+   "img": "/root/museum-cache/cma/151244.jpg"
+  },
+  {
+   "world": "stained-glass",
+   "index": 8,
+   "old": "Two Windows Depicting the Annunciation and Adoration of the Magi",
+   "new": "Heraldic Roundel",
+   "img": "/root/museum-cache/cma/125891.jpg"
+  },
+  {
+   "world": "stained-glass",
+   "index": 33,
+   "old": "Two Windows Depicting the Annunciation and Adoration of the Magi",
+   "new": "Jeremiah",
+   "img": "/root/museum-cache/cma/125894.jpg"
+  },
+  {
+   "world": "stained-glass",
+   "index": 57,
+   "old": "Two Windows Depicting the Annunciation and Adoration of the Magi",
+   "new": "Saint George",
+   "img": "/root/museum-cache/cma/125893.jpg"
+  },
+  {
+   "world": "tapestry",
+   "index": 11,
+   "old": "The Triumph of Eternity (from Chateau de Chaumont set)",
+   "new": "Tapestry with the Annunciation",
+   "img": "/root/museum-cache/met/468106.jpg"
+  },
+  {
+   "world": "tapestry",
+   "index": 51,
+   "old": "The Triumph of Eternity (from Chateau de Chaumont set)",
+   "new": "Summer: Harvest Scene",
+   "img": "/root/museum-cache/cma/130167.jpg"
+  },
+  {
+   "world": "tapestry",
+   "index": 52,
+   "old": "The Triumph of Eternity (from Chateau de Chaumont set)",
+   "new": "Winter: Skating Scene",
+   "img": "/root/museum-cache/cma/130169.jpg"
+  },
+  {
+   "world": "tapestry",
+   "index": 53,
+   "old": "The Triumph of Eternity (from Chateau de Chaumont set)",
+   "new": "A Falconer with Two Ladies and a Foot Soldier",
+   "img": "/root/museum-cache/aic/6792.jpg"
+  },
+  {
+   "world": "andean-tex",
+   "index": 37,
+   "old": "Mantle Fragment",
+   "new": "Tunic",
+   "img": "/root/museum-cache/met/314355.jpg"
+  },
+  {
+   "world": "andean-pot",
+   "index": 36,
+   "old": "Cup with Spotted Face Deity",
+   "new": "Head jar",
+   "img": "/root/museum-cache/met/309717.jpg"
+  },
+  {
+   "world": "andean-pot",
+   "index": 39,
+   "old": "Small Jar Depicting Figures with Outstretched Arms, Standing against Red-Striped Background",
+   "new": "Bottle with seated figure",
+   "img": "/root/museum-cache/met/310509.jpg"
+  },
+  {
+   "world": "andean-pot",
+   "index": 56,
+   "old": "Painted Bowl with Beans",
+   "new": "Vessel with Lizards",
+   "img": "/root/museum-cache/aic/91374.jpg"
+  },
+  {
+   "world": "andean-pot",
+   "index": 57,
+   "old": "Warrior Vessel",
+   "new": "Potrait Jar of a Ruler Wearing Simple Headdress",
+   "img": "/root/museum-cache/aic/8759.jpg"
+  }
+ ],
+ "none": []
+}
