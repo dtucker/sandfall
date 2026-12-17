@@ -23,6 +23,18 @@ def who(p):
     w = a.split()[-1]
     return w if w[:1].isupper() and len(w) > 2 else ''
 
+def roman(k):
+    out = ''
+    for v, r in ((10, 'X'), (9, 'IX'), (5, 'V'), (4, 'IV'), (1, 'I')):
+        while k >= v: out += r; k -= v
+    return out
+
+def year(p):
+    d = p.get('date') or ''
+    if re.search(r'B\.?C|BCE|A\.?H', d): return ''
+    m = re.search(r'\b(1[0-9]{3})\b', d)
+    return m.group(1) if m else ''
+
 names = {}
 for key in ORDER:
     picks = json.load(open(os.path.join(ROOT, 'picks', key + '.json')))
@@ -30,9 +42,11 @@ for key in ORDER:
     out, seen = [], {}
     for p, b in zip(picks, base):
         n = b
-        if base.count(b) > 1 and who(p) and len(b) + len(who(p)) + 3 <= MAX + 4: n = f'{b} · {who(p)}'
+        if base.count(b) > 1:   # same title more than once in the world: add the maker, else the year
+            if who(p) and len(b) + len(who(p)) + 3 <= MAX + 4: n = f'{b} · {who(p)}'
+            elif year(p) and '…' not in b and len(b) + 6 <= MAX + 4: n = f'{b}, {year(p)}'
         seen[n] = seen.get(n, 0) + 1
-        if seen[n] > 1: n = f'{n} {["", "", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"][min(seen[n], 10)]}'.strip()
+        if seen[n] > 1: n = f'{n} {roman(seen[n])}'
         out.append(n)
     names[key] = out
 json.dump(names, open(os.path.join(OUT, 'names.json'), 'w'), indent=0, ensure_ascii=False)
