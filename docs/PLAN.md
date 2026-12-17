@@ -51,7 +51,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | M5 | Museum art: worlds batch 4 (folk art, samplers, fraktur, picture books, natural history, Victorian, Arts and Crafts) | 5 Museum art | Done (36 worlds x 71 picks in art/museum/picks; see LOG 2026-12-15) | Review sheets | $25-50 |
 | M6 | Museum art: worlds batch 5 (posters and modern: Post-Impressionism, Art Nouveau, Belle Epoque, Vienna Secession, Plakatstil, Expressionist woodcut, Art Deco, Constructivism, WPA) | 5 Museum art | Done (36 worlds x 71 picks in art/museum/picks; see LOG 2026-12-15) | Review sheets | $25-50 |
 | M7 | World looks: names, order (Pointillism first), colours, fonts, posters for the new movements; Bauhaus menus | 5 Museum art | Done (36 looks; Dan reviewing names) | Approve the new looks (pictures first) | $20-40 |
-| M8 | Puzzles re-checked for every new picture, artwork reveal + credits, native export, TestFlight build | 5 Museum art | Fun pass done; Bauhaus menus; no duplicate art (91 replaced); 743 pictures re-cropped inside margins; build 1.0 (3) ready for Dan to upload. Left: eye review of the rest of the looks | Play the new build | $15-30 |
+| M8 | Puzzles re-checked for every new picture, artwork reveal + credits, native export, TestFlight build | 5 Museum art | Fun pass done; Bauhaus menus; no duplicate art (91 replaced); 743 pictures re-cropped inside margins; all fixtures and CI green (bar known flakes). Build 1.0 (3) ready for Dan to upload | Play the new build | $15-30 |
 
 ## Sessions in detail
 

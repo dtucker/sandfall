@@ -1213,7 +1213,7 @@ Open:
 - Build number stays 1.0 (3): Dan hasn't uploaded it yet, so his archive picks up these levels.
 Next: looks pass on the museum pictures (margins, frame lines, eye review of sheets), then N19.
 
-## 2026-12-17  M8  Dan's two decisions: Bauhaus menus, no duplicate art  (In progress)
+## 2026-12-17  M8  Dan's two decisions: Bauhaus menus, no duplicate art; looks pass (margins)  (Done)
 Dan (2026-12-16 evening): "No duplicate art, find new or just kill the level. Start with Bauhaus but then on continue
 use the current level the user is on."
 Done:
@@ -1248,7 +1248,12 @@ Done:
   replays); re-recorded board.js, bonus.js, drags.js (DATA.md now lists every picture-dependent fixture). Engine CI
   50034444920: green.
 - App CI: 50028753546 hit the 78-min test limit (cancelled, no logs); limits raised to 130/110 min. Two retries were
-  never picked up (GitHub: macOS arm64 capacity). Retry 50054269372 queued; the app code is unchanged since the
+  never picked up (GitHub: macOS arm64 capacity). Retry 50054269372 ran: build fine; failures only the known
+  LifecycleTests one and a simulator "Failed to launch" in testColourPatterns on one device (passed on another).
+  Board shots checked (1245 Yodogawa now fills the frame). Earlier retry 50054269372 queued; the app code is unchanged since the
   green Bauhaus run 49986059389, only data.
 Open: eye review of the rest of the pictures' looks (sheets per world); 29 titles still repeat across worlds (different
 artworks, same title, e.g. "Carpet").
+Next: Dan uploads build 1.0 (3) (it now carries all of this). Then N19 (beta fixes and polish 2), with an eye review
+of each world's pictures (sheets) as its first step.
+
