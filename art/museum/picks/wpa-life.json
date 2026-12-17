@@ -35,9 +35,9 @@
   "src": "loc",
   "id": "3b49007",
   "crop": [
-   0,
-   0,
-   489
+   26,
+   13,
+   463
   ],
   "title": "Service on the home front There's a job for every Pennsylvanian in these civilian defense efforts.",
   "artist": "",
@@ -45,15 +45,16 @@
   "credit": "Unknown. Service on the home front There's a job for every Pennsylvanian in these civilian defense efforts., 1941-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98518713/",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "loc",
   "id": "3f05605",
   "crop": [
-   0,
-   121,
-   364
+   54,
+   148,
+   310
   ],
   "title": "Don't waste water",
   "artist": "",
@@ -61,7 +62,8 @@
   "credit": "Unknown. Don't waste water, 1941-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98518443/",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -131,9 +133,9 @@
   "src": "loc",
   "id": "3f05344",
   "crop": [
-   102,
-   0,
-   306
+   116,
+   29,
+   277
   ],
   "title": "\"Say it with stamps\" Buy!! Nassau County poster stamps : \"What helps Nassau helps you!\"",
   "artist": "",
@@ -141,7 +143,8 @@
   "credit": "Unknown. \"Say it with stamps\" Buy!! Nassau County poster stamps : \"What helps Nassau helps you!\", 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98514633/",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -164,8 +167,8 @@
   "id": "3f05585",
   "crop": [
    100,
-   200,
-   302
+   212,
+   278
   ],
   "title": "Eat these every day",
   "artist": "",
@@ -173,15 +176,16 @@
   "credit": "Unknown. Eat these every day, 1941-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98518333/",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "loc",
   "id": "3f05396",
   "crop": [
-   0,
-   0,
-   362
+   17,
+   23,
+   339
   ],
   "title": "A game crop is a community asset",
   "artist": "",
@@ -189,15 +193,16 @@
   "credit": "Unknown. A game crop is a community asset, 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98516769/",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "loc",
   "id": "3f05664",
   "crop": [
-   0,
+   45,
    242,
-   365
+   311
   ],
   "title": "Tailoring",
   "artist": "",
@@ -205,15 +210,16 @@
   "credit": "Unknown. Tailoring, 1937-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98518954/",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "loc",
   "id": "3f05309",
   "crop": [
-   0,
-   0,
-   368
+   29,
+   28,
+   339
   ],
   "title": "Balanced diet for the expectant mother Inquire at the Health Bureau.",
   "artist": "",
@@ -221,7 +227,8 @@
   "credit": "Unknown. Balanced diet for the expectant mother Inquire at the Health Bureau., 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98513398/",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -243,9 +250,9 @@
   "src": "loc",
   "id": "3f05666",
   "crop": [
-   0,
-   122,
-   367
+   29,
+   136,
+   338
   ],
   "title": "Pennsylvania",
   "artist": "",
@@ -253,15 +260,16 @@
   "credit": "Unknown. Pennsylvania, 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98518742/",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "loc",
   "id": "3f05663",
   "crop": [
-   0,
-   121,
-   365
+   39,
+   140,
+   326
   ],
   "title": "Languages",
   "artist": "",
@@ -269,7 +277,8 @@
   "credit": "Unknown. Languages, 1938-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98518831/",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -307,9 +316,9 @@
   "src": "loc",
   "id": "3f05414",
   "crop": [
-   0,
-   0,
-   348
+   10,
+   19,
+   329
   ],
   "title": "Please keep the park clean",
   "artist": "",
@@ -317,7 +326,8 @@
   "credit": "Unknown. Please keep the park clean, 1938-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98517123/",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -419,9 +429,9 @@
   "src": "loc",
   "id": "3f05395",
   "crop": [
-   0,
-   143,
-   429
+   22,
+   166,
+   384
   ],
   "title": "Wanted! 10,000 guest homes, 1000 furnished houses for World's Fair visitors by March 15",
   "artist": "",
@@ -429,7 +439,8 @@
   "credit": "Unknown. Wanted! 10,000 guest homes, 1000 furnished houses for World's Fair visitors by March 15, 1939-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98516768/",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -500,8 +511,8 @@
   "id": "3f05146",
   "crop": [
    101,
-   202,
-   303
+   212,
+   282
   ],
   "title": "\"The alarm clock\" by Avery Hopwood",
   "artist": "",
@@ -509,7 +520,8 @@
   "credit": "Unknown. \"The alarm clock\" by Avery Hopwood, 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98507320/",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -595,9 +607,9 @@
   "src": "loc",
   "id": "3b49009",
   "crop": [
-   0,
-   125,
-   377
+   32,
+   141,
+   345
   ],
   "title": "Salvage scrap to blast the jap",
   "artist": "",
@@ -605,15 +617,16 @@
   "credit": "Unknown. Salvage scrap to blast the jap, 1940-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98517448/",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "loc",
   "id": "3f05601",
   "crop": [
-   0,
-   200,
-   302
+   38,
+   219,
+   264
   ],
   "title": "Help us preserve your surplus...food",
   "artist": "",
@@ -621,15 +634,16 @@
   "credit": "Unknown. Help us preserve your surplus...food, 1941-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98518439/",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "loc",
   "id": "3b48716",
   "crop": [
-   0,
-   242,
-   363
+   31,
+   258,
+   332
   ],
   "title": "Funny side up",
   "artist": "",
@@ -637,15 +651,16 @@
   "credit": "Unknown. Funny side up, 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98517851/",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "loc",
   "id": "3f05382",
   "crop": [
-   0,
-   240,
-   360
+   23,
+   252,
+   337
   ],
   "title": "Sew for victory",
   "artist": "",
@@ -653,7 +668,8 @@
   "credit": "Unknown. Sew for victory, 1941-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98516630/",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -707,9 +723,9 @@
   "src": "loc",
   "id": "3f05703",
   "crop": [
-   0,
-   202,
-   304
+   18,
+   211,
+   286
   ],
   "title": "Charles Dickens' \"The cricket on the hearth\"",
   "artist": "",
@@ -717,7 +733,8 @@
   "credit": "Unknown. Charles Dickens' \"The cricket on the hearth\", 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98519087/",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -755,9 +772,9 @@
   "src": "loc",
   "id": "3f05624",
   "crop": [
-   100,
+   105,
    300,
-   300
+   265
   ],
   "title": "\"The devil passes\" Direct from sensational Los Angeles run.",
   "artist": "",
@@ -765,15 +782,16 @@
   "credit": "Unknown. \"The devil passes\" Direct from sensational Los Angeles run., 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98519015/",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "loc",
   "id": "3f05422",
   "crop": [
-   0,
-   0,
-   350
+   11,
+   22,
+   328
   ],
   "title": "This is an adult world, its problems are up to you! Free : Enroll - Federal adult schools : Many courses - many places - informal teaching.",
   "artist": "",
@@ -781,7 +799,8 @@
   "credit": "Unknown. This is an adult world, its problems are up to you! Free : Enroll - Federal adult schools : Many courses - many places - informal teaching., 1938-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98517060/",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -819,9 +838,9 @@
   "src": "loc",
   "id": "3f05456",
   "crop": [
-   0,
-   100,
-   302
+   26,
+   113,
+   276
   ],
   "title": "Paul Vulpius' \"Help yourself\" A comedy hit in 3 hilarious acts.",
   "artist": "",
@@ -829,7 +848,8 @@
   "credit": "Unknown. Paul Vulpius' \"Help yourself\" A comedy hit in 3 hilarious acts., 1937-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98516821/",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -851,9 +871,9 @@
   "src": "loc",
   "id": "3f05200",
   "crop": [
-   0,
-   0,
-   374
+   28,
+   21,
+   346
   ],
   "title": "Send your magazine subscriptions to New Trier Help support the scholarship fund.",
   "artist": "",
@@ -861,15 +881,16 @@
   "credit": "Unknown. Send your magazine subscriptions to New Trier Help support the scholarship fund., 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98509566/",
   "converter": "sandify_hi",
-  "colours": 3
+  "colours": 3,
+  "trimmed": true
  },
  {
   "src": "loc",
   "id": "3f05536",
   "crop": [
-   101,
-   0,
-   303
+   124,
+   45,
+   258
   ],
   "title": "\"Peg o'my heart\" Love, laughter, romance!",
   "artist": "",
@@ -877,7 +898,8 @@
   "credit": "Unknown. \"Peg o'my heart\" Love, laughter, romance!, 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98517759/",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -915,9 +937,9 @@
   "src": "loc",
   "id": "3f05354",
   "crop": [
-   0,
-   242,
-   363
+   23,
+   254,
+   340
   ],
   "title": "While visiting the Fair, commute by land or water to beautiful Sea Cliff, L.I. 250 feet above sea level : No mosquitos : Golf and bathing.",
   "artist": "",
@@ -925,7 +947,8 @@
   "credit": "Unknown. While visiting the Fair, commute by land or water to beautiful Sea Cliff, L.I. 250 feet above sea level : No mosquitos : Golf and bathing., 1938-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98515044/",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -963,9 +986,9 @@
   "src": "loc",
   "id": "3b48766",
   "crop": [
-   0,
-   0,
-   434
+   12,
+   25,
+   409
   ],
   "title": "Civil liberties in war times by Max Lerner City wide forum.",
   "artist": "",
@@ -973,7 +996,8 @@
   "credit": "Unknown. Civil liberties in war times by Max Lerner City wide forum., 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98510239/",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -1024,16 +1048,17 @@
   "src": "loc",
   "id": "3f05250",
   "crop": [
-   0,
-   303,
-   305
+   34,
+   320,
+   271
   ],
   "q": 5.03,
   "title": "Attention boys and girls - $250.00 in prizes - miniature home building contest ...",
   "artist": "",
   "date": "1936-01-01",
   "credit": "Unknown. Attention boys and girls - $250.00 in prizes - miniature home building contest ..., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98510165/"
+  "page": "https://www.loc.gov/item/98510165/",
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -1054,16 +1079,17 @@
   "src": "loc",
   "id": "3f05545",
   "crop": [
-   0,
-   204,
-   307
+   20,
+   214,
+   287
   ],
   "q": 5.01,
   "title": "\"Vaudeville frolic\"",
   "artist": "",
   "date": "1936-01-01",
   "credit": "Unknown. \"Vaudeville frolic\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517784/"
+  "page": "https://www.loc.gov/item/98517784/",
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -1084,31 +1110,33 @@
   "src": "loc",
   "id": "3f05173",
   "crop": [
-   0,
-   121,
-   365
+   27,
+   134,
+   338
   ],
   "q": 4.99,
   "title": "Is your child vaccinated Vaccination prevents smallpox - Chicago Department of Health.",
   "artist": "",
   "date": "1936-01-01",
   "credit": "Unknown. Is your child vaccinated Vaccination prevents smallpox - Chicago Department of Health., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98507705/"
+  "page": "https://www.loc.gov/item/98507705/",
+  "trimmed": true
  },
  {
   "src": "loc",
   "id": "3f05247",
   "crop": [
    101,
-   101,
-   305
+   109,
+   289
   ],
   "q": 4.99,
   "title": "Punch & Judy",
   "artist": "",
   "date": "1940-01-01",
   "credit": "Unknown. Punch & Judy, 1940-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98512440/"
+  "page": "https://www.loc.gov/item/98512440/",
+  "trimmed": true
  },
  {
   "src": "loc",

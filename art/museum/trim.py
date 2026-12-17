@@ -15,6 +15,8 @@ def url_for(p):
         return S.jget(f"https://collectionapi.metmuseum.org/public/collection/v1/objects/{p['id']}")['primaryImageSmall']
     if p['src'] == 'cma':
         return S.jget(f"https://openaccess-api.clevelandart.org/api/artworks/{p['id']}")['data']['images']['web']['url']
+    if p['src'] == 'loc':
+        i = p['id']; return f"https://tile.loc.gov/storage-services/service/pnp/cph/{i[:3]}0000/{i[:4]}000/{i[:5]}00/{i}r.jpg"
     raise ValueError(p['src'])
 def image(p):
     q = dict(p); q['url'] = url_for(p)
@@ -32,6 +34,9 @@ if __name__ == '__main__':
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     keys = [o['key'] for o in sorted(flags.values(), key=lambda o: -o['score'])[:int(args[0])]] if '--worst' in sys.argv else args
     if '--all' in sys.argv: keys = [o['key'] for o in flags.values() if max(o['margins']) >= 10]
+    if '--src' in sys.argv:
+        want = sys.argv[sys.argv.index('--src') + 1]; args = [a for a in args if a != want]
+        keys = [k for k in keys if json.load(open(os.path.join(ROOT, 'picks', ORDER[int(k.split('-')[0]) - 1] + '.json')))[int(k.split('-')[1]) - 1]['src'] == want]
     rows, done = [], []
     for key in keys:
         w, i = map(int, key.split('-')); wk = ORDER[w - 1]
@@ -43,7 +48,7 @@ if __name__ == '__main__':
         if '--apply' in sys.argv:
             done.append(key); p['crop'] = new; p['trimmed'] = True
             json.dump(picks, open(os.path.join(ROOT, 'picks', wk + '.json'), 'w'), indent=1, ensure_ascii=False)
-            json.dump(done, open(os.path.join(ROOT, 'build', 'trimmed.json'), 'w')); continue
+            json.dump(done, open(os.path.join(ROOT, 'build', os.environ.get('OUT', 'trimmed.json')), 'w')); continue
         a = Z.sandify_hi(img, tuple(p['crop'])); b = Z.sandify_hi(img, tuple(new))
         rows.append((key, a, b, new))
     T, cols = 110, 6
@@ -53,4 +58,5 @@ if __name__ == '__main__':
         for j, (idx, pal) in enumerate((a, b)):
             im.paste(Image.fromarray(Z.render_sand(idx, pal, 1)).resize((T, T), Image.NEAREST), (X + j * (T + 2), Y))
         d.text((X, Y + T), f'{key} before | after', fill=(0, 0, 0))
-    im.save(os.path.join(ROOT, 'build', 'trim-before-after.png')); print(len(rows), 'shown')
+    if rows: im.save(os.path.join(ROOT, 'build', 'trim-before-after.png'))
+    print(len(rows), 'shown', len(done), 'applied')
