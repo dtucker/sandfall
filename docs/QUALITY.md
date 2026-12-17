@@ -71,8 +71,9 @@ Item-by-item status, evidence and the reason for every open box: `AUDIT-N17.md`.
 - [ ] One price, everything included. No nagging for reviews: only iOS's own prompt, on a win card once 8 pictures
       are finished, at most once per version (Dan, 2026-12-03; N16b).
 - [x] No timers, streaks or guilt. The game stays calm.
-- [ ] The listing says honestly how the pictures were made: drawn in code with an AI assistant, not by an image
-      generator.
+- [x] Erase Progress in Settings (the privacy page promises it): here and in iCloud, settings kept (N19, 2026-12-17).
+- [ ] The listing says honestly where the pictures come from: public-domain artworks from museums (each credited in
+      the game), turned into sand pictures in code. No image generator. (Was "drawn in code" before M1-M8.)
 
 ## 7. The details people write about
 

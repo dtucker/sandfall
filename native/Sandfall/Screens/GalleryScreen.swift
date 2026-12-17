@@ -57,7 +57,7 @@ struct GalleryScreen: View {
         .background(theme.page.color.ignoresSafeArea())
         .toolbar(.hidden, for: .navigationBar)
         .preferredColorScheme(theme.colorScheme)
-        .sheet(isPresented: $settings) { SettingsSheet() }
+        .sheet(isPresented: $settings) { SettingsSheet(app: app) }
         .sheet(item: Binding(get: { locked.map(LockedLevel.init) }, set: { locked = $0?.n })) { l in
             LockedSheet(n: l.n, progress: p, theme: theme).presentationDetents([.height(250)])
         }

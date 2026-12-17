@@ -70,6 +70,15 @@ final class SaveStore {
         cloud?.synchronize()
     }
 
+    /// Erase progress (Settings): settings stay; the erase reaches iCloud and wins over older copies on other devices.
+    func erase() {
+        let p = GameProgress(GameProgress.erased(progress.save))
+        progress = p
+        defaults?.set(p.save, forKey: Self.key)
+        cloud?.set(p.save, forKey: Self.key)
+        cloud?.synchronize()
+    }
+
     /// iCloud brought a save from another device: merge it in, and send the merge back if it adds anything.
     func cloudChanged() {
         let there = Self.strings(cloud?.dictionary(forKey: Self.key))

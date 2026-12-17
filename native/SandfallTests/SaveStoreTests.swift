@@ -72,6 +72,24 @@ final class SaveStoreTests: XCTestCase {
                        "and is sent back to iCloud")
     }
 
+    /// Settings → Erase progress: gone here and in iCloud, settings kept, and an older copy arriving from another
+    /// device afterwards doesn't bring the pictures back.
+    func testEraseProgressReachesICloudAndStaysErased() {
+        let cloud = MemoryCloud()
+        let store = SaveStore(defaults: defaults, cloud: cloud)
+        store.update { p in p.setFlag("sound", false) }
+        store.update { p in _ = p.recordWin(0, stars: 3) }
+        let old = cloud.dictionary(forKey: SaveStore.key)!
+        XCTAssertEqual(store.progress.totals.pictures, 1)
+        store.erase()
+        XCTAssertEqual(store.progress.totals.pictures, 0)
+        XCTAssertFalse(store.progress.flag("sound", default: true), "settings stay")
+        XCTAssertNil(SaveStore.strings(cloud.dictionary(forKey: SaveStore.key))["sandfall-stars"])
+        cloud.values[SaveStore.key] = old   // another device still had the old copy
+        store.cloudChanged()
+        XCTAssertEqual(store.progress.totals.pictures, 0)
+    }
+
     func testChangesAreStampedAndKeptInBothPlaces() {
         let cloud = MemoryCloud()
         let store = SaveStore(defaults: defaults, cloud: cloud)

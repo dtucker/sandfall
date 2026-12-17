@@ -36,6 +36,13 @@ final class AppModel {
     /// Title → the gallery of the world being played (back goes to the worlds list, then the title).
     func continueGame() { path = [.worlds, .gallery(lastWorld)] }
     func openWorlds() { path = [.worlds] }
+    /// Settings → Erase progress: everything back to a new player's start, on the title screen.
+    func eraseProgress() {
+        playing = nil
+        path = []
+        SaveStore.shared.erase()
+        lastPlayed = 0
+    }
     func openGallery(_ w: Int) {
         if path.last != .gallery(w) { path = [.worlds, .gallery(w)] }
     }

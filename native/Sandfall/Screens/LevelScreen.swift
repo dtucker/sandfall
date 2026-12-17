@@ -94,7 +94,7 @@ struct MainLevelScreen: View {
             }
         }
         .sheet(isPresented: $pause) {
-            PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.toGallery() })
+            PauseSheet(app: app, theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.toGallery() })
         }
         .onChange(of: app.keyTick) { _, _ in
             switch app.key {
@@ -176,7 +176,7 @@ struct BonusLevelScreen: View {
             if motion.status.won { bonusResult(theme) }
         }
         .sheet(isPresented: $pause) {
-            PauseSheet(theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.toGallery() })
+            PauseSheet(app: app, theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.toGallery() })
         }
         .onChange(of: app.keyTick) { _, _ in
             switch app.key {
@@ -293,6 +293,7 @@ struct TipCard: View {
 
 /// Paused: Resume, Restart level, How to play, Settings, Back to gallery. A sheet: swipe down to resume.
 struct PauseSheet: View {
+    let app: AppModel
     let theme: WorldTheme, mode: Mode
     let restart: () -> Void, gallery: () -> Void
     @Environment(\.dismiss) private var dismiss
@@ -331,7 +332,7 @@ struct PauseSheet: View {
             }
             .padding(24).presentationDetents([.medium, .large])
         }
-        .sheet(isPresented: $settings) { SettingsSheet().presentationDetents([.medium]) }
+        .sheet(isPresented: $settings) { SettingsSheet(app: app).presentationDetents([.medium]) }
     }
 }
 
@@ -343,7 +344,9 @@ struct SettingsSheet: View {
     @State private var patterns = Settings.patterns
     @State private var reduceMotion = Settings.reduceMotion
     @State private var tipsReset = false
+    @State private var confirmErase = false
     @Environment(\.dismiss) private var dismiss
+    let app: AppModel
 
     static var version: String {
         let i = Bundle.main.infoDictionary
@@ -400,6 +403,15 @@ struct SettingsSheet: View {
                     Text("Your progress is saved on this device and in iCloud. Jar Nouveau has no ads, no tracking and no accounts.")
                 }
                 FeedbackSection()
+                Section {
+                    Button("Erase Progress", role: .destructive) { confirmErase = true }
+                        .accessibilityIdentifier("erase")
+                        .confirmationDialog("Erase all progress?", isPresented: $confirmErase, titleVisibility: .visible) {
+                            Button("Erase Progress", role: .destructive) { dismiss(); app.eraseProgress() }
+                        } message: {
+                            Text("Every finished picture and opened world is removed from this device and iCloud. Your settings stay. Game Center achievements can't be erased.")
+                        }
+                }
                 Section {
                     LabeledContent("Version", value: Self.version)
                 }

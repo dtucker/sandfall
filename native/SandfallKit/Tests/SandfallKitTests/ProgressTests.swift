@@ -124,6 +124,26 @@ final class ProgressTests: XCTestCase {
         XCTAssertEqual(p.save["sandfall-sound"], "1")
     }
 
+    func testEraseDropsProgressKeepsSettingsAndBeatsOlderCopies() {
+        let before: Save = ["sandfall-sound": "0", "sandfall-stars": GameProgress.text(["L0": 3, "L1": 2]),
+                            "sandfall-level": "2", "sandfall-content": String(GameProgress.contentVersion),
+                            "sandfall-layout": "3", "sandfall-savedAt": "1000000"]
+        let gone = GameProgress.erased(before, at: Date(timeIntervalSince1970: 2_000))
+        XCTAssertNil(gone["sandfall-stars"]); XCTAssertNil(gone["sandfall-level"])
+        XCTAssertEqual(gone["sandfall-sound"], "0", "settings stay")
+        XCTAssertEqual(GameProgress(gone).level, 0)
+        // the old copy (another device, iCloud) can't bring the pictures back, in either order
+        for m in [GameProgress.merge(gone, before), GameProgress.merge(before, gone)] {
+            XCTAssertNil(m["sandfall-stars"]); XCTAssertNotNil(m["sandfall-erasedAt"])
+        }
+        // play after the erase is kept, and an older copy still adds nothing
+        var after = gone
+        after["sandfall-stars"] = GameProgress.text(["L0": 1])
+        after["sandfall-savedAt"] = "3000000"
+        let m = GameProgress(GameProgress.merge(before, after))
+        XCTAssertEqual(m.stars, ["L0": 1])
+    }
+
     func testMergeKeepsEverythingFinishedOnEitherCopy() {
         let phone: Save = ["sandfall-stars": "{\"L0\":3,\"L1\":1}", "sandfall-order": "[0,9]", "sandfall-layout": "3",
                            "sandfall-level": "1", "sandfall-savedAt": "200", "sandfall-seen": "{\"belt\":true}"]

@@ -285,7 +285,39 @@ public struct GameProgress: Sendable {
     /// When the phone's copy and iCloud's disagree, the newer one (`sandfall-savedAt`) is the base, as in the wrapper
     /// app, but nothing finished is lost: stars keep the best of both, worlds found on either copy stay found (the
     /// base's order first), and tutorials seen on either stay seen. Both copies are migrated first.
+    /// Erase progress (Settings): every progress key goes, settings and seen tips stay, and the time is kept in
+    /// `sandfall-erasedAt` so `merge` ignores the progress of any copy saved before it (another device, iCloud).
+    public static func erased(_ save: Save, at date: Date = Date()) -> Save {
+        var s = save
+        for k in progressKeys { s[k] = nil }
+        s["sandfall-content"] = String(contentVersion)
+        s["sandfall-layout"] = "3"
+        let ms = String(Int64(date.timeIntervalSince1970 * 1000))
+        s["sandfall-erasedAt"] = ms
+        s["sandfall-savedAt"] = ms
+        return s
+    }
+
     public static func merge(_ a: Save, _ b: Save) -> Save {
+        let stampOf = { (s: Save) in Double(s["sandfall-savedAt"] ?? "") ?? 0 }
+        let erasedOf = { (s: Save) in Double(s["sandfall-erasedAt"] ?? "") ?? 0 }
+        let erasedAt = max(erasedOf(a), erasedOf(b))
+        if erasedAt > 0 {
+            // a copy saved before the last erase keeps its settings but brings no progress back
+            let clean = { (s: Save) -> Save in
+                guard stampOf(s) <= erasedAt else { return s }
+                var t = s
+                for k in progressKeys { t[k] = nil }
+                return t
+            }
+            var r = mergeKept(clean(a), clean(b))
+            r["sandfall-erasedAt"] = String(Int64(erasedAt))
+            return r
+        }
+        return mergeKept(a, b)
+    }
+
+    private static func mergeKept(_ a: Save, _ b: Save) -> Save {
         let stampOf = { (s: Save) in Double(s["sandfall-savedAt"] ?? "") ?? 0 }
         let (newer, older) = stampOf(b) > stampOf(a) ? (GameProgress(b), GameProgress(a)) : (GameProgress(a), GameProgress(b))
         var m = newer
