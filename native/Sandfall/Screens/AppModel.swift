@@ -27,6 +27,9 @@ final class AppModel {
     var progress: GameProgress { SaveStore.shared.progress }
     /// The world the title follows: the last one played.
     var lastWorld: Int { Game.place(of: progress.level).world }
+    /// The look of the title, Worlds and Pick a world screens: Bauhaus until the first picture is finished, then the
+    /// world of the level the player is on (Dan, 2026-12-16).
+    var menuTheme: WorldTheme { progress.totals.pictures > 0 ? GameData.shared.themes[lastWorld] : GameData.shared.menu }
 
     // MARK: - moving around
 

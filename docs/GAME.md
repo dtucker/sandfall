@@ -43,6 +43,11 @@ by the bots in `lab/bots/`, to be unified in session Q1):
   single-artist worlds). Bauhaus stays as the look of the menus only, not a world of pictures, so world 1 needs a
   new opening movement. Proposed world list: LOG 2026-12-14. Old pictures kept in
   `art/archive/2026-12-14-before-museum/` (restore steps in its README).
+- Dec 16 (Dan): menus (title, Your worlds, Pick a world) start in the Bauhaus look; once the player has finished a
+  picture they take the look of the world of the level they're on. The Bauhaus files are the approved ones, restored
+  unchanged (`native/Sandfall/Resources/Themes/menu-bauhaus.json`, `posters/menu-bauhaus-*`).
+- Dec 16 (Dan): no artwork appears twice in the game. A duplicate gets new art from the same movement, or the level
+  is removed.
 - Finishing a world offers 2-3 random locked worlds; you pick the next one. No stars or gems gate anything.
   (Stars still exist in the code as a record of finished levels; Dan doesn't care about them, so they stay quiet.)
 - Inside a world, the gallery shows 71 frames in order. Bonus levels open early beside the level they used to

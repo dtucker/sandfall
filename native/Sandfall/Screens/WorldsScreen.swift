@@ -7,7 +7,7 @@ struct WorldsScreen: View {
     let app: AppModel
 
     var body: some View {
-        let p = app.progress, theme = GameData.shared.themes[app.lastWorld]
+        let p = app.progress, theme = app.menuTheme
         let left = p.lockedWorlds.count, owed = p.picksOwed > 0
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
@@ -45,7 +45,7 @@ struct ChooseScreen: View {
     @State private var offer: [Int] = []
 
     var body: some View {
-        let p = app.progress, theme = GameData.shared.themes[app.lastWorld]
+        let p = app.progress, theme = app.menuTheme
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
                 ScreenTitle(theme: theme, kicker: "World \(p.order.count + 1)", title: "Pick a world",

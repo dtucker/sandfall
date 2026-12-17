@@ -13,7 +13,7 @@ struct TitleScreen: View {
     static var subtitle: String { "\(Game.levelCount.formatted()) pictures in sand, \(Game.worldCount) worlds" }
 
     var body: some View {
-        let w = app.lastWorld, theme = GameData.shared.themes[w], p = app.progress
+        let theme = app.menuTheme, p = app.progress
         let started = p.totals.pictures > 0
         GeometryReader { geo in
             if geo.size.width > 900 && geo.size.width > geo.size.height * 1.15 {
@@ -107,7 +107,8 @@ struct TitleScreen: View {
             Rectangle().fill(theme.fg).frame(height: 3).padding(.top, 10).accessibilityHidden(true)
             StyledText(text: "Drain the picture.\nFill the jars.", part: "tag", theme: theme, width: width, relativeTo: .footnote)
                 .padding(.top, 16)
-            StyledText(text: "\(theme.name) · \(theme.movement)", part: "movement", theme: theme, width: width, relativeTo: .body)
+            let here = GameData.shared.themes[app.lastWorld]   // the world the player is on, in the menu's type
+            StyledText(text: "\(here.name) · \(here.movement)", part: "movement", theme: theme, width: width, relativeTo: .body)
                 .padding(.top, 14)
             ProgressShelf(progress: p, theme: theme).padding(.top, 22)
             Text("\(p.totals.pictures.formatted()) of \(Game.levelCount.formatted()) pictures · \(p.totals.worlds) of \(Game.worldCount) worlds finished")

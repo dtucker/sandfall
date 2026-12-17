@@ -167,7 +167,13 @@ struct WorldStyles: Decodable {
 
     @MainActor static let shared: WorldStyles = {
         let url = Bundle.main.resourceURL!.appendingPathComponent("Themes/styles.json")
-        return (try? JSONDecoder().decode(WorldStyles.self, from: Data(contentsOf: url))) ?? WorldStyles(worlds: [])
+        var all = (try? JSONDecoder().decode(WorldStyles.self, from: Data(contentsOf: url)))?.worlds ?? []
+        // the menus' Bauhaus styles sit right after the real worlds, at GameData.menuWorld
+        let menu = Bundle.main.resourceURL!.appendingPathComponent("Themes/menu-bauhaus.json")
+        if all.count == GameData.menuWorld, let m = try? JSONDecoder().decode(MenuThemeFile.self, from: Data(contentsOf: menu)) {
+            all.append(m.styles)
+        }
+        return WorldStyles(worlds: all)
     }()
 
     /// Every CSS font stack this world's styles use, as one string (to find which faces to load first).

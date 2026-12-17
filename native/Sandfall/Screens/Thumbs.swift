@@ -36,7 +36,8 @@ enum Thumbs {
         let sizes: [(name: String, W: Double, H: Double)] = [("se", 375, 247), ("phone", 393, 425), ("max", 440, 513), ("ipad", 1024, 792)]
         let want = width / height
         let best = sizes.min { abs(log($0.W / $0.H / want)) < abs(log($1.W / $1.H / want)) }!
-        let url = Bundle.main.resourceURL!.appendingPathComponent(String(format: "Themes/posters/world-%02d-%@.pdf", w + 1, best.name))
+        let file = w == GameData.menuWorld ? "menu-bauhaus-\(best.name)" : String(format: "world-%02d-%@", w + 1, best.name)
+        let url = Bundle.main.resourceURL!.appendingPathComponent("Themes/posters/\(file).pdf")
         guard let doc = CGPDFDocument(url as CFURL), let page = doc.page(at: 1) else { return nil }
         let box = page.getBoxRect(.mediaBox)
         let fmt = UIGraphicsImageRendererFormat()

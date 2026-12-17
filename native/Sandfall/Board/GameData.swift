@@ -11,6 +11,10 @@ final class GameData {
 
     let engine: EngineConstants
     let themes: [WorldTheme]
+    /// The menus' Bauhaus look before the player has finished a picture (Dan, 2026-12-16). Its `world` is
+    /// `GameData.menuWorld`, past the last real world, so it never indexes level data.
+    let menu: WorldTheme
+    static let menuWorld = 36
     private var worlds: [Int: WorldLevels] = [:]
     private var pictures: [Int: [Picture]] = [:]
     private let levelsDir: URL, picturesDir: URL
@@ -21,12 +25,16 @@ final class GameData {
         engine = try! LevelData.engine(at: levelsDir)
         let file = try! JSONDecoder().decode(ThemeFile.self, from: Data(contentsOf: res.appendingPathComponent("Themes/themes.json")))
         themes = file.worlds.map(WorldTheme.init)
+        let menuFile = try! JSONDecoder().decode(MenuThemeFile.self, from: Data(contentsOf: res.appendingPathComponent("Themes/menu-bauhaus.json")))
+        menu = WorldTheme(menuFile.theme)
         // launch speed (N17): only the faces the first screen can show (the last world played) are registered before
         // the first frame; the other ~100 files load on a background thread a moment later
-        let w = Game.place(of: SaveStore.shared.progress.level).world
+        let saved = SaveStore.shared.progress
+        let w = Game.place(of: saved.level).world
+        let first = saved.totals.pictures > 0 ? file.worlds[w] : menuFile.theme
         Fonts.register(file.fonts, in: res.appendingPathComponent("Fonts"),
-                       first: Fonts.families(in: [String(describing: file.worlds[w].tokens), String(describing: file.worlds[w].cv),
-                                                  WorldStyles.familiesText(world: w)], of: file.fonts))
+                       first: Fonts.families(in: [String(describing: first.tokens), String(describing: first.cv),
+                                                  WorldStyles.familiesText(world: first.world)], of: file.fonts))
     }
 
     func level(_ n: Int) -> Level {
@@ -52,6 +60,12 @@ final class GameData {
 }
 
 // ---- themes.json ----
+
+/// `Themes/menu-bauhaus.json`: the approved Bauhaus look, restored unchanged for the menus.
+struct MenuThemeFile: Decodable {
+    let theme: ThemeFile.World
+    let styles: WorldStyles.World
+}
 
 struct ThemeFile: Decodable {
     struct Font: Decodable { let family: String, weight: Int, style: String, file: String, postscript: String }
