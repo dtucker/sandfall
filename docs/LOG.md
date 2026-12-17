@@ -1244,6 +1244,11 @@ Done:
   19 to look at (12 hard fails, mostly the full run's time cap); reroll 50017495340: 7 re-rolled (2539 was
   unwinnable). finish.sh bad [].
 - Export: levels.js + verify.py bad []; full golden CI 50021519467 merged (2,367); undo.js re-recorded.
-- Engine CI 50028756006 and app CI 50028753546 started.
+- Engine CI 50028756006 failed on fixtures that also depend on the pictures (board layout shades, tilt bonus
+  replays); re-recorded board.js, bonus.js, drags.js (DATA.md now lists every picture-dependent fixture). Engine CI
+  50034444920: green.
+- App CI: 50028753546 hit the 78-min test limit (cancelled, no logs); limits raised to 130/110 min. Two retries were
+  never picked up (GitHub: macOS arm64 capacity). Retry 50054269372 queued; the app code is unchanged since the
+  green Bauhaus run 49986059389, only data.
 Open: eye review of the rest of the pictures' looks (sheets per world); 29 titles still repeat across worlds (different
 artworks, same title, e.g. "Carpet").
