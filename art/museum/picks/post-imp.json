@@ -23,10 +23,10 @@
    0,
    471
   ],
-  "title": "Two Poplars in the Alpilles near Saint-R\u00e9my",
+  "title": "Two Poplars in the Alpilles near Saint-Rémy",
   "artist": "Vincent van Gogh",
   "date": "1889",
-  "credit": "Vincent van Gogh. Two Poplars in the Alpilles near Saint-R\u00e9my, 1889. The Cleveland Museum of Art.",
+  "credit": "Vincent van Gogh. Two Poplars in the Alpilles near Saint-Rémy, 1889. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1958.32",
   "converter": "sandify_hi",
   "colours": 6
@@ -57,8 +57,8 @@
   ],
   "title": "The Siesta",
   "artist": "Paul Gauguin",
-  "date": "ca. 1892\u201394",
-  "credit": "Paul Gauguin. The Siesta, ca. 1892\u201394. The Metropolitan Museum of Art.",
+  "date": "ca. 1892–94",
+  "credit": "Paul Gauguin. The Siesta, ca. 1892–94. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/436449",
   "converter": "sandify_hi",
   "colours": 6
@@ -67,17 +67,18 @@
   "src": "cma",
   "id": "79484",
   "crop": [
-   163,
-   0,
-   489
+   188,
+   49,
+   440
   ],
   "title": "The Nymphs",
-  "artist": "\u00c9mile Bernard",
+  "artist": "Émile Bernard",
   "date": "1890",
-  "credit": "\u00c9mile Bernard. The Nymphs, 1890. The Cleveland Museum of Art.",
+  "credit": "Émile Bernard. The Nymphs, 1890. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2015.152",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -120,9 +121,9 @@
    590
   ],
   "title": "Interior with Hanging Lamp, plate four from Landscapes and Interiors",
-  "artist": "\u00c9douard Jean Vuillard",
+  "artist": "Édouard Jean Vuillard",
   "date": "1899",
-  "credit": "\u00c9douard Jean Vuillard. Interior with Hanging Lamp, plate four from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
+  "credit": "Édouard Jean Vuillard. Interior with Hanging Lamp, plate four from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/22740",
   "converter": "sandify_hi",
   "colours": 6
@@ -151,10 +152,10 @@
    0,
    496
   ],
-  "title": "L'Arl\u00e9sienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848\u20131911)",
+  "title": "L'Arlésienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848–1911)",
   "artist": "Vincent van Gogh",
-  "date": "1888\u201389",
-  "credit": "Vincent van Gogh. L'Arl\u00e9sienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848\u20131911), 1888\u201389. The Metropolitan Museum of Art.",
+  "date": "1888–89",
+  "credit": "Vincent van Gogh. L'Arlésienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848–1911), 1888–89. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/436529",
   "converter": "sandify_hi",
   "colours": 6
@@ -167,10 +168,10 @@
    196,
    590
   ],
-  "title": "Portrait of the Artist\u2019s Mother (Eve)",
+  "title": "Portrait of the Artist’s Mother (Eve)",
   "artist": "Paul Gauguin",
   "date": "1889/90",
-  "credit": "Paul Gauguin. Portrait of the Artist\u2019s Mother (Eve), 1889/90. The Art Institute of Chicago.",
+  "credit": "Paul Gauguin. Portrait of the Artist’s Mother (Eve), 1889/90. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/159069",
   "converter": "sandify_hi",
   "colours": 6
@@ -211,17 +212,18 @@
   "src": "aic",
   "id": "86259",
   "crop": [
-   0,
-   196,
-   590
+   65,
+   228,
+   525
   ],
   "title": "The Artist's Mother Playing Checkers",
-  "artist": "\u00c9douard Jean Vuillard",
-  "date": "c. 1890\u201391",
-  "credit": "\u00c9douard Jean Vuillard. The Artist's Mother Playing Checkers, c. 1890\u201391. The Art Institute of Chicago.",
+  "artist": "Édouard Jean Vuillard",
+  "date": "c. 1890–91",
+  "credit": "Édouard Jean Vuillard. The Artist's Mother Playing Checkers, c. 1890–91. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/86259",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -231,10 +233,10 @@
    0,
    466
   ],
-  "title": "Arl\u00e9siennes (Mistral)",
+  "title": "Arlésiennes (Mistral)",
   "artist": "Paul Gauguin",
   "date": "1888",
-  "credit": "Paul Gauguin. Arl\u00e9siennes (Mistral), 1888. The Art Institute of Chicago.",
+  "credit": "Paul Gauguin. Arlésiennes (Mistral), 1888. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/19339",
   "converter": "sandify_hi",
   "colours": 6
@@ -243,9 +245,9 @@
   "src": "cma",
   "id": "115405",
   "crop": [
-   0,
-   0,
-   723
+   142,
+   181,
+   440
   ],
   "title": "The Pigeon Tower at Bellevue",
   "artist": "Paul Cezanne",
@@ -253,7 +255,8 @@
   "credit": "Paul Cezanne. The Pigeon Tower at Bellevue, 1890. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1936.19",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -264,9 +267,9 @@
    323
   ],
   "title": "Still Life with Apples and Pears",
-  "artist": "Paul C\u00e9zanne",
-  "date": "ca. 1891\u201392",
-  "credit": "Paul C\u00e9zanne. Still Life with Apples and Pears, ca. 1891\u201392. The Metropolitan Museum of Art.",
+  "artist": "Paul Cézanne",
+  "date": "ca. 1891–92",
+  "credit": "Paul Cézanne. Still Life with Apples and Pears, ca. 1891–92. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/435883",
   "converter": "sandify_hi",
   "colours": 6
@@ -359,10 +362,10 @@
    230,
    347
   ],
-  "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851\u20131930)",
+  "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
   "artist": "Vincent van Gogh",
   "date": "1889",
-  "credit": "Vincent van Gogh. La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851\u20131930), 1889. The Metropolitan Museum of Art.",
+  "credit": "Vincent van Gogh. La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930), 1889. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437984",
   "converter": "sandify_hi",
   "colours": 6
@@ -372,8 +375,8 @@
   "id": "117212",
   "crop": [
    196,
-   392,
-   590
+   411,
+   519
   ],
   "title": "On the Pale Silver Sofa, plate ten from Love",
   "artist": "Maurice Denis",
@@ -381,7 +384,8 @@
   "credit": "Maurice Denis. On the Pale Silver Sofa, plate ten from Love, 1898, published 1899. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/117212",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -436,16 +440,17 @@
   "id": "80621",
   "crop": [
    196,
-   196,
-   590
+   214,
+   553
   ],
   "title": "The Game of Checkers",
-  "artist": "\u00c9douard Jean Vuillard",
+  "artist": "Édouard Jean Vuillard",
   "date": "1899",
-  "credit": "\u00c9douard Jean Vuillard. The Game of Checkers, 1899. The Art Institute of Chicago.",
+  "credit": "Édouard Jean Vuillard. The Game of Checkers, 1899. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/80621",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -483,9 +488,9 @@
   "src": "aic",
   "id": "117213",
   "crop": [
-   183,
-   0,
-   549
+   230,
+   95,
+   454
   ],
   "title": "Our Souls, in Languorous Gestures, plate nine from Love",
   "artist": "Maurice Denis",
@@ -493,7 +498,8 @@
   "credit": "Maurice Denis. Our Souls, in Languorous Gestures, plate nine from Love, 1898, published 1899. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/117213",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -535,10 +541,10 @@
    0,
    497
   ],
-  "title": "Madame C\u00e9zanne (Hortense Fiquet, 1850\u20131922) in the Conservatory",
-  "artist": "Paul C\u00e9zanne",
+  "title": "Madame Cézanne (Hortense Fiquet, 1850–1922) in the Conservatory",
+  "artist": "Paul Cézanne",
   "date": "1891",
-  "credit": "Paul C\u00e9zanne. Madame C\u00e9zanne (Hortense Fiquet, 1850\u20131922) in the Conservatory, 1891. The Metropolitan Museum of Art.",
+  "credit": "Paul Cézanne. Madame Cézanne (Hortense Fiquet, 1850–1922) in the Conservatory, 1891. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/435875",
   "converter": "sandify_hi",
   "colours": 6
@@ -563,9 +569,9 @@
   "src": "aic",
   "id": "117210",
   "crop": [
-   0,
-   238,
-   716
+   131,
+   304,
+   585
   ],
   "title": "Attitudes are Easy and Chaste, plate two from Love",
   "artist": "Maurice Denis",
@@ -573,7 +579,8 @@
   "credit": "Maurice Denis. Attitudes are Easy and Chaste, plate two from Love, 1898, published 1899. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/117210",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -596,8 +603,8 @@
   "id": "159070",
   "crop": [
    505,
-   101,
-   305
+   105,
+   274
   ],
   "title": "Design for a Fan Featuring a Landscape and a Statue of the Goddess Hina",
   "artist": "Paul Gauguin",
@@ -605,23 +612,25 @@
   "credit": "Paul Gauguin. Design for a Fan Featuring a Landscape and a Statue of the Goddess Hina, 1900/03. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/159070",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "159089",
   "crop": [
-   196,
+   212,
    392,
-   590
+   559
   ],
-  "title": "Tahitian Idol\u2014the Goddess Hina",
+  "title": "Tahitian Idol—the Goddess Hina",
   "artist": "Paul Gauguin",
   "date": "1894/95",
-  "credit": "Paul Gauguin. Tahitian Idol\u2014the Goddess Hina, 1894/95. The Art Institute of Chicago.",
+  "credit": "Paul Gauguin. Tahitian Idol—the Goddess Hina, 1894/95. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/159089",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -664,9 +673,9 @@
    350
   ],
   "title": "The House with the Cracked Walls",
-  "artist": "Paul C\u00e9zanne",
-  "date": "1892\u201394",
-  "credit": "Paul C\u00e9zanne. The House with the Cracked Walls, 1892\u201394. The Metropolitan Museum of Art.",
+  "artist": "Paul Cézanne",
+  "date": "1892–94",
+  "credit": "Paul Cézanne. The House with the Cracked Walls, 1892–94. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/435874",
   "converter": "sandify_hi",
   "colours": 6
@@ -707,25 +716,26 @@
   "src": "met",
   "id": "459092",
   "crop": [
-   0,
-   105,
-   315
+   25,
+   118,
+   290
   ],
   "title": "Trees and Houses Near the Jas de Bouffan",
-  "artist": "Paul C\u00e9zanne",
-  "date": "1885\u201386",
-  "credit": "Paul C\u00e9zanne. Trees and Houses Near the Jas de Bouffan, 1885\u201386. The Metropolitan Museum of Art.",
+  "artist": "Paul Cézanne",
+  "date": "1885–86",
+  "credit": "Paul Cézanne. Trees and Houses Near the Jas de Bouffan, 1885–86. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/459092",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "55320",
   "crop": [
-   236,
-   0,
-   356
+   258,
+   43,
+   313
   ],
   "title": "Te atua (The God), from the Noa Noa Suite",
   "artist": "Paul Gauguin",
@@ -733,7 +743,8 @@
   "credit": "Paul Gauguin. Te atua (The God), from the Noa Noa Suite, 1894. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/55320",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -823,10 +834,10 @@
    164,
    492
   ],
-  "title": "Fishing in Spring, the Pont de Clichy (Asni\u00e8res)",
+  "title": "Fishing in Spring, the Pont de Clichy (Asnières)",
   "artist": "Vincent van Gogh",
   "date": "1887",
-  "credit": "Vincent van Gogh. Fishing in Spring, the Pont de Clichy (Asni\u00e8res), 1887. The Art Institute of Chicago.",
+  "credit": "Vincent van Gogh. Fishing in Spring, the Pont de Clichy (Asnières), 1887. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/109314",
   "converter": "sandify_hi",
   "colours": 6
@@ -853,9 +864,9 @@
   "src": "aic",
   "id": "22740",
   "title": "Interior with Hanging Lamp, plate four from Landscapes and Interiors",
-  "artist": "\u00c9douard Jean Vuillard",
+  "artist": "Édouard Jean Vuillard",
   "date": "1899",
-  "credit": "\u00c9douard Jean Vuillard. Interior with Hanging Lamp, plate four from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
+  "credit": "Édouard Jean Vuillard. Interior with Hanging Lamp, plate four from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/22740",
   "crop": [
    468,
@@ -870,10 +881,10 @@
  {
   "src": "aic",
   "id": "159069",
-  "title": "Portrait of the Artist\u2019s Mother (Eve)",
+  "title": "Portrait of the Artist’s Mother (Eve)",
   "artist": "Paul Gauguin",
   "date": "1889/90",
-  "credit": "Paul Gauguin. Portrait of the Artist\u2019s Mother (Eve), 1889/90. The Art Institute of Chicago.",
+  "credit": "Paul Gauguin. Portrait of the Artist’s Mother (Eve), 1889/90. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/159069",
   "crop": [
    195,
@@ -890,8 +901,8 @@
   "id": "436449",
   "title": "The Siesta",
   "artist": "Paul Gauguin",
-  "date": "ca. 1892\u201394",
-  "credit": "Paul Gauguin. The Siesta, ca. 1892\u201394. The Metropolitan Museum of Art.",
+  "date": "ca. 1892–94",
+  "credit": "Paul Gauguin. The Siesta, ca. 1892–94. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/436449",
   "crop": [
    675,
@@ -907,9 +918,9 @@
   "src": "aic",
   "id": "86259",
   "title": "The Artist's Mother Playing Checkers",
-  "artist": "\u00c9douard Jean Vuillard",
-  "date": "c. 1890\u201391",
-  "credit": "\u00c9douard Jean Vuillard. The Artist's Mother Playing Checkers, c. 1890\u201391. The Art Institute of Chicago.",
+  "artist": "Édouard Jean Vuillard",
+  "date": "c. 1890–91",
+  "credit": "Édouard Jean Vuillard. The Artist's Mother Playing Checkers, c. 1890–91. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/86259",
   "crop": [
    840,
@@ -924,10 +935,10 @@
  {
   "src": "cma",
   "id": "135310",
-  "title": "Two Poplars in the Alpilles near Saint-R\u00e9my",
+  "title": "Two Poplars in the Alpilles near Saint-Rémy",
   "artist": "Vincent van Gogh",
   "date": "1889",
-  "credit": "Vincent van Gogh. Two Poplars in the Alpilles near Saint-R\u00e9my, 1889. The Cleveland Museum of Art.",
+  "credit": "Vincent van Gogh. Two Poplars in the Alpilles near Saint-Rémy, 1889. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1958.32",
   "crop": [
    440,
@@ -961,19 +972,20 @@
   "src": "cma",
   "id": "79484",
   "title": "The Nymphs",
-  "artist": "\u00c9mile Bernard",
+  "artist": "Émile Bernard",
   "date": "1890",
-  "credit": "\u00c9mile Bernard. The Nymphs, 1890. The Cleveland Museum of Art.",
+  "credit": "Émile Bernard. The Nymphs, 1890. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2015.152",
   "crop": [
-   1140,
-   228,
-   686
+   1183,
+   250,
+   643
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -1068,10 +1080,10 @@
  {
   "src": "met",
   "id": "437984",
-  "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851\u20131930)",
+  "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
   "artist": "Vincent van Gogh",
   "date": "1889",
-  "credit": "Vincent van Gogh. La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851\u20131930), 1889. The Metropolitan Museum of Art.",
+  "credit": "Vincent van Gogh. La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930), 1889. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437984",
   "crop": [
    0,
@@ -1104,10 +1116,10 @@
  {
   "src": "met",
   "id": "436529",
-  "title": "L'Arl\u00e9sienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848\u20131911)",
+  "title": "L'Arlésienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848–1911)",
   "artist": "Vincent van Gogh",
-  "date": "1888\u201389",
-  "credit": "Vincent van Gogh. L'Arl\u00e9sienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848\u20131911), 1888\u201389. The Metropolitan Museum of Art.",
+  "date": "1888–89",
+  "credit": "Vincent van Gogh. L'Arlésienne: Madame Joseph-Michel Ginoux (Marie Julien, 1848–1911), 1888–89. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/436529",
   "crop": [
    0,
@@ -1158,10 +1170,10 @@
  {
   "src": "aic",
   "id": "19339",
-  "title": "Arl\u00e9siennes (Mistral)",
+  "title": "Arlésiennes (Mistral)",
   "artist": "Paul Gauguin",
   "date": "1888",
-  "credit": "Paul Gauguin. Arl\u00e9siennes (Mistral), 1888. The Art Institute of Chicago.",
+  "credit": "Paul Gauguin. Arlésiennes (Mistral), 1888. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/19339",
   "crop": [
    1272,

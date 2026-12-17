@@ -3,9 +3,9 @@
   "src": "met",
   "id": "54305",
   "crop": [
+   140,
    108,
-   108,
-   325
+   260
   ],
   "title": "Rooster, Hen and Chicken with Spiderwort",
   "artist": "Katsushika Hokusai",
@@ -13,7 +13,8 @@
   "credit": "Katsushika Hokusai. Rooster, Hen and Chicken with Spiderwort, ca. 1832. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/54305",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -67,9 +68,9 @@
   "src": "aic",
   "id": "19027",
   "crop": [
-   384,
+   396,
    128,
-   384
+   360
   ],
   "title": "Goose on riverbank",
   "artist": "Utagawa Hiroshige",
@@ -77,7 +78,8 @@
   "credit": "Utagawa Hiroshige. Goose on riverbank, c. 1833/34. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/19027",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -100,8 +102,8 @@
   "id": "47522",
   "crop": [
    196,
-   392,
-   590
+   432,
+   510
   ],
   "title": "A Golden Pheasant Perched on a Steep Snowy Hillside amid Small Pine Saplings",
   "artist": "Utagawa Hiroshige",
@@ -109,7 +111,8 @@
   "credit": "Utagawa Hiroshige. A Golden Pheasant Perched on a Steep Snowy Hillside amid Small Pine Saplings, c. 1833. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/47522",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -212,9 +215,9 @@
   "src": "aic",
   "id": "21202",
   "crop": [
-   196,
-   196,
-   590
+   246,
+   295,
+   491
   ],
   "title": "Cranes in an Iris Pond at Sunrise",
   "artist": "Isoda Koryusai",
@@ -222,7 +225,8 @@
   "credit": "Isoda Koryusai. Cranes in an Iris Pond at Sunrise, c. 1774. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/21202",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -388,9 +392,9 @@
   "src": "met",
   "id": "54433",
   "crop": [
-   0,
-   246,
-   369
+   37,
+   264,
+   332
   ],
   "title": "Mystical Bird (Karyōbinga)",
   "artist": "Katsushika Hokusai",
@@ -398,7 +402,8 @@
   "credit": "Katsushika Hokusai. Mystical Bird (Karyōbinga), 1820–33. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/54433",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -644,9 +649,9 @@
   "src": "aic",
   "id": "47583",
   "crop": [
-   452,
-   0,
-   339
+   502,
+   99,
+   240
   ],
   "title": "Chrysanthemums",
   "artist": "Isoda Koryusai",
@@ -654,7 +659,8 @@
   "credit": "Isoda Koryusai. Chrysanthemums, c. 1780. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/47583",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -724,9 +730,9 @@
   "src": "cma",
   "id": "123249",
   "crop": [
-   314,
-   157,
-   471
+   361,
+   251,
+   377
   ],
   "title": "Basket of Peonies",
   "artist": "Katsushika Hokusai",
@@ -734,7 +740,8 @@
   "credit": "Katsushika Hokusai. Basket of Peonies, 1810 or 1814. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1943.5",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -864,14 +871,15 @@
   "credit": "Utagawa Hiroshige. A Red Plum Branch against the Summer Moon, c. mid–1840s. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/47686",
   "crop": [
-   1120,
-   0,
-   674
+   1140,
+   39,
+   635
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -1133,14 +1141,15 @@
   "credit": "Utagawa Hiroshige. Camellia and Blue-Headed Bird, ca. 1833. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36717",
   "crop": [
-   0,
-   2072,
-   446
+   42,
+   2093,
+   404
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",

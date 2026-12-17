@@ -3,17 +3,18 @@
   "src": "cma",
   "id": "169359",
   "crop": [
-   0,
-   310,
-   465
+   49,
+   334,
+   416
   ],
   "title": "Vivacha Ragaputra, from a Ragamala",
   "artist": "Northern India, Pahari kingdoms, Himachal Pradesh",
-  "date": "c. 1700\u20131720s",
-  "credit": "Northern India, Pahari kingdoms, Himachal Pradesh. Vivacha Ragaputra, from a Ragamala, c. 1700\u20131720s. The Cleveland Museum of Art.",
+  "date": "c. 1700–1720s",
+  "credit": "Northern India, Pahari kingdoms, Himachal Pradesh. Vivacha Ragaputra, from a Ragamala, c. 1700–1720s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2011.214",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -25,8 +26,8 @@
   ],
   "title": "Krishna Fluting",
   "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Bundi",
-  "date": "c. 1675\u20131700",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Bundi. Krishna Fluting, c. 1675\u20131700. The Cleveland Museum of Art.",
+  "date": "c. 1675–1700",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Bundi. Krishna Fluting, c. 1675–1700. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.157",
   "converter": "sandify_hi",
   "colours": 6
@@ -41,8 +42,8 @@
   ],
   "title": "Sindhu (Saindhava) Ragaputra of Shri Raga, from a Ragamala",
   "artist": "Northern India, Pahari kingdoms",
-  "date": "c. 1680\u201390",
-  "credit": "Northern India, Pahari kingdoms. Sindhu (Saindhava) Ragaputra of Shri Raga, from a Ragamala, c. 1680\u201390. The Cleveland Museum of Art.",
+  "date": "c. 1680–90",
+  "credit": "Northern India, Pahari kingdoms. Sindhu (Saindhava) Ragaputra of Shri Raga, from a Ragamala, c. 1680–90. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.90",
   "converter": "sandify_hi",
   "colours": 6
@@ -67,17 +68,18 @@
   "src": "cma",
   "id": "314487",
   "crop": [
-   165,
-   0,
-   496
+   184,
+   39,
+   457
   ],
-  "title": "Maharao Ram Singh II of Kota (r. 1828\u201366) Worships Brij Nathji as the Bridegroom",
+  "title": "Maharao Ram Singh II of Kota (r. 1828–66) Worships Brij Nathji as the Bridegroom",
   "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Kota",
   "date": "c. 1830s",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Kota. Maharao Ram Singh II of Kota (r. 1828\u201366) Worships Brij Nathji as the Bridegroom, c. 1830s. The Cleveland Museum of Art.",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Kota. Maharao Ram Singh II of Kota (r. 1828–66) Worships Brij Nathji as the Bridegroom, c. 1830s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.181",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -89,8 +91,8 @@
   ],
   "title": "Maru Ragini, from a Ragamala (Garland of Melodies)",
   "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Amber or Southwestern India, Deccan",
-  "date": "1650\u201380",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Amber or Southwestern India, Deccan. Maru Ragini, from a Ragamala (Garland of Melodies), 1650\u201380. The Cleveland Museum of Art.",
+  "date": "1650–80",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Amber or Southwestern India, Deccan. Maru Ragini, from a Ragamala (Garland of Melodies), 1650–80. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.168",
   "converter": "sandify_hi",
   "colours": 6
@@ -103,10 +105,10 @@
    0,
    681
   ],
-  "title": "Krishna and Balarama touching the feet of Vasudeva and Devaki, from the \u201cVertical\u201d Bhagavata Purana",
+  "title": "Krishna and Balarama touching the feet of Vasudeva and Devaki, from the “Vertical” Bhagavata Purana",
   "artist": "Northern India, Pahari kingdoms",
-  "date": "c. 1700\u20131725",
-  "credit": "Northern India, Pahari kingdoms. Krishna and Balarama touching the feet of Vasudeva and Devaki, from the \u201cVertical\u201d Bhagavata Purana, c. 1700\u20131725. The Cleveland Museum of Art.",
+  "date": "c. 1700–1725",
+  "credit": "Northern India, Pahari kingdoms. Krishna and Balarama touching the feet of Vasudeva and Devaki, from the “Vertical” Bhagavata Purana, c. 1700–1725. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.85",
   "converter": "sandify_hi",
   "colours": 6
@@ -121,8 +123,8 @@
   ],
   "title": "Friends of Krishna, folio 163 from a Bhakti Ratnavali of Vishnu Puri",
   "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar",
-  "date": "1725\u201350",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar. Friends of Krishna, folio 163 from a Bhakti Ratnavali of Vishnu Puri, 1725\u201350. The Cleveland Museum of Art.",
+  "date": "1725–50",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar. Friends of Krishna, folio 163 from a Bhakti Ratnavali of Vishnu Puri, 1725–50. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1970.510",
   "converter": "sandify_hi",
   "colours": 6
@@ -153,8 +155,8 @@
   ],
   "title": "Hindola Raga",
   "artist": "Northern India, Pahari kingdoms",
-  "date": "c. 1790\u20131800",
-  "credit": "Northern India, Pahari kingdoms. Hindola Raga, c. 1790\u20131800. The Cleveland Museum of Art.",
+  "date": "c. 1790–1800",
+  "credit": "Northern India, Pahari kingdoms. Hindola Raga, c. 1790–1800. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1975.9",
   "converter": "sandify_hi",
   "colours": 6
@@ -217,8 +219,8 @@
   ],
   "title": "Woman Longing for Her Lover: Verati Ragini of Dipak, from a Ragamala",
   "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Kota",
-  "date": "1650\u201360",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Kota. Woman Longing for Her Lover: Verati Ragini of Dipak, from a Ragamala, 1650\u201360. The Cleveland Museum of Art.",
+  "date": "1650–60",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Kota. Woman Longing for Her Lover: Verati Ragini of Dipak, from a Ragamala, 1650–60. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.176",
   "converter": "sandify_hi",
   "colours": 6
@@ -313,8 +315,8 @@
   ],
   "title": "Rishyashringa addresses the courtesans, from the \"Shangri\" Ramayana",
   "artist": "Northern India, Pahari kingdoms, Himachal Pradesh",
-  "date": "c. 1700\u20131725",
-  "credit": "Northern India, Pahari kingdoms, Himachal Pradesh. Rishyashringa addresses the courtesans, from the \"Shangri\" Ramayana, c. 1700\u20131725. The Cleveland Museum of Art.",
+  "date": "c. 1700–1725",
+  "credit": "Northern India, Pahari kingdoms, Himachal Pradesh. Rishyashringa addresses the courtesans, from the \"Shangri\" Ramayana, c. 1700–1725. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2002.6",
   "converter": "sandify_hi",
   "colours": 6
@@ -329,8 +331,8 @@
   ],
   "title": "Durga Slaying Mahisha",
   "artist": "Northern India, Pahari kingdoms",
-  "date": "c. 1700\u20131710",
-  "credit": "Northern India, Pahari kingdoms. Durga Slaying Mahisha, c. 1700\u20131710. The Cleveland Museum of Art.",
+  "date": "c. 1700–1710",
+  "credit": "Northern India, Pahari kingdoms. Durga Slaying Mahisha, c. 1700–1710. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.51",
   "converter": "sandify_hi",
   "colours": 6
@@ -340,8 +342,8 @@
   "id": "72719",
   "crop": [
    105,
-   210,
-   317
+   220,
+   297
   ],
   "title": "Krishna in the Form of Shri Nathji",
   "artist": "India (Rajasthan, Mewar, Nathdwara)",
@@ -349,7 +351,8 @@
   "credit": "India (Rajasthan, Mewar, Nathdwara). Krishna in the Form of Shri Nathji, ca. 1840. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/72719",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -393,8 +396,8 @@
   ],
   "title": "Pradyumna and Samvara fight with maces, from the \"Large Basohli Bhagavata Purana\"",
   "artist": "Northern India, Pahari kingdoms",
-  "date": "c. 1760\u201365",
-  "credit": "Northern India, Pahari kingdoms. Pradyumna and Samvara fight with maces, from the \"Large Basohli Bhagavata Purana\", c. 1760\u201365. The Cleveland Museum of Art.",
+  "date": "c. 1760–65",
+  "credit": "Northern India, Pahari kingdoms. Pradyumna and Samvara fight with maces, from the \"Large Basohli Bhagavata Purana\", c. 1760–65. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.184",
   "converter": "sandify_hi",
   "colours": 6
@@ -435,17 +438,18 @@
   "src": "cma",
   "id": "314452",
   "crop": [
-   0,
-   0,
-   423
+   24,
+   47,
+   376
   ],
-  "title": "Maharana Ari Singh II of Mewar (r. 1761\u201373) with His Consort on a Terrace",
+  "title": "Maharana Ari Singh II of Mewar (r. 1761–73) with His Consort on a Terrace",
   "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar",
   "date": "c. 1761",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar. Maharana Ari Singh II of Mewar (r. 1761\u201373) with His Consort on a Terrace, c. 1761. The Cleveland Museum of Art.",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar. Maharana Ari Singh II of Mewar (r. 1761–73) with His Consort on a Terrace, c. 1761. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.147",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -487,10 +491,10 @@
    0,
    431
   ],
-  "title": "The Birth of Krishna, from a Sursagar of Surdas (Indian, c. 1480\u20131580)",
+  "title": "The Birth of Krishna, from a Sursagar of Surdas (Indian, c. 1480–1580)",
   "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar",
-  "date": "1705\u201310",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar. The Birth of Krishna, from a Sursagar of Surdas (Indian, c. 1480\u20131580), 1705\u201310. The Cleveland Museum of Art.",
+  "date": "1705–10",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar. The Birth of Krishna, from a Sursagar of Surdas (Indian, c. 1480–1580), 1705–10. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1984.65",
   "converter": "sandify_hi",
   "colours": 6
@@ -553,8 +557,8 @@
   ],
   "title": "Maharana Sangram Singh II Hunts Hares at Naramangra",
   "artist": "Unidentified artist",
-  "date": "ca. 1720\u201330",
-  "credit": "Unidentified artist. Maharana Sangram Singh II Hunts Hares at Naramangra, ca. 1720\u201330. The Metropolitan Museum of Art.",
+  "date": "ca. 1720–30",
+  "credit": "Unidentified artist. Maharana Sangram Singh II Hunts Hares at Naramangra, ca. 1720–30. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/38045",
   "converter": "sandify_hi",
   "colours": 6
@@ -569,8 +573,8 @@
   ],
   "title": "Dipak Raga: Folio from a Ragamala Series (Garland of Musical Modes)",
   "artist": "India (Madhya Pradesh, Ragugar?)",
-  "date": "1630\u201340",
-  "credit": "India (Madhya Pradesh, Ragugar?). Dipak Raga: Folio from a Ragamala Series (Garland of Musical Modes), 1630\u201340. The Metropolitan Museum of Art.",
+  "date": "1630–40",
+  "credit": "India (Madhya Pradesh, Ragugar?). Dipak Raga: Folio from a Ragamala Series (Garland of Musical Modes), 1630–40. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/37905",
   "converter": "sandify_hi",
   "colours": 6
@@ -579,17 +583,18 @@
   "src": "cma",
   "id": "141737",
   "crop": [
-   134,
-   0,
-   402
+   146,
+   24,
+   378
   ],
   "title": "Ragini Desakh of Meghamalhar",
   "artist": "India, Rajasthan, possibly Raghugarh school, 18th century",
-  "date": "c. 1770\u201390",
-  "credit": "India, Rajasthan, possibly Raghugarh school, 18th century. Ragini Desakh of Meghamalhar, c. 1770\u201390. The Cleveland Museum of Art.",
+  "date": "c. 1770–90",
+  "credit": "India, Rajasthan, possibly Raghugarh school, 18th century. Ragini Desakh of Meghamalhar, c. 1770–90. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1965.32",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -633,8 +638,8 @@
   ],
   "title": "The God Indra Worships Ganesha, folio from the Tehri Garhwal series of the Gita Govinda",
   "artist": "India, Punjab Hills, Kingdom of Kangra or Guler",
-  "date": "ca. 1775\u201380",
-  "credit": "India, Punjab Hills, Kingdom of Kangra or Guler. The God Indra Worships Ganesha, folio from the Tehri Garhwal series of the Gita Govinda, ca. 1775\u201380. The Metropolitan Museum of Art.",
+  "date": "ca. 1775–80",
+  "credit": "India, Punjab Hills, Kingdom of Kangra or Guler. The God Indra Worships Ganesha, folio from the Tehri Garhwal series of the Gita Govinda, ca. 1775–80. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/659913",
   "converter": "sandify_hi",
   "colours": 6
@@ -659,17 +664,18 @@
   "src": "cma",
   "id": "151879",
   "crop": [
-   0,
-   0,
-   430
+   25,
+   27,
+   403
   ],
-  "title": "Krishna asks for sweets, from a Sursagar of Surdas (Indian, c. 1480\u20131580)",
+  "title": "Krishna asks for sweets, from a Sursagar of Surdas (Indian, c. 1480–1580)",
   "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar",
-  "date": "1705\u201310",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar. Krishna asks for sweets, from a Sursagar of Surdas (Indian, c. 1480\u20131580), 1705\u201310. The Cleveland Museum of Art.",
+  "date": "1705–10",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar. Krishna asks for sweets, from a Sursagar of Surdas (Indian, c. 1480–1580), 1705–10. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1984.172",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -713,8 +719,8 @@
   ],
   "title": "Celebrations of Krishna's Birth, from a Bhagavata Purana",
   "artist": "Northern India, Pahari kingdoms",
-  "date": "c. 1725\u201330",
-  "credit": "Northern India, Pahari kingdoms. Celebrations of Krishna's Birth, from a Bhagavata Purana, c. 1725\u201330. The Cleveland Museum of Art.",
+  "date": "c. 1725–30",
+  "credit": "Northern India, Pahari kingdoms. Celebrations of Krishna's Birth, from a Bhagavata Purana, c. 1725–30. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1988.70",
   "converter": "sandify_hi",
   "colours": 6
@@ -727,10 +733,10 @@
    0,
    441
   ],
-  "title": "King Dasharatha confers with Kaikeyi, from the \u201cShangri\u201d Ramayana",
+  "title": "King Dasharatha confers with Kaikeyi, from the “Shangri” Ramayana",
   "artist": "Northern India, Pahari kingdoms, Himachal Pradesh",
-  "date": "c. 1700\u20131725",
-  "credit": "Northern India, Pahari kingdoms, Himachal Pradesh. King Dasharatha confers with Kaikeyi, from the \u201cShangri\u201d Ramayana, c. 1700\u20131725. The Cleveland Museum of Art.",
+  "date": "c. 1700–1725",
+  "credit": "Northern India, Pahari kingdoms, Himachal Pradesh. King Dasharatha confers with Kaikeyi, from the “Shangri” Ramayana, c. 1700–1725. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1996.361",
   "converter": "sandify_hi",
   "colours": 6
@@ -755,17 +761,18 @@
   "src": "met",
   "id": "58451",
   "crop": [
-   0,
-   244,
-   368
+   31,
+   260,
+   337
   ],
   "title": "A Raja Smoking a Hookah",
   "artist": "India (Rajasthan, Kota)",
-  "date": "ca. 1690\u20131710",
-  "credit": "India (Rajasthan, Kota). A Raja Smoking a Hookah, ca. 1690\u20131710. The Metropolitan Museum of Art.",
+  "date": "ca. 1690–1710",
+  "credit": "India (Rajasthan, Kota). A Raja Smoking a Hookah, ca. 1690–1710. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/58451",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -787,9 +794,9 @@
   "src": "cma",
   "id": "141218",
   "crop": [
-   0,
-   167,
-   501
+   29,
+   225,
+   443
   ],
   "title": "Kedara Ragini",
   "artist": "Central India, Rajasthan, Malwa school, 17th century",
@@ -797,15 +804,16 @@
   "credit": "Central India, Rajasthan, Malwa school, 17th century. Kedara Ragini, c. 1650. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1964.452",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "155590",
   "crop": [
-   332,
+   345,
    166,
-   499
+   473
   ],
   "title": "Vishnu and Lakshmi on Garuda",
   "artist": "India, Rajasthan, Bundi school, 18th century",
@@ -813,7 +821,8 @@
   "credit": "India, Rajasthan, Bundi school, 18th century. Vishnu and Lakshmi on Garuda, c. 1750\r\n. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1990.38",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -835,9 +844,9 @@
   "src": "met",
   "id": "73148",
   "crop": [
-   0,
-   155,
-   465
+   24,
+   172,
+   414
   ],
   "title": "Andhrayaki Ragini: Folio from a ragamala series (Garland of Musical Modes)",
   "artist": "India (Himachal Pradesh, Bilaspur)",
@@ -845,7 +854,8 @@
   "credit": "India (Himachal Pradesh, Bilaspur). Andhrayaki Ragini: Folio from a ragamala series (Garland of Musical Modes), ca. 1710. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/73148",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -883,17 +893,18 @@
   "src": "met",
   "id": "37910",
   "crop": [
-   220,
-   0,
-   330
+   232,
+   23,
+   307
   ],
   "title": "Rama and Lakshmana Search in Vain for Sita: Illustrated folio from a dispersed Ramayana series",
   "artist": "India, Rajasthan, Mewar",
-  "date": "ca. 1680\u201390",
-  "credit": "India, Rajasthan, Mewar. Rama and Lakshmana Search in Vain for Sita: Illustrated folio from a dispersed Ramayana series, ca. 1680\u201390. The Metropolitan Museum of Art.",
+  "date": "ca. 1680–90",
+  "credit": "India, Rajasthan, Mewar. Rama and Lakshmana Search in Vain for Sita: Illustrated folio from a dispersed Ramayana series, ca. 1680–90. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/37910",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -919,10 +930,10 @@
    151,
    454
   ],
-  "title": "Maharana Bhim Singh of Mewar (r. 1778\u20131828) with a Consort",
+  "title": "Maharana Bhim Singh of Mewar (r. 1778–1828) with a Consort",
   "artist": "Chokha",
   "date": "c. 1810",
-  "credit": "Chokha. Maharana Bhim Singh of Mewar (r. 1778\u20131828) with a Consort, c. 1810. The Cleveland Museum of Art.",
+  "credit": "Chokha. Maharana Bhim Singh of Mewar (r. 1778–1828) with a Consort, c. 1810. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.150",
   "converter": "sandify_hi",
   "colours": 6
@@ -937,8 +948,8 @@
   ],
   "title": "Pradyumna and Mayavati Fly to Dvaraka, from the Large Basohli Bhagavata Purana",
   "artist": "Northern India, Jammu and Kashmir, Pahari Kingdom of Basohli",
-  "date": "c. 1760\u201365",
-  "credit": "Northern India, Jammu and Kashmir, Pahari Kingdom of Basohli. Pradyumna and Mayavati Fly to Dvaraka, from the Large Basohli Bhagavata Purana, c. 1760\u201365. The Cleveland Museum of Art.",
+  "date": "c. 1760–65",
+  "credit": "Northern India, Jammu and Kashmir, Pahari Kingdom of Basohli. Pradyumna and Mayavati Fly to Dvaraka, from the Large Basohli Bhagavata Purana, c. 1760–65. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1971.93",
   "converter": "sandify_hi",
   "colours": 6
@@ -983,10 +994,10 @@
    0,
    444
   ],
-  "title": "Battle between monkeys and demons, from the \u201cShangri\u201d Ramayana",
+  "title": "Battle between monkeys and demons, from the “Shangri” Ramayana",
   "artist": "Northern India, Pahari kingdoms",
   "date": "c. 1700",
-  "credit": "Northern India, Pahari kingdoms. Battle between monkeys and demons, from the \u201cShangri\u201d Ramayana, c. 1700. The Cleveland Museum of Art.",
+  "credit": "Northern India, Pahari kingdoms. Battle between monkeys and demons, from the “Shangri” Ramayana, c. 1700. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2025.9",
   "converter": "sandify_hi",
   "colours": 6
@@ -995,9 +1006,9 @@
   "src": "met",
   "id": "64890",
   "crop": [
+   130,
    115,
-   115,
-   345
+   314
   ],
   "title": "The Death of the Demoness Putana: Folio from a Bhagavata Purana Series",
   "artist": "Western India, Bikaner, Rajasthan",
@@ -1005,7 +1016,8 @@
   "credit": "Western India, Bikaner, Rajasthan. The Death of the Demoness Putana: Folio from a Bhagavata Purana Series, ca. 1610. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/64890",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1015,10 +1027,10 @@
    0,
    699
   ],
-  "title": "A Woman Plucks Leaves While Awaiting Her Lover: Gunakali Ragini of Malkos, from the \u201cChawand Ragamala\u201d",
+  "title": "A Woman Plucks Leaves While Awaiting Her Lover: Gunakali Ragini of Malkos, from the “Chawand Ragamala”",
   "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar, Chawand",
   "date": "1605",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar, Chawand. A Woman Plucks Leaves While Awaiting Her Lover: Gunakali Ragini of Malkos, from the \u201cChawand Ragamala\u201d, 1605. The Cleveland Museum of Art.",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar, Chawand. A Woman Plucks Leaves While Awaiting Her Lover: Gunakali Ragini of Malkos, from the “Chawand Ragamala”, 1605. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.136",
   "converter": "sandify_hi",
   "colours": 6
@@ -1028,36 +1040,38 @@
   "id": "314141",
   "title": "Sindhu (Saindhava) Ragaputra of Shri Raga, from a Ragamala",
   "artist": "Northern India, Pahari kingdoms",
-  "date": "c. 1680\u201390",
-  "credit": "Northern India, Pahari kingdoms. Sindhu (Saindhava) Ragaputra of Shri Raga, from a Ragamala, c. 1680\u201390. The Cleveland Museum of Art.",
+  "date": "c. 1680–90",
+  "credit": "Northern India, Pahari kingdoms. Sindhu (Saindhava) Ragaputra of Shri Raga, from a Ragamala, c. 1680–90. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.90",
   "crop": [
-   1090,
-   0,
-   655
+   1116,
+   52,
+   603
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "169359",
   "title": "Vivacha Ragaputra, from a Ragamala",
   "artist": "Northern India, Pahari kingdoms, Himachal Pradesh",
-  "date": "c. 1700\u20131720s",
-  "credit": "Northern India, Pahari kingdoms, Himachal Pradesh. Vivacha Ragaputra, from a Ragamala, c. 1700\u20131720s. The Cleveland Museum of Art.",
+  "date": "c. 1700–1720s",
+  "credit": "Northern India, Pahari kingdoms, Himachal Pradesh. Vivacha Ragaputra, from a Ragamala, c. 1700–1720s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2011.214",
   "crop": [
-   217,
-   1519,
-   652
+   302,
+   1562,
+   567
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1068,14 +1082,15 @@
   "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Bundi. Krishna and Radha Quarreling: Shatha Nayaka, from a Rasikapriya, c. 1680. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.158",
   "crop": [
-   398,
-   0,
-   598
+   430,
+   22,
+   535
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -1087,21 +1102,22 @@
   "page": "https://www.metmuseum.org/art/collection/search/72719",
   "crop": [
    1065,
-   1491,
-   641
+   1508,
+   607
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "314481",
   "title": "Woman Longing for Her Lover: Verati Ragini of Dipak, from a Ragamala",
   "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Kota",
-  "date": "1650\u201360",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Kota. Woman Longing for Her Lover: Verati Ragini of Dipak, from a Ragamala, 1650\u201360. The Cleveland Museum of Art.",
+  "date": "1650–60",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Kota. Woman Longing for Her Lover: Verati Ragini of Dipak, from a Ragamala, 1650–60. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2018.176",
   "crop": [
    936,
@@ -1122,31 +1138,33 @@
   "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar. Krishna and Gopis, c. 1660. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2003.343",
   "crop": [
-   1150,
-   0,
-   691
+   1179,
+   58,
+   633
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "145241",
   "title": "Friends of Krishna, folio 163 from a Bhakti Ratnavali of Vishnu Puri",
   "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar",
-  "date": "1725\u201350",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar. Friends of Krishna, folio 163 from a Bhakti Ratnavali of Vishnu Puri, 1725\u201350. The Cleveland Museum of Art.",
+  "date": "1725–50",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar. Friends of Krishna, folio 163 from a Bhakti Ratnavali of Vishnu Puri, 1725–50. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1970.510",
   "crop": [
-   1860,
-   0,
-   560
+   1875,
+   30,
+   530
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  }
 ]

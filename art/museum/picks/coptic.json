@@ -3,9 +3,9 @@
   "src": "met",
   "id": "329981",
   "crop": [
-   0,
-   123,
-   370
+   20,
+   144,
+   329
   ],
   "title": "Band with two horsemen",
   "artist": "Coptic",
@@ -13,15 +13,16 @@
   "credit": "Coptic. Band with two horsemen, 8th–9th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/329981",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "475269",
   "crop": [
-   0,
-   105,
-   317
+   34,
+   122,
+   283
   ],
   "title": "Textile Fragment",
   "artist": "Coptic",
@@ -29,15 +30,16 @@
   "credit": "Coptic. Textile Fragment, 5th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/475269",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "151242",
   "crop": [
-   0,
-   0,
-   731
+   42,
+   36,
+   689
   ],
   "title": "Four Segmenta from a Tunic",
   "artist": "Egypt, Umayyad period (661–750)",
@@ -45,15 +47,16 @@
   "credit": "Egypt, Umayyad period (661–750). Four Segmenta from a Tunic, 650 – 750. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1983.129.a",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "151421",
   "crop": [
    134,
-   402,
-   402
+   417,
+   372
   ],
   "title": "Ornament, Probably from a Tunic",
   "artist": "Egypt, Byzantine period",
@@ -61,15 +64,16 @@
   "credit": "Egypt, Byzantine period. Ornament, Probably from a Tunic, 400s - 500s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1983.254",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "150914",
   "crop": [
-   177,
-   0,
-   533
+   197,
+   56,
+   477
   ],
   "title": "Five Round Segmenta",
   "artist": "Egypt, Umayyad period (661–750)",
@@ -77,7 +81,8 @@
   "credit": "Egypt, Umayyad period (661–750). Five Round Segmenta, 650 – 750. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1982.298.b",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -147,9 +152,9 @@
   "src": "cma",
   "id": "151237",
   "crop": [
-   0,
-   0,
-   755
+   52,
+   26,
+   703
   ],
   "title": "Segmentum",
   "artist": "Egypt, Umayyad period (661–750) or Abbasid period (750–1258)?",
@@ -157,15 +162,16 @@
   "credit": "Egypt, Umayyad period (661–750) or Abbasid period (750–1258)?. Segmentum, 700s - 800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1983.125",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "479579",
   "crop": [
-   0,
-   0,
-   307
+   23,
+   32,
+   275
   ],
   "title": "Fragment of Wall Hanging with confronted cocks and running dogs",
   "artist": "Coptic",
@@ -173,7 +179,8 @@
   "credit": "Coptic. Fragment of Wall Hanging with confronted cocks and running dogs, 4th–6th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/479579",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -211,9 +218,9 @@
   "src": "cma",
   "id": "108441",
   "crop": [
-   690,
-   0,
-   347
+   700,
+   20,
+   327
   ],
   "title": "Sleeve Band from a Tunic",
   "artist": "Egypt, Abbasid period",
@@ -221,7 +228,8 @@
   "credit": "Egypt, Abbasid period. Sleeve Band from a Tunic, late 700s - early 800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1926.161",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -243,9 +251,9 @@
   "src": "cma",
   "id": "110442",
   "crop": [
-   0,
-   282,
-   423
+   42,
+   303,
+   381
   ],
   "title": "Fragmentary Ornament from a Tunic with Lozenges and Medallions",
   "artist": "Egypt, Abbasid period",
@@ -253,15 +261,16 @@
   "credit": "Egypt, Abbasid period. Fragmentary Ornament from a Tunic with Lozenges and Medallions, mid 700s - mid 800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1929.102",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "108897",
   "crop": [
-   0,
-   356,
-   535
+   51,
+   366,
+   484
   ],
   "title": "Ornamental Square",
   "artist": "Egypt, Byzantine period",
@@ -269,7 +278,8 @@
   "credit": "Egypt, Byzantine period. Ornamental Square, 400s - 600s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1926.566",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -292,8 +302,8 @@
   "id": "444304",
   "crop": [
    130,
-   130,
-   392
+   144,
+   365
   ],
   "title": "Square with Putti in a Nilotic Landscape",
   "artist": "",
@@ -301,15 +311,16 @@
   "credit": "Unknown. Square with Putti in a Nilotic Landscape, 4th–5th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/444304",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "149666",
   "crop": [
-   0,
-   187,
-   563
+   42,
+   208,
+   521
   ],
   "title": "Two Figures Framed by a Jeweled Border",
   "artist": "Byzantine Empire (Egypt)",
@@ -317,7 +328,8 @@
   "credit": "Byzantine Empire (Egypt). Two Figures Framed by a Jeweled Border, 450–550 CE. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1979.58",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -355,9 +367,9 @@
   "src": "cma",
   "id": "136408",
   "crop": [
-   138,
-   0,
-   416
+   162,
+   48,
+   368
   ],
   "title": "Decorated Band from a Tunic or Curtain",
   "artist": "Egypt, late Byzantine or early Islamic period, 7th Century",
@@ -365,15 +377,16 @@
   "credit": "Egypt, late Byzantine or early Islamic period, 7th Century. Decorated Band from a Tunic or Curtain, 600s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1960.275",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "444166",
   "crop": [
-   0,
-   0,
-   358
+   10,
+   19,
+   339
   ],
   "title": "Round Insert from a Coptic Tunic or Shawl",
   "artist": "",
@@ -381,15 +394,16 @@
   "credit": "Unknown. Round Insert from a Coptic Tunic or Shawl, 7th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/444166",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "108422",
   "crop": [
-   0,
-   414,
-   416
+   44,
+   458,
+   329
   ],
   "title": "Neck and Shoulder Decoration from a Tunic",
   "artist": "Egypt, Byzantine period",
@@ -397,7 +411,8 @@
   "credit": "Egypt, Byzantine period. Neck and Shoulder Decoration from a Tunic, late 400s - 500s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1926.148",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -435,9 +450,9 @@
   "src": "cma",
   "id": "150873",
   "crop": [
-   0,
-   352,
-   529
+   39,
+   362,
+   490
   ],
   "title": "Tunic Fragment with Segmentum",
   "artist": "Africa, North Africa, Egypt, Coptic-style weaver(s)",
@@ -445,7 +460,8 @@
   "credit": "Africa, North Africa, Egypt, Coptic-style weaver(s). Tunic Fragment with Segmentum, c. 500. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1982.270",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -483,9 +499,9 @@
   "src": "cma",
   "id": "151255",
   "crop": [
-   0,
-   174,
-   522
+   60,
+   204,
+   462
   ],
   "title": "Fragment of a Border",
   "artist": "Egypt, Tulunid period, 9th century",
@@ -493,7 +509,8 @@
   "credit": "Egypt, Tulunid period, 9th century. Fragment of a Border, 800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1983.138",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -515,9 +532,9 @@
   "src": "cma",
   "id": "128944",
   "crop": [
-   0,
-   298,
-   449
+   24,
+   323,
+   399
   ],
   "title": "Palmettes and Birds from a Tunic or Curtain",
   "artist": "Egypt or Syria, Byzantine or Islamic period",
@@ -525,7 +542,8 @@
   "credit": "Egypt or Syria, Byzantine or Islamic period. Palmettes and Birds from a Tunic or Curtain, 500s–600s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1951.535",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -595,9 +613,9 @@
   "src": "cma",
   "id": "151439",
   "crop": [
-   251,
-   0,
-   753
+   294,
+   87,
+   666
   ],
   "title": "Fragment from a Curtain (?)",
   "artist": "Egypt, Byzantine period",
@@ -605,7 +623,8 @@
   "credit": "Egypt, Byzantine period. Fragment from a Curtain (?), 400s - 500s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1983.266",
   "converter": "sandify_hi",
-  "colours": 3
+  "colours": 3,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -635,13 +654,14 @@
   "page": "https://clevelandart.org/art/1983.129.a",
   "crop": [
    1686,
-   1405,
-   845
+   1440,
+   774
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -778,14 +798,15 @@
   "credit": "Egypt, Umayyad period (661–750)?. Segmentum from a Tunic, 600s–700s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1982.94.b",
   "crop": [
-   0,
-   548,
-   824
+   86,
+   591,
+   738
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -850,14 +871,15 @@
   "credit": "Egypt, Abbasid period. Fragmentary Ornament from a Tunic with Lozenges and Medallions, mid 700s - mid 800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1929.102",
   "crop": [
-   199,
-   995,
-   598
+   240,
+   1016,
+   557
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -905,13 +927,14 @@
   "page": "https://clevelandart.org/art/1983.269",
   "crop": [
    820,
-   820,
-   616
+   860,
+   535
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1011,14 +1034,15 @@
   "credit": "Africa, North Africa, Egypt, Coptic-style weaver(s). Tunic Fragment with Segmentum, c. 500. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1982.270",
   "crop": [
-   0,
-   1348,
-   1013
+   111,
+   1404,
+   902
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1029,14 +1053,15 @@
   "credit": "Egypt, Byzantine period. Neck and Shoulder Decoration from a Tunic, late 400s - 500s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1926.148",
   "crop": [
-   0,
-   1750,
-   750
+   129,
+   1814,
+   621
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1101,14 +1126,15 @@
   "credit": "Egypt, Islamic period, 8th - 9th century. Fragment of a Segmentum with Palmette Tree, Lions and Birds, 700s - 800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1983.150",
   "crop": [
-   507,
+   547,
    1014,
-   1523
+   1443
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1137,14 +1163,15 @@
   "credit": "Egypt, Abbasid period (?), 8th - 9th century. Fragment of an Ornament, 700s - 800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1983.131",
   "crop": [
-   0,
-   1386,
-   594
+   56,
+   1414,
+   538
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1155,14 +1182,15 @@
   "credit": "Egypt, Tulunid period, 9th century. Fragment from a Hanging, 800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1983.137",
   "crop": [
-   1023,
-   0,
-   1023
+   1055,
+   64,
+   959
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1173,14 +1201,15 @@
   "credit": "Egypt, Byzantine period. Fragment from a Curtain (?), 400s - 500s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1983.266",
   "crop": [
-   752,
-   0,
-   1130
+   840,
+   177,
+   953
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1191,13 +1220,14 @@
   "credit": "Egypt, Byzantine period. Icon of the Virgin and Child, 500s CE. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1967.144",
   "crop": [
-   0,
-   748,
-   562
+   41,
+   768,
+   521
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  }
 ]

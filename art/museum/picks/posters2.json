@@ -19,9 +19,9 @@
   "src": "cma",
   "id": "312102",
   "crop": [
-   0,
-   0,
-   475
+   22,
+   25,
+   450
   ],
   "title": "Morphine Addict",
   "artist": "Eugène Grasset, Auguste Clot, Ambroise Vollard",
@@ -30,7 +30,8 @@
   "page": "https://clevelandart.org/art/2018.31",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/2018.31/2018.31_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/2018.31/2018.31_web.jpg",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -69,8 +70,8 @@
   "id": "633554",
   "crop": [
    109,
-   109,
-   329
+   134,
+   279
   ],
   "title": "Vitrioleuse, from \"L'Estampe Originale\"",
   "artist": "Eugène-Samuel Grasset",
@@ -78,7 +79,8 @@
   "credit": "Eugène-Samuel Grasset. Vitrioleuse, from \"L'Estampe Originale\", 1894. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/633554",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -101,8 +103,8 @@
   "id": "144597",
   "crop": [
    148,
-   148,
-   444
+   172,
+   395
   ],
   "title": "Documents Decoratifs:  Sweet Peas",
   "artist": "Alphonse Mucha",
@@ -111,15 +113,16 @@
   "page": "https://clevelandart.org/art/1969.238",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1969.238/1969.238_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/1969.238/1969.238_web.jpg",
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "144598",
   "crop": [
-   0,
-   0,
-   552
+   58,
+   58,
+   494
   ],
   "title": "Documents Decoratifs:  Plate 41",
   "artist": "Alphonse Mucha",
@@ -128,7 +131,8 @@
   "page": "https://clevelandart.org/art/1969.239",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1969.239/1969.239_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/1969.239/1969.239_web.jpg",
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -150,9 +154,9 @@
   "src": "cma",
   "id": "144596",
   "crop": [
-   150,
-   0,
-   451
+   175,
+   66,
+   385
   ],
   "title": "Documents Decoratifs:  Plate 38",
   "artist": "Alphonse Mucha",
@@ -161,7 +165,8 @@
   "page": "https://clevelandart.org/art/1969.237",
   "converter": "sandify_hi",
   "colours": 5,
-  "url": "https://openaccess-cdn.clevelandart.org/1969.237/1969.237_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/1969.237/1969.237_web.jpg",
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -183,9 +188,9 @@
   "src": "met",
   "id": "334399",
   "crop": [
-   112,
-   0,
-   336
+   130,
+   35,
+   301
   ],
   "title": "Portrait Bust of Mademoiselle Marcelle Lender",
   "artist": "Henri de Toulouse-Lautrec",
@@ -193,15 +198,16 @@
   "credit": "Henri de Toulouse-Lautrec. Portrait Bust of Mademoiselle Marcelle Lender, 1895. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/334399",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "144595",
   "crop": [
-   148,
-   0,
-   444
+   176,
+   56,
+   388
   ],
   "title": "Documents Decoratifs:  Oriental Poppies",
   "artist": "Alphonse Mucha",
@@ -209,7 +215,8 @@
   "credit": "Alphonse Mucha. Documents Decoratifs:  Oriental Poppies, 1901–2. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1969.236",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -361,8 +368,8 @@
   "id": "156752",
   "crop": [
    146,
-   438,
-   440
+   449,
+   385
   ],
   "title": "Ornament",
   "artist": "Alphonse Mucha",
@@ -370,15 +377,16 @@
   "credit": "Alphonse Mucha. Ornament, 1901–2. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1992.35",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "148901",
   "crop": [
-   0,
-   0,
-   482
+   38,
+   30,
+   444
   ],
   "title": "Ilsee, Princesse de Tripoli",
   "artist": "Alphonse Mucha, by Robert de Lfers, published by H. Piazza",
@@ -386,7 +394,8 @@
   "credit": "Alphonse Mucha, by Robert de Lfers, published by H. Piazza. Ilsee, Princesse de Tripoli, 1897. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1977.1018",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -408,9 +417,9 @@
   "src": "cma",
   "id": "108869",
   "crop": [
-   0,
-   145,
-   437
+   110,
+   200,
+   327
   ],
   "title": "Elsa, Dite la Viennoise",
   "artist": "Henri de Toulouse-Lautrec",
@@ -418,7 +427,8 @@
   "credit": "Henri de Toulouse-Lautrec. Elsa, Dite la Viennoise, 1897. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1926.539",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -456,9 +466,9 @@
   "src": "aic",
   "id": "51730",
   "crop": [
-   0,
-   0,
-   716
+   28,
+   56,
+   660
   ],
   "title": "French art Exhibition in Krefeld",
   "artist": "Théophile-Alexandre Pierre Steinlen",
@@ -466,7 +476,8 @@
   "credit": "Théophile-Alexandre Pierre Steinlen. French art Exhibition in Krefeld, 1907. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/51730",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -619,14 +630,15 @@
   "credit": "Alphonse Mucha. Documents Decoratifs:  Oriental Poppies, 1901–2. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1969.236",
   "crop": [
-   1035,
-   0,
-   623
+   1118,
+   166,
+   457
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -667,9 +679,9 @@
   "src": "cma",
   "id": "147115",
   "crop": [
-   153,
-   0,
-   461
+   209,
+   106,
+   249
   ],
   "title": "Lorenzaccio",
   "artist": "Alphonse Mucha",
@@ -678,7 +690,8 @@
   "page": "https://clevelandart.org/art/1973.1018",
   "converter": "sandify_hi",
   "colours": 5,
-  "url": "https://openaccess-cdn.clevelandart.org/1973.1018/1973.1018_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/1973.1018/1973.1018_web.jpg",
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -761,14 +774,15 @@
   "credit": "Privat-Livemont. J.C. Boldoot Eau de Cologne: Parfumerie Amsterdam, c. 1899. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/16876",
   "crop": [
-   815,
-   1141,
-   491
+   836,
+   1195,
+   383
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1173,14 +1187,15 @@
   "credit": "Privat-Livemont. J.C. Boldoot Eau de Cologne: Parfumerie Amsterdam, c. 1899. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/16876",
   "crop": [
-   0,
-   1141,
-   491
+   100,
+   1191,
+   391
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",

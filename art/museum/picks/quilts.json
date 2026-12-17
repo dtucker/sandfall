@@ -3,9 +3,9 @@
   "src": "met",
   "id": "16294",
   "crop": [
-   127,
-   0,
-   382
+   143,
+   32,
+   350
   ],
   "title": "Quilt, Spiderweb pattern",
   "artist": "American",
@@ -13,7 +13,8 @@
   "credit": "American. Quilt, Spiderweb pattern, ca. 1870. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/16294",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -73,8 +74,8 @@
   ],
   "title": "Crazy Quilt",
   "artist": "Louisa Joiner",
-  "date": "c. 1887\u20131900",
-  "credit": "Louisa Joiner. Crazy Quilt, c. 1887\u20131900. The Cleveland Museum of Art.",
+  "date": "c. 1887–1900",
+  "credit": "Louisa Joiner. Crazy Quilt, c. 1887–1900. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2000.63",
   "converter": "sandify_hi",
   "colours": 6
@@ -121,8 +122,8 @@
   ],
   "title": "Tulip Quilt",
   "artist": "American",
-  "date": "ca. 1850\u201380",
-  "credit": "American. Tulip Quilt, ca. 1850\u201380. The Metropolitan Museum of Art.",
+  "date": "ca. 1850–80",
+  "credit": "American. Tulip Quilt, ca. 1850–80. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/16295",
   "converter": "sandify_hi",
   "colours": 6
@@ -179,9 +180,9 @@
   "src": "aic",
   "id": "11789",
   "crop": [
-   196,
-   0,
-   590
+   214,
+   37,
+   553
   ],
   "title": "Square from a 'Crazy Quilt'",
   "artist": "",
@@ -189,15 +190,16 @@
   "credit": "Unknown. Square from a 'Crazy Quilt', c. 1884. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/11789",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "201796",
   "crop": [
-   0,
-   0,
-   843
+   53,
+   75,
+   733
   ],
   "title": "\"Ocean Wave\" Quilt Bedcover",
   "artist": "Frances Brooks Wyld",
@@ -205,31 +207,33 @@
   "credit": "Frances Brooks Wyld. \"Ocean Wave\" Quilt Bedcover, c. 1883. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/201796",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "281767",
   "crop": [
-   0,
-   196,
-   590
+   53,
+   222,
+   537
   ],
-  "title": "\u201cLog Cabin\u201d Quilt, \u201cCourthouse Steps\u201d Variation",
+  "title": "“Log Cabin” Quilt, “Courthouse Steps” Variation",
   "artist": "",
   "date": "c. 1850-90",
-  "credit": "Unknown. \u201cLog Cabin\u201d Quilt, \u201cCourthouse Steps\u201d Variation, c. 1850-90. The Art Institute of Chicago.",
+  "credit": "Unknown. “Log Cabin” Quilt, “Courthouse Steps” Variation, c. 1850-90. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/281767",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "182679",
   "crop": [
-   0,
-   190,
-   572
+   48,
+   214,
+   524
   ],
   "title": "Mennonite 'Crazy Quilt'",
   "artist": "",
@@ -237,7 +241,8 @@
   "credit": "Unknown. Mennonite 'Crazy Quilt', about 1890-1900. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/182679",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -455,10 +460,10 @@
    0,
    409
   ],
-  "title": "Woman\u2019s Rights Quilt",
+  "title": "Woman’s Rights Quilt",
   "artist": "Emma Civey Stahl",
   "date": "ca. 1875",
-  "credit": "Emma Civey Stahl. Woman\u2019s Rights Quilt, ca. 1875. The Metropolitan Museum of Art.",
+  "credit": "Emma Civey Stahl. Woman’s Rights Quilt, ca. 1875. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/21101",
   "converter": "sandify_hi",
   "colours": 6
@@ -499,9 +504,9 @@
   "src": "aic",
   "id": "66028",
   "crop": [
-   0,
-   0,
-   543
+   60,
+   43,
+   483
   ],
   "title": "Bedcover",
   "artist": "",
@@ -509,15 +514,16 @@
   "credit": "Unknown. Bedcover, 1820/50. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/66028",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "202553",
   "crop": [
+   200,
    194,
-   194,
-   584
+   544
   ],
   "title": "\"Nine Patch\" Quilt",
   "artist": "",
@@ -525,7 +531,8 @@
   "credit": "Unknown. \"Nine Patch\" Quilt, late 19th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/202553",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -599,10 +606,10 @@
    0,
    599
   ],
-  "title": "Chintz appliqu\u00e9d quilt",
+  "title": "Chintz appliquéd quilt",
   "artist": "American",
-  "date": "ca. 1820\u201330",
-  "credit": "American. Chintz appliqu\u00e9d quilt, ca. 1820\u201330. The Metropolitan Museum of Art.",
+  "date": "ca. 1820–30",
+  "credit": "American. Chintz appliquéd quilt, ca. 1820–30. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/13874",
   "converter": "sandify_hi",
   "colours": 5
@@ -643,9 +650,9 @@
   "src": "aic",
   "id": "120144",
   "crop": [
-   196,
-   0,
-   590
+   226,
+   59,
+   531
   ],
   "title": "Fragment of a Quilt",
   "artist": "",
@@ -653,7 +660,8 @@
   "credit": "Unknown. Fragment of a Quilt, 1880s. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/120144",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -932,8 +940,8 @@
   "id": "161699",
   "title": "Crazy Quilt",
   "artist": "Louisa Joiner",
-  "date": "c. 1887\u20131900",
-  "credit": "Louisa Joiner. Crazy Quilt, c. 1887\u20131900. The Cleveland Museum of Art.",
+  "date": "c. 1887–1900",
+  "credit": "Louisa Joiner. Crazy Quilt, c. 1887–1900. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2000.63",
   "crop": [
    867,
@@ -968,8 +976,8 @@
   "id": "16295",
   "title": "Tulip Quilt",
   "artist": "American",
-  "date": "ca. 1850\u201380",
-  "credit": "American. Tulip Quilt, ca. 1850\u201380. The Metropolitan Museum of Art.",
+  "date": "ca. 1850–80",
+  "credit": "American. Tulip Quilt, ca. 1850–80. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/16295",
   "crop": [
    289,
@@ -1038,20 +1046,21 @@
  {
   "src": "aic",
   "id": "281767",
-  "title": "\u201cLog Cabin\u201d Quilt, \u201cCourthouse Steps\u201d Variation",
+  "title": "“Log Cabin” Quilt, “Courthouse Steps” Variation",
   "artist": "",
   "date": "c. 1850-90",
-  "credit": "Unknown. \u201cLog Cabin\u201d Quilt, \u201cCourthouse Steps\u201d Variation, c. 1850-90. The Art Institute of Chicago.",
+  "credit": "Unknown. “Log Cabin” Quilt, “Courthouse Steps” Variation, c. 1850-90. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/281767",
   "crop": [
-   368,
-   0,
-   1106
+   420,
+   104,
+   1002
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 3,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1062,14 +1071,15 @@
   "credit": "Frances Brooks Wyld. \"Ocean Wave\" Quilt Bedcover, c. 1883. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/201796",
   "crop": [
-   0,
-   1420,
-   1065
+   134,
+   1487,
+   931
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -1081,13 +1091,14 @@
   "page": "https://www.metmuseum.org/art/collection/search/16292",
   "crop": [
    1698,
-   0,
-   849
+   42,
+   764
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1116,14 +1127,15 @@
   "credit": "Unknown. Square from a 'Crazy Quilt', c. 1884. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/11789",
   "crop": [
-   670,
-   0,
-   1006
+   715,
+   90,
+   916
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",

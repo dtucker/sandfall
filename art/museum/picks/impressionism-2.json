@@ -35,17 +35,18 @@
   "src": "met",
   "id": "460052",
   "crop": [
-   146,
-   0,
-   439
+   172,
+   26,
+   388
   ],
   "title": "Beach Scene",
-  "artist": "Eug\u00e8ne Boudin",
-  "date": "ca. 1882\u201383",
-  "credit": "Eug\u00e8ne Boudin. Beach Scene, ca. 1882\u201383. The Metropolitan Museum of Art.",
+  "artist": "Eugène Boudin",
+  "date": "ca. 1882–83",
+  "credit": "Eugène Boudin. Beach Scene, ca. 1882–83. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/460052",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -73,8 +74,8 @@
   ],
   "title": "In the Meadow",
   "artist": "Auguste Renoir",
-  "date": "1888\u201392",
-  "credit": "Auguste Renoir. In the Meadow, 1888\u201392. The Metropolitan Museum of Art.",
+  "date": "1888–92",
+  "credit": "Auguste Renoir. In the Meadow, 1888–92. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437434",
   "converter": "sandify_hi",
   "colours": 6
@@ -115,9 +116,9 @@
   "src": "aic",
   "id": "58576",
   "crop": [
-   0,
-   125,
-   375
+   49,
+   150,
+   326
   ],
   "title": "Twilight with Haystacks",
   "artist": "Camille Pissarro",
@@ -125,15 +126,16 @@
   "credit": "Camille Pissarro. Twilight with Haystacks, 1879. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/58576",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "437314",
   "crop": [
-   222,
-   111,
-   333
+   254,
+   174,
+   270
   ],
   "title": "The Garden of the Tuileries on a Winter Afternoon",
   "artist": "Camille Pissarro",
@@ -141,7 +143,8 @@
   "credit": "Camille Pissarro. The Garden of the Tuileries on a Winter Afternoon, 1899. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437314",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -163,9 +166,9 @@
   "src": "aic",
   "id": "14620",
   "crop": [
-   314,
-   157,
-   472
+   332,
+   192,
+   437
   ],
   "title": "Cliff Walk at Pourville",
   "artist": "Claude Monet",
@@ -173,23 +176,25 @@
   "credit": "Claude Monet. Cliff Walk at Pourville, 1882. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/14620",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "81540",
   "crop": [
-   188,
-   0,
-   565
+   216,
+   56,
+   509
   ],
-  "title": "The Departure of the Boats, \u00c9tretat",
+  "title": "The Departure of the Boats, Étretat",
   "artist": "Claude Monet",
   "date": "1885",
-  "credit": "Claude Monet. The Departure of the Boats, \u00c9tretat, 1885. The Art Institute of Chicago.",
+  "credit": "Claude Monet. The Departure of the Boats, Étretat, 1885. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/81540",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -199,10 +204,10 @@
    157,
    473
   ],
-  "title": "Haymaking at \u00c9ragny",
+  "title": "Haymaking at Éragny",
   "artist": "Camille Pissarro",
   "date": "1892",
-  "credit": "Camille Pissarro. Haymaking at \u00c9ragny, 1892. The Art Institute of Chicago.",
+  "credit": "Camille Pissarro. Haymaking at Éragny, 1892. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/87000",
   "converter": "sandify_hi",
   "colours": 6
@@ -248,9 +253,9 @@
    475
   ],
   "title": "Seascape with Open Sky",
-  "artist": "Eug\u00e8ne Boudin",
+  "artist": "Eugène Boudin",
   "date": "1860",
-  "credit": "Eug\u00e8ne Boudin. Seascape with Open Sky, 1860. The Cleveland Museum of Art.",
+  "credit": "Eugène Boudin. Seascape with Open Sky, 1860. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2020.116",
   "converter": "sandify_hi",
   "colours": 5
@@ -311,10 +316,10 @@
    0,
    424
   ],
-  "title": "View of Saint-Val\u00e9ry-sur-Somme",
+  "title": "View of Saint-Valéry-sur-Somme",
   "artist": "Edgar Degas",
-  "date": "1896\u201398",
-  "credit": "Edgar Degas. View of Saint-Val\u00e9ry-sur-Somme, 1896\u201398. The Metropolitan Museum of Art.",
+  "date": "1896–98",
+  "credit": "Edgar Degas. View of Saint-Valéry-sur-Somme, 1896–98. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/459098",
   "converter": "sandify_hi",
   "colours": 6
@@ -329,8 +334,8 @@
   ],
   "title": "On a Balcony",
   "artist": "Mary Cassatt",
-  "date": "1878\u201379",
-  "credit": "Mary Cassatt. On a Balcony, 1878\u201379. The Art Institute of Chicago.",
+  "date": "1878–79",
+  "credit": "Mary Cassatt. On a Balcony, 1878–79. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/26650",
   "converter": "sandify_hi",
   "colours": 6
@@ -355,17 +360,18 @@
   "src": "met",
   "id": "459113",
   "crop": [
+   137,
    116,
-   116,
-   350
+   308
   ],
   "title": "Versailles",
   "artist": "Auguste Renoir",
-  "date": "1900\u20131905",
-  "credit": "Auguste Renoir. Versailles, 1900\u20131905. The Metropolitan Museum of Art.",
+  "date": "1900–1905",
+  "credit": "Auguste Renoir. Versailles, 1900–1905. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/459113",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -419,17 +425,18 @@
   "src": "met",
   "id": "438815",
   "crop": [
-   0,
-   0,
-   341
+   22,
+   22,
+   319
   ],
-  "title": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848\u20131904) and Her Children, Georgette-Berthe (1872\u20131945) and Paul-Emile-Charles (1875\u20131895)",
+  "title": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848–1904) and Her Children, Georgette-Berthe (1872–1945) and Paul-Emile-Charles (1875–1895)",
   "artist": "Auguste Renoir",
   "date": "1878",
-  "credit": "Auguste Renoir. Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848\u20131904) and Her Children, Georgette-Berthe (1872\u20131945) and Paul-Emile-Charles (1875\u20131895), 1878. The Metropolitan Museum of Art.",
+  "credit": "Auguste Renoir. Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848–1904) and Her Children, Georgette-Berthe (1872–1945) and Paul-Emile-Charles (1875–1895), 1878. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/438815",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -439,10 +446,10 @@
    157,
    472
   ],
-  "title": "Rocks at Port-Goulphar, Belle-\u00cele",
+  "title": "Rocks at Port-Goulphar, Belle-Île",
   "artist": "Claude Monet",
   "date": "1886",
-  "credit": "Claude Monet. Rocks at Port-Goulphar, Belle-\u00cele, 1886. The Art Institute of Chicago.",
+  "credit": "Claude Monet. Rocks at Port-Goulphar, Belle-Île, 1886. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/20545",
   "converter": "sandify_hi",
   "colours": 6
@@ -489,8 +496,8 @@
   ],
   "title": "The Farm at Les Collettes, Cagnes",
   "artist": "Auguste Renoir",
-  "date": "1908\u201314",
-  "credit": "Auguste Renoir. The Farm at Les Collettes, Cagnes, 1908\u201314. The Metropolitan Museum of Art.",
+  "date": "1908–14",
+  "credit": "Auguste Renoir. The Farm at Les Collettes, Cagnes, 1908–14. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437433",
   "converter": "sandify_hi",
   "colours": 6
@@ -505,8 +512,8 @@
   ],
   "title": "Afternoon Tea Party",
   "artist": "Mary Cassatt",
-  "date": "1890\u201391",
-  "credit": "Mary Cassatt. Afternoon Tea Party, 1890\u201391. The Art Institute of Chicago.",
+  "date": "1890–91",
+  "credit": "Mary Cassatt. Afternoon Tea Party, 1890–91. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/13520",
   "converter": "sandify_hi",
   "colours": 6
@@ -536,9 +543,9 @@
    759
   ],
   "title": "The Coast at Trouville",
-  "artist": "Eug\u00e8ne Boudin",
-  "date": "c. 1865\u20131900",
-  "credit": "Eug\u00e8ne Boudin. The Coast at Trouville, c. 1865\u20131900. The Cleveland Museum of Art.",
+  "artist": "Eugène Boudin",
+  "date": "c. 1865–1900",
+  "credit": "Eugène Boudin. The Coast at Trouville, c. 1865–1900. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1966.208",
   "converter": "sandify_hi",
   "colours": 5
@@ -551,10 +558,10 @@
    0,
    348
   ],
-  "title": "The Harvest, Pontoise (La R\u00e9colte, Pontoise)",
+  "title": "The Harvest, Pontoise (La Récolte, Pontoise)",
   "artist": "Camille Pissarro",
   "date": "1881",
-  "credit": "Camille Pissarro. The Harvest, Pontoise (La R\u00e9colte, Pontoise), 1881. The Metropolitan Museum of Art.",
+  "credit": "Camille Pissarro. The Harvest, Pontoise (La Récolte, Pontoise), 1881. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/459108",
   "converter": "sandify_hi",
   "colours": 5
@@ -567,10 +574,10 @@
    0,
    489
   ],
-  "title": "The Road from Moret to Saint-Mamm\u00e8s",
+  "title": "The Road from Moret to Saint-Mammès",
   "artist": "Alfred Sisley",
-  "date": "1883\u201385",
-  "credit": "Alfred Sisley. The Road from Moret to Saint-Mamm\u00e8s, 1883\u201385. The Metropolitan Museum of Art.",
+  "date": "1883–85",
+  "credit": "Alfred Sisley. The Road from Moret to Saint-Mammès, 1883–85. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437684",
   "converter": "sandify_hi",
   "colours": 6
@@ -583,10 +590,10 @@
    0,
    595
   ],
-  "title": "For\u00eat de Compi\u00e8gne",
+  "title": "Forêt de Compiègne",
   "artist": "Berthe Morisot",
   "date": "1885",
-  "credit": "Berthe Morisot. For\u00eat de Compi\u00e8gne, 1885. The Art Institute of Chicago.",
+  "credit": "Berthe Morisot. Forêt de Compiègne, 1885. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/53058",
   "converter": "sandify_hi",
   "colours": 4
@@ -618,14 +625,15 @@
   "credit": "Camille Pissarro. Twilight with Haystacks, 1879. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/58576",
   "crop": [
-   0,
-   935,
-   561
+   164,
+   1017,
+   397
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -636,14 +644,15 @@
   "credit": "Camille Pissarro. Still Life with Apples and Pitcher, 1872. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437317",
   "crop": [
-   738,
+   780,
    1230,
-   739
+   654
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -690,22 +699,23 @@
   "credit": "Camille Pissarro. Barges at Pontoise, 1876. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437302",
   "crop": [
-   1220,
+   1243,
    976,
-   733
+   687
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "13520",
   "title": "Afternoon Tea Party",
   "artist": "Mary Cassatt",
-  "date": "1890\u201391",
-  "credit": "Mary Cassatt. Afternoon Tea Party, 1890\u201391. The Art Institute of Chicago.",
+  "date": "1890–91",
+  "credit": "Mary Cassatt. Afternoon Tea Party, 1890–91. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/13520",
   "crop": [
    414,
@@ -720,28 +730,29 @@
  {
   "src": "met",
   "id": "459108",
-  "title": "The Harvest, Pontoise (La R\u00e9colte, Pontoise)",
+  "title": "The Harvest, Pontoise (La Récolte, Pontoise)",
   "artist": "Camille Pissarro",
   "date": "1881",
-  "credit": "Camille Pissarro. The Harvest, Pontoise (La R\u00e9colte, Pontoise), 1881. The Metropolitan Museum of Art.",
+  "credit": "Camille Pissarro. The Harvest, Pontoise (La Récolte, Pontoise), 1881. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/459108",
   "crop": [
-   0,
-   0,
-   734
+   54,
+   52,
+   680
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "437434",
   "title": "In the Meadow",
   "artist": "Auguste Renoir",
-  "date": "1888\u201392",
-  "credit": "Auguste Renoir. In the Meadow, 1888\u201392. The Metropolitan Museum of Art.",
+  "date": "1888–92",
+  "credit": "Auguste Renoir. In the Meadow, 1888–92. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437434",
   "crop": [
    717,
@@ -810,10 +821,10 @@
  {
   "src": "met",
   "id": "437684",
-  "title": "The Road from Moret to Saint-Mamm\u00e8s",
+  "title": "The Road from Moret to Saint-Mammès",
   "artist": "Alfred Sisley",
-  "date": "1883\u201385",
-  "credit": "Alfred Sisley. The Road from Moret to Saint-Mamm\u00e8s, 1883\u201385. The Metropolitan Museum of Art.",
+  "date": "1883–85",
+  "credit": "Alfred Sisley. The Road from Moret to Saint-Mammès, 1883–85. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437684",
   "crop": [
    240,
@@ -866,8 +877,8 @@
   "id": "437433",
   "title": "The Farm at Les Collettes, Cagnes",
   "artist": "Auguste Renoir",
-  "date": "1908\u201314",
-  "credit": "Auguste Renoir. The Farm at Les Collettes, Cagnes, 1908\u201314. The Metropolitan Museum of Art.",
+  "date": "1908–14",
+  "credit": "Auguste Renoir. The Farm at Les Collettes, Cagnes, 1908–14. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437433",
   "crop": [
    741,
@@ -936,10 +947,10 @@
  {
   "src": "aic",
   "id": "87000",
-  "title": "Haymaking at \u00c9ragny",
+  "title": "Haymaking at Éragny",
   "artist": "Camille Pissarro",
   "date": "1892",
-  "credit": "Camille Pissarro. Haymaking at \u00c9ragny, 1892. The Art Institute of Chicago.",
+  "credit": "Camille Pissarro. Haymaking at Éragny, 1892. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/87000",
   "crop": [
    1888,
@@ -990,10 +1001,10 @@
  {
   "src": "aic",
   "id": "81540",
-  "title": "The Departure of the Boats, \u00c9tretat",
+  "title": "The Departure of the Boats, Étretat",
   "artist": "Claude Monet",
   "date": "1885",
-  "credit": "Claude Monet. The Departure of the Boats, \u00c9tretat, 1885. The Art Institute of Chicago.",
+  "credit": "Claude Monet. The Departure of the Boats, Étretat, 1885. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/81540",
   "crop": [
    1392,
@@ -1008,10 +1019,10 @@
  {
   "src": "met",
   "id": "459098",
-  "title": "View of Saint-Val\u00e9ry-sur-Somme",
+  "title": "View of Saint-Valéry-sur-Somme",
   "artist": "Edgar Degas",
-  "date": "1896\u201398",
-  "credit": "Edgar Degas. View of Saint-Val\u00e9ry-sur-Somme, 1896\u201398. The Metropolitan Museum of Art.",
+  "date": "1896–98",
+  "credit": "Edgar Degas. View of Saint-Valéry-sur-Somme, 1896–98. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/459098",
   "crop": [
    1225,
@@ -1027,9 +1038,9 @@
   "src": "cma",
   "id": "92480",
   "title": "Seascape with Open Sky",
-  "artist": "Eug\u00e8ne Boudin",
+  "artist": "Eugène Boudin",
   "date": "1860",
-  "credit": "Eug\u00e8ne Boudin. Seascape with Open Sky, 1860. The Cleveland Museum of Art.",
+  "credit": "Eugène Boudin. Seascape with Open Sky, 1860. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2020.116",
   "crop": [
    0,
@@ -1064,8 +1075,8 @@
   "id": "26650",
   "title": "On a Balcony",
   "artist": "Mary Cassatt",
-  "date": "1878\u201379",
-  "credit": "Mary Cassatt. On a Balcony, 1878\u201379. The Art Institute of Chicago.",
+  "date": "1878–79",
+  "credit": "Mary Cassatt. On a Balcony, 1878–79. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/26650",
   "crop": [
    918,
@@ -1080,10 +1091,10 @@
  {
   "src": "aic",
   "id": "53058",
-  "title": "For\u00eat de Compi\u00e8gne",
+  "title": "Forêt de Compiègne",
   "artist": "Berthe Morisot",
   "date": "1885",
-  "credit": "Berthe Morisot. For\u00eat de Compi\u00e8gne, 1885. The Art Institute of Chicago.",
+  "credit": "Berthe Morisot. Forêt de Compiègne, 1885. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/53058",
   "crop": [
    1324,
@@ -1134,10 +1145,10 @@
  {
   "src": "met",
   "id": "438815",
-  "title": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848\u20131904) and Her Children, Georgette-Berthe (1872\u20131945) and Paul-Emile-Charles (1875\u20131895)",
+  "title": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848–1904) and Her Children, Georgette-Berthe (1872–1945) and Paul-Emile-Charles (1875–1895)",
   "artist": "Auguste Renoir",
   "date": "1878",
-  "credit": "Auguste Renoir. Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848\u20131904) and Her Children, Georgette-Berthe (1872\u20131945) and Paul-Emile-Charles (1875\u20131895), 1878. The Metropolitan Museum of Art.",
+  "credit": "Auguste Renoir. Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848–1904) and Her Children, Georgette-Berthe (1872–1945) and Paul-Emile-Charles (1875–1895), 1878. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/438815",
   "crop": [
    239,
@@ -1152,10 +1163,10 @@
  {
   "src": "aic",
   "id": "20545",
-  "title": "Rocks at Port-Goulphar, Belle-\u00cele",
+  "title": "Rocks at Port-Goulphar, Belle-Île",
   "artist": "Claude Monet",
   "date": "1886",
-  "credit": "Claude Monet. Rocks at Port-Goulphar, Belle-\u00cele, 1886. The Art Institute of Chicago.",
+  "credit": "Claude Monet. Rocks at Port-Goulphar, Belle-Île, 1886. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/20545",
   "crop": [
    1175,
@@ -1171,9 +1182,9 @@
   "src": "cma",
   "id": "142394",
   "title": "The Coast at Trouville",
-  "artist": "Eug\u00e8ne Boudin",
-  "date": "c. 1865\u20131900",
-  "credit": "Eug\u00e8ne Boudin. The Coast at Trouville, c. 1865\u20131900. The Cleveland Museum of Art.",
+  "artist": "Eugène Boudin",
+  "date": "c. 1865–1900",
+  "credit": "Eugène Boudin. The Coast at Trouville, c. 1865–1900. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1966.208",
   "crop": [
    1495,

@@ -3,9 +3,9 @@
   "src": "cma",
   "id": "169675",
   "crop": [
-   0,
-   154,
-   464
+   27,
+   168,
+   437
   ],
   "title": "Salute first...",
   "artist": "Félix Vallotton",
@@ -13,7 +13,8 @@
   "credit": "Félix Vallotton. Salute first..., 1901, published 1902. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2011.481",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -53,7 +54,7 @@
   "crop": [
    253,
    0,
-   759
+   699
   ],
   "title": "The Progress of the Stars: Les Pêcheurs",
   "artist": "Henri Rivière, C. Marpon & Flammarion",
@@ -61,7 +62,8 @@
   "credit": "Henri Rivière, C. Marpon & Flammarion. The Progress of the Stars: Les Pêcheurs, 1890. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2003.395.n",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -147,9 +149,9 @@
   "src": "cma",
   "id": "83462",
   "crop": [
-   119,
-   0,
-   357
+   170,
+   103,
+   254
   ],
   "title": "Corn Fields",
   "artist": "Félix Vallotton",
@@ -157,15 +159,16 @@
   "credit": "Félix Vallotton. Corn Fields, 1900. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2020.115",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "52819",
   "crop": [
-   280,
-   0,
-   422
+   330,
+   99,
+   323
   ],
   "title": "Box Office",
   "artist": "Félix Edouard Vallotton",
@@ -173,15 +176,16 @@
   "credit": "Félix Edouard Vallotton. Box Office, 1893, published 1894. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/52819",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "211047",
   "crop": [
-   0,
-   196,
-   590
+   87,
+   240,
+   503
   ],
   "title": "Anemonies",
   "artist": "Theodore Roussel",
@@ -189,7 +193,8 @@
   "credit": "Theodore Roussel. Anemonies, 1897. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/211047",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -212,8 +217,8 @@
   "id": "211055",
   "crop": [
    196,
-   392,
-   590
+   422,
+   531
   ],
   "title": "A Window Seen Through a Window",
   "artist": "Theodore Roussel",
@@ -221,7 +226,8 @@
   "credit": "Theodore Roussel. A Window Seen Through a Window, 1897. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/211055",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -323,9 +329,9 @@
   "src": "cma",
   "id": "448810",
   "crop": [
-   0,
-   0,
-   705
+   46,
+   63,
+   642
   ],
   "title": "Title Page",
   "artist": "Maurice Denis, August Clot, Ambroise Vollard",
@@ -333,7 +339,8 @@
   "credit": "Maurice Denis, August Clot, Ambroise Vollard. Title Page, 1899. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2021.170.1",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -467,9 +474,9 @@
   "src": "aic",
   "id": "36825",
   "crop": [
-   0,
-   0,
-   843
+   24,
+   49,
+   794
   ],
   "title": "Project for a Cover of a Printed Portfolio",
   "artist": "Édouard Jean Vuillard",
@@ -477,7 +484,8 @@
   "credit": "Édouard Jean Vuillard. Project for a Cover of a Printed Portfolio, c. 1899. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/36825",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -522,14 +530,15 @@
   "credit": "Theodore Roussel. Untitled Drawing for Frame Cartouche (Salamander), 1899/1908. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/214315",
   "crop": [
-   444,
-   444,
-   444
+   528,
+   611,
+   277
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -629,14 +638,15 @@
   "credit": "Theodore Roussel. Chelsea Palaces (Color Version), 1890–97. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/211031",
   "crop": [
-   1236,
+   1359,
    824,
-   619
+   373
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -647,14 +657,15 @@
   "credit": "Félix Vallotton. Corn Fields, 1900. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2020.115",
   "crop": [
-   1130,
-   226,
-   678
+   1150,
+   265,
+   639
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -665,14 +676,15 @@
   "credit": "Henri Rivière, C. Marpon & Flammarion. The Progress of the Stars: Les Pêcheurs, 1890. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2003.395.n",
   "crop": [
-   429,
-   429,
-   1288
+   610,
+   698,
+   925
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -719,14 +731,15 @@
   "credit": "Theodore Roussel. A Window Seen Through a Window, 1897. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/211055",
   "crop": [
-   258,
-   387,
-   387
+   299,
+   408,
+   346
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -756,13 +769,14 @@
   "page": "https://clevelandart.org/art/1958.57",
   "crop": [
    0,
-   280,
-   841
+   394,
+   613
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -971,14 +985,15 @@
   "credit": "Theodore Roussel. The Sea at Bognor, 1895. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/214353",
   "crop": [
-   364,
-   364,
-   1094
+   487,
+   553,
+   848
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1042,14 +1057,15 @@
   "credit": "Maurice Denis, August Clot, Ambroise Vollard. Morning Bouquet, Tears, 1899. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2021.170.4",
   "crop": [
-   920,
-   230,
-   692
+   984,
+   357,
+   565
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1060,14 +1076,15 @@
   "credit": "Félix Vallotton. Salute first..., 1901, published 1902. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2011.481",
   "crop": [
-   0,
-   1308,
-   655
+   82,
+   1349,
+   573
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1078,14 +1095,15 @@
   "credit": "Theodore Roussel. Untitled Drawing for Frame Cartouche (Salamander), 1899/1908. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/214315",
   "crop": [
-   1924,
-   444,
-   444
+   1988,
+   572,
+   316
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1096,22 +1114,23 @@
   "credit": "Félix Edouard Vallotton. Box Office, 1893, published 1894. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/52819",
   "crop": [
-   420,
-   210,
-   632
+   468,
+   306,
+   536
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "52821",
   "crop": [
-   274,
+   304,
    137,
-   413
+   354
   ],
   "title": "The Accident",
   "artist": "Félix Edouard Vallotton",
@@ -1120,7 +1139,8 @@
   "page": "https://www.artic.edu/artworks/52821",
   "converter": "sandify_hi",
   "colours": 4,
-  "url": "https://www.artic.edu/iiif/2/ef41394c-83ea-3f16-2bb0-474745b9725f/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/ef41394c-83ea-3f16-2bb0-474745b9725f/full/843,/0/default.jpg",
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1149,14 +1169,15 @@
   "credit": "Theodore Roussel. Chelsea Palaces (Color Version), 1890–97. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/211031",
   "crop": [
+   526,
    376,
-   376,
-   1129
+   829
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1185,14 +1206,15 @@
   "credit": "Henri Rivière, C. Marpon & Flammarion. The Progress of the Stars: Les Pêcheurs, 1890. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2003.395.n",
   "crop": [
-   1272,
-   636,
-   956
+   1364,
+   821,
+   771
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1203,13 +1225,14 @@
   "credit": "Félix Vallotton. Corn Fields, 1900. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2020.115",
   "crop": [
-   678,
+   738,
    452,
-   678
+   557
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  }
 ]

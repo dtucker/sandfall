@@ -3,9 +3,9 @@
   "src": "aic",
   "id": "61674",
   "crop": [
-   162,
-   0,
-   486
+   299,
+   100,
+   349
   ],
   "title": "Square Shawl (Turnover)",
   "artist": "",
@@ -13,7 +13,8 @@
   "credit": "Unknown. Square Shawl (Turnover), 1830s. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/61674",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -35,9 +36,9 @@
   "src": "cma",
   "id": "107844",
   "crop": [
-   0,
-   0,
-   348
+   18,
+   20,
+   328
   ],
   "title": "Head Shawl (Phulkari)",
   "artist": "India, Punjab, 19th century",
@@ -45,15 +46,16 @@
   "credit": "India, Punjab, 19th century. Head Shawl (Phulkari), 1800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1925.475",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "156158",
   "crop": [
-   266,
+   309,
    133,
-   401
+   315
   ],
   "title": "Band",
   "artist": "Han-Chinese",
@@ -61,15 +63,16 @@
   "credit": "Han-Chinese. Band, Qing dynasty (1644–1911), 1875/1900. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/156158",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "810836",
   "crop": [
-   0,
-   0,
-   443
+   14,
+   28,
+   415
   ],
   "title": "Temple cloth celebrating Krishna (Picchavai) (border section)",
   "artist": "India, Rajasthan",
@@ -77,7 +80,8 @@
   "credit": "India, Rajasthan. Temple cloth celebrating Krishna (Picchavai) (border section), Late 18th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/810836",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -99,9 +103,9 @@
   "src": "met",
   "id": "237872",
   "crop": [
-   111,
-   0,
-   333
+   122,
+   21,
+   312
   ],
   "title": "Fragment of Indian chintz",
   "artist": "",
@@ -109,15 +113,16 @@
   "credit": "Unknown. Fragment of Indian chintz, 18th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/237872",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "78206",
   "crop": [
-   109,
-   0,
-   329
+   158,
+   72,
+   231
   ],
   "title": "Floral Decorated Textile",
   "artist": "India (Coromandel Coast)",
@@ -125,15 +130,16 @@
   "credit": "India (Coromandel Coast). Floral Decorated Textile, early 18th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/78206",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "13725",
   "crop": [
-   0,
-   0,
-   416
+   51,
+   102,
+   314
   ],
   "title": "Embroidered Picture",
   "artist": "Elizabeth Jefferis",
@@ -141,7 +147,8 @@
   "credit": "Elizabeth Jefferis. Embroidered Picture, 1777. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/13725",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -179,9 +186,9 @@
   "src": "met",
   "id": "75909",
   "crop": [
-   101,
+   104,
    303,
-   305
+   276
   ],
   "title": "Palampore",
   "artist": "India (Coromandel Coast), for the Sri Lankan market",
@@ -189,15 +196,16 @@
   "credit": "India (Coromandel Coast), for the Sri Lankan market. Palampore, first quarter of the 18th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/75909",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "447118",
   "crop": [
-   0,
-   0,
-   515
+   24,
+   34,
+   464
   ],
   "title": "Kalamkari Hanging with Figures in an Architectural Setting",
   "artist": "",
@@ -205,7 +213,8 @@
   "credit": "Unknown. Kalamkari Hanging with Figures in an Architectural Setting, ca. 1640–50. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/447118",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -243,9 +252,9 @@
   "src": "aic",
   "id": "16569",
   "crop": [
-   0,
-   0,
-   482
+   46,
+   42,
+   436
   ],
   "title": "The Flowering Cornucopia (La Corne Fleurie)",
   "artist": "J. P. Meillier et Cie.",
@@ -253,15 +262,16 @@
   "credit": "J. P. Meillier et Cie.. The Flowering Cornucopia (La Corne Fleurie), After 1789. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/16569",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "186829",
   "crop": [
-   0,
-   0,
-   510
+   51,
+   47,
+   459
   ],
   "title": "Length of Chintz",
   "artist": "",
@@ -269,7 +279,8 @@
   "credit": "Unknown. Length of Chintz, c. 1730/50. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/186829",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -291,9 +302,9 @@
   "src": "cma",
   "id": "114576",
   "crop": [
-   0,
-   0,
-   398
+   23,
+   22,
+   375
   ],
   "title": "Border Fragment of a Shawl",
   "artist": "Kashmir",
@@ -301,15 +312,16 @@
   "credit": "Kashmir. Border Fragment of a Shawl, early 1800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1934.199",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "107839",
   "crop": [
-   108,
-   0,
-   324
+   127,
+   24,
+   286
   ],
   "title": "Fragment of a Shawl",
   "artist": "India, Kashmir, 19th century",
@@ -317,7 +329,8 @@
   "credit": "India, Kashmir, 19th century. Fragment of a Shawl, 1800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1925.472.b",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -371,9 +384,9 @@
   "src": "met",
   "id": "445245",
   "crop": [
-   0,
-   0,
-   343
+   12,
+   24,
+   319
   ],
   "title": "Kalamkari",
   "artist": "",
@@ -381,7 +394,8 @@
   "credit": "Unknown. Kalamkari, 19th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/445245",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -435,9 +449,9 @@
   "src": "met",
   "id": "930371",
   "crop": [
-   0,
-   0,
-   418
+   22,
+   21,
+   396
   ],
   "title": "Quilted palampore for the Dutch market",
   "artist": "India, Coromandel Coast",
@@ -445,7 +459,8 @@
   "credit": "India, Coromandel Coast. Quilted palampore for the Dutch market, ca. 1720. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/930371",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -467,9 +482,9 @@
   "src": "aic",
   "id": "5529",
   "crop": [
-   0,
-   281,
-   843
+   70,
+   352,
+   702
   ],
   "title": "Cushion Cover",
   "artist": "",
@@ -477,15 +492,16 @@
   "credit": "Unknown. Cushion Cover, 1575‒1625. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/5529",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "74421",
   "crop": [
-   0,
-   0,
-   483
+   18,
+   37,
+   430
   ],
   "title": "Sarasa with Gilded Floral Pattern",
   "artist": "India for the Japanese market",
@@ -493,15 +509,16 @@
   "credit": "India for the Japanese market. Sarasa with Gilded Floral Pattern, first half of the 18th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/74421",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "134089",
   "crop": [
-   333,
-   0,
-   334
+   346,
+   25,
+   309
   ],
   "title": "Shawl",
   "artist": "India, Punjab, 19th century",
@@ -510,7 +527,8 @@
   "page": "https://clevelandart.org/art/1956.594",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1956.594/1956.594_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/1956.594/1956.594_web.jpg",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -521,14 +539,15 @@
   "credit": "Unknown. Square Shawl (Turnover), 1830s. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/61674",
   "crop": [
-   810,
-   270,
-   810
+   950,
+   355,
+   670
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -557,14 +576,15 @@
   "credit": "India, Punjab, 19th century. Head Shawl (Phulkari), 1800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1925.475",
   "crop": [
-   0,
-   486,
-   488
+   67,
+   520,
+   421
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -575,14 +595,15 @@
   "credit": "India, Rajasthan. Temple cloth celebrating Krishna (Picchavai) (border section), Late 18th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/810836",
   "crop": [
-   209,
-   0,
-   627
+   266,
+   115,
+   512
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -611,14 +632,15 @@
   "credit": "India, Kashmir, 19th century. Fragment of a Shawl, 1800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1925.472.b",
   "crop": [
-   193,
-   0,
-   580
+   226,
+   67,
+   513
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -629,14 +651,15 @@
   "credit": "Indonesia (Toraja, Sulawesi); European for the Indonesian market. Maa cloth, late 19th or early 20th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/651331",
   "crop": [
-   0,
-   632,
-   476
+   30,
+   647,
+   446
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -647,14 +670,15 @@
   "credit": "Unknown. Fragment of Indian chintz, 18th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/237872",
   "crop": [
-   0,
-   192,
-   578
+   61,
+   222,
+   517
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -754,14 +778,15 @@
   "credit": "Imperial Manufactory. Fragments of a Carpet, 1600–1650. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1928.205",
   "crop": [
-   0,
-   845,
-   508
+   61,
+   876,
+   447
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -790,14 +815,15 @@
   "credit": "India (Coromandel Coast). Floral Decorated Textile, early 18th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/78206",
   "crop": [
-   0,
-   760,
-   571
+   87,
+   793,
+   484
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -897,14 +923,15 @@
   "credit": "Unknown. Cushion Cover, 1575‒1625. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/5529",
   "crop": [
-   0,
-   785,
-   472
+   114,
+   842,
+   358
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -933,14 +960,15 @@
   "credit": "India for the Japanese market. Sarasa with Gilded Floral Pattern, first half of the 18th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/74421",
   "crop": [
-   805,
-   0,
-   483
+   838,
+   66,
+   417
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -987,13 +1015,14 @@
   "page": "https://www.artic.edu/artworks/186829",
   "crop": [
    1785,
-   765,
-   765
+   819,
+   657
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -1004,14 +1033,15 @@
   "credit": "Unknown. Kalamkari, 19th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/445245",
   "crop": [
-   0,
-   1140,
-   571
+   42,
+   1161,
+   529
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1022,14 +1052,15 @@
   "credit": "India, Punjab, 19th century. Shawl, 1800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1917.34",
   "crop": [
-   0,
-   880,
-   530
+   34,
+   897,
+   496
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1077,13 +1108,14 @@
   "page": "https://clevelandart.org/art/1925.475",
   "crop": [
    2106,
-   486,
-   488
+   506,
+   449
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1112,14 +1144,15 @@
   "credit": "India, Rajasthan. Temple cloth celebrating Krishna (Picchavai) (border section), Late 18th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/810836",
   "crop": [
-   1045,
-   0,
-   627
+   1102,
+   115,
+   512
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1130,14 +1163,15 @@
   "credit": "India, Kashmir, 19th century. Fragment of a Shawl, 1800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1925.472.b",
   "crop": [
-   0,
-   286,
-   430
+   61,
+   316,
+   369
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",

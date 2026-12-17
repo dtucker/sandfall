@@ -20,9 +20,9 @@
   "src": "met",
   "id": "452570",
   "crop": [
-   0,
-   133,
-   401
+   23,
+   144,
+   378
   ],
   "title": "Prayer Rug with Triple Arch Design",
   "artist": "",
@@ -30,15 +30,16 @@
   "credit": "Unknown. Prayer Rug with Triple Arch Design, 18th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/452570",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "447573",
   "crop": [
-   0,
-   117,
-   353
+   37,
+   136,
+   316
   ],
   "title": "Carpet with Quatrefoil Design",
   "artist": "",
@@ -47,7 +48,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/447573",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/SC44796.jpg"
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/SC44796.jpg",
+  "trimmed": true
  },
  {
   "src": "met",
@@ -85,9 +87,9 @@
   "src": "met",
   "id": "681762",
   "crop": [
-   115,
-   0,
-   346
+   134,
+   16,
+   308
   ],
   "title": "Half a Double Saddle Bag (Khorjin)",
   "artist": "",
@@ -95,7 +97,8 @@
   "credit": "Unknown. Half a Double Saddle Bag (Khorjin), ca. 1875. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/681762",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -117,9 +120,9 @@
   "src": "met",
   "id": "447503",
   "crop": [
-   226,
-   0,
-   340
+   244,
+   48,
+   292
   ],
   "title": "Yamut Main Carpet",
   "artist": "",
@@ -127,7 +130,8 @@
   "credit": "Unknown. Yamut Main Carpet, late 18th–early 19th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/447503",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -214,9 +218,9 @@
   "src": "aic",
   "id": "233221",
   "crop": [
-   216,
-   0,
-   324
+   236,
+   20,
+   285
   ],
   "title": "Kilim with Six Double-Niches",
   "artist": "",
@@ -224,15 +228,16 @@
   "credit": "Unknown. Kilim with Six Double-Niches, early 19th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/233221",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "446956",
   "crop": [
-   0,
+   37,
    234,
-   353
+   310
   ],
   "title": "Carpet",
   "artist": "",
@@ -241,7 +246,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/446956",
   "converter": "sandify_hi",
   "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/SC32765.jpg"
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/SC32765.jpg",
+  "trimmed": true
  },
  {
   "src": "met",
@@ -279,9 +285,9 @@
   "src": "met",
   "id": "787736",
   "crop": [
-   114,
-   0,
-   342
+   126,
+   25,
+   317
   ],
   "title": "Kirghiz Bag Face",
   "artist": "",
@@ -289,15 +295,16 @@
   "credit": "Unknown. Kirghiz Bag Face, late 19th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/787736",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "681739",
   "crop": [
-   0,
-   0,
-   338
+   29,
+   19,
+   308
   ],
   "title": "Double Saddle Bag (Khorjin)",
   "artist": "",
@@ -305,15 +312,16 @@
   "credit": "Unknown. Double Saddle Bag (Khorjin), ca. 1900. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/681739",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "15768",
   "crop": [
-   196,
-   0,
-   590
+   221,
+   68,
+   522
   ],
   "title": "Mihrab or Jai-namaz Suzani",
   "artist": "",
@@ -321,7 +329,8 @@
   "credit": "Unknown. Mihrab or Jai-namaz Suzani, 18th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/15768",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -359,9 +368,9 @@
   "src": "aic",
   "id": "26006",
   "crop": [
-   0,
-   588,
-   590
+   44,
+   610,
+   546
   ],
   "title": "Table Carpet with Garlands of Flowers and Rinceaux",
   "artist": "Manufacture de Aubusson",
@@ -369,7 +378,8 @@
   "credit": "Manufacture de Aubusson. Table Carpet with Garlands of Flowers and Rinceaux, 1650/75. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/26006",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -439,9 +449,9 @@
   "src": "aic",
   "id": "226150",
   "crop": [
-   0,
-   0,
-   590
+   56,
+   42,
+   534
   ],
   "title": "Sewan Kazak Rug",
   "artist": "",
@@ -449,15 +459,16 @@
   "credit": "Unknown. Sewan Kazak Rug, c. 1875. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/226150",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "447581",
   "crop": [
-   0,
-   204,
-   306
+   31,
+   220,
+   275
   ],
   "title": "Carpet with Pseudo-Kufic Inscriptions",
   "artist": "",
@@ -465,7 +476,8 @@
   "credit": "Unknown. Carpet with Pseudo-Kufic Inscriptions, probably 17th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/447581",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -503,9 +515,9 @@
   "src": "aic",
   "id": "21019",
   "crop": [
-   224,
-   0,
-   336
+   238,
+   28,
+   308
   ],
   "title": "Portion of a Carpet",
   "artist": "",
@@ -513,7 +525,8 @@
   "credit": "Unknown. Portion of a Carpet, 1575‒1625. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/21019",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -551,9 +564,9 @@
   "src": "aic",
   "id": "155968",
   "crop": [
-   0,
-   392,
-   590
+   44,
+   414,
+   546
   ],
   "title": "\"Germantown Eye-Dazzler\" Rug",
   "artist": "Navajo (Diné)",
@@ -562,7 +575,8 @@
   "page": "https://www.artic.edu/artworks/155968",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/3f96e27c-a75d-af79-1615-252dee332787/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/3f96e27c-a75d-af79-1615-252dee332787/full/843,/0/default.jpg",
+  "trimmed": true
  },
  {
   "src": "met",
@@ -584,9 +598,9 @@
   "src": "met",
   "id": "681655",
   "crop": [
-   130,
-   0,
-   390
+   140,
+   21,
+   369
   ],
   "title": "Face of Half a Double Saddle Bag (Khorjin)",
   "artist": "",
@@ -594,7 +608,8 @@
   "credit": "Unknown. Face of Half a Double Saddle Bag (Khorjin), mid-19th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/681655",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -616,9 +631,9 @@
   "src": "aic",
   "id": "73197",
   "crop": [
-   0,
-   0,
-   843
+   40,
+   57,
+   755
   ],
   "title": "Incomplete Carpet",
   "artist": "",
@@ -626,7 +641,8 @@
   "credit": "Unknown. Incomplete Carpet, Qing dynasty (1644–1911), 1730s. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/73197",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -712,9 +728,9 @@
   "src": "aic",
   "id": "150613",
   "crop": [
-   196,
-   0,
-   590
+   233,
+   117,
+   356
   ],
   "title": "Carpet Fragment",
   "artist": "",
@@ -722,7 +738,8 @@
   "credit": "Unknown. Carpet Fragment, 1870s. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/150613",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -864,14 +881,15 @@
   "credit": "Unknown. Prayer Rug with Triple Arch Design, 18th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/452570",
   "crop": [
-   0,
-   609,
-   609
+   58,
+   638,
+   551
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -882,22 +900,23 @@
   "credit": "Unknown. Carpet with Double-Ended Triple Niche, 18th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/447523",
   "crop": [
-   0,
-   1075,
-   647
+   47,
+   1174,
+   448
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "103056",
   "crop": [
-   0,
-   101,
-   303
+   19,
+   110,
+   284
   ],
   "title": "Rug",
   "artist": "",
@@ -906,7 +925,8 @@
   "page": "https://www.artic.edu/artworks/103056",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/c0cb992f-4846-b774-7eda-0919f4c9c46e/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/c0cb992f-4846-b774-7eda-0919f4c9c46e/full/843,/0/default.jpg",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1025,14 +1045,15 @@
   "credit": "Unknown. Half a Double Saddle Bag (Khorjin), ca. 1875. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/681762",
   "crop": [
-   1020,
-   0,
-   510
+   1062,
+   83,
+   427
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1114,22 +1135,23 @@
   "credit": "Manufacture de Aubusson. Table Carpet with Garlands of Flowers and Rinceaux, 1650/75. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/26006",
   "crop": [
-   0,
-   832,
-   626
+   82,
+   873,
+   544
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "446957",
   "crop": [
-   0,
-   108,
-   326
+   26,
+   121,
+   300
   ],
   "title": "Carpet",
   "artist": "",
@@ -1138,7 +1160,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/446957",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-17.120.137.JPG"
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-17.120.137.JPG",
+  "trimmed": true
  },
  {
   "src": "met",

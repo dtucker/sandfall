@@ -625,14 +625,15 @@
   "credit": "Cosimo Tura, Rubinetto de Francia. Altar Frontal with the Lamentation, c. 1474. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1950.145",
   "crop": [
-   1540,
-   0,
-   463
+   1554,
+   29,
+   434
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -679,14 +680,15 @@
   "credit": "Unknown. Altar Frontal, c. 1450. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/195732",
   "crop": [
-   0,
-   438,
-   438
+   32,
+   454,
+   406
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1000,14 +1002,15 @@
   "credit": "Unknown. Table Carpet (Depicting Scenes from the Life of Christ), 1600/50. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/94608",
   "crop": [
-   0,
-   546,
-   546
+   29,
+   560,
+   517
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1216,14 +1219,15 @@
   "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/466178",
   "crop": [
-   1578,
-   0,
-   789
+   1599,
+   42,
+   747
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",

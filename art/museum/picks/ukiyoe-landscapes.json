@@ -116,9 +116,9 @@
   "src": "aic",
   "id": "81290",
   "crop": [
+   179,
    144,
-   144,
-   432
+   362
   ],
   "title": "Fleeing from the Samurai",
   "artist": "Keisai Eisen",
@@ -126,7 +126,8 @@
   "credit": "Keisai Eisen. Fleeing from the Samurai, 19th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/81290",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -180,9 +181,9 @@
   "src": "met",
   "id": "36548",
   "crop": [
-   128,
-   0,
-   385
+   140,
+   23,
+   362
   ],
   "title": "Kanagawa",
   "artist": "Utagawa Hiroshige",
@@ -190,7 +191,8 @@
   "credit": "Utagawa Hiroshige. Kanagawa, ca. 1838. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36548",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -212,9 +214,9 @@
   "src": "met",
   "id": "45026",
   "crop": [
-   234,
-   0,
-   351
+   239,
+   24,
+   327
   ],
   "title": "Ancient View of Yatsuhashi in Mikawa Province (Mikawa no Yatsuhashi no kozu), from the series Remarkable Views of Bridges in Various Provinces (Shokoku meikyō kiran)",
   "artist": "Katsushika Hokusai",
@@ -223,7 +225,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/45026",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP141235.jpg"
+  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP141235.jpg",
+  "trimmed": true
  },
  {
   "src": "met",
@@ -245,9 +248,9 @@
   "src": "met",
   "id": "53192",
   "crop": [
+   13,
    0,
-   0,
-   406
+   380
   ],
   "title": "The Suspension Bridge on the Border of Hida and Etchū Provinces (Hietsu no sakai tsuribashi), from the series Remarkable Views of Bridges in Various Provinces (Shokoku meikyō kiran)",
   "artist": "Katsushika Hokusai",
@@ -255,7 +258,8 @@
   "credit": "Katsushika Hokusai. The Suspension Bridge on the Border of Hida and Etchū Provinces (Hietsu no sakai tsuribashi), from the series Remarkable Views of Bridges in Various Provinces (Shokoku meikyō kiran), ca. 1830. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/53192",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -325,9 +329,9 @@
   "src": "met",
   "id": "36516",
   "crop": [
-   116,
-   0,
-   348
+   136,
+   40,
+   308
   ],
   "title": "Yase no Sato",
   "artist": "Utagawa Hiroshige",
@@ -335,15 +339,16 @@
   "credit": "Utagawa Hiroshige. Yase no Sato, ca. 1834. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36516",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "36539",
   "crop": [
    0,
-   0,
-   420
+   11,
+   398
   ],
   "title": "Pilgrimage to the Torinomachi Festival across the Ricefields of Asakusa (Asakusa tanbo Torinomachi mōde), from the series One Hundred Famous  Views of Edo (Meisho Edo hyakkei)",
   "artist": "Utagawa Hiroshige",
@@ -351,7 +356,8 @@
   "credit": "Utagawa Hiroshige. Pilgrimage to the Torinomachi Festival across the Ricefields of Asakusa (Asakusa tanbo Torinomachi mōde), from the series One Hundred Famous  Views of Edo (Meisho Edo hyakkei), 1857 (Ansei 4), 11th month. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36539",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -373,9 +379,9 @@
   "src": "met",
   "id": "37362",
   "crop": [
-   214,
-   107,
-   321
+   248,
+   176,
+   252
   ],
   "title": "Viewing the Sunset over Ryōgoku Bridge from the Onmaya Embankment (Onmayagashi yori Ryōgokubashi sekiyō o miru), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
   "artist": "Katsushika Hokusai",
@@ -383,7 +389,8 @@
   "credit": "Katsushika Hokusai. Viewing the Sunset over Ryōgoku Bridge from the Onmaya Embankment (Onmayagashi yori Ryōgokubashi sekiyō o miru), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei), ca. 1830–31. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/37362",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -405,9 +412,9 @@
   "src": "met",
   "id": "39655",
   "crop": [
-   234,
-   0,
-   351
+   250,
+   33,
+   318
   ],
   "title": "Noboto Bay (Noboto no ura), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
   "artist": "Katsushika Hokusai",
@@ -415,7 +422,8 @@
   "credit": "Katsushika Hokusai. Noboto Bay (Noboto no ura), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei), ca. 1830–32. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/39655",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -501,9 +509,9 @@
   "src": "aic",
   "id": "86982",
   "crop": [
-   133,
-   0,
-   401
+   144,
+   21,
+   380
   ],
   "title": "Nakahara in Sagami Province (Soshu Nakahara), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\"",
   "artist": "Katsushika Hokusai",
@@ -511,7 +519,8 @@
   "credit": "Katsushika Hokusai. Nakahara in Sagami Province (Soshu Nakahara), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\", c. 1830/33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/86982",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -597,9 +606,9 @@
   "src": "met",
   "id": "45029",
   "crop": [
-   0,
-   139,
-   419
+   25,
+   152,
+   394
   ],
   "title": "View of Saruhashi (Monkey Bridge)",
   "artist": "Katsushika Hokusai",
@@ -607,15 +616,16 @@
   "credit": "Katsushika Hokusai. View of Saruhashi (Monkey Bridge), ca. 1816–20. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/45029",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "36517",
   "crop": [
-   0,
-   0,
-   404
+   42,
+   30,
+   345
   ],
   "title": "Yodogawa",
   "artist": "Utagawa Hiroshige",
@@ -623,7 +633,8 @@
   "credit": "Utagawa Hiroshige. Yodogawa, ca. 1834. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36517",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -677,9 +688,9 @@
   "src": "met",
   "id": "36520",
   "crop": [
-   0,
-   0,
-   338
+   28,
+   29,
+   309
   ],
   "title": "Morning Mist at Mishima",
   "artist": "Utagawa Hiroshige",
@@ -687,7 +698,8 @@
   "credit": "Utagawa Hiroshige. Morning Mist at Mishima, ca. 1833. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36520",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -741,9 +753,9 @@
   "src": "met",
   "id": "36497",
   "crop": [
-   0,
-   0,
-   357
+   16,
+   19,
+   338
   ],
   "title": "Tama River in Musashi Province (Bushū Tamagawa), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
   "artist": "Katsushika Hokusai",
@@ -751,7 +763,8 @@
   "credit": "Katsushika Hokusai. Tama River in Musashi Province (Bushū Tamagawa), from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei), ca. 1830–32. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36497",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -790,9 +803,9 @@
   "src": "aic",
   "id": "13274",
   "crop": [
-   0,
-   134,
-   403
+   36,
+   206,
+   331
   ],
   "title": "Senju Musashi Province (Bushu Senju), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\"",
   "artist": "Katsushika Hokusai",
@@ -800,7 +813,8 @@
   "credit": "Katsushika Hokusai. Senju Musashi Province (Bushu Senju), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\", c. 1830/33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/13274",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -838,9 +852,9 @@
   "src": "aic",
   "id": "18264",
   "crop": [
-   130,
-   130,
-   392
+   144,
+   157,
+   365
   ],
   "title": "Arai: View of Ferryboats (Arai, watashibune no zu), from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi no uchi),\" also known as the Hoeido Tokaido",
   "artist": "Utagawa Hiroshige",
@@ -848,7 +862,8 @@
   "credit": "Utagawa Hiroshige. Arai: View of Ferryboats (Arai, watashibune no zu), from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi no uchi),\" also known as the Hoeido Tokaido, c. 1833/34. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/18264",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -918,9 +933,9 @@
   "src": "met",
   "id": "36925",
   "crop": [
-   0,
-   0,
-   399
+   12,
+   23,
+   376
   ],
   "title": "View of the Kanagawa station at sunset",
   "artist": "Utagawa Hiroshige",
@@ -928,7 +943,8 @@
   "credit": "Utagawa Hiroshige. View of the Kanagawa station at sunset, ca. 1833–34. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36925",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -966,9 +982,9 @@
   "src": "met",
   "id": "36926",
   "crop": [
-   0,
-   0,
-   408
+   13,
+   26,
+   382
   ],
   "title": "Hodogaya Station and Shinkame Bridge",
   "artist": "Utagawa Hiroshige",
@@ -976,15 +992,16 @@
   "credit": "Utagawa Hiroshige. Hodogaya Station and Shinkame Bridge, ca. 1834. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/36926",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "24732",
   "crop": [
-   135,
-   0,
-   406
+   154,
+   39,
+   367
   ],
   "title": "Yoshida on the Tokaido (Tokaido Yoshida), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\"",
   "artist": "Katsushika Hokusai",
@@ -992,7 +1009,8 @@
   "credit": "Katsushika Hokusai. Yoshida on the Tokaido (Tokaido Yoshida), from the series \"Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)\", 1830/33. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/24732",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1030,9 +1048,9 @@
   "src": "aic",
   "id": "18292",
   "crop": [
-   181,
-   0,
-   545
+   216,
+   45,
+   474
   ],
   "title": "Okitsu: Kiyomigaseki and Seiken Temple (Kiyomigaseki, Seikenji)—No. 18, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Reisho Tokaido",
   "artist": "Utagawa Hiroshige",
@@ -1040,7 +1058,8 @@
   "credit": "Utagawa Hiroshige. Okitsu: Kiyomigaseki and Seiken Temple (Kiyomigaseki, Seikenji)—No. 18, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Reisho Tokaido, c. 1847/52. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/18292",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1094,9 +1113,9 @@
   "src": "aic",
   "id": "18327",
   "crop": [
-   0,
-   0,
-   562
+   40,
+   35,
+   506
   ],
   "title": "Miya: Shichiri Ferry Crossing, Gate to the Atsuta Shrine, and Nezame Village (Miya, Shichiri no watashi, Atsuta no torii, Nezame no sato)—No. 42, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Reisho Tokaido",
   "artist": "Utagawa Hiroshige",
@@ -1104,7 +1123,8 @@
   "credit": "Utagawa Hiroshige. Miya: Shichiri Ferry Crossing, Gate to the Atsuta Shrine, and Nezame Village (Miya, Shichiri no watashi, Atsuta no torii, Nezame no sato)—No. 42, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Reisho Tokaido, c. 1847/52. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/18327",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",

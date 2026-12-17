@@ -3,9 +3,9 @@
   "src": "cma",
   "id": "103613",
   "crop": [
-   271,
-   0,
-   815
+   344,
+   77,
+   670
   ],
   "title": "Wearing Blanket",
   "artist": "Native North American, Southwest, Navajo (Diné), woman artist",
@@ -13,15 +13,16 @@
   "credit": "Native North American, Southwest, Navajo (Diné), woman artist. Wearing Blanket, c. 1875–80. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1921.560",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "19377",
   "crop": [
-   0,
-   0,
-   562
+   44,
+   32,
+   503
   ],
   "title": "Quilt, Four Eagles pattern",
   "artist": "American",
@@ -29,7 +30,8 @@
   "credit": "American. Quilt, Four Eagles pattern, ca. 1880. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/19377",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -67,9 +69,9 @@
   "src": "aic",
   "id": "239776",
   "crop": [
-   174,
-   0,
-   524
+   198,
+   47,
+   477
   ],
   "title": "Parlor Throw",
   "artist": "",
@@ -77,15 +79,16 @@
   "credit": "Unknown. Parlor Throw, c. 1890. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/239776",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "210025",
   "crop": [
-   0,
-   0,
-   843
+   62,
+   68,
+   746
   ],
   "title": "Sarape with Terraced Zigzag Design",
   "artist": "Navajo (Diné)",
@@ -93,7 +96,8 @@
   "credit": "Navajo (Diné). Sarape with Terraced Zigzag Design, 1865–85. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/210025",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -115,9 +119,9 @@
   "src": "aic",
   "id": "122875",
   "crop": [
-   0,
-   178,
-   534
+   28,
+   192,
+   506
   ],
   "title": "Men's Wearing Blanket (Third Phase Chief Style)",
   "artist": "Navajo (Diné)",
@@ -125,15 +129,16 @@
   "credit": "Navajo (Diné). Men's Wearing Blanket (Third Phase Chief Style), c. 1870–1880. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/122875",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "210028",
   "crop": [
-   0,
-   179,
-   538
+   43,
+   200,
+   495
   ],
   "title": "Chief Blanket (Third Phase)",
   "artist": "Navajo (Diné)",
@@ -141,7 +146,8 @@
   "credit": "Navajo (Diné). Chief Blanket (Third Phase), c. 1880. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/210028",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -227,9 +233,9 @@
   "src": "cma",
   "id": "103607",
   "crop": [
-   0,
-   302,
-   453
+   38,
+   321,
+   415
   ],
   "title": "Banded Wearing Blanket (Diyugi)",
   "artist": "Native North American, Southwest, Navajo (Diné) or Zuni",
@@ -237,7 +243,8 @@
   "credit": "Native North American, Southwest, Navajo (Diné) or Zuni. Banded Wearing Blanket (Diyugi), c. 1880–90. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1921.555",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -275,9 +282,9 @@
   "src": "aic",
   "id": "71733",
   "crop": [
-   0,
-   0,
-   818
+   75,
+   52,
+   715
   ],
   "title": "Crib Quilt",
   "artist": "",
@@ -285,15 +292,16 @@
   "credit": "Unknown. Crib Quilt, 1875-1900. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/71733",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "93957",
   "crop": [
-   0,
-   0,
-   809
+   64,
+   43,
+   728
   ],
   "title": "Philadelphia Centennial Exhibition Quilt",
   "artist": "",
@@ -301,7 +309,8 @@
   "credit": "Unknown. Philadelphia Centennial Exhibition Quilt, 1876/1900. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/93957",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -324,8 +333,8 @@
   "id": "58486",
   "crop": [
    525,
-   105,
-   315
+   128,
+   270
   ],
   "title": "Ikat-dyed Blanket",
   "artist": "Iban",
@@ -333,7 +342,8 @@
   "credit": "Iban. Ikat-dyed Blanket, 1875/1900. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/58486",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -419,9 +429,9 @@
   "src": "cma",
   "id": "117345",
   "crop": [
-   0,
-   205,
-   617
+   52,
+   231,
+   565
   ],
   "title": "Banded Rug",
   "artist": "Native North American, Southwest, Navajo (Diné)",
@@ -429,7 +439,8 @@
   "credit": "Native North American, Southwest, Navajo (Diné). Banded Rug, c. 1890–1900. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1937.901",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -467,9 +478,9 @@
   "src": "met",
   "id": "823658",
   "crop": [
-   222,
-   0,
-   334
+   236,
+   28,
+   306
   ],
   "title": "Serape",
   "artist": "Unidentified",
@@ -477,15 +488,16 @@
   "credit": "Unidentified. Serape, ca. 1865. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/823658",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "71724",
   "crop": [
-   0,
-   0,
-   758
+   67,
+   44,
+   671
   ],
   "title": "Table Cover or Quilt Top",
   "artist": "",
@@ -493,7 +505,8 @@
   "credit": "Unknown. Table Cover or Quilt Top, 1875/1900. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/71724",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -516,8 +529,8 @@
   "id": "117347",
   "crop": [
    298,
-   149,
-   449
+   170,
+   406
   ],
   "title": "Fourth-Phase Chief Blanket Style Rug",
   "artist": "Native North American, Southwest, Navajo (Diné)",
@@ -525,7 +538,8 @@
   "credit": "Native North American, Southwest, Navajo (Diné). Fourth-Phase Chief Blanket Style Rug, c. 1900. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1937.903",
   "converter": "sandify_hi",
-  "colours": 3
+  "colours": 3,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -584,14 +598,15 @@
   "credit": "Native North American, Southwest, Navajo (Diné), woman artist. Wearing Blanket, c. 1875–80. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1921.560",
   "crop": [
-   1384,
-   0,
-   1039
+   1452,
+   136,
+   903
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -638,14 +653,15 @@
   "credit": "American. Quilt, Four Eagles pattern, ca. 1880. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/19377",
   "crop": [
-   1006,
-   0,
-   1510
+   1045,
+   134,
+   1376
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -656,14 +672,15 @@
   "credit": "Navajo (Diné). Sarape with Terraced Zigzag Design, 1865–85. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/210025",
   "crop": [
-   0,
-   516,
-   387
+   51,
+   542,
+   336
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -836,14 +853,15 @@
   "credit": "Unknown. Aunt Hannah's quilting party, 1896. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/183317",
   "crop": [
-   1638,
+   1662,
    819,
-   820
+   773
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -963,13 +981,14 @@
   "page": "https://www.artic.edu/artworks/58486",
   "crop": [
    1908,
-   636,
-   638
+   683,
+   544
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1034,14 +1053,15 @@
   "credit": "Ella Maria Deacon. Friendship Quilt, 1842. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/54071",
   "crop": [
-   0,
-   1152,
-   866
+   55,
+   1180,
+   811
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1052,14 +1072,15 @@
   "credit": "Native North American, Southwest, Navajo (Diné). Banded Rug, c. 1890–1900. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1937.901",
   "crop": [
-   969,
-   0,
-   971
+   1020,
+   102,
+   869
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1070,14 +1091,15 @@
   "credit": "Unknown. Crib Quilt, 1875-1900. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/71733",
   "crop": [
-   0,
-   0,
-   507
+   51,
+   51,
+   456
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1177,14 +1199,15 @@
   "credit": "British, probably. Wholecloth quilt, ca. 1790. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/13859",
   "crop": [
-   900,
+   924,
    1260,
-   542
+   494
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 3,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",

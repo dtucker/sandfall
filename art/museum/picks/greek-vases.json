@@ -4,8 +4,8 @@
   "id": "254859",
   "crop": [
    111,
-   222,
-   333
+   248,
+   282
   ],
   "title": "Terracotta amphora (jar)",
   "artist": "Orvieto Painter",
@@ -13,7 +13,8 @@
   "credit": "Orvieto Painter. Terracotta amphora (jar), ca. 540 BCE. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/254859",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -35,9 +36,9 @@
   "src": "met",
   "id": "247956",
   "crop": [
-   139,
-   0,
-   417
+   181,
+   111,
+   306
   ],
   "title": "Terracotta column-krater (bowl for mixing wine and water)",
   "artist": "Lykomedes Painter",
@@ -45,15 +46,16 @@
   "credit": "Lykomedes Painter. Terracotta column-krater (bowl for mixing wine and water), ca. 520–510 BCE. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/247956",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "255528",
   "crop": [
    111,
-   222,
-   333
+   258,
+   260
   ],
   "title": "Terracotta neck-amphora (jar)",
   "artist": "Greek, Attic",
@@ -61,15 +63,16 @@
   "credit": "Greek, Attic. Terracotta neck-amphora (jar), ca. 520 BCE. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/255528",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "109291",
   "crop": [
-   0,
-   260,
-   391
+   64,
+   292,
+   327
   ],
   "title": "Black-Figure Amphora (Type B; Storage Vessel): Battling Warriors (A); Dionysos and Satyrs (B)",
   "artist": "The Bateman Group, Lysippides Painter",
@@ -77,7 +80,8 @@
   "credit": "The Bateman Group, Lysippides Painter. Black-Figure Amphora (Type B; Storage Vessel): Battling Warriors (A); Dionysos and Satyrs (B), c. 530–520 BCE. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1927.433",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -100,8 +104,8 @@
   "id": "95292",
   "crop": [
    143,
-   286,
-   431
+   311,
+   381
   ],
   "title": "Black-Figure Oinochoe (Wine Jug): Boxers",
   "artist": "Class of London B 524",
@@ -109,15 +113,16 @@
   "credit": "Class of London B 524. Black-Figure Oinochoe (Wine Jug): Boxers, c. 550–540 BCE. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1916.1062",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "248902",
   "crop": [
    113,
-   113,
-   340
+   134,
+   297
   ],
   "title": "Terracotta Panathenaic prize amphora",
   "artist": "Euphiletos Painter",
@@ -125,15 +130,16 @@
   "credit": "Euphiletos Painter. Terracotta Panathenaic prize amphora, ca. 530 BCE. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/248902",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "155057",
   "crop": [
-   160,
-   160,
-   482
+   189,
+   218,
+   424
   ],
   "title": "Red-Figure Bell-Krater (Mixing Vessel): Bust of Dionysos and Comic Actors (A); Dionysos, Satyr, Maenad (B)",
   "artist": "Choregos Painter",
@@ -141,7 +147,8 @@
   "credit": "Choregos Painter. Red-Figure Bell-Krater (Mixing Vessel): Bust of Dionysos and Comic Actors (A); Dionysos, Satyr, Maenad (B), c. 390–380 BCE. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1989.73",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -164,8 +171,8 @@
   "id": "158",
   "crop": [
    196,
-   196,
-   590
+   242,
+   497
   ],
   "title": "Pelike (Storage Jar)",
   "artist": "Ancient Greek",
@@ -173,7 +180,8 @@
   "credit": "Ancient Greek. Pelike (Storage Jar), about 510-500 BCE. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/158",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -228,8 +236,8 @@
   "id": "106464",
   "crop": [
    169,
-   169,
-   508
+   202,
+   473
   ],
   "title": "Red-Figure Column Krater (Mixing Vessel): Satyrs Pursuing Maenads",
   "artist": "Naples Painter",
@@ -237,7 +245,8 @@
   "credit": "Naples Painter. Red-Figure Column Krater (Mixing Vessel): Satyrs Pursuing Maenads, 440–430 BCE. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1924.533",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -259,9 +268,9 @@
   "src": "met",
   "id": "255720",
   "crop": [
-   0,
-   125,
-   375
+   47,
+   148,
+   328
   ],
   "title": "Terracotta plate",
   "artist": "Epiktetos",
@@ -269,7 +278,8 @@
   "credit": "Epiktetos. Terracotta plate, ca. 520–510 BCE. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/255720",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -308,8 +318,8 @@
   "id": "111499",
   "crop": [
    143,
-   286,
-   429
+   326,
+   348
   ],
   "title": "Black-Figure Trefoil Oinochoe (Wine Jug): Europa on Bull",
   "artist": "Class of Vatican 440",
@@ -317,7 +327,8 @@
   "credit": "Class of Vatican 440. Black-Figure Trefoil Oinochoe (Wine Jug): Europa on Bull, c. 530 BCE. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1929.978",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -340,8 +351,8 @@
   "id": "52198",
   "crop": [
    196,
-   196,
-   590
+   213,
+   556
   ],
   "title": "Belly-Amphora (Storage Jar)",
   "artist": "Painter of Tarquinia RC 3984",
@@ -349,7 +360,8 @@
   "credit": "Painter of Tarquinia RC 3984. Belly-Amphora (Storage Jar), 550-540 BCE. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/52198",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -372,8 +384,8 @@
   "id": "251211",
   "crop": [
    116,
-   232,
-   349
+   256,
+   278
   ],
   "title": "Terracotta squat lekythos (oil flask)",
   "artist": "Greek, Attic",
@@ -381,7 +393,8 @@
   "credit": "Greek, Attic. Terracotta squat lekythos (oil flask), ca. 430–420 BCE. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/251211",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -404,8 +417,8 @@
   "id": "254967",
   "crop": [
    118,
-   118,
-   356
+   144,
+   305
   ],
   "title": "Terracotta pelike (jar)",
   "artist": "Greek, Corinthian",
@@ -413,7 +426,8 @@
   "credit": "Greek, Corinthian. Terracotta pelike (jar), late 5th century BCE. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/254967",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -712,14 +726,15 @@
   "credit": "Class of London B 524. Black-Figure Oinochoe (Wine Jug): Boxers, c. 550–540 BCE. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1916.1062",
   "crop": [
-   201,
-   1005,
-   605
+   236,
+   1022,
+   570
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -730,14 +745,15 @@
   "credit": "Greek, Corinthian. Terracotta pelike (jar), late 5th century BCE. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/254967",
   "crop": [
-   480,
+   542,
    1200,
-   720
+   596
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -780,8 +796,8 @@
   "id": "254360",
   "crop": [
    109,
-   218,
-   327
+   243,
+   277
   ],
   "title": "Terracotta neck-amphora (jar)",
   "artist": "Kleophrades Painter",
@@ -790,7 +806,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/254360",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP-19168-001.jpg"
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP-19168-001.jpg",
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -855,14 +872,15 @@
   "credit": "Greek, Boiotian. Black-Figure Kantharos (Drinking Cup): Lizards Flanking Tree (A); Ducks (B), c. 500 BCE. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1985.175",
   "crop": [
-   550,
-   275,
-   826
+   587,
+   349,
+   752
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1053,14 +1071,15 @@
   "credit": "Greek, Attic. Black-Figure Neck-Amphora (Storage Vessel): Departing Warriors (A); Dionysos and Satyrs (B), c. 520–510 BCE. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1926.241",
   "crop": [
-   220,
-   1100,
-   660
+   351,
+   1166,
+   529
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1107,14 +1126,15 @@
   "credit": "Choregos Painter. Red-Figure Bell-Krater (Mixing Vessel): Bust of Dionysos and Comic Actors (A); Dionysos, Satyr, Maenad (B), c. 390–380 BCE. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1989.73",
   "crop": [
-   614,
-   614,
-   923
+   715,
+   816,
+   721
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1125,14 +1145,15 @@
   "credit": "Ancient Greek. Bell Krater (Mixing Bowl), about 450 BCE. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/84551",
   "crop": [
-   705,
-   235,
-   707
+   794,
+   412,
+   530
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1161,14 +1182,15 @@
   "credit": "Ancient Greek. Pelike (Storage Jar), about 510-500 BCE. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/158",
   "crop": [
-   235,
-   1175,
-   707
+   427,
+   1271,
+   515
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -1215,13 +1237,14 @@
   "credit": "Class of Vatican 440. Black-Figure Trefoil Oinochoe (Wine Jug): Europa on Bull, c. 530 BCE. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1929.978",
   "crop": [
-   202,
-   1212,
-   606
+   341,
+   1282,
+   467
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  }
 ]

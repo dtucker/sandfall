@@ -83,9 +83,9 @@
   "src": "cma",
   "id": "100054",
   "crop": [
-   0,
-   400,
-   300
+   19,
+   410,
+   281
   ],
   "title": "Panel",
   "artist": "France",
@@ -93,15 +93,16 @@
   "credit": "France. Panel, c.1200–1225. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1919.592.1",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "131372",
   "crop": [
-   0,
-   338,
-   508
+   32,
+   354,
+   476
   ],
   "title": "The Arms of Heinrich Bodmer of Baden",
   "artist": "Switzerland, Baden, 16th century",
@@ -109,15 +110,16 @@
   "credit": "Switzerland, Baden, 16th century. The Arms of Heinrich Bodmer of Baden, c. 1530. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1954.150",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "143744",
   "crop": [
-   0,
-   276,
-   415
+   26,
+   289,
+   389
   ],
   "title": "The Judgment of Solomon",
   "artist": "Dirk Vellert",
@@ -125,7 +127,8 @@
   "credit": "Dirk Vellert. The Judgment of Solomon, c. 1530. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1968.188.1",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -164,9 +167,9 @@
   "src": "cma",
   "id": "130548",
   "crop": [
-   0,
-   320,
-   482
+   48,
+   344,
+   434
   ],
   "title": "Arms of Ueberlingen",
   "artist": "Switzerland",
@@ -174,15 +177,16 @@
   "credit": "Switzerland. Arms of Ueberlingen, 1559. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1953.283",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "682090",
   "crop": [
-   0,
-   420,
-   422
+   27,
+   434,
+   395
   ],
   "title": "The Adoration of the Magi from the Parish Church of Maria am Waasen in Leoben",
   "artist": "Austria, Styria, 15th century",
@@ -190,7 +194,8 @@
   "credit": "Austria, Styria, 15th century. The Adoration of the Magi from the Parish Church of Maria am Waasen in Leoben, c. 1410–20. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2024.171.2",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -260,9 +265,9 @@
   "src": "cma",
   "id": "131810",
   "crop": [
-   152,
-   0,
-   456
+   169,
+   34,
+   422
   ],
   "title": "Arms of the Cistercian Order",
   "artist": "Switzerland, Fribourg, 16th century",
@@ -270,7 +275,8 @@
   "credit": "Switzerland, Fribourg, 16th century. Arms of the Cistercian Order, 1547. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1954.384",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -324,9 +330,9 @@
   "src": "cma",
   "id": "102417",
   "crop": [
-   0,
-   444,
-   333
+   63,
+   476,
+   270
   ],
   "title": "Saint Catherine with a Kneeling Male Donor",
   "artist": "France, Poitou, Melle, 15th century",
@@ -334,7 +340,8 @@
   "credit": "France, Poitou, Melle, 15th century. Saint Catherine with a Kneeling Male Donor, 1400s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1921.106",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -389,8 +396,8 @@
   "id": "99416",
   "crop": [
    189,
-   189,
-   567
+   204,
+   537
   ],
   "title": "Pair of Stained Glass Panels with Male and Female Donor",
   "artist": "France",
@@ -398,7 +405,8 @@
   "credit": "France. Pair of Stained Glass Panels with Male and Female Donor, c. 1480. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1919.1",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -642,14 +650,15 @@
   "credit": "South Netherlandish. Heraldic Panel with Arms of the House of Hapsburg, ca. 1504–6. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/471215",
   "crop": [
-   450,
-   900,
-   677
+   493,
+   922,
+   634
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -805,13 +814,14 @@
   "page": "https://clevelandart.org/art/1919.1",
   "crop": [
    265,
-   1325,
-   796
+   1390,
+   667
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -948,14 +958,15 @@
   "credit": "Switzerland, Baden, 16th century. The Arms of Heinrich Bodmer of Baden, c. 1530. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1954.150",
   "crop": [
-   0,
-   1970,
-   592
+   96,
+   1996,
+   496
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1055,14 +1066,15 @@
   "credit": "South Netherlandish. Heraldic Panel with Arms of the House of Hapsburg, ca. 1504–6. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/471215",
   "crop": [
-   450,
-   1575,
-   677
+   489,
+   1594,
+   638
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1199,14 +1211,15 @@
   "credit": "Unknown. A Nun Kneeling before Saint John the Evangelist, c. 1500. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/117259",
   "crop": [
-   765,
-   0,
-   765
+   823,
+   116,
+   649
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1217,13 +1230,14 @@
   "credit": "France. Pair of Stained Glass Panels with Male and Female Donor, c. 1480. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1919.1",
   "crop": [
-   1325,
-   1060,
-   796
+   1404,
+   1116,
+   684
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  }
 ]

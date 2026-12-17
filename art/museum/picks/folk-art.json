@@ -3,9 +3,9 @@
   "src": "aic",
   "id": "190415",
   "crop": [
-   0,
-   0,
-   474
+   70,
+   75,
+   399
   ],
   "title": "Trinket Box",
   "artist": "Artist unknown",
@@ -13,15 +13,16 @@
   "credit": "Artist unknown. Trinket Box, c. 1820. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/190415",
   "converter": "sandify_hi",
-  "q": 5.63
+  "q": 5.63,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "3409",
   "crop": [
-   115,
-   0,
-   346
+   140,
+   51,
+   295
   ],
   "title": "Fraktur Motifs",
   "artist": "Johann Heinrich Otto",
@@ -29,15 +30,16 @@
   "credit": "Johann Heinrich Otto. Fraktur Motifs, ca. 1780. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/3409",
   "converter": "sandify_hi",
-  "q": 5.41
+  "q": 5.41,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "108740",
   "crop": [
    196,
-   196,
-   590
+   287,
+   408
   ],
   "title": "Ship Figurehead, Male Figure",
   "artist": "Artist unknown",
@@ -45,15 +47,16 @@
   "credit": "Artist unknown. Ship Figurehead, Male Figure, 1830–40. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/108740",
   "converter": "sandify_hi",
-  "q": 5.28
+  "q": 5.28,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "133967",
   "crop": [
-   294,
-   0,
-   442
+   326,
+   65,
+   377
   ],
   "title": "Chest",
   "artist": "Artist unknown",
@@ -61,7 +64,8 @@
   "credit": "Artist unknown. Chest, c. 1830. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/133967",
   "converter": "sandify_hi",
-  "q": 5.22
+  "q": 5.22,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -83,9 +87,9 @@
   "src": "met",
   "id": "3395",
   "crop": [
-   106,
-   0,
-   319
+   157,
+   102,
+   217
   ],
   "title": "Chest",
   "artist": "American",
@@ -93,15 +97,16 @@
   "credit": "American. Chest, ca. 1780. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/3395",
   "converter": "sandify_hi",
-  "q": 4.98
+  "q": 4.98,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "120154",
   "crop": [
+   154,
    140,
-   140,
-   422
+   395
   ],
   "title": "Still Life—Strawberries, Nuts, &c.",
   "artist": "Raphaelle Peale",
@@ -109,7 +114,8 @@
   "credit": "Raphaelle Peale. Still Life—Strawberries, Nuts, &c., 1822. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/120154",
   "converter": "sandify_hi",
-  "q": 4.98
+  "q": 4.98,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -131,9 +137,9 @@
   "src": "aic",
   "id": "109694",
   "crop": [
+   171,
    147,
-   147,
-   442
+   414
   ],
   "title": "Chest",
   "artist": "Valdés family",
@@ -141,15 +147,16 @@
   "credit": "Valdés family. Chest, 1780–1830. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/109694",
   "converter": "sandify_hi",
-  "q": 4.9
+  "q": 4.9,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "701639",
   "crop": [
+   118,
    107,
-   107,
-   322
+   300
   ],
   "title": "Figure of a Lion",
   "artist": "John Bell",
@@ -157,7 +164,8 @@
   "credit": "John Bell. Figure of a Lion, 1845–55. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/701639",
   "converter": "sandify_hi",
-  "q": 4.88
+  "q": 4.88,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -180,8 +188,8 @@
   "id": "23529",
   "crop": [
    196,
-   196,
-   590
+   201,
+   531
   ],
   "title": "Box with Painted Lid",
   "artist": "Hudson River School",
@@ -189,7 +197,8 @@
   "credit": "Hudson River School. Box with Painted Lid, 19th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/23529",
   "converter": "sandify_hi",
-  "q": 4.81
+  "q": 4.81,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -211,9 +220,9 @@
   "src": "aic",
   "id": "188559",
   "crop": [
+   162,
    147,
-   147,
-   443
+   413
   ],
   "title": "Running Horse Weather Vane",
   "artist": "Alvin L. Jewell",
@@ -221,15 +230,16 @@
   "credit": "Alvin L. Jewell. Running Horse Weather Vane, c. 1860. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/188559",
   "converter": "sandify_hi",
-  "q": 4.73
+  "q": 4.73,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "534",
   "crop": [
-   0,
-   0,
-   495
+   34,
+   21,
+   453
   ],
   "title": "Birth and Baptismal Certificate",
   "artist": "Johann Heinrich Otto",
@@ -237,7 +247,8 @@
   "credit": "Johann Heinrich Otto. Birth and Baptismal Certificate, 1782. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/534",
   "converter": "sandify_hi",
-  "q": 4.7
+  "q": 4.7,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -291,9 +302,9 @@
   "src": "aic",
   "id": "56218",
   "crop": [
-   351,
-   117,
-   352
+   396,
+   139,
+   262
   ],
   "title": "Box",
   "artist": "Shaker",
@@ -301,15 +312,16 @@
   "credit": "Shaker. Box, c. 1850. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/56218",
   "converter": "sandify_hi",
-  "q": 4.4
+  "q": 4.4,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "56199",
   "crop": [
-   294,
-   147,
-   443
+   405,
+   214,
+   221
   ],
   "title": "Box",
   "artist": "Artist unknown",
@@ -317,15 +329,16 @@
   "credit": "Artist unknown. Box, 1789. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/56199",
   "converter": "sandify_hi",
-  "q": 4.32
+  "q": 4.32,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "8806",
   "crop": [
-   0,
-   124,
-   373
+   32,
+   140,
+   341
   ],
   "title": "Drawing of Tree with Birds and Fruit",
   "artist": "American",
@@ -333,15 +346,16 @@
   "credit": "American. Drawing of Tree with Birds and Fruit, 1770–1800. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/8806",
   "converter": "sandify_hi",
-  "q": 4.27
+  "q": 4.27,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "530",
   "crop": [
-   0,
-   0,
-   335
+   23,
+   12,
+   312
   ],
   "title": "Birth and Baptismal Certificate",
   "artist": "American",
@@ -349,7 +363,8 @@
   "credit": "American. Birth and Baptismal Certificate, 1802. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/530",
   "converter": "sandify_hi",
-  "q": 4.19
+  "q": 4.19,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -371,9 +386,9 @@
   "src": "aic",
   "id": "189131",
   "crop": [
-   196,
-   0,
-   590
+   212,
+   96,
+   494
   ],
   "title": "Chest of Drawers",
   "artist": "John Dunlap",
@@ -381,15 +396,16 @@
   "credit": "John Dunlap. Chest of Drawers, 1780–1810. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/189131",
   "converter": "sandify_hi",
-  "q": 4.09
+  "q": 4.09,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "196439",
   "crop": [
-   147,
-   147,
-   443
+   213,
+   175,
+   311
   ],
   "title": "Oval Box",
   "artist": "Shaker",
@@ -397,7 +413,8 @@
   "credit": "Shaker. Oval Box, c. 1850. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/196439",
   "converter": "sandify_hi",
-  "q": 4.05
+  "q": 4.05,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -419,9 +436,9 @@
   "src": "aic",
   "id": "208078",
   "crop": [
-   0,
-   0,
-   633
+   79,
+   46,
+   537
   ],
   "title": "Fireboard",
   "artist": "",
@@ -429,7 +446,8 @@
   "credit": "Unknown. Fireboard, c. 1820. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/208078",
   "converter": "sandify_hi",
-  "q": 3.97
+  "q": 3.97,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -456,14 +474,15 @@
   "credit": "Artist unknown. Chest, c. 1830. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/133967",
   "crop": [
-   1192,
+   1241,
    596,
-   896
+   798
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -492,14 +511,15 @@
   "credit": "Artist unknown. Trinket Box, c. 1820. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/190415",
   "crop": [
-   526,
-   0,
-   791
+   664,
+   227,
+   514
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -564,13 +584,14 @@
   "page": "https://www.artic.edu/artworks/108740",
   "crop": [
    258,
-   129,
-   387
+   150,
+   344
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -743,14 +764,15 @@
   "credit": "American. Birth and Baptismal Certificate, 1802. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/530",
   "crop": [
-   0,
-   444,
-   667
+   146,
+   528,
+   500
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -778,14 +800,15 @@
   "credit": "Edward Hicks. Peaceable Kingdom, ca. 1830–32. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/11081",
   "crop": [
-   663,
-   0,
-   664
+   682,
+   39,
+   625
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -814,14 +837,15 @@
   "credit": "Hudson River School. Box with Painted Lid, 19th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/23529",
   "crop": [
-   255,
-   510,
-   765
+   299,
+   532,
+   721
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -832,14 +856,15 @@
   "credit": "Johann Heinrich Otto. Birth and Baptismal Certificate, 1782. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/534",
   "crop": [
-   988,
-   0,
-   743
+   1092,
+   209,
+   534
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -851,13 +876,14 @@
   "page": "https://www.artic.edu/artworks/189131",
   "crop": [
    387,
-   387,
-   387
+   401,
+   332
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -886,14 +912,15 @@
   "credit": "Shaker. Box, c. 1850. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/56218",
   "crop": [
-   1280,
-   320,
-   962
+   1356,
+   426,
+   811
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -916,9 +943,9 @@
   "src": "aic",
   "id": "70008",
   "crop": [
-   381,
-   0,
-   382
+   408,
+   54,
+   328
   ],
   "title": "General Andrew Jackson",
   "artist": "Miner Kilbourne Kellogg",
@@ -927,7 +954,8 @@
   "page": "https://www.artic.edu/artworks/70008",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/5dea894d-9d91-f917-0257-22efdc84c18d/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/5dea894d-9d91-f917-0257-22efdc84c18d/full/843,/0/default.jpg",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -938,14 +966,15 @@
   "credit": "Unknown. Fireboard, c. 1820. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/208078",
   "crop": [
-   0,
-   0,
-   392
+   64,
+   54,
+   328
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -956,14 +985,15 @@
   "credit": "Artist unknown. Chest, c. 1830. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/133967",
   "crop": [
-   220,
-   660,
-   662
+   289,
+   694,
+   593
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -974,14 +1004,15 @@
   "credit": "Artist unknown. Trinket Box, c. 1820. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/190415",
   "crop": [
-   0,
-   263,
-   791
+   198,
+   362,
+   593
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -992,14 +1023,15 @@
   "credit": "Johann Heinrich Otto. Fraktur Motifs, ca. 1780. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/3409",
   "crop": [
-   550,
-   0,
-   825
+   632,
+   164,
+   661
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -1028,14 +1060,15 @@
   "credit": "Valdés family. Chest, 1780–1830. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/109694",
   "crop": [
-   440,
-   660,
-   662
+   513,
+   696,
+   589
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1046,14 +1079,15 @@
   "credit": "Raphaelle Peale. Still Life—Strawberries, Nuts, &c., 1822. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/120154",
   "crop": [
-   1140,
+   1172,
    855,
-   856
+   793
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1065,13 +1099,14 @@
   "page": "https://www.artic.edu/artworks/108740",
   "crop": [
    387,
-   387,
-   387
+   456,
+   249
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -1082,14 +1117,15 @@
   "credit": "American. Birth and Baptismal Certificate, 1822. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/528",
   "crop": [
-   904,
-   0,
-   678
+   932,
+   57,
+   621
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -1190,14 +1226,15 @@
   "credit": "Artist unknown. Ship Figurehead: Native American Bust, c. 1860. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/108741",
   "crop": [
-   573,
+   694,
    1528,
-   573
+   331
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",

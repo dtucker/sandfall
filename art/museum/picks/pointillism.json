@@ -156,9 +156,9 @@
   "src": "aic",
   "id": "12267",
   "crop": [
-   1100,
+   1134,
    880,
-   662
+   593
   ],
   "title": "The Port of St. Tropez II, from the seventh album of L'Estampe originale",
   "artist": "Paul Signac",
@@ -167,7 +167,8 @@
   "page": "https://www.artic.edu/artworks/12267",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
+  "hires": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -207,9 +208,9 @@
   "src": "aic",
   "id": "100476",
   "crop": [
-   436,
-   654,
-   655
+   454,
+   689,
+   620
   ],
   "title": "Beach at Cabasson (Baigne-Cul)",
   "artist": "Henri Edmond Cross",
@@ -218,7 +219,8 @@
   "page": "https://www.artic.edu/artworks/100476",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
+  "hires": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -429,8 +431,8 @@
   "id": "141923",
   "crop": [
    1872,
-   702,
-   704
+   720,
+   667
   ],
   "title": "St. Tropez (The Port of St. Tropez)",
   "artist": "L'Estampe Originale, Paul Signac",
@@ -439,7 +441,8 @@
   "page": "https://clevelandart.org/art/1965.463",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
+  "hires": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -462,9 +465,9 @@
   "src": "cma",
   "id": "141923",
   "crop": [
-   0,
-   936,
-   704
+   66,
+   969,
+   638
   ],
   "title": "St. Tropez (The Port of St. Tropez)",
   "artist": "L'Estampe Originale, Paul Signac",
@@ -473,7 +476,8 @@
   "page": "https://clevelandart.org/art/1965.463",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
+  "hires": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -513,9 +517,9 @@
   "src": "cma",
   "id": "160325",
   "crop": [
-   1302,
+   1331,
    1085,
-   652
+   594
   ],
   "title": "Saint-Tropez",
   "artist": "Maximilien Luce",
@@ -524,15 +528,16 @@
   "page": "https://clevelandart.org/art/1998.185",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
+  "hires": true,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "160325",
   "crop": [
-   0,
-   0,
-   1813
+   189,
+   132,
+   1548
   ],
   "title": "Saint-Tropez",
   "artist": "Maximilien Luce",
@@ -541,7 +546,8 @@
   "page": "https://clevelandart.org/art/1998.185",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
+  "hires": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -649,9 +655,9 @@
   "src": "cma",
   "id": "143846",
   "crop": [
-   644,
+   720,
    1610,
-   966
+   815
   ],
   "title": "Poster for the Lembrée Gallery",
   "artist": "Theo van Rysselberghe",
@@ -660,7 +666,8 @@
   "page": "https://clevelandart.org/art/1968.257",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
+  "hires": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -776,14 +783,15 @@
   "credit": "Paul Signac. Les Andelys, Côte d'Aval, 1886. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/122130",
   "crop": [
-   260,
-   260,
-   781
+   350,
+   333,
+   602
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -812,14 +820,15 @@
   "credit": "Paul Signac. The Port of St. Tropez II, from the seventh album of L'Estampe originale, 1894. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/12267",
   "crop": [
-   1248,
-   208,
-   625
+   1286,
+   283,
+   550
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -949,9 +958,9 @@
   "src": "met",
   "id": "459117",
   "crop": [
-   0,
-   0,
-   387
+   31,
+   20,
+   346
   ],
   "title": "Study for \"A Sunday on La Grande Jatte\"",
   "artist": "Georges Seurat",
@@ -960,7 +969,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/459117",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-34422-001.jpg"
+  "url": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-34422-001.jpg",
+  "trimmed": true
  },
  {
   "src": "met",
@@ -1076,14 +1086,15 @@
   "credit": "L'Estampe Originale, Paul Signac. St. Tropez (The Port of St. Tropez), 1894. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1965.463",
   "crop": [
-   1768,
-   0,
-   665
+   1794,
+   52,
+   613
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",

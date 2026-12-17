@@ -3,9 +3,9 @@
   "src": "aic",
   "id": "218855",
   "crop": [
-   0,
-   476,
-   716
+   49,
+   500,
+   667
   ],
   "title": "Saxoleine",
   "artist": "Jules Chéret",
@@ -13,15 +13,16 @@
   "credit": "Jules Chéret. Saxoleine, 1893. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/218855",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "67194",
   "crop": [
-   196,
-   0,
-   590
+   216,
+   40,
+   550
   ],
   "title": "Eldorado: Aristide Bruant",
   "artist": "Henri de Toulouse-Lautrec",
@@ -29,7 +30,8 @@
   "credit": "Henri de Toulouse-Lautrec. Eldorado: Aristide Bruant, 1892. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/67194",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -83,9 +85,9 @@
   "src": "cma",
   "id": "153489",
   "crop": [
-   0,
-   0,
-   457
+   12,
+   24,
+   433
   ],
   "title": "Olympia Montagne Russes",
   "artist": "Jules Chéret",
@@ -93,7 +95,8 @@
   "credit": "Jules Chéret. Olympia Montagne Russes, 1892. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1987.1063",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -163,9 +166,9 @@
   "src": "aic",
   "id": "7690",
   "crop": [
-   196,
-   0,
-   590
+   231,
+   123,
+   467
   ],
   "title": "The Englishman at the Moulin Rouge",
   "artist": "Henri de Toulouse-Lautrec",
@@ -173,7 +176,8 @@
   "credit": "Henri de Toulouse-Lautrec. The Englishman at the Moulin Rouge, 1892. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/7690",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -212,9 +216,9 @@
   "src": "cma",
   "id": "167973",
   "crop": [
-   0,
-   152,
-   458
+   43,
+   174,
+   415
   ],
   "title": "Les Maitres de L'Affiche: Pl. 13, Saxoléine",
   "artist": "Jules Chéret",
@@ -222,15 +226,16 @@
   "credit": "Jules Chéret. Les Maitres de L'Affiche: Pl. 13, Saxoléine, 1895. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2009.555",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "149254",
   "crop": [
-   0,
-   441,
-   441
+   23,
+   446,
+   418
   ],
   "title": "Ice Skating Rink",
   "artist": "Jules Chéret",
@@ -238,7 +243,8 @@
   "credit": "Jules Chéret. Ice Skating Rink, 1893. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1978.1054",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -293,9 +299,9 @@
   "src": "met",
   "id": "334294",
   "crop": [
-   109,
-   0,
-   327
+   114,
+   23,
+   304
   ],
   "title": "Le Chariot de Terre Cuite",
   "artist": "Henri de Toulouse-Lautrec",
@@ -303,7 +309,8 @@
   "credit": "Henri de Toulouse-Lautrec. Le Chariot de Terre Cuite, 1895. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/334294",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -325,9 +332,9 @@
   "src": "aic",
   "id": "67201",
   "crop": [
-   0,
-   392,
-   590
+   31,
+   408,
+   559
   ],
   "title": "Babylone d'Allemagne",
   "artist": "Henri de Toulouse-Lautrec",
@@ -335,7 +342,8 @@
   "credit": "Henri de Toulouse-Lautrec. Babylone d'Allemagne, 1894. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/67201",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -357,9 +365,9 @@
   "src": "met",
   "id": "340099",
   "crop": [
-   0,
-   240,
-   362
+   27,
+   254,
+   335
   ],
   "title": "Au Bal des Etudiants",
   "artist": "Henri de Toulouse-Lautrec",
@@ -368,7 +376,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/340099",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835934.jpg"
+  "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835934.jpg",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -406,9 +415,9 @@
   "src": "met",
   "id": "333987",
   "crop": [
-   0,
-   113,
-   339
+   29,
+   128,
+   310
   ],
   "title": "The Photographer Sescau (Le Photographe Sescau)",
   "artist": "Henri de Toulouse-Lautrec",
@@ -416,15 +425,16 @@
   "credit": "Henri de Toulouse-Lautrec. The Photographer Sescau (Le Photographe Sescau), 1894. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/333987",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "61854",
   "crop": [
-   0,
-   196,
-   590
+   77,
+   234,
+   513
   ],
   "title": "The Loge with the Gilded Mask",
   "artist": "Henri de Toulouse-Lautrec",
@@ -432,7 +442,8 @@
   "credit": "Henri de Toulouse-Lautrec. The Loge with the Gilded Mask, 1893. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/61854",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -504,8 +515,8 @@
   "id": "641164",
   "crop": [
    117,
-   117,
-   353
+   146,
+   294
   ],
   "title": "Reine de Joie par Victor Joze",
   "artist": "Henri de Toulouse-Lautrec",
@@ -513,7 +524,8 @@
   "credit": "Henri de Toulouse-Lautrec. Reine de Joie par Victor Joze, . The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/641164",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -569,9 +581,9 @@
   "src": "cma",
   "id": "124709",
   "crop": [
-   0,
-   161,
-   483
+   51,
+   186,
+   432
   ],
   "title": "Compagnie Française des Chocolate et des Thés",
   "artist": "Théophile Alexandre Steinlen",
@@ -579,7 +591,8 @@
   "credit": "Théophile Alexandre Steinlen. Compagnie Française des Chocolate et des Thés, 1895. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1946.194",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -634,9 +647,9 @@
   "src": "aic",
   "id": "51606",
   "crop": [
-   0,
-   196,
-   590
+   93,
+   242,
+   497
   ],
   "title": "Poor Pandora!...",
   "artist": "Théophile-Alexandre Pierre Steinlen",
@@ -644,7 +657,8 @@
   "credit": "Théophile-Alexandre Pierre Steinlen. Poor Pandora!..., January 1894. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/51606",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -666,9 +680,9 @@
   "src": "aic",
   "id": "134558",
   "crop": [
-   272,
-   0,
-   410
+   319,
+   94,
+   316
   ],
   "title": "Cover for Au pied du Sinaï",
   "artist": "Henri de Toulouse-Lautrec",
@@ -677,15 +691,16 @@
   "page": "https://www.artic.edu/artworks/134558",
   "converter": "sandify_hi",
   "colours": 5,
-  "url": "https://www.artic.edu/iiif/2/3ce1f64d-7372-137f-f23e-0a9477de96eb/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/3ce1f64d-7372-137f-f23e-0a9477de96eb/full/843,/0/default.jpg",
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "333847",
   "crop": [
-   115,
-   0,
-   345
+   146,
+   56,
+   289
   ],
   "title": "At Les Ambassadeurs (Au Café-Concert / At the Café Concert), from \"L'Estampe Originale\"",
   "artist": "Henri de Toulouse-Lautrec",
@@ -693,7 +708,8 @@
   "credit": "Henri de Toulouse-Lautrec. At Les Ambassadeurs (Au Café-Concert / At the Café Concert), from \"L'Estampe Originale\", 1894. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/333847",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -715,9 +731,9 @@
   "src": "cma",
   "id": "167908",
   "crop": [
-   0,
-   0,
-   508
+   30,
+   88,
+   404
   ],
   "title": "Gil Blas Illustré: At the Water's Edge (A l'Eau)",
   "artist": "Théophile Alexandre Steinlen",
@@ -725,7 +741,8 @@
   "credit": "Théophile Alexandre Steinlen. Gil Blas Illustré: At the Water's Edge (A l'Eau), 1896. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2009.497",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -780,8 +797,8 @@
   "id": "49801",
   "crop": [
    196,
-   196,
-   590
+   238,
+   507
   ],
   "title": "Muguette",
   "artist": "Théophile-Alexandre Pierre Steinlen",
@@ -789,7 +806,8 @@
   "credit": "Théophile-Alexandre Pierre Steinlen. Muguette, 1892. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/49801",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -893,9 +911,9 @@
   "src": "aic",
   "id": "8807",
   "crop": [
-   0,
-   281,
-   843
+   27,
+   316,
+   772
   ],
   "title": "Miss Loïe Fuller",
   "artist": "Henri de Toulouse-Lautrec",
@@ -903,7 +921,8 @@
   "credit": "Henri de Toulouse-Lautrec. Miss Loïe Fuller, 1893. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/8807",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -925,9 +944,9 @@
   "src": "aic",
   "id": "60504",
   "crop": [
-   0,
-   196,
-   590
+   50,
+   243,
+   540
   ],
   "title": "Le bézigue",
   "artist": "Henri de Toulouse-Lautrec",
@@ -935,7 +954,8 @@
   "credit": "Henri de Toulouse-Lautrec. Le bézigue, 1895. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/60504",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1000,14 +1020,15 @@
   "credit": "Henri de Toulouse-Lautrec. Moulin Rouge: La Goulue, 1891. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/333990",
   "crop": [
-   0,
-   0,
-   558
+   47,
+   47,
+   511
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1037,13 +1058,14 @@
   "page": "https://www.artic.edu/artworks/7690",
   "crop": [
    1160,
-   464,
-   698
+   499,
+   628
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1084,9 +1106,9 @@
   "src": "aic",
   "id": "7629",
   "crop": [
-   0,
-   0,
-   590
+   42,
+   50,
+   540
   ],
   "title": "Le Tocsin",
   "artist": "Henri de Toulouse-Lautrec",
@@ -1095,7 +1117,8 @@
   "page": "https://www.artic.edu/artworks/7629",
   "converter": "sandify_hi",
   "colours": 5,
-  "url": "https://www.artic.edu/iiif/2/7deb1841-7aa8-c814-dda4-4230bb9f1962/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/7deb1841-7aa8-c814-dda4-4230bb9f1962/full/843,/0/default.jpg",
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1124,14 +1147,15 @@
   "credit": "Jules Chéret. Ice Skating Rink, 1893. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1978.1054",
   "crop": [
-   0,
-   1854,
-   619
+   78,
+   1893,
+   541
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",

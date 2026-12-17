@@ -9,8 +9,8 @@
   ],
   "title": "Chrysanthemums",
   "artist": "Pierre-Auguste Renoir",
-  "date": "1881\u201382",
-  "credit": "Pierre-Auguste Renoir. Chrysanthemums, 1881\u201382. The Art Institute of Chicago.",
+  "date": "1881–82",
+  "credit": "Pierre-Auguste Renoir. Chrysanthemums, 1881–82. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/16617",
   "converter": "sandify_hi",
   "colours": 6
@@ -19,9 +19,9 @@
   "src": "aic",
   "id": "16629",
   "crop": [
+   163,
    151,
-   151,
-   454
+   430
   ],
   "title": "Fruits of the Midi",
   "artist": "Pierre-Auguste Renoir",
@@ -29,15 +29,16 @@
   "credit": "Pierre-Auguste Renoir. Fruits of the Midi, 1881. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/16629",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "459968",
   "crop": [
-   102,
-   102,
-   308
+   122,
+   143,
+   267
   ],
   "title": "Landscape",
   "artist": "Auguste Renoir",
@@ -45,23 +46,25 @@
   "credit": "Auguste Renoir. Landscape, 1889. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/459968",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "25832",
   "crop": [
-   0,
-   196,
-   590
+   77,
+   234,
+   513
   ],
   "title": "Jean Renoir Sewing",
   "artist": "Pierre-Auguste Renoir",
-  "date": "1899\u20131900",
-  "credit": "Pierre-Auguste Renoir. Jean Renoir Sewing, 1899\u20131900. The Art Institute of Chicago.",
+  "date": "1899–1900",
+  "credit": "Pierre-Auguste Renoir. Jean Renoir Sewing, 1899–1900. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/25832",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -137,8 +140,8 @@
   ],
   "title": "Before the Race",
   "artist": "Edgar Degas",
-  "date": "c. 1887\u201389",
-  "credit": "Edgar Degas. Before the Race, c. 1887\u201389. The Cleveland Museum of Art.",
+  "date": "c. 1887–89",
+  "credit": "Edgar Degas. Before the Race, c. 1887–89. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1958.27",
   "converter": "sandify_hi",
   "colours": 6
@@ -291,33 +294,35 @@
   "src": "met",
   "id": "438011",
   "crop": [
-   0,
+   30,
    121,
-   363
+   304
   ],
-  "title": "Eug\u00e8ne Murer (Hyacinthe-Eug\u00e8ne Meunier, 1841\u20131906)",
+  "title": "Eugène Murer (Hyacinthe-Eugène Meunier, 1841–1906)",
   "artist": "Auguste Renoir",
   "date": "1877",
-  "credit": "Auguste Renoir. Eug\u00e8ne Murer (Hyacinthe-Eug\u00e8ne Meunier, 1841\u20131906), 1877. The Metropolitan Museum of Art.",
+  "credit": "Auguste Renoir. Eugène Murer (Hyacinthe-Eugène Meunier, 1841–1906), 1877. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/438011",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "44017",
   "crop": [
-   0,
-   0,
-   475
+   41,
+   82,
+   393
   ],
   "title": "Landscape at Chailly",
-  "artist": "Fr\u00e9d\u00e9ric Bazille",
+  "artist": "Frédéric Bazille",
   "date": "1865",
-  "credit": "Fr\u00e9d\u00e9ric Bazille. Landscape at Chailly, 1865. The Art Institute of Chicago.",
+  "credit": "Frédéric Bazille. Landscape at Chailly, 1865. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/44017",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -329,8 +334,8 @@
   ],
   "title": "Near the Lake",
   "artist": "Pierre-Auguste Renoir",
-  "date": "1879\u201380",
-  "credit": "Pierre-Auguste Renoir. Near the Lake, 1879\u201380. The Art Institute of Chicago.",
+  "date": "1879–80",
+  "credit": "Pierre-Auguste Renoir. Near the Lake, 1879–80. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/95654",
   "converter": "sandify_hi",
   "colours": 6
@@ -339,9 +344,9 @@
   "src": "aic",
   "id": "16600",
   "crop": [
-   0,
-   196,
-   590
+   142,
+   267,
+   448
   ],
   "title": "Lucie Berard (Child in White)",
   "artist": "Pierre-Auguste Renoir",
@@ -349,7 +354,8 @@
   "credit": "Pierre-Auguste Renoir. Lucie Berard (Child in White), 1883. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/16600",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -371,17 +377,18 @@
   "src": "aic",
   "id": "4783",
   "crop": [
-   182,
-   0,
-   547
+   208,
+   52,
+   495
   ],
   "title": "Poppy Field (Giverny)",
   "artist": "Claude Monet",
-  "date": "1890\u201391",
-  "credit": "Claude Monet. Poppy Field (Giverny), 1890\u201391. The Art Institute of Chicago.",
+  "date": "1890–91",
+  "credit": "Claude Monet. Poppy Field (Giverny), 1890–91. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/4783",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -409,8 +416,8 @@
   ],
   "title": "Dancer with a Fan",
   "artist": "Edgar Degas",
-  "date": "ca. 1890\u201395",
-  "credit": "Edgar Degas. Dancer with a Fan, ca. 1890\u201395. The Metropolitan Museum of Art.",
+  "date": "ca. 1890–95",
+  "credit": "Edgar Degas. Dancer with a Fan, ca. 1890–95. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/436136",
   "converter": "sandify_hi",
   "colours": 6
@@ -489,8 +496,8 @@
   ],
   "title": "Woman at the Piano",
   "artist": "Pierre-Auguste Renoir",
-  "date": "1875\u201376",
-  "credit": "Pierre-Auguste Renoir. Woman at the Piano, 1875\u201376. The Art Institute of Chicago.",
+  "date": "1875–76",
+  "credit": "Pierre-Auguste Renoir. Woman at the Piano, 1875–76. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/25825",
   "converter": "sandify_hi",
   "colours": 6
@@ -563,17 +570,18 @@
   "src": "aic",
   "id": "13534",
   "crop": [
-   0,
-   238,
-   716
+   60,
+   268,
+   656
   ],
   "title": "In the Omnibus",
   "artist": "Mary Cassatt",
-  "date": "1890\u201391",
-  "credit": "Mary Cassatt. In the Omnibus, 1890\u201391. The Art Institute of Chicago.",
+  "date": "1890–91",
+  "credit": "Mary Cassatt. In the Omnibus, 1890–91. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/13534",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -616,9 +624,9 @@
    313
   ],
   "title": "Beaulieu: The Bay of Fourmis",
-  "artist": "Eug\u00e8ne Boudin",
+  "artist": "Eugène Boudin",
   "date": "1892",
-  "credit": "Eug\u00e8ne Boudin. Beaulieu: The Bay of Fourmis, 1892. The Metropolitan Museum of Art.",
+  "credit": "Eugène Boudin. Beaulieu: The Bay of Fourmis, 1892. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/435750",
   "converter": "sandify_hi",
   "colours": 6
@@ -663,10 +671,10 @@
    588,
    590
   ],
-  "title": "At the Window, rue des Trois Fr\u00e8res",
+  "title": "At the Window, rue des Trois Frères",
   "artist": "Camille Pissarro",
-  "date": "1878\u201379",
-  "credit": "Camille Pissarro. At the Window, rue des Trois Fr\u00e8res, 1878\u201379. The Art Institute of Chicago.",
+  "date": "1878–79",
+  "credit": "Camille Pissarro. At the Window, rue des Trois Frères, 1878–79. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/186398",
   "converter": "sandify_hi",
   "colours": 6
@@ -707,9 +715,9 @@
   "src": "cma",
   "id": "95272",
   "crop": [
-   149,
-   149,
-   448
+   174,
+   198,
+   399
   ],
   "title": "Gardener's House at Antibes",
   "artist": "Claude Monet",
@@ -717,15 +725,16 @@
   "credit": "Claude Monet. Gardener's House at Antibes, 1888. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1916.1044",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "437435",
   "crop": [
-   0,
-   0,
-   345
+   20,
+   22,
+   323
   ],
   "title": "The Milliner",
   "artist": "Auguste Renoir",
@@ -733,7 +742,8 @@
   "credit": "Auguste Renoir. The Milliner, ca. 1879. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437435",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -745,8 +755,8 @@
   ],
   "title": "Woman in a Garden",
   "artist": "Berthe Morisot",
-  "date": "1882\u201383",
-  "credit": "Berthe Morisot. Woman in a Garden, 1882\u201383. The Art Institute of Chicago.",
+  "date": "1882–83",
+  "credit": "Berthe Morisot. Woman in a Garden, 1882–83. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/153798",
   "converter": "sandify_hi",
   "colours": 6
@@ -791,10 +801,10 @@
    0,
    353
   ],
-  "title": "The Daughters of Catulle Mend\u00e8s, Huguette (1871\u20131964), Claudine (1876\u20131937), and Helyonne (1879\u20131955)",
+  "title": "The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955)",
   "artist": "Auguste Renoir",
   "date": "1888",
-  "credit": "Auguste Renoir. The Daughters of Catulle Mend\u00e8s, Huguette (1871\u20131964), Claudine (1876\u20131937), and Helyonne (1879\u20131955), 1888. The Metropolitan Museum of Art.",
+  "credit": "Auguste Renoir. The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955), 1888. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/438014",
   "converter": "sandify_hi",
   "colours": 6
@@ -823,10 +833,10 @@
    392,
    590
   ],
-  "title": "Madame L\u00e9on Clapisson",
+  "title": "Madame Léon Clapisson",
   "artist": "Pierre-Auguste Renoir",
   "date": "1883",
-  "credit": "Pierre-Auguste Renoir. Madame L\u00e9on Clapisson, 1883. The Art Institute of Chicago.",
+  "credit": "Pierre-Auguste Renoir. Madame Léon Clapisson, 1883. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/16622",
   "converter": "sandify_hi",
   "colours": 6
@@ -852,16 +862,17 @@
   "id": "13508",
   "crop": [
    196,
-   392,
-   590
+   409,
+   556
   ],
   "title": "The Letter",
   "artist": "Mary Cassatt",
-  "date": "1890\u201391",
-  "credit": "Mary Cassatt. The Letter, 1890\u201391. The Art Institute of Chicago.",
+  "date": "1890–91",
+  "credit": "Mary Cassatt. The Letter, 1890–91. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/13508",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -871,10 +882,10 @@
    200,
    602
   ],
-  "title": "Valley of the S\u00e9delle at Pont Charraud:  White Frost",
+  "title": "Valley of the Sédelle at Pont Charraud:  White Frost",
   "artist": "Armand Guillaumin",
-  "date": "c.1903\u20131911",
-  "credit": "Armand Guillaumin. Valley of the S\u00e9delle at Pont Charraud:  White Frost, c.1903\u20131911. The Cleveland Museum of Art.",
+  "date": "c.1903–1911",
+  "credit": "Armand Guillaumin. Valley of the Sédelle at Pont Charraud:  White Frost, c.1903–1911. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1964.282",
   "converter": "sandify_hi",
   "colours": 6
@@ -948,26 +959,27 @@
    590
   ],
   "q": 4.5,
-  "title": "\u00c9tretat: The Beach and the Falaise d'Amont",
+  "title": "Étretat: The Beach and the Falaise d'Amont",
   "artist": "Claude Monet",
   "date": "1885",
-  "credit": "Claude Monet. \u00c9tretat: The Beach and the Falaise d'Amont, 1885. The Art Institute of Chicago.",
+  "credit": "Claude Monet. Étretat: The Beach and the Falaise d'Amont, 1885. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/20535"
  },
  {
   "src": "aic",
   "id": "104324",
   "crop": [
-   0,
-   392,
-   590
+   90,
+   437,
+   500
   ],
   "q": 4.5,
   "title": "The Lamp",
   "artist": "Mary Cassatt",
-  "date": "1890\u201391",
-  "credit": "Mary Cassatt. The Lamp, 1890\u201391. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/104324"
+  "date": "1890–91",
+  "credit": "Mary Cassatt. The Lamp, 1890–91. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/104324",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1100,8 +1112,8 @@
   "q": 4.45,
   "title": "The Laundress",
   "artist": "Pierre-Auguste Renoir",
-  "date": "1877\u201379",
-  "credit": "Pierre-Auguste Renoir. The Laundress, 1877\u201379. The Art Institute of Chicago.",
+  "date": "1877–79",
+  "credit": "Pierre-Auguste Renoir. The Laundress, 1877–79. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/59944"
  },
  {
@@ -1115,8 +1127,8 @@
   "q": 4.44,
   "title": "Race Horses",
   "artist": "Edgar Degas",
-  "date": "ca. 1885\u201388",
-  "credit": "Edgar Degas. Race Horses, ca. 1885\u201388. The Metropolitan Museum of Art.",
+  "date": "ca. 1885–88",
+  "credit": "Edgar Degas. Race Horses, ca. 1885–88. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437994"
  }
 ]

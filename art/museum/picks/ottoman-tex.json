@@ -3,9 +3,9 @@
   "src": "met",
   "id": "452562",
   "crop": [
-   0,
-   117,
-   353
+   26,
+   130,
+   327
   ],
   "title": "Carpet",
   "artist": "",
@@ -13,7 +13,8 @@
   "credit": "Unknown. Carpet, 17th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/452562",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -35,9 +36,9 @@
   "src": "met",
   "id": "447571",
   "crop": [
-   210,
-   0,
-   315
+   220,
+   19,
+   296
   ],
   "title": "Lotto Carpet",
   "artist": "",
@@ -45,7 +46,8 @@
   "credit": "Unknown. Lotto Carpet, 17th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/447571",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -67,9 +69,9 @@
   "src": "cma",
   "id": "95492",
   "crop": [
-   0,
-   0,
-   421
+   22,
+   31,
+   379
   ],
   "title": "Embroidered Cushion Cover",
   "artist": "Turkey, 18th century",
@@ -77,7 +79,8 @@
   "credit": "Turkey, 18th century. Embroidered Cushion Cover, 18th century. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1916.1228",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -115,9 +118,9 @@
   "src": "cma",
   "id": "124971",
   "crop": [
-   0,
-   0,
-   398
+   23,
+   22,
+   375
   ],
   "title": "Lampas with floral medallions in ogival lattice",
   "artist": "Turkey, Istanbul or Bursa",
@@ -125,7 +128,8 @@
   "credit": "Turkey, Istanbul or Bursa. Lampas with floral medallions in ogival lattice, 1550–75. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1946.419",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -163,9 +167,9 @@
   "src": "aic",
   "id": "65458",
   "crop": [
-   0,
-   0,
-   716
+   79,
+   75,
+   637
   ],
   "title": "Fragment",
   "artist": "",
@@ -173,15 +177,16 @@
   "credit": "Unknown. Fragment, about 1550. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/65458",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "98478",
   "crop": [
-   0,
-   0,
-   554
+   41,
+   44,
+   510
   ],
   "title": "Brocade",
   "artist": "Turkey, Bursa, first half of 17th Century",
@@ -189,15 +194,16 @@
   "credit": "Turkey, Bursa, first half of 17th Century. Brocade, 1600–1650. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1918.201",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "446221",
   "crop": [
-   0,
-   0,
-   566
+   50,
+   32,
+   504
   ],
   "title": "Fragment of a Cover",
   "artist": "",
@@ -205,7 +211,8 @@
   "credit": "Unknown. Fragment of a Cover, 17th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/446221",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -243,9 +250,9 @@
   "src": "aic",
   "id": "65474",
   "crop": [
-   0,
-   281,
-   843
+   93,
+   372,
+   662
   ],
   "title": "Cushion Cover",
   "artist": "",
@@ -253,7 +260,8 @@
   "credit": "Unknown. Cushion Cover, 17th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/65474",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -307,9 +315,9 @@
   "src": "cma",
   "id": "95680",
   "crop": [
-   0,
-   0,
-   494
+   35,
+   44,
+   450
   ],
   "title": "Velvet Divan Cushion",
   "artist": "Turkey, 17th century",
@@ -317,15 +325,16 @@
   "credit": "Turkey, 17th century. Velvet Divan Cushion, 17th century. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1916.1385",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "trimmed": true
  },
  {
   "src": "aic",
   "id": "1995",
   "crop": [
-   0,
-   0,
-   843
+   40,
+   82,
+   750
   ],
   "title": "Fragment of Velvet",
   "artist": "",
@@ -333,7 +342,8 @@
   "credit": "Unknown. Fragment of Velvet, Mid-15th-early 16th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/1995",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -430,14 +440,15 @@
   "credit": "Turkey. Cover, 1500s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1916.1284",
   "crop": [
-   1917,
-   0,
-   641
+   1952,
+   71,
+   570
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -520,14 +531,15 @@
   "credit": "Unknown. Fragment of a Cover, 17th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/446221",
   "crop": [
-   1668,
-   0,
-   834
+   1679,
+   135,
+   699
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 3,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -556,14 +568,15 @@
   "credit": "Turkey. Embroidered Square, 1700s–1800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1916.1232",
   "crop": [
-   0,
-   822,
-   822
+   103,
+   874,
+   719
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -574,14 +587,15 @@
   "credit": "Turkey, Bursa, first half of 17th Century. Brocade, 1600–1650. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1918.201",
   "crop": [
-   1472,
-   0,
-   554
+   1516,
+   87,
+   467
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -646,14 +660,15 @@
   "credit": "Unknown. Cushion Cover, 17th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/65474",
   "crop": [
-   0,
-   387,
-   387
+   95,
+   434,
+   292
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -682,14 +697,15 @@
   "credit": "Unknown. Fragment, about 1550. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/65458",
   "crop": [
-   0,
-   129,
-   387
+   77,
+   168,
+   310
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -700,14 +716,15 @@
   "credit": "Unknown. Fragment of Velvet, Mid-15th-early 16th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/1995",
   "crop": [
-   0,
-   1410,
-   847
+   124,
+   1472,
+   723
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -754,14 +771,15 @@
   "credit": "Unknown. \"Bellini\" Carpet, 16th–17th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/447572",
   "crop": [
-   693,
-   0,
-   693
+   720,
+   55,
+   638
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -785,9 +803,9 @@
   "src": "met",
   "id": "452093",
   "crop": [
-   0,
-   0,
-   359
+   53,
+   66,
+   244
   ],
   "title": "Textile Fragment",
   "artist": "",
@@ -796,7 +814,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/452093",
   "converter": "sandify_hi",
   "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/DT223981.jpg"
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/DT223981.jpg",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -843,14 +862,15 @@
   "credit": "Unknown. Fragment of a Cover, 17th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/446221",
   "crop": [
-   0,
-   0,
-   1128
+   171,
+   156,
+   957
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -932,14 +952,15 @@
   "credit": "Turkey, Bursa, first half of 17th Century. Brocade, 1600–1650. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1918.201",
   "crop": [
-   736,
-   0,
-   554
+   780,
+   87,
+   467
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -968,14 +989,15 @@
   "credit": "Unknown. Cushion Cover, 17th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/65474",
   "crop": [
-   0,
-   696,
-   522
+   90,
+   741,
+   432
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -986,14 +1008,15 @@
   "credit": "Unknown. Fragment, about 1550. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/65458",
   "crop": [
-   387,
-   0,
-   387
+   420,
+   67,
+   320
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -1147,14 +1170,15 @@
   "credit": "Turkey. Cover, 1500s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1916.1284",
   "crop": [
-   1065,
-   0,
-   641
+   1098,
+   67,
+   574
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1183,14 +1207,15 @@
   "credit": "Unknown. Fragment of a Cover, 17th century. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/446221",
   "crop": [
-   0,
-   1128,
-   1128
+   183,
+   1220,
+   945
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 3,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",

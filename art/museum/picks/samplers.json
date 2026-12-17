@@ -9,13 +9,14 @@
   "page": "https://www.metmuseum.org/art/collection/search/17780",
   "crop": [
    995,
-   995,
-   598
+   1076,
+   436
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -26,14 +27,15 @@
   "credit": "Ann Sayres. Sampler, 1739. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/17780",
   "crop": [
-   0,
-   1089,
-   1091
+   347,
+   1262,
+   744
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -45,13 +47,14 @@
   "page": "https://www.metmuseum.org/art/collection/search/17780",
   "crop": [
    807,
-   1345,
-   809
+   1372,
+   754
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -62,14 +65,15 @@
   "credit": "Abigail Ridgway. Sampler, 1795. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/16950",
   "crop": [
-   0,
-   0,
-   1279
+   294,
+   210,
+   985
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -80,14 +84,15 @@
   "credit": "Abigail Ridgway. Sampler, 1795. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/16950",
   "crop": [
-   1631,
-   0,
-   701
+   1657,
+   125,
+   576
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -98,14 +103,15 @@
   "credit": "Abigail Ridgway. Sampler, 1795. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/16950",
   "crop": [
-   932,
-   0,
-   701
+   998,
+   132,
+   569
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -171,13 +177,14 @@
   "page": "https://www.artic.edu/artworks/37192",
   "crop": [
    2058,
-   294,
-   442
+   329,
+   372
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -332,14 +339,15 @@
   "credit": "Unknown. Sampler, 1849. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/37208",
   "crop": [
-   1040,
-   0,
-   626
+   1066,
+   53,
+   573
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -350,14 +358,15 @@
   "credit": "Unknown. Sampler, 1849. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/37208",
   "crop": [
-   1872,
-   0,
-   626
+   1888,
+   33,
+   593
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -368,14 +377,15 @@
   "credit": "Unknown. Map Sampler, c. 1800. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/23430",
   "crop": [
-   0,
-   1268,
-   951
+   139,
+   1288,
+   812
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -404,14 +414,15 @@
   "credit": "Eliza Neely Pitner. Sampler, 1822. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/16910",
   "crop": [
-   0,
-   1076,
-   807
+   72,
+   1112,
+   735
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -476,14 +487,15 @@
   "credit": "Unknown. Sampler, 1825/75. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/37202",
   "crop": [
-   1512,
-   0,
-   567
+   1550,
+   77,
+   490
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -602,14 +614,15 @@
   "credit": "Unknown. Sampler, 19th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/111579",
   "crop": [
-   684,
-   0,
-   685
+   768,
+   168,
+   517
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -764,14 +777,15 @@
   "credit": "Unknown. Sampler, 1825/75. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/37199",
   "crop": [
-   127,
-   0,
-   382
+   188,
+   122,
+   260
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -783,13 +797,14 @@
   "page": "https://www.artic.edu/artworks/37199",
   "crop": [
    2159,
-   635,
-   382
+   653,
+   320
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -800,14 +815,15 @@
   "credit": "Unknown. Sampler, 1825/75. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/37199",
   "crop": [
-   1624,
-   0,
-   698
+   1686,
+   124,
+   574
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -836,14 +852,15 @@
   "credit": "Unknown. Sampler, 1853. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/24070",
   "crop": [
-   0,
-   348,
-   522
+   101,
+   398,
+   421
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -890,14 +907,15 @@
   "credit": "Unknown. Sampler, 19th century. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/21853",
   "crop": [
-   0,
-   516,
-   518
+   143,
+   588,
+   375
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -909,13 +927,14 @@
   "page": "https://www.artic.edu/artworks/21853",
   "crop": [
    2064,
-   516,
-   518
+   580,
+   391
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -998,14 +1017,15 @@
   "credit": "Unknown. Sampler, 1870. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/121873",
   "crop": [
-   0,
-   504,
-   757
+   115,
+   562,
+   642
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1016,14 +1036,15 @@
   "credit": "Unknown. Sampler, 1870. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/121873",
   "crop": [
-   252,
-   0,
-   757
+   318,
+   131,
+   626
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -1052,14 +1073,15 @@
   "credit": "Unknown. Sampler, 1870. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/121873",
   "crop": [
-   0,
-   1260,
-   757
+   111,
+   1316,
+   646
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1106,14 +1128,15 @@
   "credit": "Mexico, 19th century. Sampler, 1800s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1942.517",
   "crop": [
-   277,
-   277,
-   833
+   370,
+   464,
+   646
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -1124,14 +1147,15 @@
   "credit": "Emily Ann Kittredge. Sampler, 1826. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/14084",
   "crop": [
-   0,
-   1158,
-   1160
+   103,
+   1210,
+   1057
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "met",
@@ -1196,14 +1220,15 @@
   "credit": "England, 17th century. Long Sampler, 1659. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1942.510",
   "crop": [
-   0,
-   453,
-   454
+   107,
+   506,
+   347
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1215,13 +1240,14 @@
   "page": "https://clevelandart.org/art/1942.510",
   "crop": [
    453,
-   1510,
-   454
+   1532,
+   409
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1232,14 +1258,15 @@
   "credit": "England, 17th century. Long Sampler, 1659. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1942.510",
   "crop": [
-   0,
-   1661,
-   454
+   114,
+   1718,
+   340
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1250,14 +1277,15 @@
   "credit": "Africa, North Africa, Morocco, Moroccan embroiderer. Embroidery sampler (chelliga/shelliga), c. 1700s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1929.831",
   "crop": [
-   0,
-   586,
-   881
+   101,
+   636,
+   780
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -1268,13 +1296,14 @@
   "credit": "Africa, North Africa, Morocco, Moroccan embroiderer. Embroidery sampler (chelliga/shelliga), c. 1700s. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1929.831",
   "crop": [
-   1465,
-   0,
-   881
+   1518,
+   106,
+   775
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "trimmed": true
  }
 ]

@@ -4,7 +4,10 @@ python3 rebuild_slots.py"""
 import json, gzip, os, cv2
 from build_art import one, ORDER, ROOT
 REV = os.path.join(ROOT, '..', '..', 'native', 'Sandfall', 'Resources', 'Reveal')
-rep = json.load(open(os.path.join(ROOT, 'build', 'replaced.json')))['replaced']
+import sys
+if len(sys.argv) > 1:   # a list of keys ('w-i', 1-based), e.g. build/trimmed.json
+    rep = [dict(world=ORDER[int(k.split('-')[0]) - 1], index=int(k.split('-')[1]) - 1) for k in json.load(open(sys.argv[1]))]
+else: rep = json.load(open(os.path.join(ROOT, 'build', 'replaced.json')))['replaced']
 hi = os.path.join(ROOT, '..', 'hi_all.json.gz'); art = json.load(gzip.open(hi, 'rt'))
 cred = json.load(open(os.path.join(REV, 'credits.json')))
 for r in rep:
