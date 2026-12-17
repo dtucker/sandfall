@@ -17,7 +17,7 @@ for n, rs in sorted(recs.items()):
     def val(r): return r['score'] - (0.02 * max(0, r['moves'] - 150) if r['mode'] == 'slide' else 0)
     ok = [r for r in rs if r['salt'] and r['won'] and r['gWon'] and r['rWon']]
     best = max(ok, key=val, default=None)
-    keep = best is not None and val(best) >= val(base) + 8
+    keep = best is not None and (not base['won'] or val(best) >= val(base) + 8)   # M8: a puzzle search can't win always takes a winnable re-roll
     print(f"{n:5} {base['mode']:6} today {base['score']:3} ({base['moves']} moves)  best salt {best['salt'] if best else '-':>2} "
           f"{best['score'] if best else '-':>3} ({best['moves'] if best else '-'} moves)  {'KEEP' if keep else 'stay'}")
     if keep: pick[n] = (base['mode'], best['salt'])
