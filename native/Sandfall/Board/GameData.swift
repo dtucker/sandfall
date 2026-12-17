@@ -113,7 +113,10 @@ struct RGBA: Equatable {
     func opacity(_ o: Double) -> RGBA { RGBA(r: r, g: g, b: b, a: a * o) }
     /// The web's `mixHex(self, other, t)`: per channel, rounded to whole 0...255 steps.
     func mixed(with o: RGBA, _ t: Double) -> RGBA {
-        let m = { (a: Double, b: Double) in ((a * 255 + (b * 255 - a * 255) * t).rounded(.toNearestOrAwayFromZero)) / 255 }
+        let m = { (a: Double, b: Double) -> Double in
+            let x: Double = a * 255 + (b * 255 - a * 255) * t
+            return x.rounded(.toNearestOrAwayFromZero) / 255
+        }
         return RGBA(r: m(r, o.r), g: m(g, o.g), b: m(b, o.b))
     }
     var rgba8: (UInt8, UInt8, UInt8, UInt8) {
