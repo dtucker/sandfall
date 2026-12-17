@@ -8,7 +8,7 @@ The web lab stays the workshop; the native app plays what it exports. Everything
 | `node tools/export/levels.js` | `native/Sandfall/Resources/Levels/{engine.json, world-NN.json}`, `Pictures/world-NN.sfpx`, `lab/vol.json` |
 | `node tools/export/themes.js` | `native/Sandfall/Resources/Themes/{themes.json, posters/}`, `Fonts/*.ttf` |
 | `python3 tools/export/verify.py` | nothing: rebuilds every start from pictures + floor without game code and checks the hashes |
-| `tools/export/golden.yml` on CI, then `tools/export/fetchgolden.sh <run>` and `node tools/export/golden.js --merge` | `native/SandfallKit/Tests/SandfallKitTests/Golden/world-NN.json` |
+| `tools/export/golden.yml` on CI, then `tools/export/fetchgolden.sh <run>`, then (partial runs with `only`: `node tools/export/keepgolden.js <the same levels>`, or every other fixture is lost), then `node tools/export/golden.js --merge` | `native/SandfallKit/Tests/SandfallKitTests/Golden/world-NN.json` |
 
 Re-run the level and theme exports after any change to `lab/sandfall.html` that touches levels, pictures or themes,
 then run `verify.py`. `levels.js --check` and `themes.js --check` export to a temp folder and confirm the output is
