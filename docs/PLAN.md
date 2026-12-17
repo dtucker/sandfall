@@ -41,7 +41,7 @@ Status values: `Not started`, `In progress`, `Blocked on Dan`, `Done`. Update th
 | N16b | Rating prompt + Send feedback | 3 Details | Done (rows show once the email + App Store ID are set) | Pick the support email | $5-10 |
 | N17 | Polish pass 1: full review, performance, bugs | 3 Details | Done (device checks with Dan; see AUDIT-N17.md) | Play for a week, send notes | $15-30 |
 | N18 | TestFlight beta | 4 Launch | Done (2026-12-07: build 1.0 (1) installed from TestFlight) | Archive + upload in Xcode, invite testers | $5-10 |
-| N19 | Beta fixes + polish pass 2 | 4 Launch | In progress | Forward tester feedback | $15-30 |
+| N19 | Beta fixes + polish pass 2 | 4 Launch | In progress (Erase Progress done; 36-world sheet clean; waiting on Dan's notes from build 1.0 (3)) | Forward tester feedback | $15-30 |
 | N20 | Release + pitch | 4 Launch | Not started | Submit for review, send the pitch emails | $5-10 |
 | M1 | Museum art: sourcing + conversion tools; pilot world (Pointillism) | 5 Museum art | Done (36 worlds x 71 picks in art/museum/picks; see LOG 2026-12-15) | Review the pilot sheet, play it | $20-40 |
 | M1b | Worlds of any size (12+ levels each, more worlds): web lab, native engine, progress, gallery, Game Center | 5 Museum art | Done (in code, every world 71; app CI: build + all unit and screen tests pass) | Decide what happens to TestFlight progress | $25-50 |

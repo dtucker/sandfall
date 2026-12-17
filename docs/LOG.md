@@ -1269,6 +1269,13 @@ Done:
 - QUALITY.md: the listing line now says public-domain museum art, credited in the game.
 - Engine CI 50106292318 and app CI 50106285406 started (app run includes ThemeSheetTests: 36 worlds x title,
   gallery, win on iPhone 16).
-Next: review the 36-world sheet from the app run; then the rest of N19 (support/privacy pages need Dan's email and
-where the pages live; screenshots with the new name).
+- App CI: macos-26 machines unavailable all day (GitHub capacity); app.yml has a `runner` input now, macos-15 has
+  Xcode 26.3 and works. It caught a colour-mix expression (GameData.swift RGBA.mixed) that times out type-checking
+  there; split. Run 50121970972 (macos-15, four devices): 279 tests pass (Erase Progress tests on every device),
+  only the known LifecycleTests failure; the step hit its 110-min limit on the last device (macos-15 is slower).
+- 36-world sheet: run 50147986164 (ThemeSheetTests alone, iPhone 16): 108 shots (title, gallery, win per world)
+  reviewed: all clean. QUALITY ticked.
+Next: Dan's TestFlight notes on build 1.0 (3). Then support/privacy pages (need his support email and where the pages
+live), App Store screenshots with the new name and museum pictures, the 4 frame lines with the next picture batch.
+
 

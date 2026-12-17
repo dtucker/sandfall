@@ -52,7 +52,8 @@ Item-by-item status, evidence and the reason for every open box: `AUDIT-N17.md`.
 
 - [ ] Screenshots reviewed for every screen at iPhone SE (375x667), iPhone 16 (393x852), Pro Max (440x956),
       iPad 11" and iPad 13" (portrait and landscape).
-- [ ] All 36 worlds reviewed on a screenshot sheet (title, gallery, one level, win) before each TestFlight build.
+- [x] All 36 worlds reviewed on a screenshot sheet (title, gallery, one level, win) before each TestFlight build.
+      (Last: 2026-12-17, app CI 50147986164, museum build 1.0 (3).)
 - [x] Pictures match the web version cell for cell (automated image diff on sample levels). (N6 BoardLayoutTests.)
 - [ ] No clipped text, no placeholder text, no misaligned edges (things that should line up do, to the point).
 - [x] Header pinned to the top in the same place on every level; the board anchored to the bottom.
