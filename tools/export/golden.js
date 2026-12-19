@@ -29,7 +29,11 @@ if (process.argv[2] === '--merge') {
   const ns = Object.keys(per).map(Number).sort((a, b) => a - b);
   fs.mkdirSync(fixDir, { recursive: true });
   const byWorld = {};
-  ns.forEach(n => (byWorld[Math.floor(n / 71)] = byWorld[Math.floor(n / 71)] || []).push(per[n]));
+  // one file per world (worlds can be any size): sizes from the exported engine.json
+  const SIZES = JSON.parse(fs.readFileSync(path.join(root, 'native', 'Sandfall', 'Resources', 'Levels', 'engine.json'))).sizes;
+  const wOf = n => { let w = 0, a = 0; while (w < SIZES.length - 1 && a + SIZES[w] <= n) a += SIZES[w++]; return w; };
+  SIZES.forEach((_, w) => { byWorld[w] = []; });
+  ns.forEach(n => byWorld[wOf(n)].push(per[n]));
   // keep the checks after actions, every 120 ticks, and the last (halves the size; divergence still found within 2 s)
   for (const r of Object.values(per)) {
     const at = new Set(r.actions.map(a => a.t)), last = r.hashes.length - 1;

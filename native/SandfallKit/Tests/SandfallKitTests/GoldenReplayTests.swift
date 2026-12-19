@@ -82,8 +82,8 @@ final class GoldenReplayTests: XCTestCase {
     }
 
     func testEveryPlayableLevelIsCovered() {
-        XCTAssertEqual(Self.count(.belt, 0..<36), 852)
-        XCTAssertEqual(Self.count(.slide, 0..<36), 915)
-        XCTAssertEqual(Self.count(.blocks, 0..<36), 600)
+        XCTAssertEqual(Self.count(.belt, 0..<36), 548)   // M9: 1,650 levels
+        XCTAssertEqual(Self.count(.slide, 0..<36), 593)
+        XCTAssertEqual(Self.count(.blocks, 0..<36), 387)
     }
 }
