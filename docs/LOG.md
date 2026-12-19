@@ -1278,4 +1278,17 @@ Done:
 Next: Dan's TestFlight notes on build 1.0 (3). Then support/privacy pages (need his support email and where the pages
 live), App Store screenshots with the new name and museum pictures, the 4 frame lines with the next picture batch.
 
+## 2026-12-18  N19  Ease score (Dan's note)  (Measuring only; nothing in the game changed)
+Dan (2026-12-18): levels with big contiguous colour areas and clearly different colours (bright blue, red, white, black,
+not muted greys and blues) are easier and more fun. Proposal agreed: measure first, then order easier worlds and
+levels earlier.
+- art/museum/ease.py -> build/ease.csv (per level), build/ease-worlds.csv (median, quartiles per world).
+  contiguity = share in same-colour patches >= 1% of the picture; separation = area-weighted CIEDE2000 distance to
+  the nearest other colour (cap 40); distinct = colours left after merging dE < 12, >= 3% each.
+  ease = mean(rank(contiguity), 0.6 rank(separation) + 0.4 rank(distinct)), 0-100.
+- Check: higher ease = fewer moves (Spearman -0.43 slide, -0.37 blocks), better picture readability (0.41) and looks
+  (0.61); unrelated to the bots' fun score (bots don't see colour). Easiest/hardest sheets match Dan's description.
+- Worlds: easiest WPA life (65), Rajput (65), Belle Epoque (62); hardest Arts and Crafts (28), Carpets (32), Ottoman
+  textiles (34). Pointillism, the opener, is 27th of 36 (45).
+Waiting on Dan: ramp vs strict sort inside worlds; whether Pointillism stays first; whether he uploaded 1.0 (3).
 
