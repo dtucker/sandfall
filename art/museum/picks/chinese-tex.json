@@ -1,74 +1,6 @@
 [
  {
   "src": "aic",
-  "id": "236656",
-  "crop": [
-   244,
-   53,
-   447
-  ],
-  "title": "Dragon and Tiger",
-  "artist": "Kishi Ganku",
-  "date": "dated 1835",
-  "credit": "Kishi Ganku. Dragon and Tiger, dated 1835. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/236656",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "69066",
-  "crop": [
-   220,
-   19,
-   296
-  ],
-  "title": "Festival Robe",
-  "artist": "China",
-  "date": "second half of the 18th century",
-  "credit": "China. Festival Robe, second half of the 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/69066",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "853907",
-  "crop": [
-   29,
-   25,
-   295
-  ],
-  "title": "Civil-official husu (rear panel)",
-  "artist": "Korea",
-  "date": "19th century",
-  "credit": "Korea. Civil-official husu (rear panel), 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/853907",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "95644",
-  "crop": [
-   440,
-   49,
-   576
-  ],
-  "title": "Ceremonial Robe",
-  "artist": "China, Qing dynasty (1644-1911)",
-  "date": "early 1900s",
-  "credit": "China, Qing dynasty (1644-1911). Ceremonial Robe, early 1900s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1916.1355",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "aic",
   "id": "47283",
   "crop": [
    178,
@@ -82,73 +14,8 @@
   "page": "https://www.artic.edu/artworks/47283",
   "converter": "sandify_hi",
   "colours": 4,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "70499",
-  "crop": [
-   105,
-   105,
-   315
-  ],
-  "title": "Woman’s robe with butterflies",
-  "artist": "China",
-  "date": "late 19th century",
-  "credit": "China. Woman’s robe with butterflies, late 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/70499",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "68994",
-  "crop": [
-   136,
-   53,
-   275
-  ],
-  "title": "Theatrical robe with phoenix and floral patterns",
-  "artist": "China",
-  "date": "19th century",
-  "credit": "China. Theatrical robe with phoenix and floral patterns, 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/68994",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "60870",
-  "crop": [
-   150,
-   150,
-   226
-  ],
-  "title": "Sutra box with dragons amid clouds",
-  "artist": "China",
-  "date": "",
-  "credit": "China. Sutra box with dragons amid clouds, . The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/60870",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "69900",
-  "crop": [
-   105,
-   105,
-   315
-  ],
-  "title": "Woman’s robe decorated with crane medallions",
-  "artist": "China",
-  "date": "19th century",
-  "credit": "China. Woman’s robe decorated with crane medallions, 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/69900",
-  "converter": "sandify_hi",
-  "colours": 6
+  "trimmed": true,
+  "from": "20-5"
  },
  {
   "src": "met",
@@ -165,7 +32,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/42123",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "20-10"
  },
  {
   "src": "met",
@@ -182,323 +50,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/229694",
   "converter": "sandify_hi",
   "colours": 5,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "60384",
-  "crop": [
-   152,
-   23,
-   366
-  ],
-  "title": "Embroidered Court Robe",
-  "artist": "China",
-  "date": "19th century",
-  "credit": "China. Embroidered Court Robe, 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/60384",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "71800",
-  "crop": [
-   32,
-   65,
-   587
-  ],
-  "title": "Cushion Cover",
-  "artist": "Manchu",
-  "date": "Qing dynasty (1644–1911), 1775/1800",
-  "credit": "Manchu. Cushion Cover, Qing dynasty (1644–1911), 1775/1800. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/71800",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "65642",
-  "crop": [
-   125,
-   0,
-   377
-  ],
-  "title": "Dragon Robe",
-  "artist": "China",
-  "date": "18th century",
-  "credit": "China. Dragon Robe, 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/65642",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "44073",
-  "crop": [
-   140,
-   140,
-   420
-  ],
-  "title": "Rank badge with two phoenixes",
-  "artist": "China",
-  "date": "16th century",
-  "credit": "China. Rank badge with two phoenixes, 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/44073",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "95646",
-  "crop": [
-   366,
-   36,
-   486
-  ],
-  "title": "Coat",
-  "artist": "China, Qing dynasty (1644–1911)",
-  "date": "late 1880s",
-  "credit": "China, Qing dynasty (1644–1911). Coat, late 1880s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1916.1357",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "70600",
-  "crop": [
-   13,
-   23,
-   373
-  ],
-  "title": "Door valance and side panels with dragons",
-  "artist": "China",
-  "date": "17th–18th century",
-  "credit": "China. Door valance and side panels with dragons, 17th–18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/70600",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "50491",
-  "crop": [
-   111,
-   111,
-   334
-  ],
-  "title": "Rank Badge with Mandarin Duck",
-  "artist": "China",
-  "date": "18th century",
-  "credit": "China. Rank Badge with Mandarin Duck, 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/50491",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "53609",
-  "crop": [
-   30,
-   126,
-   304
-  ],
-  "title": "Daoist priest’s ritual robe with dragons",
-  "artist": "China",
-  "date": "late 17th century",
-  "credit": "China. Daoist priest’s ritual robe with dragons, late 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/53609",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "97676",
-  "crop": [
-   203,
-   203,
-   610
-  ],
-  "title": "Embroidered Skirt",
-  "artist": "China, Qing dynasty (1644–1911)",
-  "date": "early 1900s",
-  "credit": "China, Qing dynasty (1644–1911). Embroidered Skirt, early 1900s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1917.32",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "50494",
-  "crop": [
-   0,
-   0,
-   567
-  ],
-  "title": "Rank Badge with Mythological Animal",
-  "artist": "China",
-  "date": "late 16th–early 17th century",
-  "credit": "China. Rank Badge with Mythological Animal, late 16th–early 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/50494",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "65654",
-  "crop": [
-   111,
-   0,
-   335
-  ],
-  "title": "Medallion",
-  "artist": "China",
-  "date": "17th century",
-  "credit": "China. Medallion, 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/65654",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "64915",
-  "crop": [
-   119,
-   0,
-   358
-  ],
-  "title": "Rank Badge with Lion",
-  "artist": "China",
-  "date": "early 18th century",
-  "credit": "China. Rank Badge with Lion, early 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/64915",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "69209",
-  "crop": [
-   0,
-   0,
-   419
-  ],
-  "title": "Circular textile with two phoenixes",
-  "artist": "China",
-  "date": "16th–17th century",
-  "credit": "China. Circular textile with two phoenixes, 16th–17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/69209",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "64125",
-  "crop": [
-   62,
-   170,
-   357
-  ],
-  "title": "Rank badge with dragon",
-  "artist": "China",
-  "date": "late 16th–early 17th century",
-  "credit": "China. Rank badge with dragon, late 16th–early 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/64125",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "163632",
-  "crop": [
-   190,
-   31,
-   494
-  ],
-  "title": "Woman's Bridal Dress: Dragon Jacket, Pleated Skirt, Tabard",
-  "artist": "China, Qing dynasty (1644-1911)",
-  "date": "1800s",
-  "credit": "China, Qing dynasty (1644-1911). Woman's Bridal Dress: Dragon Jacket, Pleated Skirt, Tabard, 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2005.135",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "183400",
-  "crop": [
-   196,
-   196,
-   590
-  ],
-  "title": "Fragment (From a Chair Panel (K’assu)",
-  "artist": "",
-  "date": "Qing dynasty (1644–1911), 1654/1772",
-  "credit": "Unknown. Fragment (From a Chair Panel (K’assu), Qing dynasty (1644–1911), 1654/1772. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/183400",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "154392",
-  "crop": [
-   25,
-   19,
-   307
-  ],
-  "title": "Vajrapani Embroidered Mount with Garuda",
-  "artist": "Choying Dorje, the Tenth Black Hat Karmapa",
-  "date": "painting 1600s, embroidery c. 1300",
-  "credit": "Choying Dorje, the Tenth Black Hat Karmapa. Vajrapani Embroidered Mount with Garuda, painting 1600s, embroidery c. 1300. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1989.11.a",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "62892",
-  "crop": [
-   208,
-   16,
-   284
-  ],
-  "title": "Panel with dragon, phoenix, and peonies",
-  "artist": "China",
-  "date": "16th century",
-  "credit": "China. Panel with dragon, phoenix, and peonies, 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/62892",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "68994",
-  "title": "Theatrical robe with phoenix and floral patterns",
-  "artist": "China",
-  "date": "19th century",
-  "credit": "China. Theatrical robe with phoenix and floral patterns, 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/68994",
-  "crop": [
-   1556,
-   262,
-   498
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "20-11"
  },
  {
   "src": "aic",
@@ -516,7 +69,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://www.artic.edu/iiif/2/c68ebe19-a104-2837-2f71-daec5f236f81/full/843,/0/default.jpg",
-  "trimmed": true
+  "trimmed": true,
+  "from": "20-31"
  },
  {
   "src": "aic",
@@ -535,7 +89,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "20-32"
  },
  {
   "src": "met",
@@ -554,7 +109,8 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "20-33"
  },
  {
   "src": "met",
@@ -573,7 +129,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "20-34"
  },
  {
   "src": "met",
@@ -592,7 +149,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "20-35"
  },
  {
   "src": "cma",
@@ -610,26 +168,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "53609",
-  "title": "Daoist priest’s ritual robe with dragons",
-  "artist": "China",
-  "date": "late 17th century",
-  "credit": "China. Daoist priest’s ritual robe with dragons, late 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/53609",
-  "crop": [
-   94,
-   227,
-   448
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
+  "from": "20-36"
  },
  {
   "src": "cma",
@@ -647,7 +187,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-38"
  },
  {
   "src": "met",
@@ -665,7 +206,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-39"
  },
  {
   "src": "met",
@@ -683,7 +225,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-40"
  },
  {
   "src": "met",
@@ -702,7 +245,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "20-41"
  },
  {
   "src": "met",
@@ -721,7 +265,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "20-42"
  },
  {
   "src": "met",
@@ -739,7 +284,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-43"
  },
  {
   "src": "met",
@@ -758,7 +304,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "20-44"
  },
  {
   "src": "cma",
@@ -777,7 +324,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "20-45"
  },
  {
   "src": "met",
@@ -795,7 +343,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-46"
  },
  {
   "src": "aic",
@@ -813,7 +362,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-47"
  },
  {
   "src": "met",
@@ -831,7 +381,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-48"
  },
  {
   "src": "met",
@@ -849,7 +400,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-49"
  },
  {
   "src": "met",
@@ -868,7 +420,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "20-50"
  },
  {
   "src": "aic",
@@ -886,7 +439,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-51"
  },
  {
   "src": "met",
@@ -904,7 +458,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-52"
  },
  {
   "src": "cma",
@@ -922,7 +477,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-53"
  },
  {
   "src": "cma",
@@ -940,7 +496,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-54"
  },
  {
   "src": "met",
@@ -958,7 +515,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-55"
  },
  {
   "src": "met",
@@ -976,7 +534,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "20-56"
  },
  {
   "src": "met",
@@ -995,100 +554,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "47283",
-  "title": "Bridal Long Pao (Dragon Robe)",
-  "artist": "Han-Chinese",
-  "date": "1875/90, Qing dynasty (1644–1911)",
-  "credit": "Han-Chinese. Bridal Long Pao (Dragon Robe), 1875/90, Qing dynasty (1644–1911). The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/47283",
-  "crop": [
-   854,
-   244,
-   366
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "236656",
-  "title": "Dragon and Tiger",
-  "artist": "Kishi Ganku",
-  "date": "dated 1835",
-  "credit": "Kishi Ganku. Dragon and Tiger, dated 1835. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/236656",
-  "crop": [
-   392,
-   980,
-   589
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "70499",
-  "title": "Woman’s robe with butterflies",
-  "artist": "China",
-  "date": "late 19th century",
-  "credit": "China. Woman’s robe with butterflies, late 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/70499",
-  "crop": [
-   1575,
-   277,
-   607
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "853907",
-  "title": "Civil-official husu (rear panel)",
-  "artist": "Korea",
-  "date": "19th century",
-  "credit": "Korea. Civil-official husu (rear panel), 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/853907",
-  "crop": [
-   116,
-   778,
-   424
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "69066",
-  "title": "Festival Robe",
-  "artist": "China",
-  "date": "second half of the 18th century",
-  "credit": "China. Festival Robe, second half of the 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/69066",
-  "crop": [
-   1326,
-   714,
-   563
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "20-57"
  },
  {
   "src": "met",
@@ -1106,152 +573,7 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "95644",
-  "title": "Ceremonial Robe",
-  "artist": "China, Qing dynasty (1644-1911)",
-  "date": "early 1900s",
-  "credit": "China, Qing dynasty (1644-1911). Ceremonial Robe, early 1900s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1916.1355",
-  "crop": [
-   1248,
-   832,
-   626
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "69900",
-  "title": "Woman’s robe decorated with crane medallions",
-  "artist": "China",
-  "date": "19th century",
-  "credit": "China. Woman’s robe decorated with crane medallions, 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/69900",
-  "crop": [
-   1326,
-   221,
-   663
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "60384",
-  "title": "Embroidered Court Robe",
-  "artist": "China",
-  "date": "19th century",
-  "credit": "China. Embroidered Court Robe, 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/60384",
-  "crop": [
-   1325,
-   886,
-   612
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "44073",
-  "title": "Rank badge with two phoenixes",
-  "artist": "China",
-  "date": "16th century",
-  "credit": "China. Rank badge with two phoenixes, 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/44073",
-  "crop": [
-   1465,
-   586,
-   879
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "60870",
-  "title": "Sutra box with dragons amid clouds",
-  "artist": "China",
-  "date": "",
-  "credit": "China. Sutra box with dragons amid clouds, . The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/60870",
-  "crop": [
-   1495,
-   598,
-   897
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "50494",
-  "title": "Rank Badge with Mythological Animal",
-  "artist": "China",
-  "date": "late 16th–early 17th century",
-  "credit": "China. Rank Badge with Mythological Animal, late 16th–early 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/50494",
-  "crop": [
-   1668,
-   1390,
-   836
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "97676",
-  "title": "Embroidered Skirt",
-  "artist": "China, Qing dynasty (1644–1911)",
-  "date": "early 1900s",
-  "credit": "China, Qing dynasty (1644–1911). Embroidered Skirt, early 1900s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1917.32",
-  "crop": [
-   1425,
-   1425,
-   856
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "65642",
-  "title": "Dragon Robe",
-  "artist": "China",
-  "date": "18th century",
-  "credit": "China. Dragon Robe, 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/65642",
-  "crop": [
-   1320,
-   555,
-   740
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "trimmed": true
+  "from": "20-63"
  }
 ]

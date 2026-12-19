@@ -1,38 +1,6 @@
 [
  {
   "src": "met",
-  "id": "437428",
-  "crop": [
-   0,
-   0,
-   351
-  ],
-  "title": "Still Life with Peaches and Grapes",
-  "artist": "Auguste Renoir",
-  "date": "1881",
-  "credit": "Auguste Renoir. Still Life with Peaches and Grapes, 1881. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437428",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "437299",
-  "crop": [
-   0,
-   0,
-   388
-  ],
-  "title": "Jalais Hill, Pontoise",
-  "artist": "Camille Pissarro",
-  "date": "1867",
-  "credit": "Camille Pissarro. Jalais Hill, Pontoise, 1867. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437299",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
   "id": "460052",
   "crop": [
    172,
@@ -46,105 +14,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/460052",
   "converter": "sandify_hi",
   "colours": 5,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "437317",
-  "crop": [
-   116,
-   116,
-   350
-  ],
-  "title": "Still Life with Apples and Pitcher",
-  "artist": "Camille Pissarro",
-  "date": "1872",
-  "credit": "Camille Pissarro. Still Life with Apples and Pitcher, 1872. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437317",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "437434",
-  "crop": [
-   0,
-   236,
-   355
-  ],
-  "title": "In the Meadow",
-  "artist": "Auguste Renoir",
-  "date": "1888–92",
-  "credit": "Auguste Renoir. In the Meadow, 1888–92. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437434",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "16633",
-  "crop": [
-   420,
-   140,
-   421
-  ],
-  "title": "The Seine at Port-Marly, Piles of Sand",
-  "artist": "Alfred Sisley",
-  "date": "1875",
-  "credit": "Alfred Sisley. The Seine at Port-Marly, Piles of Sand, 1875. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/16633",
-  "converter": "sandify_hi",
-  "colours": 5
- },
- {
-  "src": "aic",
-  "id": "37741",
-  "crop": [
-   196,
-   0,
-   590
-  ],
-  "title": "Watering Place at Marly",
-  "artist": "Alfred Sisley",
-  "date": "1875",
-  "credit": "Alfred Sisley. Watering Place at Marly, 1875. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37741",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "58576",
-  "crop": [
-   49,
-   150,
-   326
-  ],
-  "title": "Twilight with Haystacks",
-  "artist": "Camille Pissarro",
-  "date": "1879",
-  "credit": "Camille Pissarro. Twilight with Haystacks, 1879. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/58576",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "437314",
-  "crop": [
-   254,
-   174,
-   270
-  ],
-  "title": "The Garden of the Tuileries on a Winter Afternoon",
-  "artist": "Camille Pissarro",
-  "date": "1899",
-  "credit": "Camille Pissarro. The Garden of the Tuileries on a Winter Afternoon, 1899. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437314",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "3-3"
  },
  {
   "src": "aic",
@@ -160,201 +31,8 @@
   "credit": "Hilaire Germain Edgar Degas. Landscape, 1892. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/185850",
   "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "14620",
-  "crop": [
-   332,
-   192,
-   437
-  ],
-  "title": "Cliff Walk at Pourville",
-  "artist": "Claude Monet",
-  "date": "1882",
-  "credit": "Claude Monet. Cliff Walk at Pourville, 1882. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/14620",
-  "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "81540",
-  "crop": [
-   216,
-   56,
-   509
-  ],
-  "title": "The Departure of the Boats, Étretat",
-  "artist": "Claude Monet",
-  "date": "1885",
-  "credit": "Claude Monet. The Departure of the Boats, Étretat, 1885. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/81540",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "87000",
-  "crop": [
-   0,
-   157,
-   473
-  ],
-  "title": "Haymaking at Éragny",
-  "artist": "Camille Pissarro",
-  "date": "1892",
-  "credit": "Camille Pissarro. Haymaking at Éragny, 1892. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/87000",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "437302",
-  "crop": [
-   115,
-   115,
-   347
-  ],
-  "title": "Barges at Pontoise",
-  "artist": "Camille Pissarro",
-  "date": "1876",
-  "credit": "Camille Pissarro. Barges at Pontoise, 1876. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437302",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "437439",
-  "crop": [
-   0,
-   0,
-   522
-  ],
-  "title": "A Young Girl with Daisies",
-  "artist": "Auguste Renoir",
-  "date": "1889",
-  "credit": "Auguste Renoir. A Young Girl with Daisies, 1889. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437439",
-  "converter": "sandify_hi",
-  "colours": 5
- },
- {
-  "src": "cma",
-  "id": "92480",
-  "crop": [
-   0,
-   0,
-   475
-  ],
-  "title": "Seascape with Open Sky",
-  "artist": "Eugène Boudin",
-  "date": "1860",
-  "credit": "Eugène Boudin. Seascape with Open Sky, 1860. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2020.116",
-  "converter": "sandify_hi",
-  "colours": 5
- },
- {
-  "src": "aic",
-  "id": "94398",
-  "crop": [
-   304,
-   152,
-   457
-  ],
-  "title": "Singers on the Stage",
-  "artist": "Hilaire Germain Edgar Degas",
-  "date": "1877/79",
-  "credit": "Hilaire Germain Edgar Degas. Singers on the Stage, 1877/79. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/94398",
-  "converter": "sandify_hi",
-  "colours": 5
- },
- {
-  "src": "aic",
-  "id": "16549",
-  "crop": [
-   0,
-   0,
-   471
-  ],
-  "title": "Apples and Grapes",
-  "artist": "Claude Monet",
-  "date": "1880",
-  "credit": "Claude Monet. Apples and Grapes, 1880. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/16549",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "146096",
-  "crop": [
-   0,
-   0,
-   658
-  ],
-  "title": "Children Playing Ball",
-  "artist": "Pierre-Auguste Renoir",
-  "date": "1900",
-  "credit": "Pierre-Auguste Renoir. Children Playing Ball, 1900. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1971.284",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "459098",
-  "crop": [
-   0,
-   0,
-   424
-  ],
-  "title": "View of Saint-Valéry-sur-Somme",
-  "artist": "Edgar Degas",
-  "date": "1896–98",
-  "credit": "Edgar Degas. View of Saint-Valéry-sur-Somme, 1896–98. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/459098",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "26650",
-  "crop": [
-   0,
-   0,
-   590
-  ],
-  "title": "On a Balcony",
-  "artist": "Mary Cassatt",
-  "date": "1878–79",
-  "credit": "Mary Cassatt. On a Balcony, 1878–79. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/26650",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "81561",
-  "crop": [
-   0,
-   0,
-   572
-  ],
-  "title": "Street in Moret",
-  "artist": "Alfred Sisley",
-  "date": "c. 1890",
-  "credit": "Alfred Sisley. Street in Moret, c. 1890. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/81561",
-  "converter": "sandify_hi",
-  "colours": 6
+  "from": "3-10"
  },
  {
   "src": "met",
@@ -371,232 +49,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/459113",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "87088",
-  "crop": [
-   175,
-   175,
-   525
-  ],
-  "title": "Water Lily Pond",
-  "artist": "Claude Monet",
-  "date": "1900",
-  "credit": "Claude Monet. Water Lily Pond, 1900. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/87088",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "81557",
-  "crop": [
-   0,
-   0,
-   664
-  ],
-  "title": "Seascape",
-  "artist": "Pierre-Auguste Renoir",
-  "date": "1879",
-  "credit": "Pierre-Auguste Renoir. Seascape, 1879. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/81557",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "16502",
-  "crop": [
-   0,
-   157,
-   473
-  ],
-  "title": "Mill of Pont Maupuit",
-  "artist": "Jean Baptiste Armand Guillaumin",
-  "date": "c. 1900",
-  "credit": "Jean Baptiste Armand Guillaumin. Mill of Pont Maupuit, c. 1900. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/16502",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "438815",
-  "crop": [
-   22,
-   22,
-   319
-  ],
-  "title": "Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848–1904) and Her Children, Georgette-Berthe (1872–1945) and Paul-Emile-Charles (1875–1895)",
-  "artist": "Auguste Renoir",
-  "date": "1878",
-  "credit": "Auguste Renoir. Madame Georges Charpentier (Marguerite-Louise Lemonnier, 1848–1904) and Her Children, Georgette-Berthe (1872–1945) and Paul-Emile-Charles (1875–1895), 1878. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/438815",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "20545",
-  "crop": [
-   157,
-   157,
-   472
-  ],
-  "title": "Rocks at Port-Goulphar, Belle-Île",
-  "artist": "Claude Monet",
-  "date": "1886",
-  "credit": "Claude Monet. Rocks at Port-Goulphar, Belle-Île, 1886. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/20545",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "437301",
-  "crop": [
-   0,
-   116,
-   349
-  ],
-  "title": "The Public Garden at Pontoise",
-  "artist": "Camille Pissarro",
-  "date": "1874",
-  "credit": "Camille Pissarro. The Public Garden at Pontoise, 1874. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437301",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "437300",
-  "crop": [
-   102,
-   0,
-   308
-  ],
-  "title": "A Cowherd at Valhermeil, Auvers-sur-Oise",
-  "artist": "Camille Pissarro",
-  "date": "1874",
-  "credit": "Camille Pissarro. A Cowherd at Valhermeil, Auvers-sur-Oise, 1874. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437300",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "437433",
-  "crop": [
-   117,
-   117,
-   352
-  ],
-  "title": "The Farm at Les Collettes, Cagnes",
-  "artist": "Auguste Renoir",
-  "date": "1908–14",
-  "credit": "Auguste Renoir. The Farm at Les Collettes, Cagnes, 1908–14. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437433",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "13520",
-  "crop": [
-   196,
-   196,
-   590
-  ],
-  "title": "Afternoon Tea Party",
-  "artist": "Mary Cassatt",
-  "date": "1890–91",
-  "credit": "Mary Cassatt. Afternoon Tea Party, 1890–91. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/13520",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "96559",
-  "crop": [
-   156,
-   156,
-   470
-  ],
-  "title": "A Turn in the Road",
-  "artist": "Alfred Sisley",
-  "date": "1873",
-  "credit": "Alfred Sisley. A Turn in the Road, 1873. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/96559",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "142394",
-  "crop": [
-   253,
-   0,
-   759
-  ],
-  "title": "The Coast at Trouville",
-  "artist": "Eugène Boudin",
-  "date": "c. 1865–1900",
-  "credit": "Eugène Boudin. The Coast at Trouville, c. 1865–1900. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1966.208",
-  "converter": "sandify_hi",
-  "colours": 5
- },
- {
-  "src": "met",
-  "id": "459108",
-  "crop": [
-   0,
-   0,
-   348
-  ],
-  "title": "The Harvest, Pontoise (La Récolte, Pontoise)",
-  "artist": "Camille Pissarro",
-  "date": "1881",
-  "credit": "Camille Pissarro. The Harvest, Pontoise (La Récolte, Pontoise), 1881. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/459108",
-  "converter": "sandify_hi",
-  "colours": 5
- },
- {
-  "src": "met",
-  "id": "437684",
-  "crop": [
-   0,
-   0,
-   489
-  ],
-  "title": "The Road from Moret to Saint-Mammès",
-  "artist": "Alfred Sisley",
-  "date": "1883–85",
-  "credit": "Alfred Sisley. The Road from Moret to Saint-Mammès, 1883–85. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437684",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "53058",
-  "crop": [
-   198,
-   0,
-   595
-  ],
-  "title": "Forêt de Compiègne",
-  "artist": "Berthe Morisot",
-  "date": "1885",
-  "credit": "Berthe Morisot. Forêt de Compiègne, 1885. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/53058",
-  "converter": "sandify_hi",
-  "colours": 4
+  "trimmed": true,
+  "from": "3-23"
  },
  {
   "src": "met",
@@ -614,7 +68,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-38"
  },
  {
   "src": "aic",
@@ -633,7 +88,8 @@
   "converter": "sandify_hi",
   "colours": 4,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "3-39"
  },
  {
   "src": "met",
@@ -652,7 +108,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "3-40"
  },
  {
   "src": "aic",
@@ -670,7 +127,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-41"
  },
  {
   "src": "cma",
@@ -688,7 +146,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "from": "3-42"
  },
  {
   "src": "met",
@@ -707,7 +166,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "3-43"
  },
  {
   "src": "aic",
@@ -725,7 +185,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-44"
  },
  {
   "src": "met",
@@ -744,7 +205,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "3-45"
  },
  {
   "src": "met",
@@ -762,7 +224,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-46"
  },
  {
   "src": "aic",
@@ -780,7 +243,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-47"
  },
  {
   "src": "met",
@@ -798,7 +262,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "from": "3-48"
  },
  {
   "src": "met",
@@ -816,7 +281,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "from": "3-49"
  },
  {
   "src": "met",
@@ -834,7 +300,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-50"
  },
  {
   "src": "met",
@@ -852,7 +319,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "from": "3-51"
  },
  {
   "src": "aic",
@@ -870,7 +338,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-52"
  },
  {
   "src": "met",
@@ -888,7 +357,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-53"
  },
  {
   "src": "aic",
@@ -906,7 +376,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-54"
  },
  {
   "src": "aic",
@@ -924,7 +395,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-55"
  },
  {
   "src": "aic",
@@ -942,7 +414,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-56"
  },
  {
   "src": "aic",
@@ -960,7 +433,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-57"
  },
  {
   "src": "aic",
@@ -978,7 +452,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-58"
  },
  {
   "src": "aic",
@@ -996,7 +471,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-59"
  },
  {
   "src": "aic",
@@ -1014,7 +490,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-60"
  },
  {
   "src": "met",
@@ -1032,7 +509,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-61"
  },
  {
   "src": "cma",
@@ -1050,7 +528,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "from": "3-62"
  },
  {
   "src": "aic",
@@ -1068,7 +547,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "from": "3-63"
  },
  {
   "src": "aic",
@@ -1086,7 +566,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-64"
  },
  {
   "src": "aic",
@@ -1104,7 +585,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "from": "3-65"
  },
  {
   "src": "met",
@@ -1122,7 +604,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "from": "3-66"
  },
  {
   "src": "aic",
@@ -1140,7 +623,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-67"
  },
  {
   "src": "met",
@@ -1158,7 +642,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-68"
  },
  {
   "src": "aic",
@@ -1176,7 +661,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-69"
  },
  {
   "src": "cma",
@@ -1194,7 +680,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "3-70"
  },
  {
   "src": "met",
@@ -1212,6 +699,7 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "from": "3-71"
  }
 ]

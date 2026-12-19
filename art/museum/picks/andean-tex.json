@@ -1,21 +1,5 @@
 [
  {
-  "src": "met",
-  "id": "307977",
-  "crop": [
-   118,
-   118,
-   355
-  ],
-  "title": "Feathered Tunic",
-  "artist": "Chimú artist(s)",
-  "date": "1200 – 1400 CE",
-  "credit": "Chimú artist(s). Feathered Tunic, 1200 – 1400 CE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/307977",
-  "converter": "sandify_hi",
-  "colours": 4
- },
- {
   "src": "aic",
   "id": "85004",
   "crop": [
@@ -29,39 +13,8 @@
   "credit": "Nasca. Band, 700 CE-900 CE. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/85004",
   "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "315050",
-  "crop": [
-   202,
-   101,
-   305
-  ],
-  "title": "Tunic",
-  "artist": "Wari",
-  "date": "700–850",
-  "credit": "Wari. Tunic, 700–850. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/315050",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "315690",
-  "crop": [
-   119,
-   238,
-   357
-  ],
-  "title": "Bag",
-  "artist": "Inca",
-  "date": "15th–16th century",
-  "credit": "Inca. Bag, 15th–16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/315690",
-  "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "35-2"
  },
  {
   "src": "aic",
@@ -78,74 +31,8 @@
   "page": "https://www.artic.edu/artworks/85149",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "307941",
-  "crop": [
-   0,
-   13,
-   348
-  ],
-  "title": "Bag Tassel",
-  "artist": "Inca",
-  "date": "15th–16th century",
-  "credit": "Inca. Bag Tassel, 15th–16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/307941",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "125339",
-  "crop": [
-   149,
-   149,
-   447
-  ],
-  "title": "Four-Cornered Hat",
-  "artist": "Peru, South Coast, Wari Culture, Tiwanaku Style, Middle Horizon, 8th-12th Century",
-  "date": "c. 700–1100 A.D.",
-  "credit": "Peru, South Coast, Wari Culture, Tiwanaku Style, Middle Horizon, 8th-12th Century. Four-Cornered Hat, c. 700–1100 A.D.. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1947.291",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "84973",
-  "crop": [
-   267,
-   138,
-   313
-  ],
-  "title": "Headband",
-  "artist": "Nasca",
-  "date": "100 BCE-200 CE",
-  "credit": "Nasca. Headband, 100 BCE-200 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/84973",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "307975",
-  "crop": [
-   217,
-   16,
-   268
-  ],
-  "title": "Tunic with Confronting Catfish",
-  "artist": "Nasca-Wari",
-  "date": "800–850 CE",
-  "credit": "Nasca-Wari. Tunic with Confronting Catfish, 800–850 CE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/307975",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "35-5"
  },
  {
   "src": "aic",
@@ -162,7 +49,8 @@
   "page": "https://www.artic.edu/artworks/2257",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "35-10"
  },
  {
   "src": "aic",
@@ -179,189 +67,8 @@
   "page": "https://www.artic.edu/artworks/85536",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "308076",
-  "crop": [
-   0,
-   105,
-   315
-  ],
-  "title": "Embroidered Mantle Fragment",
-  "artist": "Paracas",
-  "date": "3rd–2nd century BCE",
-  "credit": "Paracas. Embroidered Mantle Fragment, 3rd–2nd century BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/308076",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "308079",
-  "crop": [
-   28,
-   309,
-   277
-  ],
-  "title": "Tapestry Panel with Stars",
-  "artist": "Inca",
-  "date": "15th–16th century",
-  "credit": "Inca. Tapestry Panel with Stars, 15th–16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/308079",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "307850",
-  "crop": [
-   0,
-   0,
-   389
-  ],
-  "title": "Mantle Fragment",
-  "artist": "Paracas",
-  "date": "5th–3rd century BCE",
-  "credit": "Paracas. Mantle Fragment, 5th–3rd century BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/307850",
-  "converter": "sandify_hi",
-  "colours": 5
- },
- {
-  "src": "cma",
-  "id": "302272",
-  "crop": [
-   377,
-   25,
-   272
-  ],
-  "title": "Sleeved Tunic",
-  "artist": "Central Andes, central coast, Chancay people",
-  "date": "1460s–1532",
-  "credit": "Central Andes, central coast, Chancay people. Sleeved Tunic, 1460s–1532. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2017.193",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "314354",
-  "crop": [
-   26,
-   35,
-   278
-  ],
-  "title": "Tie-Dye Tunic",
-  "artist": "Wari",
-  "date": "mid-8th–mid-9th century",
-  "credit": "Wari. Tie-Dye Tunic, mid-8th–mid-9th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/314354",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "2061",
-  "crop": [
-   196,
-   392,
-   590
-  ],
-  "title": "Fragment Displaying Stepped-Fret Motif",
-  "artist": "Nasca",
-  "date": "About 200-500",
-  "credit": "Nasca. Fragment Displaying Stepped-Fret Motif, About 200-500. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/2061",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "833953",
-  "crop": [
-   46,
-   56,
-   498
-  ],
-  "title": "Tapestry Tunic",
-  "artist": "Wari",
-  "date": "7th–9th century",
-  "credit": "Wari. Tapestry Tunic, 7th–9th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/833953",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "85438",
-  "crop": [
-   0,
-   196,
-   590
-  ],
-  "title": "Border",
-  "artist": "Chancay",
-  "date": "1000-1476",
-  "credit": "Chancay. Border, 1000-1476. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/85438",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "751900",
-  "crop": [
-   122,
-   138,
-   334
-  ],
-  "title": "Votive checkerboard tunic",
-  "artist": "Inca artist(s)",
-  "date": "1460–1626",
-  "credit": "Inca artist(s). Votive checkerboard tunic, 1460–1626. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/751900",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "7997",
-  "crop": [
-   151,
-   151,
-   453
-  ],
-  "title": "Poncho Displaying Contorted Figures",
-  "artist": "Paracas",
-  "date": "c. 200-150 BCE",
-  "credit": "Paracas. Poncho Displaying Contorted Figures, c. 200-150 BCE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/7997",
-  "converter": "sandify_hi",
-  "colours": 5
- },
- {
-  "src": "cma",
-  "id": "155934",
-  "crop": [
-   27,
-   458,
-   306
-  ],
-  "title": "Tapestry Fragment",
-  "artist": "Peru, North Coast, Lambayeque (Sicán) people",
-  "date": "700–1370s",
-  "credit": "Peru, North Coast, Lambayeque (Sicán) people. Tapestry Fragment, 700–1370s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1991.223",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "35-11"
  },
  {
   "src": "aic",
@@ -377,24 +84,8 @@
   "credit": "Chancay. Mantle Corners, 1000-1476. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/85405",
   "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "320054",
-  "crop": [
-   134,
-   38,
-   307
-  ],
-  "title": "Miniature tabard",
-  "artist": "Inca and Spanish",
-  "date": "1600–1700",
-  "credit": "Inca and Spanish. Miniature tabard, 1600–1700. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/320054",
-  "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "from": "35-23"
  },
  {
   "src": "met",
@@ -411,120 +102,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/308056",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "156237",
-  "crop": [
-   0,
-   0,
-   396
-  ],
-  "title": "Tapestry Panel",
-  "artist": "Peru, Central Coast, Chancay-Chimú style, 11th-15th century",
-  "date": "1000–1460s",
-  "credit": "Peru, Central Coast, Chancay-Chimú style, 11th-15th century. Tapestry Panel, 1000–1460s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1992.103",
-  "converter": "sandify_hi",
-  "colours": 5
- },
- {
-  "src": "cma",
-  "id": "104247",
-  "crop": [
-   574,
-   56,
-   205
-  ],
-  "title": "Three Fragments of a Border",
-  "artist": "Peru, Central Coast, Chancay, 12th-15th century",
-  "date": "c. 1100–1400",
-  "credit": "Peru, Central Coast, Chancay, 12th-15th century. Three Fragments of a Border, c. 1100–1400. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1922.396.a",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "2097",
-  "crop": [
-   286,
-   0,
-   431
-  ],
-  "title": "Tapestry Medallion",
-  "artist": "Nasca",
-  "date": "650 CE-700 CE",
-  "credit": "Nasca. Tapestry Medallion, 650 CE-700 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/2097",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "136993",
-  "crop": [
-   254,
-   127,
-   382
-  ],
-  "title": "Mantle",
-  "artist": "Wari",
-  "date": "AD 600/800",
-  "credit": "Wari. Mantle, AD 600/800. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/136993",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "152258",
-  "crop": [
-   0,
-   0,
-   420
-  ],
-  "title": "Two Textile Fragment with Fanged Heads",
-  "artist": "Peru, South Coast, Ica Valley, Chavín style",
-  "date": "500–200 BCE",
-  "credit": "Peru, South Coast, Ica Valley, Chavín style. Two Textile Fragment with Fanged Heads, 500–200 BCE. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1985.139",
-  "converter": "sandify_hi",
-  "colours": 5
- },
- {
-  "src": "cma",
-  "id": "164429",
-  "crop": [
-   125,
-   375,
-   377
-  ],
-  "title": "Half of a Sleeved Tunic",
-  "artist": "Central Andes, Middle Horizon, Wari, 6th-11th century",
-  "date": "c. 500–1000",
-  "credit": "Central Andes, Middle Horizon, Wari, 6th-11th century. Half of a Sleeved Tunic, c. 500–1000. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2005.53.a",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "124741",
-  "crop": [
-   121,
-   121,
-   363
-  ],
-  "title": "Turban Band (Llauto)",
-  "artist": "Peru, South Coast, Paracas, Late Period",
-  "date": "c. 300–100 BCE",
-  "credit": "Peru, South Coast, Paracas, Late Period. Turban Band (Llauto), c. 300–100 BCE. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1946.228",
-  "converter": "sandify_hi",
-  "colours": 3
+  "trimmed": true,
+  "from": "35-25"
  },
  {
   "src": "met",
@@ -542,7 +121,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "35-33"
  },
  {
   "src": "aic",
@@ -560,25 +140,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "85004",
-  "title": "Band",
-  "artist": "Nasca",
-  "date": "700 CE-900 CE",
-  "credit": "Nasca. Band, 700 CE-900 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/85004",
-  "crop": [
-   960,
-   480,
-   360
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "35-34"
  },
  {
   "src": "met",
@@ -596,7 +159,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "35-36"
  },
  {
   "src": "met",
@@ -614,7 +178,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "35-37"
  },
  {
   "src": "met",
@@ -632,7 +197,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP237313.jpg",
-  "trimmed": true
+  "trimmed": true,
+  "from": "35-38"
  },
  {
   "src": "cma",
@@ -650,26 +216,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "307941",
-  "title": "Bag Tassel",
-  "artist": "Inca",
-  "date": "15th–16th century",
-  "credit": "Inca. Bag Tassel, 15th–16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/307941",
-  "crop": [
-   630,
-   150,
-   331
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
+  "from": "35-39"
  },
  {
   "src": "met",
@@ -688,25 +236,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "2257",
-  "title": "Fragment",
-  "artist": "Wari",
-  "date": "About 600-800 CE",
-  "credit": "Wari. Fragment, About 600-800 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/2257",
-  "crop": [
-   152,
-   152,
-   456
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "trimmed": true,
+  "from": "35-41"
  },
  {
   "src": "met",
@@ -724,7 +255,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 3,
-  "detail": true
+  "detail": true,
+  "from": "35-43"
  },
  {
   "src": "aic",
@@ -742,7 +274,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "from": "35-44"
  },
  {
   "src": "aic",
@@ -760,7 +293,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "from": "35-45"
  },
  {
   "src": "cma",
@@ -778,7 +312,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "35-46"
  },
  {
   "src": "met",
@@ -797,7 +332,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "35-47"
  },
  {
   "src": "met",
@@ -815,7 +351,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "from": "35-48"
  },
  {
   "src": "met",
@@ -834,25 +371,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "85536",
-  "title": "Tassels",
-  "artist": "Nasca",
-  "date": "500-900",
-  "credit": "Nasca. Tassels, 500-900. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/85536",
-  "crop": [
-   129,
-   258,
-   387
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "trimmed": true,
+  "from": "35-49"
  },
  {
   "src": "cma",
@@ -871,7 +391,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "35-51"
  },
  {
   "src": "cma",
@@ -889,7 +410,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "35-52"
  },
  {
   "src": "aic",
@@ -907,7 +429,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "35-53"
  },
  {
   "src": "met",
@@ -926,7 +449,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "35-54"
  },
  {
   "src": "met",
@@ -944,7 +468,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "35-55"
  },
  {
   "src": "cma",
@@ -962,7 +487,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "from": "35-56"
  },
  {
   "src": "aic",
@@ -980,25 +506,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "85405",
-  "title": "Mantle Corners",
-  "artist": "Chancay",
-  "date": "1000-1476",
-  "credit": "Chancay. Mantle Corners, 1000-1476. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/85405",
-  "crop": [
-   387,
-   258,
-   387
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "35-57"
  },
  {
   "src": "cma",
@@ -1017,7 +526,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "35-59"
  },
  {
   "src": "aic",
@@ -1035,7 +545,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
+  "detail": true,
+  "from": "35-60"
  },
  {
   "src": "cma",
@@ -1054,7 +565,8 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "35-61"
  },
  {
   "src": "cma",
@@ -1072,80 +584,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "307977",
-  "title": "Feathered Tunic",
-  "artist": "Chimú artist(s)",
-  "date": "1200 – 1400 CE",
-  "credit": "Chimú artist(s). Feathered Tunic, 1200 – 1400 CE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/307977",
-  "crop": [
-   239,
-   956,
-   719
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "84973",
-  "title": "Headband",
-  "artist": "Nasca",
-  "date": "100 BCE-200 CE",
-  "credit": "Nasca. Headband, 100 BCE-200 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/84973",
-  "crop": [
-   711,
-   0,
-   711
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "315050",
-  "title": "Tunic",
-  "artist": "Wari",
-  "date": "700–850",
-  "credit": "Wari. Tunic, 700–850. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/315050",
-  "crop": [
-   942,
-   785,
-   471
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "85004",
-  "title": "Band",
-  "artist": "Nasca",
-  "date": "700 CE-900 CE",
-  "credit": "Nasca. Band, 700 CE-900 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/85004",
-  "crop": [
-   520,
-   260,
-   320
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
+  "from": "35-62"
  },
  {
   "src": "met",
@@ -1163,25 +603,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "315690",
-  "title": "Bag",
-  "artist": "Inca",
-  "date": "15th–16th century",
-  "credit": "Inca. Bag, 15th–16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/315690",
-  "crop": [
-   865,
-   1211,
-   520
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
+  "detail": true,
+  "from": "35-67"
  },
  {
   "src": "met",
@@ -1200,43 +623,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "125339",
-  "title": "Four-Cornered Hat",
-  "artist": "Peru, South Coast, Wari Culture, Tiwanaku Style, Middle Horizon, 8th-12th Century",
-  "date": "c. 700–1100 A.D.",
-  "credit": "Peru, South Coast, Wari Culture, Tiwanaku Style, Middle Horizon, 8th-12th Century. Four-Cornered Hat, c. 700–1100 A.D.. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1947.291",
-  "crop": [
-   502,
-   1255,
-   753
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "307975",
-  "title": "Tunic with Confronting Catfish",
-  "artist": "Nasca-Wari",
-  "date": "800–850 CE",
-  "credit": "Nasca-Wari. Tunic with Confronting Catfish, 800–850 CE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/307975",
-  "crop": [
-   614,
-   51,
-   391
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "35-69"
  }
 ]

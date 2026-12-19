@@ -14,89 +14,8 @@
   "page": "https://www.artic.edu/artworks/218855",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "67194",
-  "crop": [
-   216,
-   40,
-   550
-  ],
-  "title": "Eldorado: Aristide Bruant",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1892",
-  "credit": "Henri de Toulouse-Lautrec. Eldorado: Aristide Bruant, 1892. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/67194",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "218854",
-  "crop": [
-   0,
-   392,
-   590
-  ],
-  "title": "l'Etendard Francais",
-  "artist": "Jules Chéret",
-  "date": "1891",
-  "credit": "Jules Chéret. l'Etendard Francais, 1891. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/218854",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "180664",
-  "crop": [
-   272,
-   0,
-   409
-  ],
-  "title": "The Simpson Chain",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1896",
-  "credit": "Henri de Toulouse-Lautrec. The Simpson Chain, 1896. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/180664",
-  "converter": "sandify_hi",
-  "colours": 5
- },
- {
-  "src": "cma",
-  "id": "167961",
-  "crop": [
-   143,
-   286,
-   429
-  ],
-  "title": "The Aura of Noon ",
-  "artist": "Jules Chéret, Encres Lorilleux & Co.",
-  "date": "1893",
-  "credit": "Jules Chéret, Encres Lorilleux & Co.. The Aura of Noon , 1893. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2009.544",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "153489",
-  "crop": [
-   12,
-   24,
-   433
-  ],
-  "title": "Olympia Montagne Russes",
-  "artist": "Jules Chéret",
-  "date": "1892",
-  "credit": "Jules Chéret. Olympia Montagne Russes, 1892. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1987.1063",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-1"
  },
  {
   "src": "aic",
@@ -112,7 +31,8 @@
   "credit": "Jules Chéret. Palais de Glace, 1891. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/218856",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-7"
  },
  {
   "src": "aic",
@@ -128,7 +48,8 @@
   "credit": "Henri de Toulouse-Lautrec. Seated Female Clown (Mademoiselle Cha-U-Kao), plate one from Elles, 1896. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/36004",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-8"
  },
  {
   "src": "cma",
@@ -144,7 +65,8 @@
   "credit": "Jules Chéret. Pastilles Poncelet, 1896. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1987.1064",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-9"
  },
  {
   "src": "aic",
@@ -160,40 +82,8 @@
   "credit": "Henri de Toulouse-Lautrec. Ambassadeurs: Aristide Bruant, 1892. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/63620",
   "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "7690",
-  "crop": [
-   231,
-   123,
-   467
-  ],
-  "title": "The Englishman at the Moulin Rouge",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1892",
-  "credit": "Henri de Toulouse-Lautrec. The Englishman at the Moulin Rouge, 1892. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/7690",
-  "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "67040",
-  "crop": [
-   196,
-   0,
-   590
-  ],
-  "title": "Elles: The Clownesse",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1897",
-  "credit": "Henri de Toulouse-Lautrec. Elles: The Clownesse, 1897. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/67040",
-  "converter": "sandify_hi",
-  "colours": 6
+  "from": "6-10"
  },
  {
   "src": "aic",
@@ -210,7 +100,8 @@
   "page": "https://www.artic.edu/artworks/45334",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/1987066c-1f78-e721-de8d-6f8b728cac3d/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/1987066c-1f78-e721-de8d-6f8b728cac3d/full/843,/0/default.jpg",
+  "from": "6-13"
  },
  {
   "src": "cma",
@@ -227,24 +118,8 @@
   "page": "https://clevelandart.org/art/2009.555",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "149254",
-  "crop": [
-   23,
-   446,
-   418
-  ],
-  "title": "Ice Skating Rink",
-  "artist": "Jules Chéret",
-  "date": "1893",
-  "credit": "Jules Chéret. Ice Skating Rink, 1893. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1978.1054",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-14"
  },
  {
   "src": "aic",
@@ -261,7 +136,8 @@
   "page": "https://www.artic.edu/artworks/35853",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/3f86c3de-92bd-7d4e-13b7-5c7106e8f600/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/3f86c3de-92bd-7d4e-13b7-5c7106e8f600/full/843,/0/default.jpg",
+  "from": "6-16"
  },
  {
   "src": "aic",
@@ -277,23 +153,8 @@
   "credit": "Théophile-Alexandre Pierre Steinlen. L'Assommoir, 1900. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/51757",
   "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "333990",
-  "crop": [
-   0,
-   111,
-   334
-  ],
-  "title": "Moulin Rouge: La Goulue",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1891",
-  "credit": "Henri de Toulouse-Lautrec. Moulin Rouge: La Goulue, 1891. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/333990",
-  "converter": "sandify_hi",
-  "colours": 4
+  "colours": 6,
+  "from": "6-17"
  },
  {
   "src": "met",
@@ -310,7 +171,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/334294",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-19"
  },
  {
   "src": "met",
@@ -326,7 +188,8 @@
   "credit": "Henri de Toulouse-Lautrec. Aristide Bruant, at His Cabaret, 1893. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/333995",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-20"
  },
  {
   "src": "aic",
@@ -343,7 +206,8 @@
   "page": "https://www.artic.edu/artworks/67201",
   "converter": "sandify_hi",
   "colours": 5,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-21"
  },
  {
   "src": "aic",
@@ -359,7 +223,8 @@
   "credit": "Théophile-Alexandre Pierre Steinlen. À la Bodiniére, 1894. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/16858",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-22"
  },
  {
   "src": "met",
@@ -377,7 +242,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835934.jpg",
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-23"
  },
  {
   "src": "aic",
@@ -393,7 +259,8 @@
   "credit": "Henri de Toulouse-Lautrec. Program for L'Argent, 1895. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/7588",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "from": "6-24"
  },
  {
   "src": "aic",
@@ -409,7 +276,8 @@
   "credit": "Théophile-Alexandre Pierre Steinlen. La Traite des Blanches, 1899. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/79731",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "from": "6-25"
  },
  {
   "src": "met",
@@ -426,7 +294,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/333987",
   "converter": "sandify_hi",
   "colours": 4,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-26"
  },
  {
   "src": "aic",
@@ -443,7 +312,8 @@
   "page": "https://www.artic.edu/artworks/61854",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-27"
  },
  {
   "src": "aic",
@@ -459,7 +329,8 @@
   "credit": "Théophile-Alexandre Pierre Steinlen. Overture for The Woman from Seville, for Piano, by Cecile Chaminade, published May 18, 1889. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/51864",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-28"
  },
  {
   "src": "cma",
@@ -475,7 +346,8 @@
   "credit": "Théophile Alexandre Steinlen, G. Hartmann & Cie Editeurs, 20 rue Daunou, Paris. The Dream , 1891. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2009.517",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-29"
  },
  {
   "src": "aic",
@@ -491,7 +363,8 @@
   "credit": "Henri de Toulouse-Lautrec. Au Pied de l'Echafaud, 1893. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/60649",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "from": "6-30"
  },
  {
   "src": "cma",
@@ -508,7 +381,8 @@
   "page": "https://clevelandart.org/art/1954.53",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1954.53/1954.53_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/1954.53/1954.53_web.jpg",
+  "from": "6-31"
  },
  {
   "src": "met",
@@ -525,7 +399,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/641164",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-32"
  },
  {
   "src": "aic",
@@ -542,7 +417,8 @@
   "page": "https://www.artic.edu/artworks/36007",
   "converter": "sandify_hi",
   "colours": 5,
-  "url": "https://www.artic.edu/iiif/2/61ac186d-41e2-9790-ba5a-69410a29c52c/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/61ac186d-41e2-9790-ba5a-69410a29c52c/full/843,/0/default.jpg",
+  "from": "6-33"
  },
  {
   "src": "cma",
@@ -559,7 +435,8 @@
   "page": "https://clevelandart.org/art/1967.234",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1967.234/1967.234_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/1967.234/1967.234_web.jpg",
+  "from": "6-34"
  },
  {
   "src": "met",
@@ -575,7 +452,8 @@
   "credit": "Henri de Toulouse-Lautrec. Salon des Cent:  Exposition Internationale d'affiches, 1895. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/334062",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "from": "6-35"
  },
  {
   "src": "cma",
@@ -592,7 +470,8 @@
   "page": "https://clevelandart.org/art/1946.194",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-36"
  },
  {
   "src": "aic",
@@ -608,7 +487,8 @@
   "credit": "Théophile-Alexandre Pierre Steinlen. Winter: Cat on a Cushion, 1909. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/51719",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "from": "6-37"
  },
  {
   "src": "aic",
@@ -624,7 +504,8 @@
   "credit": "Théophile-Alexandre Pierre Steinlen. Pure Sterilized Milk from the Vingeanne Region, 1894–96. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/17046",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-38"
  },
  {
   "src": "aic",
@@ -641,7 +522,8 @@
   "page": "https://www.artic.edu/artworks/39398",
   "converter": "sandify_hi",
   "colours": 5,
-  "url": "https://www.artic.edu/iiif/2/8767267d-97e8-b251-a42e-006343a8d89e/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/8767267d-97e8-b251-a42e-006343a8d89e/full/843,/0/default.jpg",
+  "from": "6-39"
  },
  {
   "src": "aic",
@@ -658,7 +540,8 @@
   "page": "https://www.artic.edu/artworks/51606",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-40"
  },
  {
   "src": "aic",
@@ -674,7 +557,8 @@
   "credit": "Henri de Toulouse-Lautrec. La Gitane, 1899. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/72717",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-41"
  },
  {
   "src": "aic",
@@ -692,7 +576,8 @@
   "converter": "sandify_hi",
   "colours": 5,
   "url": "https://www.artic.edu/iiif/2/3ce1f64d-7372-137f-f23e-0a9477de96eb/full/843,/0/default.jpg",
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-42"
  },
  {
   "src": "met",
@@ -709,7 +594,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/333847",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-43"
  },
  {
   "src": "aic",
@@ -725,7 +611,8 @@
   "credit": "Alphonse Marie Mucha. Zodiaque (\"La Plume\"), 1896–97. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/111986",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "from": "6-44"
  },
  {
   "src": "cma",
@@ -742,7 +629,8 @@
   "page": "https://clevelandart.org/art/2009.497",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-45"
  },
  {
   "src": "cma",
@@ -758,7 +646,8 @@
   "credit": "Théophile Alexandre Steinlen. Hellé, 1896. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/2009.499",
   "converter": "sandify_hi",
-  "colours": 4
+  "colours": 4,
+  "from": "6-46"
  },
  {
   "src": "cma",
@@ -774,7 +663,8 @@
   "credit": "Henri de Toulouse-Lautrec. At the Moulin Rouge: La Goulue and Her Sister, 1892. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1923.213",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-47"
  },
  {
   "src": "aic",
@@ -790,7 +680,8 @@
   "credit": "Henri de Toulouse-Lautrec. Frontispiece, from Elles, 1896. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/132002",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-48"
  },
  {
   "src": "aic",
@@ -807,7 +698,8 @@
   "page": "https://www.artic.edu/artworks/49801",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-49"
  },
  {
   "src": "aic",
@@ -824,7 +716,8 @@
   "page": "https://www.artic.edu/artworks/23671",
   "converter": "sandify_hi",
   "colours": 4,
-  "url": "https://www.artic.edu/iiif/2/e434a5c0-0888-c55e-06ce-d382908f088b/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/e434a5c0-0888-c55e-06ce-d382908f088b/full/843,/0/default.jpg",
+  "from": "6-50"
  },
  {
   "src": "aic",
@@ -840,7 +733,8 @@
   "credit": "Théophile-Alexandre Pierre Steinlen. Asche, 1895. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/49724",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "from": "6-51"
  },
  {
   "src": "aic",
@@ -856,7 +750,8 @@
   "credit": "Théophile-Alexandre Pierre Steinlen. Chansons de Montmartre, 1899. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/49806",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "from": "6-52"
  },
  {
   "src": "cma",
@@ -872,7 +767,8 @@
   "credit": "Théophile Alexandre Steinlen. The Culprit, 1896. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1946.196",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-53"
  },
  {
   "src": "cma",
@@ -888,7 +784,8 @@
   "credit": "Théophile Alexandre Steinlen. Mothu et Doria - Scènes impressionistes, 1893. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1946.193",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-54"
  },
  {
   "src": "cma",
@@ -905,7 +802,8 @@
   "page": "https://clevelandart.org/art/1987.1065",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1987.1065/1987.1065_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/1987.1065/1987.1065_web.jpg",
+  "from": "6-55"
  },
  {
   "src": "aic",
@@ -922,7 +820,8 @@
   "page": "https://www.artic.edu/artworks/8807",
   "converter": "sandify_hi",
   "colours": 5,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-56"
  },
  {
   "src": "cma",
@@ -938,7 +837,8 @@
   "credit": "Henri de Toulouse-Lautrec. A Princely Idyl, Clara Ward, 1897. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1926.290",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "6-57"
  },
  {
   "src": "aic",
@@ -955,25 +855,8 @@
   "page": "https://www.artic.edu/artworks/60504",
   "converter": "sandify_hi",
   "colours": 5,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "218855",
-  "title": "Saxoleine",
-  "artist": "Jules Chéret",
-  "date": "1893",
-  "credit": "Jules Chéret. Saxoleine, 1893. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/218855",
-  "crop": [
-   453,
-   1812,
-   455
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "trimmed": true,
+  "from": "6-58"
  },
  {
   "src": "aic",
@@ -991,7 +874,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "6-60"
  },
  {
   "src": "aic",
@@ -1009,7 +893,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
+  "detail": true,
+  "from": "6-61"
  },
  {
   "src": "met",
@@ -1028,7 +913,8 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-62"
  },
  {
   "src": "aic",
@@ -1046,7 +932,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "6-63"
  },
  {
   "src": "aic",
@@ -1065,7 +952,8 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-64"
  },
  {
   "src": "cma",
@@ -1083,7 +971,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "6-65"
  },
  {
   "src": "aic",
@@ -1100,7 +989,8 @@
   "page": "https://www.artic.edu/artworks/51739",
   "converter": "sandify_hi",
   "colours": 5,
-  "url": "https://www.artic.edu/iiif/2/b80b8e3e-788b-4fc2-b480-4b0a87d308f6/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/b80b8e3e-788b-4fc2-b480-4b0a87d308f6/full/843,/0/default.jpg",
+  "from": "6-66"
  },
  {
   "src": "aic",
@@ -1118,7 +1008,8 @@
   "converter": "sandify_hi",
   "colours": 5,
   "url": "https://www.artic.edu/iiif/2/7deb1841-7aa8-c814-dda4-4230bb9f1962/full/843,/0/default.jpg",
-  "trimmed": true
+  "trimmed": true,
+  "from": "6-67"
  },
  {
   "src": "cma",
@@ -1136,7 +1027,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "6-68"
  },
  {
   "src": "cma",
@@ -1155,25 +1047,8 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "218856",
-  "title": "Palais de Glace",
-  "artist": "Jules Chéret",
-  "date": "1891",
-  "credit": "Jules Chéret. Palais de Glace, 1891. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/218856",
-  "crop": [
-   182,
-   182,
-   547
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "trimmed": true,
+  "from": "6-69"
  },
  {
   "src": "aic",
@@ -1191,6 +1066,7 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "6-71"
  }
 ]

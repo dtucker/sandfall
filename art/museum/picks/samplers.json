@@ -8,44 +8,6 @@
   "credit": "Ann Sayres. Sampler, 1739. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/17780",
   "crop": [
-   995,
-   1076,
-   436
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "17780",
-  "title": "Sampler",
-  "artist": "Ann Sayres",
-  "date": "1739",
-  "credit": "Ann Sayres. Sampler, 1739. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/17780",
-  "crop": [
-   347,
-   1262,
-   744
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "17780",
-  "title": "Sampler",
-  "artist": "Ann Sayres",
-  "date": "1739",
-  "credit": "Ann Sayres. Sampler, 1739. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/17780",
-  "crop": [
    807,
    1372,
    754
@@ -54,7 +16,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "16-3"
  },
  {
   "src": "met",
@@ -73,81 +36,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "16950",
-  "title": "Sampler",
-  "artist": "Abigail Ridgway",
-  "date": "1795",
-  "credit": "Abigail Ridgway. Sampler, 1795. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/16950",
-  "crop": [
-   1657,
-   125,
-   576
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "16950",
-  "title": "Sampler",
-  "artist": "Abigail Ridgway",
-  "date": "1795",
-  "credit": "Abigail Ridgway. Sampler, 1795. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/16950",
-  "crop": [
-   998,
-   132,
-   569
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "37192",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1825/75",
-  "credit": "Unknown. Sampler, 1825/75. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37192",
-  "crop": [
-   1323,
-   147,
-   442
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "37192",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1825/75",
-  "credit": "Unknown. Sampler, 1825/75. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37192",
-  "crop": [
-   1764,
-   147,
-   442
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "trimmed": true,
+  "from": "16-4"
  },
  {
   "src": "aic",
@@ -165,26 +55,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "37192",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1825/75",
-  "credit": "Unknown. Sampler, 1825/75. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37192",
-  "crop": [
-   2058,
-   329,
-   372
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
+  "from": "16-9"
  },
  {
   "src": "met",
@@ -202,25 +74,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "20487",
-  "title": "Sampler",
-  "artist": "Jane Wilson",
-  "date": "1791",
-  "credit": "Jane Wilson. Sampler, 1791. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/20487",
-  "crop": [
-   225,
-   1125,
-   675
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "16-11"
  },
  {
   "src": "aic",
@@ -238,61 +93,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "37195",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1857",
-  "credit": "Unknown. Sampler, 1857. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37195",
-  "crop": [
-   724,
-   362,
-   544
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "37195",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1857",
-  "credit": "Unknown. Sampler, 1857. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37195",
-  "crop": [
-   181,
-   1086,
-   544
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "37195",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1857",
-  "credit": "Unknown. Sampler, 1857. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37195",
-  "crop": [
-   181,
-   362,
-   544
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "16-13"
  },
  {
   "src": "aic",
@@ -310,63 +112,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "37208",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1849",
-  "credit": "Unknown. Sampler, 1849. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37208",
-  "crop": [
-   1248,
-   1040,
-   626
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "37208",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1849",
-  "credit": "Unknown. Sampler, 1849. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37208",
-  "crop": [
-   1066,
-   53,
-   573
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "37208",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1849",
-  "credit": "Unknown. Sampler, 1849. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37208",
-  "crop": [
-   1888,
-   33,
-   593
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
+  "from": "16-17"
  },
  {
   "src": "aic",
@@ -385,7 +132,8 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "16-21"
  },
  {
   "src": "met",
@@ -403,62 +151,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "16910",
-  "title": "Sampler",
-  "artist": "Eliza Neely Pitner",
-  "date": "1822",
-  "credit": "Eliza Neely Pitner. Sampler, 1822. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/16910",
-  "crop": [
-   72,
-   1112,
-   735
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "16910",
-  "title": "Sampler",
-  "artist": "Eliza Neely Pitner",
-  "date": "1822",
-  "credit": "Eliza Neely Pitner. Sampler, 1822. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/16910",
-  "crop": [
-   538,
-   807,
-   807
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "16910",
-  "title": "Sampler",
-  "artist": "Eliza Neely Pitner",
-  "date": "1822",
-  "credit": "Eliza Neely Pitner. Sampler, 1822. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/16910",
-  "crop": [
-   807,
-   1345,
-   807
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
+  "from": "16-22"
  },
  {
   "src": "aic",
@@ -476,44 +170,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "37202",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1825/75",
-  "credit": "Unknown. Sampler, 1825/75. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37202",
-  "crop": [
-   1550,
-   77,
-   490
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "37202",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1825/75",
-  "credit": "Unknown. Sampler, 1825/75. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37202",
-  "crop": [
-   756,
-   567,
-   567
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "from": "16-26"
  },
  {
   "src": "aic",
@@ -531,43 +189,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "37185",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1825/75",
-  "credit": "Unknown. Sampler, 1825/75. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37185",
-  "crop": [
-   1275,
-   1020,
-   765
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "37185",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1825/75",
-  "credit": "Unknown. Sampler, 1825/75. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37185",
-  "crop": [
-   1275,
-   255,
-   765
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "16-29"
  },
  {
   "src": "aic",
@@ -581,66 +204,12 @@
    228,
    228,
    685
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "111579",
-  "title": "Sampler",
-  "artist": "",
-  "date": "19th century",
-  "credit": "Unknown. Sampler, 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/111579",
-  "crop": [
-   1140,
-   912,
-   685
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "111579",
-  "title": "Sampler",
-  "artist": "",
-  "date": "19th century",
-  "credit": "Unknown. Sampler, 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/111579",
-  "crop": [
-   768,
-   168,
-   517
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "111579",
-  "title": "Sampler",
-  "artist": "",
-  "date": "19th century",
-  "credit": "Unknown. Sampler, 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/111579",
-  "crop": [
-   1140,
-   228,
-   685
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "from": "16-32"
  },
  {
   "src": "cma",
@@ -658,43 +227,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "122204",
-  "title": "Sampler Fragment",
-  "artist": "Mexico, 19th century",
-  "date": "1800s",
-  "credit": "Mexico, 19th century. Sampler Fragment, 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1942.519",
-  "crop": [
-   1476,
-   369,
-   370
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "122204",
-  "title": "Sampler Fragment",
-  "artist": "Mexico, 19th century",
-  "date": "1800s",
-  "credit": "Mexico, 19th century. Sampler Fragment, 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1942.519",
-  "crop": [
-   369,
-   369,
-   370
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "16-36"
  },
  {
   "src": "cma",
@@ -712,43 +246,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "122203",
-  "title": "Sampler Fragment",
-  "artist": "Mexico, 19th century",
-  "date": "1800s",
-  "credit": "Mexico, 19th century. Sampler Fragment, 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1942.518",
-  "crop": [
-   1160,
-   145,
-   436
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "122203",
-  "title": "Sampler Fragment",
-  "artist": "Mexico, 19th century",
-  "date": "1800s",
-  "credit": "Mexico, 19th century. Sampler Fragment, 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1942.518",
-  "crop": [
-   870,
-   290,
-   436
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "16-39"
  },
  {
   "src": "met",
@@ -766,45 +265,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "37199",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1825/75",
-  "credit": "Unknown. Sampler, 1825/75. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37199",
-  "crop": [
-   188,
-   122,
-   260
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "37199",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1825/75",
-  "credit": "Unknown. Sampler, 1825/75. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37199",
-  "crop": [
-   2159,
-   653,
-   320
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
+  "from": "16-42"
  },
  {
   "src": "aic",
@@ -823,44 +285,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "24070",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1853",
-  "credit": "Unknown. Sampler, 1853. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/24070",
-  "crop": [
-   387,
-   516,
-   387
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "24070",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1853",
-  "credit": "Unknown. Sampler, 1853. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/24070",
-  "crop": [
-   101,
-   398,
-   421
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "16-45"
  },
  {
   "src": "aic",
@@ -878,7 +304,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "16-48"
  },
  {
   "src": "aic",
@@ -896,63 +323,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "21853",
-  "title": "Sampler",
-  "artist": "",
-  "date": "19th century",
-  "credit": "Unknown. Sampler, 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/21853",
-  "crop": [
-   143,
-   588,
-   375
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "21853",
-  "title": "Sampler",
-  "artist": "",
-  "date": "19th century",
-  "credit": "Unknown. Sampler, 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/21853",
-  "crop": [
-   2064,
-   580,
-   391
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "21853",
-  "title": "Sampler",
-  "artist": "",
-  "date": "19th century",
-  "credit": "Unknown. Sampler, 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/21853",
-  "crop": [
-   1204,
-   688,
-   518
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true
+  "from": "16-49"
  },
  {
   "src": "met",
@@ -970,7 +342,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "16-53"
  },
  {
   "src": "aic",
@@ -988,63 +361,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "21847",
-  "title": "Sampler",
-  "artist": "",
-  "date": "19th century",
-  "credit": "Unknown. Sampler, 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/21847",
-  "crop": [
-   129,
-   645,
-   387
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "121873",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1870",
-  "credit": "Unknown. Sampler, 1870. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/121873",
-  "crop": [
-   115,
-   562,
-   642
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "121873",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1870",
-  "credit": "Unknown. Sampler, 1870. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/121873",
-  "crop": [
-   318,
-   131,
-   626
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
+  "from": "16-54"
  },
  {
   "src": "aic",
@@ -1062,62 +380,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "121873",
-  "title": "Sampler",
-  "artist": "",
-  "date": "1870",
-  "credit": "Unknown. Sampler, 1870. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/121873",
-  "crop": [
-   111,
-   1316,
-   646
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "122202",
-  "title": "Sampler",
-  "artist": "Mexico, 19th century",
-  "date": "1800s",
-  "credit": "Mexico, 19th century. Sampler, 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1942.517",
-  "crop": [
-   205,
-   1025,
-   616
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "122202",
-  "title": "Sampler",
-  "artist": "Mexico, 19th century",
-  "date": "1800s",
-  "credit": "Mexico, 19th century. Sampler, 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1942.517",
-  "crop": [
-   1845,
-   205,
-   616
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "from": "16-58"
  },
  {
   "src": "cma",
@@ -1136,7 +400,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "16-62"
  },
  {
   "src": "met",
@@ -1155,7 +420,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "16-63"
  },
  {
   "src": "met",
@@ -1173,25 +439,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "219425",
-  "title": "Sampler",
-  "artist": "",
-  "date": "early 19th century",
-  "credit": "Unknown. Sampler, early 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/219425",
-  "crop": [
-   918,
-   1530,
-   920
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "16-64"
  },
  {
   "src": "cma",
@@ -1209,64 +458,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "122195",
-  "title": "Long Sampler",
-  "artist": "England, 17th century",
-  "date": "1659",
-  "credit": "England, 17th century. Long Sampler, 1659. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1942.510",
-  "crop": [
-   107,
-   506,
-   347
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "122195",
-  "title": "Long Sampler",
-  "artist": "England, 17th century",
-  "date": "1659",
-  "credit": "England, 17th century. Long Sampler, 1659. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1942.510",
-  "crop": [
-   453,
-   1532,
-   409
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "122195",
-  "title": "Long Sampler",
-  "artist": "England, 17th century",
-  "date": "1659",
-  "credit": "England, 17th century. Long Sampler, 1659. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1942.510",
-  "crop": [
-   114,
-   1718,
-   340
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
+  "from": "16-66"
  },
  {
   "src": "cma",
@@ -1285,25 +478,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "111325",
-  "title": "Embroidery sampler (chelliga/shelliga)",
-  "artist": "Africa, North Africa, Morocco, Moroccan embroiderer",
-  "date": "c. 1700s",
-  "credit": "Africa, North Africa, Morocco, Moroccan embroiderer. Embroidery sampler (chelliga/shelliga), c. 1700s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1929.831",
-  "crop": [
-   1518,
-   106,
-   775
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
+  "trimmed": true,
+  "from": "16-70"
  }
 ]

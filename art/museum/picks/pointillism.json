@@ -14,92 +14,8 @@
   "page": "https://www.artic.edu/artworks/27992",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
- },
- {
-  "src": "aic",
-  "id": "27992",
-  "crop": [
-   1456,
-   416,
-   626
-  ],
-  "title": "A Sunday on La Grande Jatte — 1884",
-  "artist": "Georges Seurat",
-  "date": "1884–86, border added 1888–89",
-  "credit": "Georges Seurat. A Sunday on La Grande Jatte — 1884, 1884–86, border added 1888–89. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/27992",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
- },
- {
-  "src": "aic",
-  "id": "27992",
-  "crop": [
-   208,
-   416,
-   626
-  ],
-  "title": "A Sunday on La Grande Jatte — 1884",
-  "artist": "Georges Seurat",
-  "date": "1884–86, border added 1888–89",
-  "credit": "Georges Seurat. A Sunday on La Grande Jatte — 1884, 1884–86, border added 1888–89. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/27992",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
- },
- {
-  "src": "aic",
-  "id": "27992",
-  "crop": [
-   416,
-   832,
-   626
-  ],
-  "title": "A Sunday on La Grande Jatte — 1884",
-  "artist": "Georges Seurat",
-  "date": "1884–86, border added 1888–89",
-  "credit": "Georges Seurat. A Sunday on La Grande Jatte — 1884, 1884–86, border added 1888–89. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/27992",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "hires": true
- },
- {
-  "src": "aic",
-  "id": "27992",
-  "crop": [
-   1040,
-   0,
-   626
-  ],
-  "title": "A Sunday on La Grande Jatte — 1884",
-  "artist": "Georges Seurat",
-  "date": "1884–86, border added 1888–89",
-  "credit": "Georges Seurat. A Sunday on La Grande Jatte — 1884, 1884–86, border added 1888–89. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/27992",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
- },
- {
-  "src": "aic",
-  "id": "122130",
-  "crop": [
-   1218,
-   609,
-   611
-  ],
-  "title": "Les Andelys, Côte d'Aval",
-  "artist": "Paul Signac",
-  "date": "1886",
-  "credit": "Paul Signac. Les Andelys, Côte d'Aval, 1886. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/122130",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
+  "hires": true,
+  "from": "1-1"
  },
  {
   "src": "aic",
@@ -116,24 +32,8 @@
   "page": "https://www.artic.edu/artworks/122130",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
- },
- {
-  "src": "aic",
-  "id": "122130",
-  "crop": [
-   1624,
-   406,
-   611
-  ],
-  "title": "Les Andelys, Côte d'Aval",
-  "artist": "Paul Signac",
-  "date": "1886",
-  "credit": "Paul Signac. Les Andelys, Côte d'Aval, 1886. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/122130",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
+  "hires": true,
+  "from": "1-7"
  },
  {
   "src": "aic",
@@ -150,77 +50,8 @@
   "page": "https://www.artic.edu/artworks/12267",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
- },
- {
-  "src": "aic",
-  "id": "12267",
-  "crop": [
-   1134,
-   880,
-   593
-  ],
-  "title": "The Port of St. Tropez II, from the seventh album of L'Estampe originale",
-  "artist": "Paul Signac",
-  "date": "1894",
-  "credit": "Paul Signac. The Port of St. Tropez II, from the seventh album of L'Estampe originale, 1894. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/12267",
-  "converter": "sandify_hi",
-  "colours": 6,
   "hires": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "100476",
-  "crop": [
-   872,
-   436,
-   655
-  ],
-  "title": "Beach at Cabasson (Baigne-Cul)",
-  "artist": "Henri Edmond Cross",
-  "date": "1891–92",
-  "credit": "Henri Edmond Cross. Beach at Cabasson (Baigne-Cul), 1891–92. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/100476",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
- },
- {
-  "src": "aic",
-  "id": "100476",
-  "crop": [
-   1526,
-   436,
-   655
-  ],
-  "title": "Beach at Cabasson (Baigne-Cul)",
-  "artist": "Henri Edmond Cross",
-  "date": "1891–92",
-  "credit": "Henri Edmond Cross. Beach at Cabasson (Baigne-Cul), 1891–92. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/100476",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
- },
- {
-  "src": "aic",
-  "id": "100476",
-  "crop": [
-   454,
-   689,
-   620
-  ],
-  "title": "Beach at Cabasson (Baigne-Cul)",
-  "artist": "Henri Edmond Cross",
-  "date": "1891–92",
-  "credit": "Henri Edmond Cross. Beach at Cabasson (Baigne-Cul), 1891–92. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/100476",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true,
-  "trimmed": true
+  "from": "1-9"
  },
  {
   "src": "aic",
@@ -237,7 +68,8 @@
   "page": "https://www.artic.edu/artworks/100476",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
+  "hires": true,
+  "from": "1-14"
  },
  {
   "src": "met",
@@ -254,109 +86,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/437654",
   "converter": "sandify_hi",
   "colours": 5,
-  "hires": true
- },
- {
-  "src": "met",
-  "id": "437654",
-  "crop": [
-   1040,
-   416,
-   625
-  ],
-  "title": "Circus Sideshow (Parade de cirque)",
-  "artist": "Georges Seurat",
-  "date": "1887–88",
-  "credit": "Georges Seurat. Circus Sideshow (Parade de cirque), 1887–88. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437654",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "hires": true
- },
- {
-  "src": "met",
-  "id": "437654",
-  "crop": [
-   1248,
-   832,
-   625
-  ],
-  "title": "Circus Sideshow (Parade de cirque)",
-  "artist": "Georges Seurat",
-  "date": "1887–88",
-  "credit": "Georges Seurat. Circus Sideshow (Parade de cirque), 1887–88. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437654",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "hires": true
- },
- {
-  "src": "met",
-  "id": "437658",
-  "crop": [
-   159,
-   318,
-   479
-  ],
-  "title": "Study for \"A Sunday on La Grande Jatte\"",
-  "artist": "Georges Seurat",
-  "date": "1884",
-  "credit": "Georges Seurat. Study for \"A Sunday on La Grande Jatte\", 1884. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437658",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
- },
- {
-  "src": "met",
-  "id": "437658",
-  "crop": [
-   477,
-   159,
-   479
-  ],
-  "title": "Study for \"A Sunday on La Grande Jatte\"",
-  "artist": "Georges Seurat",
-  "date": "1884",
-  "credit": "Georges Seurat. Study for \"A Sunday on La Grande Jatte\", 1884. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437658",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
- },
- {
-  "src": "met",
-  "id": "437658",
-  "crop": [
-   0,
-   0,
-   1332
-  ],
-  "title": "Study for \"A Sunday on La Grande Jatte\"",
-  "artist": "Georges Seurat",
-  "date": "1884",
-  "credit": "Georges Seurat. Study for \"A Sunday on La Grande Jatte\", 1884. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437658",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
- },
- {
-  "src": "met",
-  "id": "438015",
-  "crop": [
-   1024,
-   1280,
-   768
-  ],
-  "title": "Gray Weather, Grande Jatte",
-  "artist": "Georges Seurat",
-  "date": "ca. 1886–88",
-  "credit": "Georges Seurat. Gray Weather, Grande Jatte, ca. 1886–88. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/438015",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
+  "hires": true,
+  "from": "1-15"
  },
  {
   "src": "met",
@@ -373,7 +104,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/438015",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
+  "hires": true,
+  "from": "1-22"
  },
  {
   "src": "met",
@@ -390,24 +122,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/459095",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
- },
- {
-  "src": "met",
-  "id": "459095",
-  "crop": [
-   780,
-   1300,
-   781
-  ],
-  "title": "Pines Along the Shore",
-  "artist": "Henri-Edmond Cross (Henri-Edmond Delacroix)",
-  "date": "1896",
-  "credit": "Henri-Edmond Cross (Henri-Edmond Delacroix). Pines Along the Shore, 1896. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/459095",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
+  "hires": true,
+  "from": "1-23"
  },
  {
   "src": "cma",
@@ -424,112 +140,8 @@
   "page": "https://clevelandart.org/art/1965.463",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
- },
- {
-  "src": "cma",
-  "id": "141923",
-  "crop": [
-   1872,
-   720,
-   667
-  ],
-  "title": "St. Tropez (The Port of St. Tropez)",
-  "artist": "L'Estampe Originale, Paul Signac",
-  "date": "1894",
-  "credit": "L'Estampe Originale, Paul Signac. St. Tropez (The Port of St. Tropez), 1894. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1965.463",
-  "converter": "sandify_hi",
-  "colours": 6,
   "hires": true,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "141923",
-  "crop": [
-   1170,
-   702,
-   704
-  ],
-  "title": "St. Tropez (The Port of St. Tropez)",
-  "artist": "L'Estampe Originale, Paul Signac",
-  "date": "1894",
-  "credit": "L'Estampe Originale, Paul Signac. St. Tropez (The Port of St. Tropez), 1894. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1965.463",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
- },
- {
-  "src": "cma",
-  "id": "141923",
-  "crop": [
-   66,
-   969,
-   638
-  ],
-  "title": "St. Tropez (The Port of St. Tropez)",
-  "artist": "L'Estampe Originale, Paul Signac",
-  "date": "1894",
-  "credit": "L'Estampe Originale, Paul Signac. St. Tropez (The Port of St. Tropez), 1894. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1965.463",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "160325",
-  "crop": [
-   868,
-   868,
-   652
-  ],
-  "title": "Saint-Tropez",
-  "artist": "Maximilien Luce",
-  "date": "1897",
-  "credit": "Maximilien Luce. Saint-Tropez, 1897. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1998.185",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
- },
- {
-  "src": "cma",
-  "id": "160325",
-  "crop": [
-   217,
-   868,
-   652
-  ],
-  "title": "Saint-Tropez",
-  "artist": "Maximilien Luce",
-  "date": "1897",
-  "credit": "Maximilien Luce. Saint-Tropez, 1897. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1998.185",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
- },
- {
-  "src": "cma",
-  "id": "160325",
-  "crop": [
-   1331,
-   1085,
-   594
-  ],
-  "title": "Saint-Tropez",
-  "artist": "Maximilien Luce",
-  "date": "1897",
-  "credit": "Maximilien Luce. Saint-Tropez, 1897. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1998.185",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true,
-  "trimmed": true
+  "from": "1-25"
  },
  {
   "src": "cma",
@@ -547,58 +159,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "hires": true,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "84371",
-  "crop": [
-   1385,
-   1108,
-   831
-  ],
-  "title": "The Pink Cloud",
-  "artist": "Henri-Edmond Cross",
-  "date": "c. 1896",
-  "credit": "Henri-Edmond Cross. The Pink Cloud, c. 1896. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2020.106",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
- },
- {
-  "src": "cma",
-  "id": "84371",
-  "crop": [
-   831,
-   831,
-   831
-  ],
-  "title": "The Pink Cloud",
-  "artist": "Henri-Edmond Cross",
-  "date": "c. 1896",
-  "credit": "Henri-Edmond Cross. The Pink Cloud, c. 1896. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2020.106",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
- },
- {
-  "src": "cma",
-  "id": "84371",
-  "crop": [
-   277,
-   1108,
-   831
-  ],
-  "title": "The Pink Cloud",
-  "artist": "Henri-Edmond Cross",
-  "date": "c. 1896",
-  "credit": "Henri-Edmond Cross. The Pink Cloud, c. 1896. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2020.106",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
+  "trimmed": true,
+  "from": "1-32"
  },
  {
   "src": "cma",
@@ -615,7 +177,8 @@
   "page": "https://clevelandart.org/art/2020.106",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
+  "hires": true,
+  "from": "1-36"
  },
  {
   "src": "cma",
@@ -632,24 +195,8 @@
   "page": "https://clevelandart.org/art/1953.267",
   "converter": "sandify_hi",
   "colours": 6,
-  "hires": true
- },
- {
-  "src": "cma",
-  "id": "130527",
-  "crop": [
-   684,
-   1140,
-   685
-  ],
-  "title": "The Sea at Camaret, The Red Rocks",
-  "artist": "Maximilien Luce",
-  "date": "1895",
-  "credit": "Maximilien Luce. The Sea at Camaret, The Red Rocks, 1895. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1953.267",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true
+  "hires": true,
+  "from": "1-37"
  },
  {
   "src": "cma",
@@ -667,60 +214,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "hires": true,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "143846",
-  "crop": [
-   693,
-   462,
-   695
-  ],
-  "title": "Poster for the Lembrée Gallery",
-  "artist": "Theo van Rysselberghe",
-  "date": "1897",
-  "credit": "Theo van Rysselberghe. Poster for the Lembrée Gallery, 1897. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1968.257",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "hires": true
- },
- {
-  "src": "aic",
-  "id": "27992",
-  "title": "A Sunday on La Grande Jatte — 1884",
-  "artist": "Georges Seurat",
-  "date": "1884–86, border added 1888–89",
-  "credit": "Georges Seurat. A Sunday on La Grande Jatte — 1884, 1884–86, border added 1888–89. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/27992",
-  "crop": [
-   1182,
-   197,
-   591
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "27992",
-  "title": "A Sunday on La Grande Jatte — 1884",
-  "artist": "Georges Seurat",
-  "date": "1884–86, border added 1888–89",
-  "credit": "Georges Seurat. A Sunday on La Grande Jatte — 1884, 1884–86, border added 1888–89. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/27992",
-  "crop": [
-   0,
-   798,
-   800
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "trimmed": true,
+  "from": "1-39"
  },
  {
   "src": "met",
@@ -737,7 +232,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/459094",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/rl/web-large/DT3110.jpg"
+  "url": "https://images.metmuseum.org/CRDImages/rl/web-large/DT3110.jpg",
+  "from": "1-43"
  },
  {
   "src": "aic",
@@ -754,81 +250,8 @@
   "page": "https://www.artic.edu/artworks/104912",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/963287cb-2416-b072-292c-5d2e9d49504e/full/843,/0/default.jpg"
- },
- {
-  "src": "aic",
-  "id": "122130",
-  "title": "Les Andelys, Côte d'Aval",
-  "artist": "Paul Signac",
-  "date": "1886",
-  "credit": "Paul Signac. Les Andelys, Côte d'Aval, 1886. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/122130",
-  "crop": [
-   780,
-   520,
-   781
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "122130",
-  "title": "Les Andelys, Côte d'Aval",
-  "artist": "Paul Signac",
-  "date": "1886",
-  "credit": "Paul Signac. Les Andelys, Côte d'Aval, 1886. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/122130",
-  "crop": [
-   350,
-   333,
-   602
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "12267",
-  "title": "The Port of St. Tropez II, from the seventh album of L'Estampe originale",
-  "artist": "Paul Signac",
-  "date": "1894",
-  "credit": "Paul Signac. The Port of St. Tropez II, from the seventh album of L'Estampe originale, 1894. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/12267",
-  "crop": [
-   1456,
-   624,
-   625
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "12267",
-  "title": "The Port of St. Tropez II, from the seventh album of L'Estampe originale",
-  "artist": "Paul Signac",
-  "date": "1894",
-  "credit": "Paul Signac. The Port of St. Tropez II, from the seventh album of L'Estampe originale, 1894. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/12267",
-  "crop": [
-   1286,
-   283,
-   550
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
+  "url": "https://www.artic.edu/iiif/2/963287cb-2416-b072-292c-5d2e9d49504e/full/843,/0/default.jpg",
+  "from": "1-44"
  },
  {
   "src": "aic",
@@ -845,7 +268,8 @@
   "page": "https://www.artic.edu/artworks/12888",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/f652ab04-9d66-c3c3-6b5e-c2891fc3a891/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/f652ab04-9d66-c3c3-6b5e-c2891fc3a891/full/843,/0/default.jpg",
+  "from": "1-49"
  },
  {
   "src": "cma",
@@ -862,133 +286,8 @@
   "page": "https://clevelandart.org/art/1925.1053",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1925.1053/1925.1053_web.jpg"
- },
- {
-  "src": "aic",
-  "id": "100476",
-  "title": "Beach at Cabasson (Baigne-Cul)",
-  "artist": "Henri Edmond Cross",
-  "date": "1891–92",
-  "credit": "Henri Edmond Cross. Beach at Cabasson (Baigne-Cul), 1891–92. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/100476",
-  "crop": [
-   0,
-   558,
-   837
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "437654",
-  "title": "Circus Sideshow (Parade de cirque)",
-  "artist": "Georges Seurat",
-  "date": "1887–88",
-  "credit": "Georges Seurat. Circus Sideshow (Parade de cirque), 1887–88. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437654",
-  "crop": [
-   1596,
-   798,
-   799
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "437654",
-  "title": "Circus Sideshow (Parade de cirque)",
-  "artist": "Georges Seurat",
-  "date": "1887–88",
-  "credit": "Georges Seurat. Circus Sideshow (Parade de cirque), 1887–88. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437654",
-  "crop": [
-   0,
-   359,
-   1077
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "437658",
-  "title": "Study for \"A Sunday on La Grande Jatte\"",
-  "artist": "Georges Seurat",
-  "date": "1884",
-  "credit": "Georges Seurat. Study for \"A Sunday on La Grande Jatte\", 1884. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437658",
-  "crop": [
-   450,
-   300,
-   452
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "437658",
-  "title": "Study for \"A Sunday on La Grande Jatte\"",
-  "artist": "Georges Seurat",
-  "date": "1884",
-  "credit": "Georges Seurat. Study for \"A Sunday on La Grande Jatte\", 1884. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437658",
-  "crop": [
-   0,
-   612,
-   612
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "459117",
-  "crop": [
-   31,
-   20,
-   346
-  ],
-  "title": "Study for \"A Sunday on La Grande Jatte\"",
-  "artist": "Georges Seurat",
-  "date": "1884",
-  "credit": "Georges Seurat. Study for \"A Sunday on La Grande Jatte\", 1884. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/459117",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/rl/web-large/DP-34422-001.jpg",
-  "trimmed": true
- },
- {
-  "src": "met",
-  "id": "438015",
-  "title": "Gray Weather, Grande Jatte",
-  "artist": "Georges Seurat",
-  "date": "ca. 1886–88",
-  "credit": "Georges Seurat. Gray Weather, Grande Jatte, ca. 1886–88. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/438015",
-  "crop": [
-   0,
-   0,
-   726
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "url": "https://openaccess-cdn.clevelandart.org/1925.1053/1925.1053_web.jpg",
+  "from": "1-50"
  },
  {
   "src": "met",
@@ -1005,43 +304,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/437307",
   "converter": "sandify_hi",
   "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1866.jpg"
- },
- {
-  "src": "met",
-  "id": "459095",
-  "title": "Pines Along the Shore",
-  "artist": "Henri-Edmond Cross (Henri-Edmond Delacroix)",
-  "date": "1896",
-  "credit": "Henri-Edmond Cross (Henri-Edmond Delacroix). Pines Along the Shore, 1896. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/459095",
-  "crop": [
-   735,
-   980,
-   737
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "459095",
-  "title": "Pines Along the Shore",
-  "artist": "Henri-Edmond Cross (Henri-Edmond Delacroix)",
-  "date": "1896",
-  "credit": "Henri-Edmond Cross (Henri-Edmond Delacroix). Pines Along the Shore, 1896. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/459095",
-  "crop": [
-   245,
-   490,
-   737
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1866.jpg",
+  "from": "1-58"
  },
  {
   "src": "cma",
@@ -1058,7 +322,8 @@
   "page": "https://clevelandart.org/art/1952.209",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1952.209/1952.209_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/1952.209/1952.209_web.jpg",
+  "from": "1-61"
  },
  {
   "src": "met",
@@ -1075,62 +340,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/437304",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1860.jpg"
- },
- {
-  "src": "cma",
-  "id": "141923",
-  "title": "St. Tropez (The Port of St. Tropez)",
-  "artist": "L'Estampe Originale, Paul Signac",
-  "date": "1894",
-  "credit": "L'Estampe Originale, Paul Signac. St. Tropez (The Port of St. Tropez), 1894. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1965.463",
-  "crop": [
-   1794,
-   52,
-   613
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "160325",
-  "title": "Saint-Tropez",
-  "artist": "Maximilien Luce",
-  "date": "1897",
-  "credit": "Maximilien Luce. Saint-Tropez, 1897. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1998.185",
-  "crop": [
-   615,
-   820,
-   616
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "160325",
-  "title": "Saint-Tropez",
-  "artist": "Maximilien Luce",
-  "date": "1897",
-  "credit": "Maximilien Luce. Saint-Tropez, 1897. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1998.185",
-  "crop": [
-   205,
-   615,
-   616
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1860.jpg",
+  "from": "1-62"
  },
  {
   "src": "cma",
@@ -1147,7 +358,8 @@
   "page": "https://clevelandart.org/art/2013.258",
   "converter": "sandify_hi",
   "colours": 5,
-  "url": "https://openaccess-cdn.clevelandart.org/2013.258/2013.258_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/2013.258/2013.258_web.jpg",
+  "from": "1-66"
  },
  {
   "src": "cma",
@@ -1164,7 +376,8 @@
   "page": "https://clevelandart.org/art/1952.210",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1952.210/1952.210_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/1952.210/1952.210_web.jpg",
+  "from": "1-67"
  },
  {
   "src": "aic",
@@ -1181,60 +394,7 @@
   "page": "https://www.artic.edu/artworks/11312",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/132b782d-54e6-70e1-18f9-211468c09099/full/843,/0/default.jpg"
- },
- {
-  "src": "cma",
-  "id": "130527",
-  "title": "The Sea at Camaret, The Red Rocks",
-  "artist": "Maximilien Luce",
-  "date": "1895",
-  "credit": "Maximilien Luce. The Sea at Camaret, The Red Rocks, 1895. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1953.267",
-  "crop": [
-   860,
-   860,
-   647
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "130527",
-  "title": "The Sea at Camaret, The Red Rocks",
-  "artist": "Maximilien Luce",
-  "date": "1895",
-  "credit": "Maximilien Luce. The Sea at Camaret, The Red Rocks, 1895. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1953.267",
-  "crop": [
-   1720,
-   215,
-   647
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "143846",
-  "title": "Poster for the Lembrée Gallery",
-  "artist": "Theo van Rysselberghe",
-  "date": "1897",
-  "credit": "Theo van Rysselberghe. Poster for the Lembrée Gallery, 1897. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1968.257",
-  "crop": [
-   657,
-   219,
-   657
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "url": "https://www.artic.edu/iiif/2/132b782d-54e6-70e1-18f9-211468c09099/full/843,/0/default.jpg",
+  "from": "1-68"
  }
 ]

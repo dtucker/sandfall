@@ -1,38 +1,6 @@
 [
  {
   "src": "aic",
-  "id": "30590",
-  "crop": [
-   196,
-   196,
-   590
-  ],
-  "title": "Armorial with an Unidentified Coat of Arms",
-  "artist": "",
-  "date": "c. 1550",
-  "credit": "Unknown. Armorial with an Unidentified Coat of Arms, c. 1550. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/30590",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "136288",
-  "crop": [
-   180,
-   180,
-   542
-  ],
-  "title": "Chateau de Chaumont Set",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512–1515",
-  "credit": "France, Lyon(?), early 16th century. Chateau de Chaumont Set, 1512–1515. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
   "id": "58661",
   "crop": [
    174,
@@ -45,135 +13,8 @@
   "credit": "Unknown. Pomona Surprised by Vertumnus and Other Suitors from The Story of Vertumnus and Pomona, 1535-1540. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/58661",
   "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "118039",
-  "crop": [
-   238,
-   119,
-   357
-  ],
-  "title": "Virgin and Child with Four Saints",
-  "artist": "Germany or Switzerland, Upper Rhine",
-  "date": "c. 1500",
-  "credit": "Germany or Switzerland, Upper Rhine. Virgin and Child with Four Saints, c. 1500. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1939.162",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "136290",
-  "crop": [
-   208,
-   208,
-   625
-  ],
-  "title": "Youth (from Chateau de Chaumont set)",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512–15",
-  "credit": "France, Lyon(?), early 16th century. Youth (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176.2",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "79796",
-  "crop": [
-   187,
-   187,
-   562
-  ],
-  "title": "The Meeting of Jacob and Rebecca, and Isaac Blessing Jacob from The Story of Jacob",
-  "artist": "Workshop of Jan van Tieghem",
-  "date": "1560/68",
-  "credit": "Workshop of Jan van Tieghem. The Meeting of Jacob and Rebecca, and Isaac Blessing Jacob from The Story of Jacob, 1560/68. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/79796",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "127459",
-  "crop": [
-   616,
-   154,
-   463
-  ],
-  "title": "Altar Frontal with the Lamentation",
-  "artist": "Cosimo Tura, Rubinetto de Francia",
-  "date": "c. 1474",
-  "credit": "Cosimo Tura, Rubinetto de Francia. Altar Frontal with the Lamentation, c. 1474. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1950.145",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "136291",
-  "crop": [
-   0,
-   208,
-   625
-  ],
-  "title": "Time (from Chateau de Chaumont set)",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512–15",
-  "credit": "France, Lyon(?), early 16th century. Time (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176.3",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "195732",
-  "crop": [
-   0,
-   0,
-   356
-  ],
-  "title": "Altar Frontal",
-  "artist": "",
-  "date": "c. 1450",
-  "credit": "Unknown. Altar Frontal, c. 1450. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/195732",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "88699",
-  "crop": [
-   196,
-   196,
-   590
-  ],
-  "title": "Bear Hunt and Falconry from a Hunts series",
-  "artist": "",
-  "date": "c. 1525",
-  "credit": "Unknown. Bear Hunt and Falconry from a Hunts series, c. 1525. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/88699",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "6789",
-  "crop": [
-   148,
-   148,
-   444
-  ],
-  "title": "The Lovers",
-  "artist": "",
-  "date": "1490/1500",
-  "credit": "Unknown. The Lovers, 1490/1500. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/6789",
-  "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "34-3"
  },
  {
   "src": "met",
@@ -190,89 +31,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/468106",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/md/web-large/DP-41344-001.jpg"
- },
- {
-  "src": "aic",
-  "id": "94608",
-  "crop": [
-   363,
-   121,
-   364
-  ],
-  "title": "Table Carpet (Depicting Scenes from the Life of Christ)",
-  "artist": "",
-  "date": "1600/50",
-  "credit": "Unknown. Table Carpet (Depicting Scenes from the Life of Christ), 1600/50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/94608",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "119787",
-  "crop": [
-   648,
-   162,
-   488
-  ],
-  "title": "Fragment of Two-Sectioned Tapestry Border",
-  "artist": "England ?, 16th century",
-  "date": "1500s",
-  "credit": "England ?, 16th century. Fragment of Two-Sectioned Tapestry Border, 1500s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1940.611",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "cma",
-  "id": "103847",
-  "crop": [
-   0,
-   318,
-   478
-  ],
-  "title": "Moses and Jethro's Daughter",
-  "artist": "Flanders",
-  "date": "1600s",
-  "credit": "Flanders. Moses and Jethro's Daughter, 1600s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1921.934",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "met",
-  "id": "466178",
-  "crop": [
-   125,
-   0,
-   375
-  ],
-  "title": "Fragment of a Tapestry or Wall Hanging",
-  "artist": "Upper Rhenish",
-  "date": "ca. 1420–30",
-  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/466178",
-  "converter": "sandify_hi",
-  "colours": 6
- },
- {
-  "src": "aic",
-  "id": "30590",
-  "title": "Armorial with an Unidentified Coat of Arms",
-  "artist": "",
-  "date": "c. 1550",
-  "credit": "Unknown. Armorial with an Unidentified Coat of Arms, c. 1550. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/30590",
-  "crop": [
-   255,
-   1020,
-   767
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/DP-41344-001.jpg",
+  "from": "34-12"
  },
  {
   "src": "aic",
@@ -290,79 +50,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "30590",
-  "title": "Armorial with an Unidentified Coat of Arms",
-  "artist": "",
-  "date": "c. 1550",
-  "credit": "Unknown. Armorial with an Unidentified Coat of Arms, c. 1550. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/30590",
-  "crop": [
-   765,
-   510,
-   767
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "30590",
-  "title": "Armorial with an Unidentified Coat of Arms",
-  "artist": "",
-  "date": "c. 1550",
-  "credit": "Unknown. Armorial with an Unidentified Coat of Arms, c. 1550. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/30590",
-  "crop": [
-   510,
-   1785,
-   767
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "30590",
-  "title": "Armorial with an Unidentified Coat of Arms",
-  "artist": "",
-  "date": "c. 1550",
-  "credit": "Unknown. Armorial with an Unidentified Coat of Arms, c. 1550. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/30590",
-  "crop": [
-   255,
-   255,
-   767
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "136288",
-  "title": "Chateau de Chaumont Set",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512–1515",
-  "credit": "France, Lyon(?), early 16th century. Chateau de Chaumont Set, 1512–1515. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176",
-  "crop": [
-   1265,
-   759,
-   761
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "34-18"
  },
  {
   "src": "cma",
@@ -380,25 +69,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "136288",
-  "title": "Chateau de Chaumont Set",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512–1515",
-  "credit": "France, Lyon(?), early 16th century. Chateau de Chaumont Set, 1512–1515. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176",
-  "crop": [
-   1771,
-   1012,
-   761
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "34-23"
  },
  {
   "src": "cma",
@@ -416,79 +88,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "118039",
-  "title": "Virgin and Child with Four Saints",
-  "artist": "Germany or Switzerland, Upper Rhine",
-  "date": "c. 1500",
-  "credit": "Germany or Switzerland, Upper Rhine. Virgin and Child with Four Saints, c. 1500. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1939.162",
-  "crop": [
-   996,
-   498,
-   500
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "118039",
-  "title": "Virgin and Child with Four Saints",
-  "artist": "Germany or Switzerland, Upper Rhine",
-  "date": "c. 1500",
-  "credit": "Germany or Switzerland, Upper Rhine. Virgin and Child with Four Saints, c. 1500. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1939.162",
-  "crop": [
-   1992,
-   830,
-   500
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "118039",
-  "title": "Virgin and Child with Four Saints",
-  "artist": "Germany or Switzerland, Upper Rhine",
-  "date": "c. 1500",
-  "credit": "Germany or Switzerland, Upper Rhine. Virgin and Child with Four Saints, c. 1500. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1939.162",
-  "crop": [
-   1328,
-   830,
-   500
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "136290",
-  "title": "Youth (from Chateau de Chaumont set)",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512–15",
-  "credit": "France, Lyon(?), early 16th century. Youth (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176.2",
-  "crop": [
-   848,
-   848,
-   636
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "34-25"
  },
  {
   "src": "cma",
@@ -506,25 +107,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "136290",
-  "title": "Youth (from Chateau de Chaumont set)",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512–15",
-  "credit": "France, Lyon(?), early 16th century. Youth (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176.2",
-  "crop": [
-   0,
-   1060,
-   636
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "34-30"
  },
  {
   "src": "aic",
@@ -542,43 +126,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "79796",
-  "title": "The Meeting of Jacob and Rebecca, and Isaac Blessing Jacob from The Story of Jacob",
-  "artist": "Workshop of Jan van Tieghem",
-  "date": "1560/68",
-  "credit": "Workshop of Jan van Tieghem. The Meeting of Jacob and Rebecca, and Isaac Blessing Jacob from The Story of Jacob, 1560/68. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/79796",
-  "crop": [
-   1112,
-   1390,
-   835
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "79796",
-  "title": "The Meeting of Jacob and Rebecca, and Isaac Blessing Jacob from The Story of Jacob",
-  "artist": "Workshop of Jan van Tieghem",
-  "date": "1560/68",
-  "credit": "Workshop of Jan van Tieghem. The Meeting of Jacob and Rebecca, and Isaac Blessing Jacob from The Story of Jacob, 1560/68. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/79796",
-  "crop": [
-   1112,
-   278,
-   835
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "34-32"
  },
  {
   "src": "cma",
@@ -596,62 +145,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "127459",
-  "title": "Altar Frontal with the Lamentation",
-  "artist": "Cosimo Tura, Rubinetto de Francia",
-  "date": "c. 1474",
-  "credit": "Cosimo Tura, Rubinetto de Francia. Altar Frontal with the Lamentation, c. 1474. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1950.145",
-  "crop": [
-   1386,
-   308,
-   463
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "127459",
-  "title": "Altar Frontal with the Lamentation",
-  "artist": "Cosimo Tura, Rubinetto de Francia",
-  "date": "c. 1474",
-  "credit": "Cosimo Tura, Rubinetto de Francia. Altar Frontal with the Lamentation, c. 1474. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1950.145",
-  "crop": [
-   1554,
-   29,
-   434
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "127459",
-  "title": "Altar Frontal with the Lamentation",
-  "artist": "Cosimo Tura, Rubinetto de Francia",
-  "date": "c. 1474",
-  "credit": "Cosimo Tura, Rubinetto de Francia. Altar Frontal with the Lamentation, c. 1474. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1950.145",
-  "crop": [
-   154,
-   462,
-   463
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "from": "34-35"
  },
  {
   "src": "cma",
@@ -669,26 +164,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "195732",
-  "title": "Altar Frontal",
-  "artist": "",
-  "date": "c. 1450",
-  "credit": "Unknown. Altar Frontal, c. 1450. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/195732",
-  "crop": [
-   32,
-   454,
-   406
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
+  "from": "34-39"
  },
  {
   "src": "aic",
@@ -706,7 +183,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "34-41"
  },
  {
   "src": "aic",
@@ -724,79 +202,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "88699",
-  "title": "Bear Hunt and Falconry from a Hunts series",
-  "artist": "",
-  "date": "c. 1525",
-  "credit": "Unknown. Bear Hunt and Falconry from a Hunts series, c. 1525. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/88699",
-  "crop": [
-   442,
-   884,
-   664
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "88699",
-  "title": "Bear Hunt and Falconry from a Hunts series",
-  "artist": "",
-  "date": "c. 1525",
-  "credit": "Unknown. Bear Hunt and Falconry from a Hunts series, c. 1525. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/88699",
-  "crop": [
-   1105,
-   1547,
-   664
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "88699",
-  "title": "Bear Hunt and Falconry from a Hunts series",
-  "artist": "",
-  "date": "c. 1525",
-  "credit": "Unknown. Bear Hunt and Falconry from a Hunts series, c. 1525. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/88699",
-  "crop": [
-   221,
-   1326,
-   664
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "88699",
-  "title": "Bear Hunt and Falconry from a Hunts series",
-  "artist": "",
-  "date": "c. 1525",
-  "credit": "Unknown. Bear Hunt and Falconry from a Hunts series, c. 1525. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/88699",
-  "crop": [
-   884,
-   1105,
-   664
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "34-42"
  },
  {
   "src": "aic",
@@ -814,79 +221,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "6789",
-  "title": "The Lovers",
-  "artist": "",
-  "date": "1490/1500",
-  "credit": "Unknown. The Lovers, 1490/1500. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/6789",
-  "crop": [
-   0,
-   221,
-   665
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "6789",
-  "title": "The Lovers",
-  "artist": "",
-  "date": "1490/1500",
-  "credit": "Unknown. The Lovers, 1490/1500. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/6789",
-  "crop": [
-   221,
-   884,
-   665
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "6789",
-  "title": "The Lovers",
-  "artist": "",
-  "date": "1490/1500",
-  "credit": "Unknown. The Lovers, 1490/1500. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/6789",
-  "crop": [
-   663,
-   1105,
-   665
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "6789",
-  "title": "The Lovers",
-  "artist": "",
-  "date": "1490/1500",
-  "credit": "Unknown. The Lovers, 1490/1500. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/6789",
-  "crop": [
-   884,
-   663,
-   665
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "detail": true,
+  "from": "34-47"
  },
  {
   "src": "cma",
@@ -903,7 +239,8 @@
   "page": "https://clevelandart.org/art/1952.544.2",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1952.544.2/1952.544.2_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/1952.544.2/1952.544.2_web.jpg",
+  "from": "34-52"
  },
  {
   "src": "cma",
@@ -920,7 +257,8 @@
   "page": "https://clevelandart.org/art/1952.544.4",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1952.544.4/1952.544.4_web.jpg"
+  "url": "https://openaccess-cdn.clevelandart.org/1952.544.4/1952.544.4_web.jpg",
+  "from": "34-53"
  },
  {
   "src": "aic",
@@ -937,7 +275,8 @@
   "page": "https://www.artic.edu/artworks/6792",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/cd0f60d9-2f55-d570-ba9b-fc74f31b0ef3/full/843,/0/default.jpg"
+  "url": "https://www.artic.edu/iiif/2/cd0f60d9-2f55-d570-ba9b-fc74f31b0ef3/full/843,/0/default.jpg",
+  "from": "34-54"
  },
  {
   "src": "aic",
@@ -955,116 +294,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "94608",
-  "title": "Table Carpet (Depicting Scenes from the Life of Christ)",
-  "artist": "",
-  "date": "1600/50",
-  "credit": "Unknown. Table Carpet (Depicting Scenes from the Life of Christ), 1600/50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/94608",
-  "crop": [
-   182,
-   910,
-   546
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "94608",
-  "title": "Table Carpet (Depicting Scenes from the Life of Christ)",
-  "artist": "",
-  "date": "1600/50",
-  "credit": "Unknown. Table Carpet (Depicting Scenes from the Life of Christ), 1600/50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/94608",
-  "crop": [
-   1820,
-   910,
-   546
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "94608",
-  "title": "Table Carpet (Depicting Scenes from the Life of Christ)",
-  "artist": "",
-  "date": "1600/50",
-  "credit": "Unknown. Table Carpet (Depicting Scenes from the Life of Christ), 1600/50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/94608",
-  "crop": [
-   29,
-   560,
-   517
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "94608",
-  "title": "Table Carpet (Depicting Scenes from the Life of Christ)",
-  "artist": "",
-  "date": "1600/50",
-  "credit": "Unknown. Table Carpet (Depicting Scenes from the Life of Christ), 1600/50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/94608",
-  "crop": [
-   1456,
-   728,
-   546
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "aic",
-  "id": "94608",
-  "title": "Table Carpet (Depicting Scenes from the Life of Christ)",
-  "artist": "",
-  "date": "1600/50",
-  "credit": "Unknown. Table Carpet (Depicting Scenes from the Life of Christ), 1600/50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/94608",
-  "crop": [
-   728,
-   910,
-   546
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "119787",
-  "title": "Fragment of Two-Sectioned Tapestry Border",
-  "artist": "England ?, 16th century",
-  "date": "1500s",
-  "credit": "England ?, 16th century. Fragment of Two-Sectioned Tapestry Border, 1500s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1940.611",
-  "crop": [
-   1620,
-   810,
-   488
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
+  "from": "34-55"
  },
  {
   "src": "cma",
@@ -1082,25 +313,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true
- },
- {
-  "src": "cma",
-  "id": "103847",
-  "title": "Moses and Jethro's Daughter",
-  "artist": "Flanders",
-  "date": "1600s",
-  "credit": "Flanders. Moses and Jethro's Daughter, 1600s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1921.934",
-  "crop": [
-   471,
-   1256,
-   472
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
+  "detail": true,
+  "from": "34-62"
  },
  {
   "src": "cma",
@@ -1118,61 +332,8 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "466178",
-  "title": "Fragment of a Tapestry or Wall Hanging",
-  "artist": "Upper Rhenish",
-  "date": "ca. 1420–30",
-  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/466178",
-  "crop": [
-   1315,
-   789,
-   789
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "466178",
-  "title": "Fragment of a Tapestry or Wall Hanging",
-  "artist": "Upper Rhenish",
-  "date": "ca. 1420–30",
-  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/466178",
-  "crop": [
-   263,
-   263,
-   789
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "466178",
-  "title": "Fragment of a Tapestry or Wall Hanging",
-  "artist": "Upper Rhenish",
-  "date": "ca. 1420–30",
-  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/466178",
-  "crop": [
-   1052,
-   263,
-   789
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true
+  "detail": true,
+  "from": "34-64"
  },
  {
   "src": "met",
@@ -1190,61 +351,7 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "466178",
-  "title": "Fragment of a Tapestry or Wall Hanging",
-  "artist": "Upper Rhenish",
-  "date": "ca. 1420–30",
-  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/466178",
-  "crop": [
-   1578,
-   1315,
-   789
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
- },
- {
-  "src": "met",
-  "id": "466178",
-  "title": "Fragment of a Tapestry or Wall Hanging",
-  "artist": "Upper Rhenish",
-  "date": "ca. 1420–30",
-  "credit": "Upper Rhenish. Fragment of a Tapestry or Wall Hanging, ca. 1420–30. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/466178",
-  "crop": [
-   1599,
-   42,
-   747
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
   "detail": true,
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "136291",
-  "title": "Time (from Chateau de Chaumont set)",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512–15",
-  "credit": "France, Lyon(?), early 16th century. Time (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176.3",
-  "crop": [
-   225,
-   1125,
-   676
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true
+  "from": "34-68"
  }
 ]

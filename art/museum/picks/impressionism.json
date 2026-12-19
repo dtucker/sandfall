@@ -13,7 +13,8 @@
   "credit": "Pierre-Auguste Renoir. Chrysanthemums, 1881–82. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/16617",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-1"
  },
  {
   "src": "aic",
@@ -30,7 +31,8 @@
   "page": "https://www.artic.edu/artworks/16629",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "2-2"
  },
  {
   "src": "met",
@@ -47,7 +49,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/459968",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "2-3"
  },
  {
   "src": "aic",
@@ -64,7 +67,8 @@
   "page": "https://www.artic.edu/artworks/25832",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "2-4"
  },
  {
   "src": "aic",
@@ -80,7 +84,8 @@
   "credit": "Hilaire Germain Edgar Degas. Woman at Her Toilette, 1900/05. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/25845",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-5"
  },
  {
   "src": "met",
@@ -96,7 +101,8 @@
   "credit": "Auguste Renoir. Bouquet of Chrysanthemums, 1881. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/438012",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-6"
  },
  {
   "src": "aic",
@@ -112,7 +118,8 @@
   "credit": "Pierre-Auguste Renoir. Grove of Trees, 1888/90. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/99749",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-7"
  },
  {
   "src": "met",
@@ -128,7 +135,8 @@
   "credit": "Auguste Renoir. Young Girl in a Blue Dress, ca. 1890. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/459970",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-8"
  },
  {
   "src": "cma",
@@ -144,7 +152,8 @@
   "credit": "Edgar Degas. Before the Race, c. 1887–89. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1958.27",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-9"
  },
  {
   "src": "met",
@@ -160,7 +169,8 @@
   "credit": "Auguste Renoir. Sea and Cliffs, ca. 1885. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/459111",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-10"
  },
  {
   "src": "aic",
@@ -176,7 +186,8 @@
   "credit": "Pierre-Auguste Renoir. Young Woman Sewing, 1879. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/14647",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-11"
  },
  {
   "src": "met",
@@ -192,7 +203,8 @@
   "credit": "Edgar Degas. Dancer Onstage, ca. 1877. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/436134",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-12"
  },
  {
   "src": "aic",
@@ -208,7 +220,8 @@
   "credit": "Berthe Morisot. Young Girl Holding a Basket, 1891. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/186319",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-13"
  },
  {
   "src": "aic",
@@ -224,7 +237,8 @@
   "credit": "Hilaire Germain Edgar Degas. The Millinery Shop, 1879-86. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/14572",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-14"
  },
  {
   "src": "cma",
@@ -240,7 +254,8 @@
   "credit": "Armand Guillaumin. The Banks of the Marne at Charenton, c. 1895. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1963.573",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-15"
  },
  {
   "src": "met",
@@ -256,7 +271,8 @@
   "credit": "Auguste Renoir. Still Life with Peaches, 1881. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437429",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-16"
  },
  {
   "src": "aic",
@@ -272,7 +288,8 @@
   "credit": "Jean Baptiste Armand Guillaumin. Landscape in Crozant, c. 1898. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/146645",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-17"
  },
  {
   "src": "met",
@@ -288,7 +305,8 @@
   "credit": "Auguste Renoir. Figures on the Beach, 1890. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/459109",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "from": "2-18"
  },
  {
   "src": "met",
@@ -305,7 +323,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/438011",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "2-19"
  },
  {
   "src": "aic",
@@ -322,7 +341,8 @@
   "page": "https://www.artic.edu/artworks/44017",
   "converter": "sandify_hi",
   "colours": 5,
-  "trimmed": true
+  "trimmed": true,
+  "from": "2-20"
  },
  {
   "src": "aic",
@@ -338,7 +358,8 @@
   "credit": "Pierre-Auguste Renoir. Near the Lake, 1879–80. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/95654",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-21"
  },
  {
   "src": "aic",
@@ -355,7 +376,8 @@
   "page": "https://www.artic.edu/artworks/16600",
   "converter": "sandify_hi",
   "colours": 5,
-  "trimmed": true
+  "trimmed": true,
+  "from": "2-22"
  },
  {
   "src": "met",
@@ -371,7 +393,8 @@
   "credit": "Auguste Renoir. Nini in the Garden (Nini Lopez), 1876. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/438010",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-23"
  },
  {
   "src": "aic",
@@ -388,7 +411,8 @@
   "page": "https://www.artic.edu/artworks/4783",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "2-24"
  },
  {
   "src": "cma",
@@ -404,7 +428,8 @@
   "credit": "Pierre-Auguste Renoir. The Apple Seller, c. 1890. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1958.47",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-25"
  },
  {
   "src": "met",
@@ -420,7 +445,8 @@
   "credit": "Edgar Degas. Dancer with a Fan, ca. 1890–95. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/436136",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-26"
  },
  {
   "src": "met",
@@ -436,7 +462,8 @@
   "credit": "Auguste Renoir. Hills around the Bay of Moulin Huet, Guernsey, 1883. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437431",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-27"
  },
  {
   "src": "met",
@@ -452,7 +479,8 @@
   "credit": "Alfred Sisley. Sahurs Meadows in Morning Sun, 1894. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437683",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-28"
  },
  {
   "src": "met",
@@ -468,7 +496,8 @@
   "credit": "Alfred Sisley. The Bridge at Villeneuve-la-Garenne, 1872. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437680",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-29"
  },
  {
   "src": "aic",
@@ -484,7 +513,8 @@
   "credit": "Hilaire Germain Edgar Degas. Harlequin, 1885. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/88370",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-30"
  },
  {
   "src": "aic",
@@ -500,7 +530,8 @@
   "credit": "Pierre-Auguste Renoir. Woman at the Piano, 1875–76. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/25825",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-31"
  },
  {
   "src": "aic",
@@ -516,7 +547,8 @@
   "credit": "Claude Monet. Bordighera, 1884. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/81537",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-32"
  },
  {
   "src": "aic",
@@ -532,7 +564,8 @@
   "credit": "Pierre-Auguste Renoir. Lunch at the Restaurant Fournaise (The Rowers' Lunch), 1875. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/81555",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-33"
  },
  {
   "src": "met",
@@ -548,7 +581,8 @@
   "credit": "Alfred Sisley. View of Marly-le-Roi from Coeur-Volant, 1876. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437682",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-34"
  },
  {
   "src": "met",
@@ -564,7 +598,8 @@
   "credit": "Auguste Renoir. By the Seashore, 1883. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437430",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-35"
  },
  {
   "src": "aic",
@@ -581,7 +616,8 @@
   "page": "https://www.artic.edu/artworks/13534",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "2-36"
  },
  {
   "src": "cma",
@@ -597,7 +633,8 @@
   "credit": "Pierre-Auguste Renoir. Young Woman Arranging Her Earring, 1905. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1951.324",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-37"
  },
  {
   "src": "met",
@@ -613,7 +650,8 @@
   "credit": "Alfred Sisley. The Seine at Bougival, 1876. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/901617",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-38"
  },
  {
   "src": "met",
@@ -629,7 +667,8 @@
   "credit": "Eugène Boudin. Beaulieu: The Bay of Fourmis, 1892. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/435750",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-39"
  },
  {
   "src": "cma",
@@ -645,7 +684,8 @@
   "credit": "Pierre-Auguste Renoir. Peasant Girl with Dog, c. 1894. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1949.551",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "from": "2-40"
  },
  {
   "src": "aic",
@@ -661,7 +701,8 @@
   "credit": "Pierre-Auguste Renoir. Two Sisters (On the Terrace), 1881. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/14655",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-41"
  },
  {
   "src": "aic",
@@ -677,7 +718,8 @@
   "credit": "Camille Pissarro. At the Window, rue des Trois Frères, 1878–79. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/186398",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-42"
  },
  {
   "src": "met",
@@ -693,7 +735,8 @@
   "credit": "Auguste Renoir. View of the Seacoast near Wargemont in Normandy, 1880. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437426",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-43"
  },
  {
   "src": "aic",
@@ -709,7 +752,8 @@
   "credit": "Hilaire Germain Edgar Degas. The Star, 1879/81. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/60656",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-44"
  },
  {
   "src": "cma",
@@ -726,7 +770,8 @@
   "page": "https://clevelandart.org/art/1916.1044",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "2-45"
  },
  {
   "src": "met",
@@ -743,7 +788,8 @@
   "page": "https://www.metmuseum.org/art/collection/search/437435",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "2-46"
  },
  {
   "src": "aic",
@@ -759,7 +805,8 @@
   "credit": "Berthe Morisot. Woman in a Garden, 1882–83. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/153798",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-47"
  },
  {
   "src": "met",
@@ -775,7 +822,8 @@
   "credit": "Berthe Morisot. Young Woman Knitting, ca. 1883. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437159",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-48"
  },
  {
   "src": "aic",
@@ -791,7 +839,8 @@
   "credit": "Claude Monet. On the Bank of the Seine, Bennecourt, 1868. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/81539",
   "converter": "sandify_hi",
-  "colours": 5
+  "colours": 5,
+  "from": "2-49"
  },
  {
   "src": "met",
@@ -807,7 +856,8 @@
   "credit": "Auguste Renoir. The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955), 1888. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/438014",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-50"
  },
  {
   "src": "met",
@@ -823,7 +873,8 @@
   "credit": "Camille Pissarro. A Washerwoman at Eragny, 1893. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/437305",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-51"
  },
  {
   "src": "aic",
@@ -839,7 +890,8 @@
   "credit": "Pierre-Auguste Renoir. Madame Léon Clapisson, 1883. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/16622",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-52"
  },
  {
   "src": "aic",
@@ -855,7 +907,8 @@
   "credit": "Claude Monet. Water Lilies, 1906. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/16568",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-53"
  },
  {
   "src": "aic",
@@ -872,7 +925,8 @@
   "page": "https://www.artic.edu/artworks/13508",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true
+  "trimmed": true,
+  "from": "2-54"
  },
  {
   "src": "cma",
@@ -888,7 +942,8 @@
   "credit": "Armand Guillaumin. Valley of the Sédelle at Pont Charraud:  White Frost, c.1903–1911. The Cleveland Museum of Art.",
   "page": "https://clevelandart.org/art/1964.282",
   "converter": "sandify_hi",
-  "colours": 6
+  "colours": 6,
+  "from": "2-55"
  },
  {
   "src": "met",
@@ -903,7 +958,8 @@
   "artist": "Camille Pissarro",
   "date": "1888",
   "credit": "Camille Pissarro. Two Women in a Garden, 1888. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/339649"
+  "page": "https://www.metmuseum.org/art/collection/search/339649",
+  "from": "2-56"
  },
  {
   "src": "met",
@@ -918,7 +974,8 @@
   "artist": "Auguste Renoir",
   "date": "ca. 1885",
   "credit": "Auguste Renoir. Still Life with Flowers and Prickly Pears, ca. 1885. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/441104"
+  "page": "https://www.metmuseum.org/art/collection/search/441104",
+  "from": "2-57"
  },
  {
   "src": "met",
@@ -933,7 +990,8 @@
   "artist": "Camille Pissarro",
   "date": "1885",
   "credit": "Camille Pissarro. Seated Peasant Woman with Goats, 1885. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/897321"
+  "page": "https://www.metmuseum.org/art/collection/search/897321",
+  "from": "2-58"
  },
  {
   "src": "met",
@@ -948,7 +1006,8 @@
   "artist": "Edgar Degas",
   "date": "1899",
   "credit": "Edgar Degas. Dancer in Ukrainian Dress, 1899. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/436157"
+  "page": "https://www.metmuseum.org/art/collection/search/436157",
+  "from": "2-59"
  },
  {
   "src": "aic",
@@ -963,7 +1022,8 @@
   "artist": "Claude Monet",
   "date": "1885",
   "credit": "Claude Monet. Étretat: The Beach and the Falaise d'Amont, 1885. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/20535"
+  "page": "https://www.artic.edu/artworks/20535",
+  "from": "2-60"
  },
  {
   "src": "aic",
@@ -979,7 +1039,8 @@
   "date": "1890–91",
   "credit": "Mary Cassatt. The Lamp, 1890–91. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/104324",
-  "trimmed": true
+  "trimmed": true,
+  "from": "2-61"
  },
  {
   "src": "aic",
@@ -994,7 +1055,8 @@
   "artist": "Gustave Caillebotte",
   "date": "c. 1882",
   "credit": "Gustave Caillebotte. Calf's Head and Ox Tongue, c. 1882. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/154121"
+  "page": "https://www.artic.edu/artworks/154121",
+  "from": "2-62"
  },
  {
   "src": "met",
@@ -1009,7 +1071,8 @@
   "artist": "Gustave Caillebotte",
   "date": "1893",
   "credit": "Gustave Caillebotte. Chrysanthemums in the Garden at Petit-Gennevilliers, 1893. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/671456"
+  "page": "https://www.metmuseum.org/art/collection/search/671456",
+  "from": "2-63"
  },
  {
   "src": "met",
@@ -1024,7 +1087,8 @@
   "artist": "Camille Pissarro",
   "date": "1899",
   "credit": "Camille Pissarro. The Garden of the Tuileries on a Spring Morning, 1899. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437313"
+  "page": "https://www.metmuseum.org/art/collection/search/437313",
+  "from": "2-64"
  },
  {
   "src": "met",
@@ -1039,7 +1103,8 @@
   "artist": "Camille Pissarro",
   "date": "1899",
   "credit": "Camille Pissarro. Haystacks, Morning, Eragny, 1899. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/438738"
+  "page": "https://www.metmuseum.org/art/collection/search/438738",
+  "from": "2-65"
  },
  {
   "src": "aic",
@@ -1054,7 +1119,8 @@
   "artist": "Camille Pissarro",
   "date": "1882",
   "credit": "Camille Pissarro. Woman and Child at the Well, 1882. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/81552"
+  "page": "https://www.artic.edu/artworks/81552",
+  "from": "2-66"
  },
  {
   "src": "cma",
@@ -1069,7 +1135,8 @@
   "artist": "Pierre-Auguste Renoir",
   "date": "c. 1890",
   "credit": "Pierre-Auguste Renoir. Roses in a Vase, c. 1890. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1941.14"
+  "page": "https://clevelandart.org/art/1941.14",
+  "from": "2-67"
  },
  {
   "src": "met",
@@ -1084,7 +1151,8 @@
   "artist": "Auguste Renoir",
   "date": "ca. 1891",
   "credit": "Auguste Renoir. Young Girl in a Pink-and-Black Hat, ca. 1891. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437438"
+  "page": "https://www.metmuseum.org/art/collection/search/437438",
+  "from": "2-68"
  },
  {
   "src": "aic",
@@ -1099,7 +1167,8 @@
   "artist": "Hilaire Germain Edgar Degas",
   "date": "c. 1890",
   "credit": "Hilaire Germain Edgar Degas. Landscape with Smokestacks, c. 1890. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/151507"
+  "page": "https://www.artic.edu/artworks/151507",
+  "from": "2-69"
  },
  {
   "src": "aic",
@@ -1114,7 +1183,8 @@
   "artist": "Pierre-Auguste Renoir",
   "date": "1877–79",
   "credit": "Pierre-Auguste Renoir. The Laundress, 1877–79. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/59944"
+  "page": "https://www.artic.edu/artworks/59944",
+  "from": "2-70"
  },
  {
   "src": "met",
@@ -1129,6 +1199,7 @@
   "artist": "Edgar Degas",
   "date": "ca. 1885–88",
   "credit": "Edgar Degas. Race Horses, ca. 1885–88. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437994"
+  "page": "https://www.metmuseum.org/art/collection/search/437994",
+  "from": "2-71"
  }
 ]
