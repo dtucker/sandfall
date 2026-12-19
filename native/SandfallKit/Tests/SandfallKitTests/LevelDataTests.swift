@@ -54,7 +54,7 @@ final class LevelDataTests: XCTestCase {
             }
         }
         XCTAssertEqual(checked, Game.levelCount)
-        XCTAssertEqual(modes, [.belt: 852, .slide: 915, .blocks: 600, .tilt: 189])
+        XCTAssertEqual(modes, [.belt: 548, .slide: 593, .blocks: 387, .tilt: 122])
     }
 
     func testPicturePackRejectsGarbage() {

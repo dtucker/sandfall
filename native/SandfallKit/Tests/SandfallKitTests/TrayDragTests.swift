@@ -38,7 +38,7 @@ final class TrayDragTests: XCTestCase {
                 if snap != d.snap { misses.append("level \(cs.n) drag \(k): snapped \(snap) want \(d.snap)"); break }
             }
         }
-        XCTAssertEqual(drags, 1656)   // drags.json for the museum pictures (M8)
+        XCTAssertEqual(drags, 1080)   // drags.json for the museum pictures (M8)
         XCTAssertTrue(misses.isEmpty, "\(misses.count) cases differ; first: \(misses.prefix(5).joined(separator: "\n"))")
     }
 

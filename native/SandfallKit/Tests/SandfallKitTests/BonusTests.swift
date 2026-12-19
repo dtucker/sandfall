@@ -47,7 +47,7 @@ final class BonusTests: XCTestCase {
                 }
             }
         }
-        XCTAssertEqual(tilts, 63)
+        XCTAssertEqual(tilts, 41)
         XCTAssertTrue(misses.isEmpty, "\(misses.count) differ; first: \(misses.prefix(5).joined(separator: "\n"))")
     }
 }

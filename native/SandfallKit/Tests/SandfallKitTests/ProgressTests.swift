@@ -180,7 +180,7 @@ final class ProgressTests: XCTestCase {
         var q = GameProgress([:])
         for i in [0, 1, 2, 4] { q.recordWin(i, stars: 1) }
         XCTAssertEqual(q.next(after: 4), 5)
-        XCTAssertEqual(q.next(after: 70), 3, "back to the skipped picture 4")
+        XCTAssertEqual(q.next(after: Game.levels(inWorld: 0).last!), 3, "back to the skipped picture 4")
     }
 
     func testParseIntIsJavaScripts() {
