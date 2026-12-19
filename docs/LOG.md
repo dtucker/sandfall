@@ -1315,7 +1315,13 @@ Done:
 - Offers lean easy: the three offered worlds come from the easier half of the locked worlds (web easierHalf, Swift
   GameProgress.easierHalf, Game.worldEase from engine.json `ease`). contentVersion 3: progress restarts, settings stay.
 - Tests follow world sizes (offer test, app tests, ThemeSheetTests levels); new board samples (21, all modes).
-- Bot run 50462261145 started (1,650 levels).
-Next: bot results -> rerolls -> pickroll --write -> finish.sh; every fixture (levels.js, verify, golden, undo, bonus,
-drags, board); themes/styles export; engine + app CI; screenshots; Dan's answer on new-made originals.
+- Bot run 50462261145: 1,528 main-mode levels played, 21 hard fails. Reroll run 50468370865 (32 levels x 8 salts):
+  31 salts kept; every hard fail now wins (most busy blocks levels went from 200-360 moves to 30-60).
+- Exports: themes/posters/styles (new order; fonts left as they were), levels.js + verify `bad []`.
+- Fixtures re-recorded: golden (run 50471322437; now one file per world, golden.js groups by engine sizes), undo,
+  bonus, drags, board (samples now 21 non-tilt levels), saves (samples ask only about real levels).
+- Engine tests: counts for 1,650 levels; GameProgress.next/webNext return -1 outside the game. Engine CI green
+  (50477860569).
+- App CI 50479666348 (macos-15) started: tests + screenshots.
+Next: review screenshots; Dan's answer on new-made originals (thinnest worlds: Blue-and-White 21, Tapestry 23).
 
