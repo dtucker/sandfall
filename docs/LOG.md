@@ -1306,8 +1306,16 @@ Done:
 - ease.py: + chroma (area-weighted Lab C*): colour = 0.45 separation + 0.3 chroma + 0.25 distinct.
 - assemble.py: keeps/builds each pick, orders each world as a ramp (3 easiest first, then by ease with mixing),
   writes hi_all, Reveal webp + credits at new keys, picks "from" = new key, build/sizes.json. Dry run: 1,530 levels.
-Next: top-ups for the remaining thin worlds (pools scoring: impressionism, hudson-river, samplers, blue-white,
-persian, islamic-tile, fraktur); Dan's answer on the new-made samples; move post-imp first in MUSEUM (both
-museum_themes.js and sandfall.html), sizes into SIZES, content version bump (progress restarts), clear
-LEVEL_SALT/BLOCK_SALT; assemble; names; packart; finish.sh; full bot run + rerolls; all fixtures; export; CI.
+- Top-ups for the other 16 thin worlds, picked by eye (bold colour, unused, no near-same series, no etchings, nothing
+  unsuitable): +120 (Greek vases 14, Quilts II 12, Ottoman 10, Stained glass 9, Andean textiles 9, Hudson River 8,
+  Islamic tile 8, Coptic 7, Persian 7, ...). Thinnest left: Blue-and-White 21, Tapestry 23 (pools are muted).
+- Post-Impressionism moved to world 1 (museum_themes.js and sandfall.html). assemble.py for real: 1,650 levels,
+  worlds 21-71. WORLD_SIZES and WORLD_EASE (median picture ease) blocks in sandfall.html (put_sizes.py).
+  names.py + put_names.py, packart, salts cleared, finish.sh `bad []` (all36b.js now checks sized worlds).
+- Offers lean easy: the three offered worlds come from the easier half of the locked worlds (web easierHalf, Swift
+  GameProgress.easierHalf, Game.worldEase from engine.json `ease`). contentVersion 3: progress restarts, settings stay.
+- Tests follow world sizes (offer test, app tests, ThemeSheetTests levels); new board samples (21, all modes).
+- Bot run 50462261145 started (1,650 levels).
+Next: bot results -> rerolls -> pickroll --write -> finish.sh; every fixture (levels.js, verify, golden, undo, bonus,
+drags, board); themes/styles export; engine + app CI; screenshots; Dan's answer on new-made originals.
 
