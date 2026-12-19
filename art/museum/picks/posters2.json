@@ -682,5 +682,62 @@
   "colours": 6,
   "detail": true,
   "from": "7-68"
+ },
+ {
+  "src": "cma",
+  "id": "127661",
+  "crop": [
+   0,
+   219,
+   658
+  ],
+  "title": "Bruant au Mirliton",
+  "artist": "Henri de Toulouse-Lautrec",
+  "date": "1894",
+  "credit": "Henri de Toulouse-Lautrec. Bruant au Mirliton, 1894. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1950.342",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://openaccess-cdn.clevelandart.org/1950.342/1950.342_web.jpg",
+  "img": "/root/museum-cache/cma/127661.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "334383",
+  "crop": [
+   115,
+   115,
+   345
+  ],
+  "title": "For You! (from Les Vieilles Histoires)",
+  "artist": "Henri de Toulouse-Lautrec",
+  "date": "1893",
+  "credit": "Henri de Toulouse-Lautrec. For You! (from Les Vieilles Histoires), 1893. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/334383",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835467.jpg",
+  "img": "/root/museum-cache/met/334383.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "333988",
+  "crop": [
+   0,
+   0,
+   330
+  ],
+  "title": "La Troupe de Mademoiselle Eglantine",
+  "artist": "Henri de Toulouse-Lautrec",
+  "date": "1895",
+  "credit": "Henri de Toulouse-Lautrec. La Troupe de Mademoiselle Eglantine, 1895. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/333988",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://images.metmuseum.org/CRDImages/dp/web-large/15.2r1_80X.jpg",
+  "img": "/root/museum-cache/met/333988.jpg",
+  "added": "2026-12-18"
  }
 ]

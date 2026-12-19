@@ -616,5 +616,24 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/es/web-large/DP245936.jpg",
   "from": "8-64"
+ },
+ {
+  "src": "aic",
+  "id": "52412",
+  "crop": [
+   0,
+   0,
+   377
+  ],
+  "title": "Acanthus",
+  "artist": "William Morris",
+  "date": "Design 1876, made 1877–1917",
+  "credit": "William Morris. Acanthus, Design 1876, made 1877–1917. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/52412",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://www.artic.edu/iiif/2/08e75846-134f-f4e7-509f-9a470a7b470c/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/52412.jpg",
+  "added": "2026-12-18"
  }
 ]

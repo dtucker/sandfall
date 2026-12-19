@@ -604,5 +604,119 @@
   "detail": true,
   "trimmed": true,
   "from": "13-62"
+ },
+ {
+  "src": "aic",
+  "id": "156596",
+  "crop": [
+   164,
+   0,
+   494
+  ],
+  "title": "Fruit Piece",
+  "artist": "Hannah Brown Skeele",
+  "date": "1860",
+  "credit": "Hannah Brown Skeele. Fruit Piece, 1860. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/156596",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/998674f9-207f-6b56-8ece-79a6a5039a2a/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/156596.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "701989",
+  "crop": [
+   0,
+   234,
+   351
+  ],
+  "title": "Emma Van Name",
+  "artist": "Joshua Johnson",
+  "date": "ca. 1805",
+  "credit": "Joshua Johnson. Emma Van Name, ca. 1805. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/701989",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-952-001.jpg",
+  "img": "/root/museum-cache/met/701989.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "120103",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "Man with a Pen",
+  "artist": "Jonas Welch Holman",
+  "date": "1827–30",
+  "credit": "Jonas Welch Holman. Man with a Pen, 1827–30. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/120103",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/b2f75a32-a859-e514-3715-2700ed54550b/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/120103.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "105474",
+  "crop": [
+   0,
+   0,
+   448
+  ],
+  "title": "Houses on the Fox River, Illinois",
+  "artist": "Artist unknown",
+  "date": "1881–90",
+  "credit": "Artist unknown. Houses on the Fox River, Illinois, 1881–90. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/105474",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/fbccf7dc-9251-6d0b-1c4b-ef7a08218f64/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/105474.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "55692",
+  "crop": [
+   369,
+   123,
+   371
+  ],
+  "title": "New England Country Seat",
+  "artist": "Artist unknown",
+  "date": "1800–20",
+  "credit": "Artist unknown. New England Country Seat, 1800–20. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/55692",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/e10efc2c-b1a4-92c2-6180-813866c58c38/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/55692.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "61112",
+  "crop": [
+   196,
+   392,
+   590
+  ],
+  "title": "Portrait of Fred Adelbert Haywood",
+  "artist": "School of William Matthew Prior",
+  "date": "February 16, 1848",
+  "credit": "School of William Matthew Prior. Portrait of Fred Adelbert Haywood, February 16, 1848. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/61112",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://www.artic.edu/iiif/2/942257ef-6f95-3c91-d62f-a17841912b26/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/61112.jpg",
+  "added": "2026-12-18"
  }
 ]

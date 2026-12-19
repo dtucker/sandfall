@@ -509,5 +509,24 @@
   "colours": 4,
   "detail": true,
   "from": "9-68"
+ },
+ {
+  "src": "aic",
+  "id": "88398",
+  "crop": [
+   196,
+   392,
+   590
+  ],
+  "title": "The Girls on the Bridge",
+  "artist": "Edvard Munch",
+  "date": "1918",
+  "credit": "Edvard Munch. The Girls on the Bridge, 1918. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/88398",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://www.artic.edu/iiif/2/2fd266c8-342b-e19d-d3b5-827209fb25ba/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/88398.jpg",
+  "added": "2026-12-18"
  }
 ]

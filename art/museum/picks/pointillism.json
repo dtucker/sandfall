@@ -396,5 +396,138 @@
   "colours": 6,
   "url": "https://www.artic.edu/iiif/2/132b782d-54e6-70e1-18f9-211468c09099/full/843,/0/default.jpg",
   "from": "1-68"
+ },
+ {
+  "src": "aic",
+  "id": "153799",
+  "crop": [
+   306,
+   0,
+   461
+  ],
+  "title": "Woman Bathing Her Feet in a Brook",
+  "artist": "Camille Pissarro",
+  "date": "1895",
+  "credit": "Camille Pissarro. Woman Bathing Her Feet in a Brook, 1895. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/153799",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/5ccaee46-a1a0-5035-821c-0547aa35c070/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/153799.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "74228",
+  "crop": [
+   0,
+   0,
+   721
+  ],
+  "title": "Fishmarket",
+  "artist": "Camille Pissarro",
+  "date": "1902",
+  "credit": "Camille Pissarro. Fishmarket, 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.113",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/2020.113/2020.113_web.jpg",
+  "img": "/root/museum-cache/cma/74228.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "145218",
+  "crop": [
+   136,
+   0,
+   410
+  ],
+  "title": "The Queen of the Fishes: Plate 1",
+  "artist": "Lucien Pissarro",
+  "date": "1894",
+  "credit": "Lucien Pissarro. The Queen of the Fishes: Plate 1, 1894. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1970.50.a",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1970.50.a/1970.50.a_web.jpg",
+  "img": "/root/museum-cache/cma/145218.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "437312",
+  "crop": [
+   0,
+   111,
+   333
+  ],
+  "title": "The Garden of the Tuileries on a Winter Afternoon",
+  "artist": "Camille Pissarro",
+  "date": "1899",
+  "credit": "Camille Pissarro. The Garden of the Tuileries on a Winter Afternoon, 1899. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437312",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-037.jpg",
+  "img": "/root/museum-cache/met/437312.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "151391",
+  "crop": [
+   416,
+   208,
+   625
+  ],
+  "title": "Evening, The Jetty at Vlissingen",
+  "artist": "Paul Signac",
+  "date": "1898",
+  "credit": "Paul Signac. Evening, The Jetty at Vlissingen, 1898. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1983.229",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1983.229/1983.229_web.jpg",
+  "img": "/root/museum-cache/cma/151391.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "437310",
+  "crop": [
+   0,
+   0,
+   484
+  ],
+  "title": "The Boulevard Montmartre on a Winter Morning",
+  "artist": "Camille Pissarro",
+  "date": "1897",
+  "credit": "Camille Pissarro. The Boulevard Montmartre on a Winter Morning, 1897. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437310",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-21959-001.jpg",
+  "img": "/root/museum-cache/met/437310.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "112040",
+  "crop": [
+   196,
+   392,
+   590
+  ],
+  "title": "The Market at Gisors; Rue Cappeville",
+  "artist": "Camille Pissarro",
+  "date": "c. 1894",
+  "credit": "Camille Pissarro. The Market at Gisors; Rue Cappeville, c. 1894. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/112040",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/90aa47d8-78c7-eff6-6ddf-9356291444be/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/112040.jpg",
+  "added": "2026-12-18"
  }
 ]

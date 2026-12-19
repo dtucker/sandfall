@@ -637,5 +637,119 @@
   "colours": 6,
   "detail": true,
   "from": "5-69"
+ },
+ {
+  "src": "aic",
+  "id": "44446",
+  "crop": [
+   0,
+   0,
+   545
+  ],
+  "title": "Print Fanciers",
+  "artist": "Félix Edouard Vallotton",
+  "date": "1892",
+  "credit": "Félix Edouard Vallotton. Print Fanciers, 1892. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/44446",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://www.artic.edu/iiif/2/cbde0f3a-e5ae-c9bf-730b-483d966fd64f/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/44446.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "169672",
+  "crop": [
+   0,
+   0,
+   646
+  ],
+  "title": "You'll learn...",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. You'll learn..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.479",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://openaccess-cdn.clevelandart.org/2011.479/2011.479_web.jpg",
+  "img": "/root/museum-cache/cma/169672.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "162947",
+  "crop": [
+   0,
+   0,
+   759
+  ],
+  "title": "The Prodigal Son: page 17",
+  "artist": "Henri Rivière, E. Flammarion",
+  "date": "1895",
+  "credit": "Henri Rivière, E. Flammarion. The Prodigal Son: page 17, 1895. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.396.h",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/2003.396.h/2003.396.h_web.jpg",
+  "img": "/root/museum-cache/cma/162947.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "169678",
+  "crop": [
+   0,
+   0,
+   646
+  ],
+  "title": "You give me your money...",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. You give me your money..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.484",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://openaccess-cdn.clevelandart.org/2011.484/2011.484_web.jpg",
+  "img": "/root/museum-cache/cma/169678.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "84370",
+  "crop": [
+   0,
+   0,
+   622
+  ],
+  "title": "The Bistro",
+  "artist": "Félix Vallotton",
+  "date": "c. 1895",
+  "credit": "Félix Vallotton. The Bistro, c. 1895. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.114",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/2020.114/2020.114_web.jpg",
+  "img": "/root/museum-cache/cma/84370.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "169670",
+  "crop": [
+   0,
+   218,
+   655
+  ],
+  "title": "Help! My cutlet's being stolen!",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. Help! My cutlet's being stolen!, 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.477",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://openaccess-cdn.clevelandart.org/2011.477/2011.477_web.jpg",
+  "img": "/root/museum-cache/cma/169670.jpg",
+  "added": "2026-12-18"
  }
 ]

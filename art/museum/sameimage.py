@@ -24,11 +24,11 @@ def game():
     keys, objs = [], []
     for w, k in enumerate(ORDER):
         for i, p in enumerate(json.load(open(os.path.join(ROOT, 'picks', k + '.json')))):
-            keys.append((k, i, w)); objs.append((p['src'], str(p['id'])))
+            keys.append((k, i, w, p.get('from', f'{w + 1}-{i + 1}'))); objs.append((p['src'], str(p['id'])))
     cache = os.path.join(ROOT, 'build', 'orb.npz')
     F = []
-    for k, i, w in keys:
-        im = cv2.imread(os.path.join(REV, f'{w + 1}-{i + 1}.webp'))
+    for k, i, w, frm in keys:
+        im = cv2.imread(os.path.join(REV, f'{frm}.webp'))
         F.append(feats(im))
     return keys, objs, F
 if __name__ == '__main__':
