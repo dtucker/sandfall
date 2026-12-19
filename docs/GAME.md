@@ -56,9 +56,13 @@ by the bots in `lab/bots/`, to be unified in session Q1):
   crops of the same work, no studies of a painting that is already in the world). Thin worlds are topped up with more
   museum works in the same style, and with some new-made pictures in the world's style ("both"), shown to Dan as
   samples first.
-- Finishing a world offers 2-3 random locked worlds; you pick the next one. No stars or gems gate anything.
+- How that landed (Dec 19): 1,650 levels in 36 worlds of 21-71 (one per artwork, ~120 museum top-ups). Each world opens
+  with its 3 easiest pictures, then runs easy-to-harder with a little mixing (assemble.py). The offer after a world is
+  3 worlds drawn from the easier half of those still locked (WORLD_EASE = median picture ease). Progress restarted
+  (native contentVersion 3); settings kept.
+- Finishing a world offers 2-3 random locked worlds (leaning easy, above); you pick the next one. No stars or gems gate anything.
   (Stars still exist in the code as a record of finished levels; Dan doesn't care about them, so they stay quiet.)
-- Inside a world, the gallery shows 71 frames in order. Bonus levels open early beside the level they used to
+- Inside a world, the gallery shows the world's frames (21-71) in order. Bonus levels open early beside the level they used to
   branch from. Dan may later want one-at-a-time opening; ask before changing it.
 - A shelf of jars on the title screen shows overall progress (pictures and worlds finished).
 - After a win: **Next level** is the primary button, then back to the gallery, then replay. In the native app
