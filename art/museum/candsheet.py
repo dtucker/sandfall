@@ -26,7 +26,7 @@ if os.environ.get('SORT') == 'ease':   # Dan, 2026-12-18: clear colours first
     for c in cands:
         img = cv2.cvtColor(cv2.imread(c['img']), cv2.COLOR_BGR2RGB); idx, pal = Z.sandify_hi(img, tuple(c['crop']))
         m = measure(_np.asarray(idx, _np.uint8), _np.asarray(pal, _np.uint8))
-        c['ease'] = round((pct(m['contiguity'], 'contiguity') + 0.6 * pct(m['separation'], 'separation') + 0.4 * pct(m['distinct'], 'distinct')) / 2)
+        c['ease'] = round((pct(m['contiguity'], 'contiguity') + 0.45 * pct(m['separation'], 'separation') + 0.3 * pct(m['chroma'], 'chroma') + 0.25 * pct(m['distinct'], 'distinct')) / 2)
     cands.sort(key=lambda c: -c['ease'])
 cands = cands[:N]
 old = {(c['src'], str(c['id'])): c.get('match', 0) for c in json.load(open(f'build/cands-{W}.json'))} if os.path.exists(f'build/cands-{W}.json') else {}

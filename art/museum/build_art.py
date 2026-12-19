@@ -15,6 +15,7 @@ OUT = os.path.join(ROOT, 'build'); os.makedirs(os.path.join(OUT, 'reveal'), exis
 LET = 'abcdefghij'
 
 def image_for(p):
+    if p.get('img') and os.path.exists(p['img']): return p['img']   # a new-made original's drawing, or a cached top-up
     hi = f"{S.CACHE}/{p['src']}/{p['id']}_hi.jpg"; lo = f"{S.CACHE}/{p['src']}/{p['id']}.jpg"
     f = hi if p.get('hires') else lo
     if not os.path.exists(f):

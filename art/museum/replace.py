@@ -8,7 +8,7 @@ import sandify as Z, sources as S
 from dupes import PRINT_ARTISTS, norm
 POOLS = {'pointillism': ['pointillism'], 'nabis': ['nabis'], 'belle-epoque': ['belle-epoque'], 'belle-epoque2': ['belle-epoque2'],
          'posters2': ['belle-epoque', 'art-nouveau'], 'arts-crafts': ['arts-crafts'], 'expressionist': ['expressionist'],
-         'folk-art': ['folk-art'], 'quilts-2': ['quilts', 'navajo'], 'nat-history': ['nat-plants', 'nat-animals'],
+         'folk-art': ['folk-art', 'fraktur'], 'impressionism-2': ['impressionism'], 'hudson-river': ['hudson-river'], 'samplers': ['samplers'], 'blue-white': ['blue-white'], 'persian': ['persian'], 'islamic-tile': ['islamic-tile'], 'quilts-2': ['quilts', 'navajo'], 'nat-history': ['nat-plants', 'nat-animals'],
          'ukiyoe-nature': ['ukiyoe-nature'], 'chinese-tex': ['chinese-tex'], 'indian-tex': ['indian-tex'],
          'ottoman-tex': ['ottoman-tex'], 'carpets': ['carpets2'], 'greek-vases': ['greek-vases'], 'coptic': ['coptic'],
          'andean-tex': ['andean-tex'], 'andean-pot': ['andean-pot'],
