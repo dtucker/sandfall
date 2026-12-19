@@ -1292,7 +1292,7 @@ levels earlier.
   textiles (34). Pointillism, the opener, is 27th of 36 (45).
 Waiting on Dan: ramp vs strict sort inside worlds; whether Pointillism stays first; whether he uploaded 1.0 (3).
 
-## 2026-12-19  N19  One level per artwork, top-ups, ease order  (In progress)
+## 2026-12-19  N19  One level per artwork, top-ups, ease order  (Done; originals wait on Dan)
 Dan (2026-12-18): "World one sucks, the same painting every other level"; top up thin worlds with museum art and
 new-made pictures in the world's style ("both"); Post-Impressionism opens; easier first.
 Done:
@@ -1322,6 +1322,11 @@ Done:
   bonus, drags, board (samples now 21 non-tilt levels), saves (samples ask only about real levels).
 - Engine tests: counts for 1,650 levels; GameProgress.next/webNext return -1 outside the game. Engine CI green
   (50477860569).
-- App CI 50479666348 (macos-15) started: tests + screenshots.
-Next: review screenshots; Dan's answer on new-made originals (thinnest worlds: Blue-and-White 21, Tapestry 23).
+- App CI: autoplay scripts rebuilt from the fixtures (tools/export/autoplay.py); app tests moved to levels that exist
+  (tilt 12/60, belt 1144, world-1 ranges 0-51) and exact level counts. Run 50503861636 (macos-15): unit tests pass on
+  SE, 16, Pro Max and iPad (31 each); UI failures only the known flaky LifecycleTests and one simulator launch
+  failure; the run hit the 130-min limit before the last UI device. Screenshots reviewed (SE, 16, Pro Max): world 1
+  Starry Fields 52/52 with the pick-a-world gate, boards, tilt, keepsake drain, worlds list all right.
+Open: iPad UI screenshots not reached this run (macos-15 is slow; rerun on macos-26 when there is capacity).
+Next: Dan's answer on new-made originals (thinnest worlds: Blue-and-White 21, Tapestry 23); his notes from TestFlight.
 
