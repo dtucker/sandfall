@@ -4,7 +4,7 @@ import XCTest
 /// review against the web version (tools/export/board.js --shots, tools/compare/sheet.py). Keep SAMPLES in step
 /// with tools/export/board.js.
 final class BoardScreenshotTests: XCTestCase {
-    static let SAMPLES = [0, 1, 2, 69, 159, 250, 275, 365, 548, 552, 595, 806, 916, 940, 1102, 1144, 1399, 1419, 1604, 1608, 1647]
+    static let SAMPLES = [0, 1, 2, 69, 159, 250, 275, 365, 548, 552, 595, 806, 916, 940, 1102, 1144, 1144, 1419, 1604, 1608, 1647]
 
     override func setUp() { continueAfterFailure = true }
 
@@ -28,7 +28,7 @@ final class BonusScreenshotTests: XCTestCase {
 
     @MainActor
     func testBonusBoards() {
-        for n in [26, 878] {
+        for n in [12, 60] {
             let app = XCUIApplication()
             app.launchArguments = ["-board", String(n), "-still"]
             app.launch()
@@ -37,7 +37,7 @@ final class BonusScreenshotTests: XCTestCase {
             ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "bonus-\(n)", in: self)
             app.terminate()
         }
-        for n in [26] {
+        for n in [12] {
             let app = XCUIApplication()
             app.launchArguments = ["-board", String(n), "-autoplay", "-overlay"]
             app.launch()

@@ -35,7 +35,7 @@ final class AppStoreTests: XCTestCase {
 
         // 3. a level mid-drain (belt), 4. a dark world mid-drain, 5. a slide level: screenshots only, no UI queries
         // while the sand runs (they time out on the big simulators)
-        for (n, wait, name) in [(0, 9.0, "3-belt"), (389, 10.0, "4-space"), (1, 8.0, "5-slide")] {
+        for (n, wait, name) in [(0, 9.0, "3-belt"), (1144, 10.0, "4-later"), (1, 8.0, "5-slide")] {
             app.launchArguments = ["-board", "\(n)", "-autoplay", "-fresh", "-notips"]
             app.launch()
             // one look, as the level opens (before the sand gets busy), that it's the level and not the gallery
@@ -54,7 +54,7 @@ final class AppStoreTests: XCTestCase {
         app.terminate()
 
         // 7. the worlds found so far, each in its own art movement
-        app.launchArguments = ["-fresh", "-notips", "-done", "0-70,639-709,355-390", "-order", "0,9,5"]
+        app.launchArguments = ["-fresh", "-notips", "-done", "0-51,397-467,235-270", "-order", "0,9,5"]
         app.launch()
         XCTAssertTrue(any["worlds"].waitForExistence(timeout: 15))
         any["worlds"].tap()

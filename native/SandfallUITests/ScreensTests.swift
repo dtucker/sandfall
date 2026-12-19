@@ -42,7 +42,7 @@ final class ScreensTests: XCTestCase {
     @MainActor
     func testPickTheNextWorld() {
         let app = XCUIApplication()
-        app.launchArguments = ["-fresh", "-done", "0-70"]
+        app.launchArguments = ["-fresh", "-done", "0-51"]   // world 1 is 52 pictures (2026-12-19)
         app.launch()
         let any = app.descendants(matching: .any)
         XCTAssertTrue(any["play"].waitForExistence(timeout: 15))

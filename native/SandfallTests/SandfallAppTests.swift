@@ -86,10 +86,10 @@ final class BoardMotionTests: XCTestCase {
 @MainActor
 final class BonusMotionTests: XCTestCase {
     func testBonusAutoplayEnds() {
-        let m = BonusMotion(level: 26, autoplay: true)
+        let m = BonusMotion(level: 12, autoplay: true)
         var t = 0.0
         while t < 200 && !m.isDone { m.frame(dt: 1.0 / 120); t += 1.0 / 120 }
-        XCTAssertTrue(m.isDone, "level 26 ended")
+        XCTAssertTrue(m.isDone, "level 12 ended")
         m.repaint()
         XCTAssertEqual(m.pixels.count, 192 * 192 * 4)
     }
@@ -130,7 +130,7 @@ final class TouchTests: XCTestCase {
     }
 
     func testTiltTouch() {
-        let tilt = BonusMotion(level: 26, autoplay: false); tilt.side = 361
+        let tilt = BonusMotion(level: 12, autoplay: false); tilt.side = 361
         tilt.touchDown(CGPoint(x: 20, y: 100))   // well left of centre: lean left
         for _ in 0..<20 { tilt.frame(dt: 1.0 / 60) }
         XCTAssertLessThan(tilt.board.v, 0); XCTAssertLessThan(tilt.board.x, 96)

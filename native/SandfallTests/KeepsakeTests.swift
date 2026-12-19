@@ -18,7 +18,7 @@ final class KeepsakeTests: XCTestCase {
     }
 
     func testKeepsakeVideos() async throws {
-        for n in [0, 2, 389] {   // belt, blocks, and a dark world (Outer Space) that has an autoplay script
+        for n in [0, 2, 1144] {   // belt, blocks, and a later world that has an autoplay script
             let m = play(n)
             XCTAssertTrue(m.status.won, "level \(n) won")
             XCTAssertGreaterThan(m.keepsake.frames.count, 10, "level \(n) snapshots")
@@ -84,7 +84,7 @@ final class KeepsakeTests: XCTestCase {
         ]
         var p = GameProgress([String: String]())
         for k in 0..<15 { p.recordWin(k, stars: 2) }
-        for n in [14, 389] {
+        for n in [14, 1144] {
             let scene = BoardScene(level: n)
             let snap = WidgetPublisher.snapshot(for: scene, progress: p)
             let img = try XCTUnwrap(WidgetPublisher.png(scene).flatMap(UIImage.init(data:)))

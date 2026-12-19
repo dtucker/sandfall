@@ -8,7 +8,7 @@ import SandfallKit
 @MainActor
 final class BonusLookTests: XCTestCase {
     func testTiltPotsPopInsteadOfVanishing() throws {
-        let m = BonusMotion(level: 26, autoplay: true)
+        let m = BonusMotion(level: 12, autoplay: true)
         let L = BonusLayout(availW: 393, availH: 700)
         m.side = L.P
         var t = 0.0, maxPopping = 0, frames: [CGImage] = []

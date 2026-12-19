@@ -7,7 +7,7 @@ final class BoardMotionScreenshotTests: XCTestCase {
 
     @MainActor
     func testBoardsInMotion() {
-        for n in [389, 1, 2] {   // belt (dark world), slide, blocks
+        for n in [1144, 1, 2] {   // belt (a later world), slide, blocks
             let app = XCUIApplication()
             app.launchArguments = ["-board", String(n), "-autoplay", "-overlay"]
             app.launch()
