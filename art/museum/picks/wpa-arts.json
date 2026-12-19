@@ -1,195 +1,20 @@
 [
  {
   "src": "loc",
-  "id": "3b49011",
+  "id": "3b48887",
   "crop": [
-   0,
-   0,
-   349
+   104,
+   104,
+   312
   ],
-  "title": "Russian symphony series, Eugene Plotnikoff conducting Featuring works of Tchaikovsky, Shostakovich, Rachmaninoff & others : W.P.A. Federal Music Project.",
+  "title": "Pet show WPA recreation project, Dist. No. 2 /",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. Russian symphony series, Eugene Plotnikoff conducting Featuring works of Tchaikovsky, Shostakovich, Rachmaninoff & others : W.P.A. Federal Music Project., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98516317/",
+  "credit": "Unknown. Pet show WPA recreation project, Dist. No. 2 /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98510115/",
   "converter": "sandify_hi",
-  "colours": 4,
+  "colours": 5,
   "from": "10-1"
- },
- {
-  "src": "loc",
-  "id": "3b48732",
-  "crop": [
-   0,
-   0,
-   357
-  ],
-  "title": "Water carnival Music, dancing, singing.",
-  "artist": "",
-  "date": "1936",
-  "credit": "Unknown. Water carnival Music, dancing, singing., 1936. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518636/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "10-2"
- },
- {
-  "src": "loc",
-  "id": "3b49058",
-  "crop": [
-   21,
-   10,
-   371
-  ],
-  "title": "51st annual exhibition - American painting and sculpture - The Art Institute of Chicago",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. 51st annual exhibition - American painting and sculpture - The Art Institute of Chicago, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98510009/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "10-3"
- },
- {
-  "src": "loc",
-  "id": "3f05419",
-  "crop": [
-   0,
-   236,
-   356
-  ],
-  "title": "\"Carmen\" Presented by Cuyahoga County Opera Association and the Federal Music Project : Ballet directed by Madame Bianca.",
-  "artist": "",
-  "date": "1939-01-01",
-  "credit": "Unknown. \"Carmen\" Presented by Cuyahoga County Opera Association and the Federal Music Project : Ballet directed by Madame Bianca., 1939-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517140/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "10-4"
- },
- {
-  "src": "loc",
-  "id": "3f05169",
-  "crop": [
-   28,
-   139,
-   349
-  ],
-  "title": "Bands on parade outstanding eastern Illinois high school bands.",
-  "artist": "",
-  "date": "1940-01-01",
-  "credit": "Unknown. Bands on parade outstanding eastern Illinois high school bands., 1940-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98508363/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "10-5"
- },
- {
-  "src": "loc",
-  "id": "3f05356",
-  "crop": [
-   27,
-   316,
-   277
-  ],
-  "title": "W.P.A. Federal Music Project offers the following courses for adults - piano, voice, violin, cello, ear training, theory, [and] ensemble appreciation at the Chelsea Community Music Center",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. W.P.A. Federal Music Project offers the following courses for adults - piano, voice, violin, cello, ear training, theory, [and] ensemble appreciation at the Chelsea Community Music Center, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98515052/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "10-6"
- },
- {
-  "src": "loc",
-  "id": "3g04999",
-  "crop": [
-   117,
-   234,
-   353
-  ],
-  "title": "Popular Price Theatre presents \"The dictator\" A farce by Richard Harding Davis /",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Popular Price Theatre presents \"The dictator\" A farce by Richard Harding Davis /, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/96518592/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "10-7"
- },
- {
-  "src": "loc",
-  "id": "3f05370",
-  "crop": [
-   21,
-   23,
-   332
-  ],
-  "title": "W.P.A. Federal Theatre presents \"Native ground\" by Virgil Geddes",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. W.P.A. Federal Theatre presents \"Native ground\" by Virgil Geddes, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98516417/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "10-8"
- },
- {
-  "src": "loc",
-  "id": "68729",
-  "crop": [
-   0,
-   0,
-   350
-  ],
-  "title": "Southside Parent Teachers Assn. presents Southside Varsity Band concert, high school auditorium, Rockville Centre Benefit students loan fund.",
-  "artist": "",
-  "date": "1938-01-01",
-  "credit": "Unknown. Southside Parent Teachers Assn. presents Southside Varsity Band concert, high school auditorium, Rockville Centre Benefit students loan fund., 1938-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513402/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "10-9"
- },
- {
-  "src": "loc",
-  "id": "3b48826",
-  "crop": [
-   0,
-   0,
-   351
-  ],
-  "title": "Indian art of the United States Prehistoric art living traditions - Indian art for modern living : Museum of Modern Art.",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Indian art of the United States Prehistoric art living traditions - Indian art for modern living : Museum of Modern Art., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513683/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "10-10"
- },
- {
-  "src": "loc",
-  "id": "3f05201",
-  "crop": [
-   114,
-   102,
-   285
-  ],
-  "title": "Picasso--40 years of his art",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Picasso--40 years of his art, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98509549/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "10-11"
  },
  {
   "src": "loc",
@@ -207,181 +32,24 @@
   "converter": "sandify_hi",
   "colours": 5,
   "trimmed": true,
-  "from": "10-12"
+  "from": "10-2"
  },
  {
   "src": "loc",
-  "id": "3b48786",
+  "id": "3b49011",
   "crop": [
    0,
    0,
-   414
+   349
   ],
-  "title": "Art week in Chicago by proclamation of ... Hon. Edward J. Kelly, Mayor : Art Dept. Chicago Board of Education, E.W. Robertson.",
+  "title": "Russian symphony series, Eugene Plotnikoff conducting Featuring works of Tchaikovsky, Shostakovich, Rachmaninoff & others : W.P.A. Federal Music Project.",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. Art week in Chicago by proclamation of ... Hon. Edward J. Kelly, Mayor : Art Dept. Chicago Board of Education, E.W. Robertson., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98508354/",
+  "credit": "Unknown. Russian symphony series, Eugene Plotnikoff conducting Featuring works of Tchaikovsky, Shostakovich, Rachmaninoff & others : W.P.A. Federal Music Project., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516317/",
   "converter": "sandify_hi",
   "colours": 4,
-  "from": "10-13"
- },
- {
-  "src": "loc",
-  "id": "3b48753",
-  "crop": [
-   102,
-   204,
-   307
-  ],
-  "title": "Poster show--at the Hull House ... in Benedict Art Gallery",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Poster show--at the Hull House ... in Benedict Art Gallery, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98509552/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "10-14"
- },
- {
-  "src": "loc",
-  "id": "3g05045",
-  "crop": [
-   117,
-   117,
-   352
-  ],
-  "title": "Federal Theatre - Marionette Theatre presents \"RUR\" Remo Bufano director.",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Federal Theatre - Marionette Theatre presents \"RUR\" Remo Bufano director., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/96524672/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "10-15"
- },
- {
-  "src": "loc",
-  "id": "3f05259",
-  "crop": [
-   32,
-   220,
-   274
-  ],
-  "title": "The Federal Theatre Div. of W.P.A. presents \"Help Yourself\"",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. The Federal Theatre Div. of W.P.A. presents \"Help Yourself\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98510256/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "10-16"
- },
- {
-  "src": "loc",
-  "id": "3b48777",
-  "crop": [
-   39,
-   254,
-   314
-  ],
-  "title": "Third annual exhibition, Sioux City Camera Club",
-  "artist": "",
-  "date": "1940-01-01",
-  "credit": "Unknown. Third annual exhibition, Sioux City Camera Club, 1940-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98512488/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "10-17"
- },
- {
-  "src": "loc",
-  "id": "3b49046",
-  "crop": [
-   0,
-   116,
-   350
-  ],
-  "title": "\"Carmen\"",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. \"Carmen\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518985/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "10-18"
- },
- {
-  "src": "loc",
-  "id": "3f05152",
-  "crop": [
-   25,
-   132,
-   335
-  ],
-  "title": "\"It's new! - Red white blue malt - It's different - So is Follow the parade\" now at Hollywood Playhouse.",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. \"It's new! - Red white blue malt - It's different - So is Follow the parade\" now at Hollywood Playhouse., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98507384/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "trimmed": true,
-  "from": "10-19"
- },
- {
-  "src": "loc",
-  "id": "3f05189",
-  "crop": [
-   112,
-   18,
-   292
-  ],
-  "title": "International exhibition of water colors The Art Institute of Chicago - March 23 - May 14 1939 /",
-  "artist": "",
-  "date": "1939-01-01",
-  "credit": "Unknown. International exhibition of water colors The Art Institute of Chicago - March 23 - May 14 1939 /, 1939-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98510102/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "10-20"
- },
- {
-  "src": "loc",
-  "id": "3b48728",
-  "crop": [
-   0,
-   107,
-   323
-  ],
-  "title": "WPA Federal Art Project exhibition, 77 Newbury St., Boston, Nov. 28, Dec. 10, 1938",
-  "artist": "",
-  "date": "1938-01-01",
-  "credit": "Unknown. WPA Federal Art Project exhibition, 77 Newbury St., Boston, Nov. 28, Dec. 10, 1938, 1938-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/92510123/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "10-21"
- },
- {
-  "src": "loc",
-  "id": "3b48797",
-  "crop": [
-   230,
-   0,
-   346
-  ],
-  "title": "Watercolors, Ottumwa Art Center",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Watercolors, Ottumwa Art Center, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98512497/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "10-22"
+  "from": "10-3"
  },
  {
   "src": "loc",
@@ -398,145 +66,24 @@
   "page": "https://www.loc.gov/item/98517992/",
   "converter": "sandify_hi",
   "colours": 4,
-  "from": "10-23"
+  "from": "10-4"
  },
  {
   "src": "loc",
-  "id": "3f05447",
+  "id": "3b48786",
   "crop": [
    0,
-   202,
-   303
+   0,
+   414
   ],
-  "title": "\"The squall\" Jean Bart's drama of romantic Spain.",
-  "artist": "",
-  "date": "1937-01-01",
-  "credit": "Unknown. \"The squall\" Jean Bart's drama of romantic Spain., 1937-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98516811/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "10-24"
- },
- {
-  "src": "loc",
-  "id": "3b48887",
-  "crop": [
-   104,
-   104,
-   312
-  ],
-  "title": "Pet show WPA recreation project, Dist. No. 2 /",
+  "title": "Art week in Chicago by proclamation of ... Hon. Edward J. Kelly, Mayor : Art Dept. Chicago Board of Education, E.W. Robertson.",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. Pet show WPA recreation project, Dist. No. 2 /, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98510115/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "10-25"
- },
- {
-  "src": "loc",
-  "id": "04572",
-  "crop": [
-   0,
-   234,
-   351
-  ],
-  "title": "\"Battle hymn\" a new play about John Brown of Harpers Ferry by Michael Blankfort and Michael Gold At the Experimental Theatre.",
-  "artist": "",
-  "date": "1936",
-  "credit": "Unknown. \"Battle hymn\" a new play about John Brown of Harpers Ferry by Michael Blankfort and Michael Gold At the Experimental Theatre., 1936. Library of Congress.",
-  "page": "https://www.loc.gov/item/98516478/",
+  "credit": "Unknown. Art week in Chicago by proclamation of ... Hon. Edward J. Kelly, Mayor : Art Dept. Chicago Board of Education, E.W. Robertson., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508354/",
   "converter": "sandify_hi",
   "colours": 4,
-  "from": "10-26"
- },
- {
-  "src": "loc",
-  "id": "3f05413",
-  "crop": [
-   25,
-   132,
-   332
-  ],
-  "title": "Paintings by William Sommer",
-  "artist": "",
-  "date": "1938-01-01",
-  "credit": "Unknown. Paintings by William Sommer, 1938-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517122/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "10-27"
- },
- {
-  "src": "loc",
-  "id": "3b48835",
-  "crop": [
-   0,
-   0,
-   346
-  ],
-  "title": "Regional poster exhibition",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Regional poster exhibition, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98516445/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "10-28"
- },
- {
-  "src": "loc",
-  "id": "3f05245",
-  "crop": [
-   0,
-   13,
-   412
-  ],
-  "title": "The Federal Theater presents \"Old autumn\" by James Knox Millen At the Waterloo Theater.",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. The Federal Theater presents \"Old autumn\" by James Knox Millen At the Waterloo Theater., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98512361/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "trimmed": true,
-  "from": "10-29"
- },
- {
-  "src": "loc",
-  "id": "3b48768",
-  "crop": [
-   232,
-   0,
-   350
-  ],
-  "title": "Public school art, Sioux City Art Center",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Public school art, Sioux City Art Center, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/89715176/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "10-30"
- },
- {
-  "src": "loc",
-  "id": "3f05193",
-  "crop": [
-   102,
-   306,
-   307
-  ],
-  "title": "See how WPA welfare services protect Americans Exhibition National Museum /",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. See how WPA welfare services protect Americans Exhibition National Museum /, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98510089/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "from": "10-31"
+  "from": "10-5"
  },
  {
   "src": "loc",
@@ -554,23 +101,468 @@
   "converter": "sandify_hi",
   "colours": 5,
   "trimmed": true,
+  "from": "10-6"
+ },
+ {
+  "src": "loc",
+  "id": "3f05640",
+  "crop": [
+   100,
+   200,
+   301
+  ],
+  "title": "Senior amateur musical contest on the mall, Central Park",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Senior amateur musical contest on the mall, Central Park, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518598/",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "from": "10-7"
+ },
+ {
+  "src": "loc",
+  "id": "3f05655",
+  "crop": [
+   0,
+   143,
+   431
+  ],
+  "title": "Training in music",
+  "artist": "",
+  "date": "1937-01-01",
+  "credit": "Unknown. Training in music, 1937-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518826/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "10-8"
+ },
+ {
+  "src": "loc",
+  "id": "3b48874",
+  "crop": [
+   0,
+   116,
+   348
+  ],
+  "title": "Colored concert band, Norman L. Black, conductor",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Colored concert band, Norman L. Black, conductor, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98509681/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "10-9"
+ },
+ {
+  "src": "loc",
+  "id": "3b48728",
+  "crop": [
+   0,
+   107,
+   323
+  ],
+  "title": "WPA Federal Art Project exhibition, 77 Newbury St., Boston, Nov. 28, Dec. 10, 1938",
+  "artist": "",
+  "date": "1938-01-01",
+  "credit": "Unknown. WPA Federal Art Project exhibition, 77 Newbury St., Boston, Nov. 28, Dec. 10, 1938, 1938-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/92510123/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "10-10"
+ },
+ {
+  "src": "loc",
+  "id": "3g04999",
+  "crop": [
+   117,
+   234,
+   353
+  ],
+  "title": "Popular Price Theatre presents \"The dictator\" A farce by Richard Harding Davis /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Popular Price Theatre presents \"The dictator\" A farce by Richard Harding Davis /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/96518592/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "10-11"
+ },
+ {
+  "src": "loc",
+  "id": "3b48803",
+  "crop": [
+   0,
+   115,
+   347
+  ],
+  "q": 4.94,
+  "title": "WPA water colors, prints exhibition, Federal Art Gallery",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. WPA water colors, prints exhibition, Federal Art Gallery, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513183/",
+  "from": "10-12"
+ },
+ {
+  "src": "loc",
+  "id": "3f05165",
+  "crop": [
+   14,
+   164,
+   393
+  ],
+  "title": "\"The first legion\" by Emmet Lavery a Jesuit play.",
+  "artist": "",
+  "date": "1937-01-01",
+  "credit": "Unknown. \"The first legion\" by Emmet Lavery a Jesuit play., 1937-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98507748/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "trimmed": true,
+  "from": "10-13"
+ },
+ {
+  "src": "loc",
+  "id": "3b48861",
+  "crop": [
+   0,
+   136,
+   410
+  ],
+  "title": "Shall the artist survive?",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Shall the artist survive?, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98514559/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "10-14"
+ },
+ {
+  "src": "loc",
+  "id": "3f05259",
+  "crop": [
+   32,
+   220,
+   274
+  ],
+  "title": "The Federal Theatre Div. of W.P.A. presents \"Help Yourself\"",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. The Federal Theatre Div. of W.P.A. presents \"Help Yourself\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98510256/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "10-15"
+ },
+ {
+  "src": "loc",
+  "id": "3b48835",
+  "crop": [
+   0,
+   0,
+   346
+  ],
+  "title": "Regional poster exhibition",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Regional poster exhibition, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516445/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "10-16"
+ },
+ {
+  "src": "loc",
+  "id": "04572",
+  "crop": [
+   0,
+   234,
+   351
+  ],
+  "title": "\"Battle hymn\" a new play about John Brown of Harpers Ferry by Michael Blankfort and Michael Gold At the Experimental Theatre.",
+  "artist": "",
+  "date": "1936",
+  "credit": "Unknown. \"Battle hymn\" a new play about John Brown of Harpers Ferry by Michael Blankfort and Michael Gold At the Experimental Theatre., 1936. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516478/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "10-17"
+ },
+ {
+  "src": "loc",
+  "id": "3b48888",
+  "crop": [
+   44,
+   138,
+   306
+  ],
+  "title": "N.Y.A. of Illinois--Exposition of Youth ... pageants, handcraft, music, sports",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. N.Y.A. of Illinois--Exposition of Youth ... pageants, handcraft, music, sports, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98509684/",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "trimmed": true,
+  "from": "10-18"
+ },
+ {
+  "src": "loc",
+  "id": "3g04997",
+  "crop": [
+   118,
+   118,
+   355
+  ],
+  "title": "Caesar and Cleopatra, by G.B. Shaw ... Hollywood Playhouse",
+  "artist": "",
+  "date": "1938-01-01",
+  "credit": "Unknown. Caesar and Cleopatra, by G.B. Shaw ... Hollywood Playhouse, 1938-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/96518431/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "10-19"
+ },
+ {
+  "src": "loc",
+  "id": "3g05045",
+  "crop": [
+   117,
+   117,
+   352
+  ],
+  "title": "Federal Theatre - Marionette Theatre presents \"RUR\" Remo Bufano director.",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Federal Theatre - Marionette Theatre presents \"RUR\" Remo Bufano director., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/96524672/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "10-20"
+ },
+ {
+  "src": "loc",
+  "id": "3b49037",
+  "crop": [
+   100,
+   200,
+   301
+  ],
+  "title": "The Devil passes Comedy drama by Benn W. Levy : opening Dec. 26.",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. The Devil passes Comedy drama by Benn W. Levy : opening Dec. 26., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/2001695224/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "10-21"
+ },
+ {
+  "src": "loc",
+  "id": "3f05300",
+  "crop": [
+   100,
+   200,
+   301
+  ],
+  "title": "Popular Priced Theatre presents a hilarious farce by Paul Vulpius \"Help yourself.\"",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Popular Priced Theatre presents a hilarious farce by Paul Vulpius \"Help yourself.\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513681/",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "from": "10-22"
+ },
+ {
+  "src": "loc",
+  "id": "3f05176",
+  "crop": [
+   0,
+   0,
+   433
+  ],
+  "q": 4.91,
+  "title": "Illinois symphony orchestra",
+  "artist": "",
+  "date": "1937-01-01",
+  "credit": "Unknown. Illinois symphony orchestra, 1937-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98507726/",
+  "from": "10-23"
+ },
+ {
+  "src": "loc",
+  "id": "3f05189",
+  "crop": [
+   112,
+   18,
+   292
+  ],
+  "title": "International exhibition of water colors The Art Institute of Chicago - March 23 - May 14 1939 /",
+  "artist": "",
+  "date": "1939-01-01",
+  "credit": "Unknown. International exhibition of water colors The Art Institute of Chicago - March 23 - May 14 1939 /, 1939-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98510102/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "10-24"
+ },
+ {
+  "src": "loc",
+  "id": "3b48883",
+  "crop": [
+   0,
+   0,
+   347
+  ],
+  "title": "Art classes for children",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Art classes for children, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513305/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "10-25"
+ },
+ {
+  "src": "loc",
+  "id": "3b48802",
+  "crop": [
+   109,
+   109,
+   329
+  ],
+  "title": "Exhibition [of] watercolors",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Exhibition [of] watercolors, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517351/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "10-26"
+ },
+ {
+  "src": "loc",
+  "id": "3f05201",
+  "crop": [
+   114,
+   102,
+   285
+  ],
+  "title": "Picasso--40 years of his art",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Picasso--40 years of his art, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98509549/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "10-27"
+ },
+ {
+  "src": "loc",
+  "id": "3b49029",
+  "crop": [
+   0,
+   137,
+   411
+  ],
+  "title": "Federal Theatre presents \"Trojan incident\" Based on Homer and Euripides /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Federal Theatre presents \"Trojan incident\" Based on Homer and Euripides /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516310/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "10-28"
+ },
+ {
+  "src": "loc",
+  "id": "3f05419",
+  "crop": [
+   0,
+   236,
+   356
+  ],
+  "title": "\"Carmen\" Presented by Cuyahoga County Opera Association and the Federal Music Project : Ballet directed by Madame Bianca.",
+  "artist": "",
+  "date": "1939-01-01",
+  "credit": "Unknown. \"Carmen\" Presented by Cuyahoga County Opera Association and the Federal Music Project : Ballet directed by Madame Bianca., 1939-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517140/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "10-29"
+ },
+ {
+  "src": "loc",
+  "id": "3f05244",
+  "crop": [
+   0,
+   0,
+   308
+  ],
+  "title": "National Art Week Buy your share /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. National Art Week Buy your share /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98512341/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "10-30"
+ },
+ {
+  "src": "loc",
+  "id": "3b49046",
+  "crop": [
+   0,
+   116,
+   350
+  ],
+  "title": "\"Carmen\"",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. \"Carmen\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518985/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "10-31"
+ },
+ {
+  "src": "loc",
+  "id": "3b48732",
+  "crop": [
+   0,
+   0,
+   357
+  ],
+  "title": "Water carnival Music, dancing, singing.",
+  "artist": "",
+  "date": "1936",
+  "credit": "Unknown. Water carnival Music, dancing, singing., 1936. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518636/",
+  "converter": "sandify_hi",
+  "colours": 6,
   "from": "10-32"
  },
  {
   "src": "loc",
-  "id": "3b48783",
+  "id": "3f05443",
   "crop": [
    0,
-   230,
-   347
+   234,
+   352
   ],
-  "title": "Opening Ottumwa Art Center, 122 E 3rd St. Saturday June 17",
+  "title": "World's fair IBM show Art of 79 countries.",
   "artist": "",
   "date": "1939-01-01",
-  "credit": "Unknown. Opening Ottumwa Art Center, 122 E 3rd St. Saturday June 17, 1939-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98512363/",
+  "credit": "Unknown. World's fair IBM show Art of 79 countries., 1939-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517447/",
   "converter": "sandify_hi",
-  "colours": 6,
+  "colours": 5,
   "from": "10-33"
  },
  {
@@ -592,284 +584,6 @@
  },
  {
   "src": "loc",
-  "id": "3b48888",
-  "crop": [
-   44,
-   138,
-   306
-  ],
-  "title": "N.Y.A. of Illinois--Exposition of Youth ... pageants, handcraft, music, sports",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. N.Y.A. of Illinois--Exposition of Youth ... pageants, handcraft, music, sports, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98509684/",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "trimmed": true,
-  "from": "10-35"
- },
- {
-  "src": "loc",
-  "id": "3b49026",
-  "crop": [
-   0,
-   232,
-   349
-  ],
-  "title": "Neighborhood fingerprint station Fingerprints are your identification and protection during wartime - have the entire family take theirs now! : War Identification Bureau - CDVO /",
-  "artist": "",
-  "date": "1941-01-01",
-  "credit": "Unknown. Neighborhood fingerprint station Fingerprints are your identification and protection during wartime - have the entire family take theirs now! : War Identification Bureau - CDVO /, 1941-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513949/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "10-36"
- },
- {
-  "src": "loc",
-  "id": "3b48793",
-  "crop": [
-   0,
-   138,
-   415
-  ],
-  "title": "Exhibition--Art by children",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Exhibition--Art by children, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98508406/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "from": "10-37"
- },
- {
-  "src": "loc",
-  "id": "3f05640",
-  "crop": [
-   100,
-   200,
-   301
-  ],
-  "title": "Senior amateur musical contest on the mall, Central Park",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Senior amateur musical contest on the mall, Central Park, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518598/",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "from": "10-38"
- },
- {
-  "src": "loc",
-  "id": "3f05313",
-  "crop": [
-   18,
-   31,
-   391
-  ],
-  "title": "Party & barter - benefit Nassau art teachers scholarship fund Coca Cola Plant, Rockville Centre.",
-  "artist": "",
-  "date": "1939-01-01",
-  "credit": "Unknown. Party & barter - benefit Nassau art teachers scholarship fund Coca Cola Plant, Rockville Centre., 1939-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513418/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "trimmed": true,
-  "from": "10-39"
- },
- {
-  "src": "loc",
-  "id": "3f05341",
-  "crop": [
-   0,
-   0,
-   427
-  ],
-  "title": "The President's birthday ball \"So we may dance again\" Fight infantile paralysis.",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. The President's birthday ball \"So we may dance again\" Fight infantile paralysis., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98514345/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "10-40"
- },
- {
-  "src": "loc",
-  "id": "3f05661",
-  "crop": [
-   123,
-   300,
-   243
-  ],
-  "title": "Occupations related to industrial arts",
-  "artist": "",
-  "date": "1937-01-01",
-  "credit": "Unknown. Occupations related to industrial arts, 1937-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518833/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "10-41"
- },
- {
-  "src": "loc",
-  "id": "3f05535",
-  "crop": [
-   18,
-   211,
-   286
-  ],
-  "title": "\"The Mikado\"",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. \"The Mikado\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517745/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "10-42"
- },
- {
-  "src": "loc",
-  "id": "3b48861",
-  "crop": [
-   0,
-   136,
-   410
-  ],
-  "title": "Shall the artist survive?",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Shall the artist survive?, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98514559/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "10-43"
- },
- {
-  "src": "loc",
-  "id": "3b48874",
-  "crop": [
-   0,
-   116,
-   348
-  ],
-  "title": "Colored concert band, Norman L. Black, conductor",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Colored concert band, Norman L. Black, conductor, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98509681/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "10-44"
- },
- {
-  "src": "loc",
-  "id": "3f05181",
-  "crop": [
-   102,
-   204,
-   307
-  ],
-  "title": "Half a century of American art The Art Institute of Chicago - Nov. 16, 1939 to Jan. 7, 1940.",
-  "artist": "",
-  "date": "1939-01-01",
-  "credit": "Unknown. Half a century of American art The Art Institute of Chicago - Nov. 16, 1939 to Jan. 7, 1940., 1939-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98508151/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "from": "10-45"
- },
- {
-  "src": "loc",
-  "id": "3b49029",
-  "crop": [
-   0,
-   137,
-   411
-  ],
-  "title": "Federal Theatre presents \"Trojan incident\" Based on Homer and Euripides /",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Federal Theatre presents \"Trojan incident\" Based on Homer and Euripides /, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98516310/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "10-46"
- },
- {
-  "src": "loc",
-  "id": "3b48802",
-  "crop": [
-   109,
-   109,
-   329
-  ],
-  "title": "Exhibition [of] watercolors",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Exhibition [of] watercolors, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517351/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "from": "10-47"
- },
- {
-  "src": "loc",
-  "id": "3f05586",
-  "crop": [
-   101,
-   222,
-   265
-  ],
-  "title": "Federal Art Project summer program Offers sculpture, pottery, woodcarving, modeling, crafts, painting : Free classes in each of the 5 boroughs in New York City.",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Federal Art Project summer program Offers sculpture, pottery, woodcarving, modeling, crafts, painting : Free classes in each of the 5 boroughs in New York City., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518337/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "trimmed": true,
-  "from": "10-48"
- },
- {
-  "src": "loc",
-  "id": "3f05522",
-  "crop": [
-   39,
-   41,
-   329
-  ],
-  "title": "\"Follow the parade\" [at the] Amphitheatre Exposition grounds A musical revue as modern as tomorrow.",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. \"Follow the parade\" [at the] Amphitheatre Exposition grounds A musical revue as modern as tomorrow., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517707/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "10-49"
- },
- {
-  "src": "loc",
-  "id": "3f05516",
-  "crop": [
-   0,
-   0,
-   351
-  ],
-  "title": "\"Enchanted April\" opens Apr. 13th to 18th, Federal Theatre, La Cadena & Mt. Vernon Aves.",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. \"Enchanted April\" opens Apr. 13th to 18th, Federal Theatre, La Cadena & Mt. Vernon Aves., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517675/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "10-50"
- },
- {
-  "src": "loc",
   "id": "3f05539",
   "crop": [
    0,
@@ -883,42 +597,7 @@
   "page": "https://www.loc.gov/item/98517764/",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "10-51"
- },
- {
-  "src": "loc",
-  "id": "3f05165",
-  "crop": [
-   14,
-   164,
-   393
-  ],
-  "title": "\"The first legion\" by Emmet Lavery a Jesuit play.",
-  "artist": "",
-  "date": "1937-01-01",
-  "credit": "Unknown. \"The first legion\" by Emmet Lavery a Jesuit play., 1937-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98507748/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "trimmed": true,
-  "from": "10-52"
- },
- {
-  "src": "loc",
-  "id": "3f05443",
-  "crop": [
-   0,
-   234,
-   352
-  ],
-  "title": "World's fair IBM show Art of 79 countries.",
-  "artist": "",
-  "date": "1939-01-01",
-  "credit": "Unknown. World's fair IBM show Art of 79 countries., 1939-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517447/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "10-53"
+  "from": "10-35"
  },
  {
   "src": "loc",
@@ -936,7 +615,60 @@
   "converter": "sandify_hi",
   "colours": 4,
   "trimmed": true,
-  "from": "10-54"
+  "from": "10-36"
+ },
+ {
+  "src": "loc",
+  "id": "3f05193",
+  "crop": [
+   102,
+   306,
+   307
+  ],
+  "title": "See how WPA welfare services protect Americans Exhibition National Museum /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. See how WPA welfare services protect Americans Exhibition National Museum /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98510089/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "10-37"
+ },
+ {
+  "src": "loc",
+  "id": "3f05413",
+  "crop": [
+   25,
+   132,
+   332
+  ],
+  "title": "Paintings by William Sommer",
+  "artist": "",
+  "date": "1938-01-01",
+  "credit": "Unknown. Paintings by William Sommer, 1938-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517122/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "10-38"
+ },
+ {
+  "src": "loc",
+  "id": "3f05535",
+  "crop": [
+   18,
+   211,
+   286
+  ],
+  "title": "\"The Mikado\"",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. \"The Mikado\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517745/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "10-39"
  },
  {
   "src": "loc",
@@ -953,93 +685,24 @@
   "page": "https://www.loc.gov/item/98507291/",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "10-55"
+  "from": "10-40"
  },
  {
   "src": "loc",
-  "id": "3f05300",
-  "crop": [
-   100,
-   200,
-   301
-  ],
-  "title": "Popular Priced Theatre presents a hilarious farce by Paul Vulpius \"Help yourself.\"",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Popular Priced Theatre presents a hilarious farce by Paul Vulpius \"Help yourself.\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513681/",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "from": "10-56"
- },
- {
-  "src": "loc",
-  "id": "3b48801",
+  "id": "68729",
   "crop": [
    0,
-   206,
-   309
+   0,
+   350
   ],
-  "title": "Trends in modern art",
+  "title": "Southside Parent Teachers Assn. presents Southside Varsity Band concert, high school auditorium, Rockville Centre Benefit students loan fund.",
   "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Trends in modern art, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517385/",
+  "date": "1938-01-01",
+  "credit": "Unknown. Southside Parent Teachers Assn. presents Southside Varsity Band concert, high school auditorium, Rockville Centre Benefit students loan fund., 1938-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513402/",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "10-57"
- },
- {
-  "src": "loc",
-  "id": "3f05150",
-  "crop": [
-   0,
-   101,
-   305
-  ],
-  "title": "Try a Yankee Doodle cocktail - New! Novel! Different! - \"Follow the parade\" now at Hollywood Playhouse.",
-  "artist": "",
-  "date": "1936",
-  "credit": "Unknown. Try a Yankee Doodle cocktail - New! Novel! Different! - \"Follow the parade\" now at Hollywood Playhouse., 1936. Library of Congress.",
-  "page": "https://www.loc.gov/item/98507385/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "10-58"
- },
- {
-  "src": "loc",
-  "id": "3f05565",
-  "crop": [
-   16,
-   116,
-   270
-  ],
-  "title": "Exhibition WPA Connecticut artists.",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Exhibition WPA Connecticut artists., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517997/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "trimmed": true,
-  "from": "10-59"
- },
- {
-  "src": "loc",
-  "id": "3f05531",
-  "crop": [
-   0,
-   0,
-   440
-  ],
-  "title": "Federal Theatre, La Cadena and Mt. Vernon, presents \"Hell-bent fer heaven!\"",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Federal Theatre, La Cadena and Mt. Vernon, presents \"Hell-bent fer heaven!\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517730/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "from": "10-60"
+  "from": "10-41"
  },
  {
   "src": "loc",
@@ -1057,41 +720,425 @@
   "converter": "sandify_hi",
   "colours": 5,
   "trimmed": true,
+  "from": "10-42"
+ },
+ {
+  "src": "loc",
+  "id": "3f05341",
+  "crop": [
+   0,
+   0,
+   427
+  ],
+  "title": "The President's birthday ball \"So we may dance again\" Fight infantile paralysis.",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. The President's birthday ball \"So we may dance again\" Fight infantile paralysis., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98514345/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "10-43"
+ },
+ {
+  "src": "loc",
+  "id": "3b49058",
+  "crop": [
+   21,
+   10,
+   371
+  ],
+  "title": "51st annual exhibition - American painting and sculpture - The Art Institute of Chicago",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. 51st annual exhibition - American painting and sculpture - The Art Institute of Chicago, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98510009/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "10-44"
+ },
+ {
+  "src": "loc",
+  "id": "3b49026",
+  "crop": [
+   0,
+   232,
+   349
+  ],
+  "title": "Neighborhood fingerprint station Fingerprints are your identification and protection during wartime - have the entire family take theirs now! : War Identification Bureau - CDVO /",
+  "artist": "",
+  "date": "1941-01-01",
+  "credit": "Unknown. Neighborhood fingerprint station Fingerprints are your identification and protection during wartime - have the entire family take theirs now! : War Identification Bureau - CDVO /, 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513949/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "10-45"
+ },
+ {
+  "src": "loc",
+  "id": "3b48797",
+  "crop": [
+   230,
+   0,
+   346
+  ],
+  "title": "Watercolors, Ottumwa Art Center",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Watercolors, Ottumwa Art Center, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98512497/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "10-46"
+ },
+ {
+  "src": "loc",
+  "id": "3b48753",
+  "crop": [
+   102,
+   204,
+   307
+  ],
+  "title": "Poster show--at the Hull House ... in Benedict Art Gallery",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Poster show--at the Hull House ... in Benedict Art Gallery, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98509552/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "10-47"
+ },
+ {
+  "src": "loc",
+  "id": "3f05565",
+  "crop": [
+   16,
+   116,
+   270
+  ],
+  "title": "Exhibition WPA Connecticut artists.",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Exhibition WPA Connecticut artists., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517997/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "trimmed": true,
+  "from": "10-48"
+ },
+ {
+  "src": "loc",
+  "id": "3f05152",
+  "crop": [
+   25,
+   132,
+   335
+  ],
+  "title": "\"It's new! - Red white blue malt - It's different - So is Follow the parade\" now at Hollywood Playhouse.",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. \"It's new! - Red white blue malt - It's different - So is Follow the parade\" now at Hollywood Playhouse., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98507384/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "trimmed": true,
+  "from": "10-49"
+ },
+ {
+  "src": "loc",
+  "id": "3f05245",
+  "crop": [
+   0,
+   13,
+   412
+  ],
+  "title": "The Federal Theater presents \"Old autumn\" by James Knox Millen At the Waterloo Theater.",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. The Federal Theater presents \"Old autumn\" by James Knox Millen At the Waterloo Theater., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98512361/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "trimmed": true,
+  "from": "10-50"
+ },
+ {
+  "src": "loc",
+  "id": "3f05205",
+  "crop": [
+   101,
+   101,
+   305
+  ],
+  "title": "Du Page County centennial music festival, Wheaton - Aug. 5",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Du Page County centennial music festival, Wheaton - Aug. 5, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508417/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "10-51"
+ },
+ {
+  "src": "loc",
+  "id": "3f05150",
+  "crop": [
+   0,
+   101,
+   305
+  ],
+  "title": "Try a Yankee Doodle cocktail - New! Novel! Different! - \"Follow the parade\" now at Hollywood Playhouse.",
+  "artist": "",
+  "date": "1936",
+  "credit": "Unknown. Try a Yankee Doodle cocktail - New! Novel! Different! - \"Follow the parade\" now at Hollywood Playhouse., 1936. Library of Congress.",
+  "page": "https://www.loc.gov/item/98507385/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "10-52"
+ },
+ {
+  "src": "loc",
+  "id": "3f05313",
+  "crop": [
+   18,
+   31,
+   391
+  ],
+  "title": "Party & barter - benefit Nassau art teachers scholarship fund Coca Cola Plant, Rockville Centre.",
+  "artist": "",
+  "date": "1939-01-01",
+  "credit": "Unknown. Party & barter - benefit Nassau art teachers scholarship fund Coca Cola Plant, Rockville Centre., 1939-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513418/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "trimmed": true,
+  "from": "10-53"
+ },
+ {
+  "src": "loc",
+  "id": "3f05181",
+  "crop": [
+   102,
+   204,
+   307
+  ],
+  "title": "Half a century of American art The Art Institute of Chicago - Nov. 16, 1939 to Jan. 7, 1940.",
+  "artist": "",
+  "date": "1939-01-01",
+  "credit": "Unknown. Half a century of American art The Art Institute of Chicago - Nov. 16, 1939 to Jan. 7, 1940., 1939-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508151/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "10-54"
+ },
+ {
+  "src": "loc",
+  "id": "3f05531",
+  "crop": [
+   0,
+   0,
+   440
+  ],
+  "title": "Federal Theatre, La Cadena and Mt. Vernon, presents \"Hell-bent fer heaven!\"",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Federal Theatre, La Cadena and Mt. Vernon, presents \"Hell-bent fer heaven!\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517730/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "10-55"
+ },
+ {
+  "src": "loc",
+  "id": "3b48793",
+  "crop": [
+   0,
+   138,
+   415
+  ],
+  "title": "Exhibition--Art by children",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Exhibition--Art by children, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508406/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "10-56"
+ },
+ {
+  "src": "loc",
+  "id": "3b48826",
+  "crop": [
+   0,
+   0,
+   351
+  ],
+  "title": "Indian art of the United States Prehistoric art living traditions - Indian art for modern living : Museum of Modern Art.",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Indian art of the United States Prehistoric art living traditions - Indian art for modern living : Museum of Modern Art., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513683/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "10-57"
+ },
+ {
+  "src": "loc",
+  "id": "3f05447",
+  "crop": [
+   0,
+   202,
+   303
+  ],
+  "title": "\"The squall\" Jean Bart's drama of romantic Spain.",
+  "artist": "",
+  "date": "1937-01-01",
+  "credit": "Unknown. \"The squall\" Jean Bart's drama of romantic Spain., 1937-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516811/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "10-58"
+ },
+ {
+  "src": "loc",
+  "id": "3f05586",
+  "crop": [
+   101,
+   222,
+   265
+  ],
+  "title": "Federal Art Project summer program Offers sculpture, pottery, woodcarving, modeling, crafts, painting : Free classes in each of the 5 boroughs in New York City.",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Federal Art Project summer program Offers sculpture, pottery, woodcarving, modeling, crafts, painting : Free classes in each of the 5 boroughs in New York City., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518337/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "trimmed": true,
+  "from": "10-59"
+ },
+ {
+  "src": "loc",
+  "id": "3f05169",
+  "crop": [
+   28,
+   139,
+   349
+  ],
+  "title": "Bands on parade outstanding eastern Illinois high school bands.",
+  "artist": "",
+  "date": "1940-01-01",
+  "credit": "Unknown. Bands on parade outstanding eastern Illinois high school bands., 1940-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508363/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "10-60"
+ },
+ {
+  "src": "loc",
+  "id": "3f05370",
+  "crop": [
+   21,
+   23,
+   332
+  ],
+  "title": "W.P.A. Federal Theatre presents \"Native ground\" by Virgil Geddes",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. W.P.A. Federal Theatre presents \"Native ground\" by Virgil Geddes, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516417/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
   "from": "10-61"
  },
  {
   "src": "loc",
-  "id": "3f05244",
+  "id": "3b48801",
   "crop": [
    0,
-   0,
-   308
+   206,
+   309
   ],
-  "title": "National Art Week Buy your share /",
+  "title": "Trends in modern art",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. National Art Week Buy your share /, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98512341/",
+  "credit": "Unknown. Trends in modern art, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517385/",
   "converter": "sandify_hi",
   "colours": 5,
   "from": "10-62"
  },
  {
   "src": "loc",
-  "id": "3g04997",
+  "id": "3b48777",
   "crop": [
-   118,
-   118,
-   355
+   39,
+   254,
+   314
   ],
-  "title": "Caesar and Cleopatra, by G.B. Shaw ... Hollywood Playhouse",
+  "title": "Third annual exhibition, Sioux City Camera Club",
   "artist": "",
-  "date": "1938-01-01",
-  "credit": "Unknown. Caesar and Cleopatra, by G.B. Shaw ... Hollywood Playhouse, 1938-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/96518431/",
+  "date": "1940-01-01",
+  "credit": "Unknown. Third annual exhibition, Sioux City Camera Club, 1940-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98512488/",
   "converter": "sandify_hi",
-  "colours": 4,
+  "colours": 5,
+  "trimmed": true,
   "from": "10-63"
+ },
+ {
+  "src": "loc",
+  "id": "3f05516",
+  "crop": [
+   0,
+   0,
+   351
+  ],
+  "title": "\"Enchanted April\" opens Apr. 13th to 18th, Federal Theatre, La Cadena & Mt. Vernon Aves.",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. \"Enchanted April\" opens Apr. 13th to 18th, Federal Theatre, La Cadena & Mt. Vernon Aves., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517675/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "10-64"
+ },
+ {
+  "src": "loc",
+  "id": "3b48768",
+  "crop": [
+   232,
+   0,
+   350
+  ],
+  "title": "Public school art, Sioux City Art Center",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Public school art, Sioux City Art Center, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/89715176/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "10-65"
+ },
+ {
+  "src": "loc",
+  "id": "3f05356",
+  "crop": [
+   27,
+   316,
+   277
+  ],
+  "title": "W.P.A. Federal Music Project offers the following courses for adults - piano, voice, violin, cello, ear training, theory, [and] ensemble appreciation at the Chelsea Community Music Center",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. W.P.A. Federal Music Project offers the following courses for adults - piano, voice, violin, cello, ear training, theory, [and] ensemble appreciation at the Chelsea Community Music Center, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98515052/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "10-66"
  },
  {
   "src": "loc",
@@ -1109,58 +1156,24 @@
   "converter": "sandify_hi",
   "colours": 4,
   "trimmed": true,
-  "from": "10-64"
+  "from": "10-67"
  },
  {
   "src": "loc",
-  "id": "3b49037",
-  "crop": [
-   100,
-   200,
-   301
-  ],
-  "title": "The Devil passes Comedy drama by Benn W. Levy : opening Dec. 26.",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. The Devil passes Comedy drama by Benn W. Levy : opening Dec. 26., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2001695224/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "from": "10-65"
- },
- {
-  "src": "loc",
-  "id": "3b48883",
+  "id": "3b48783",
   "crop": [
    0,
-   0,
+   230,
    347
   ],
-  "title": "Art classes for children",
+  "title": "Opening Ottumwa Art Center, 122 E 3rd St. Saturday June 17",
   "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Art classes for children, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513305/",
+  "date": "1939-01-01",
+  "credit": "Unknown. Opening Ottumwa Art Center, 122 E 3rd St. Saturday June 17, 1939-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98512363/",
   "converter": "sandify_hi",
-  "colours": 4,
-  "from": "10-66"
- },
- {
-  "src": "loc",
-  "id": "3f05205",
-  "crop": [
-   101,
-   101,
-   305
-  ],
-  "title": "Du Page County centennial music festival, Wheaton - Aug. 5",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Du Page County centennial music festival, Wheaton - Aug. 5, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98508417/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "from": "10-67"
+  "colours": 6,
+  "from": "10-68"
  },
  {
   "src": "loc",
@@ -1177,55 +1190,42 @@
   "page": "https://www.loc.gov/item/98516916/",
   "converter": "sandify_hi",
   "colours": 4,
-  "from": "10-68"
- },
- {
-  "src": "loc",
-  "id": "3f05655",
-  "crop": [
-   0,
-   143,
-   431
-  ],
-  "title": "Training in music",
-  "artist": "",
-  "date": "1937-01-01",
-  "credit": "Unknown. Training in music, 1937-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518826/",
-  "converter": "sandify_hi",
-  "colours": 4,
   "from": "10-69"
  },
  {
   "src": "loc",
-  "id": "3b48803",
+  "id": "3f05522",
   "crop": [
-   0,
-   115,
-   347
+   39,
+   41,
+   329
   ],
-  "q": 4.94,
-  "title": "WPA water colors, prints exhibition, Federal Art Gallery",
+  "title": "\"Follow the parade\" [at the] Amphitheatre Exposition grounds A musical revue as modern as tomorrow.",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. WPA water colors, prints exhibition, Federal Art Gallery, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513183/",
+  "credit": "Unknown. \"Follow the parade\" [at the] Amphitheatre Exposition grounds A musical revue as modern as tomorrow., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517707/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
   "from": "10-70"
  },
  {
   "src": "loc",
-  "id": "3f05176",
+  "id": "3f05661",
   "crop": [
-   0,
-   0,
-   433
+   123,
+   300,
+   243
   ],
-  "q": 4.91,
-  "title": "Illinois symphony orchestra",
+  "title": "Occupations related to industrial arts",
   "artist": "",
   "date": "1937-01-01",
-  "credit": "Unknown. Illinois symphony orchestra, 1937-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98507726/",
+  "credit": "Unknown. Occupations related to industrial arts, 1937-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518833/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
   "from": "10-71"
  }
 ]

@@ -1,56 +1,136 @@
 [
  {
   "src": "aic",
-  "id": "69081",
-  "crop": [
-   196,
-   410,
-   553
-  ],
-  "title": "Tile with Calligraphic and Vegetal Design",
+  "id": "10609",
+  "title": "Border Tile With Vegetal Motif",
   "artist": "Islamic",
-  "date": "Safavid dynasty (1501–1722), Early 17th century",
-  "credit": "Islamic. Tile with Calligraphic and Vegetal Design, Safavid dynasty (1501–1722), Early 17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/69081",
+  "date": "Safavid dynasty (1501-1722), 17th/18th century",
+  "credit": "Islamic. Border Tile With Vegetal Motif, Safavid dynasty (1501-1722), 17th/18th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/10609",
+  "crop": [
+   450,
+   450,
+   450
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-1"
+ },
+ {
+  "src": "met",
+  "id": "449493",
+  "crop": [
+   109,
+   0,
+   328
+  ],
+  "title": "Bowl",
+  "artist": "",
+  "date": "10th century",
+  "credit": "Unknown. Bowl, 10th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/449493",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/dg-38.40.288_1.jpg",
+  "added": "2026-12-18",
+  "from": "26-2"
+ },
+ {
+  "src": "aic",
+  "id": "10586",
+  "crop": [
+   0,
+   0,
+   585
+  ],
+  "title": "Polygonal Tile",
+  "artist": "Islamic",
+  "date": "Safavid dynasty (1521-1722), Late 16th/17th century",
+  "credit": "Islamic. Polygonal Tile, Safavid dynasty (1521-1722), Late 16th/17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/10586",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/7e4a9c4d-2a8c-5788-1c93-572bb71bab23/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "26-3"
+ },
+ {
+  "src": "cma",
+  "id": "95127",
+  "crop": [
+   0,
+   0,
+   858
+  ],
+  "title": "Wall Tile",
+  "artist": "Iran, Ilkhanid period (1256–1353)",
+  "date": "1300s",
+  "credit": "Iran, Ilkhanid period (1256–1353). Wall Tile, 1300s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1915.649",
   "converter": "sandify_hi",
   "colours": 5,
-  "trimmed": true,
+  "url": "https://openaccess-cdn.clevelandart.org/1915.649/1915.649_web.jpg",
+  "added": "2026-12-18",
+  "from": "26-4"
+ },
+ {
+  "src": "cma",
+  "id": "95128",
+  "crop": [
+   208,
+   208,
+   625
+  ],
+  "title": "Wall Tile",
+  "artist": "Iran, Safavid period (1501–1722)",
+  "date": "1600s",
+  "credit": "Iran, Safavid period (1501–1722). Wall Tile, 1600s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1915.650",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1915.650/1915.650_web.jpg",
+  "added": "2026-12-18",
+  "from": "26-5"
+ },
+ {
+  "src": "met",
+  "id": "447246",
+  "crop": [
+   117,
+   117,
+   352
+  ],
+  "title": "Tile",
+  "artist": "",
+  "date": "second half 17th century",
+  "credit": "Unknown. Tile, second half 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447246",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/DP328571.jpg",
+  "added": "2026-12-18",
   "from": "26-6"
  },
  {
-  "src": "aic",
-  "id": "14002",
+  "src": "met",
+  "id": "447809",
   "crop": [
-   230,
-   99,
-   443
+   0,
+   137,
+   413
   ],
-  "title": "Dish with Floral Motifs",
-  "artist": "Islamic",
-  "date": "Safavid dynasty (1501–1722), 16th century",
-  "credit": "Islamic. Dish with Floral Motifs, Safavid dynasty (1501–1722), 16th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/14002",
+  "title": "Tile with Niche Design",
+  "artist": "",
+  "date": "dated 712 AH/1312–13 CE",
+  "credit": "Unknown. Tile with Niche Design, dated 712 AH/1312–13 CE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447809",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true,
-  "from": "26-15"
- },
- {
-  "src": "aic",
-  "id": "16160",
-  "crop": [
-   196,
-   196,
-   590
-  ],
-  "title": "Tile with Floral Design",
-  "artist": "Islamic",
-  "date": "Ottoman dynasty (1299–1923), 16th/17th century",
-  "credit": "Islamic. Tile with Floral Design, Ottoman dynasty (1299–1923), 16th/17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/16160",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "26-23"
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/LC-25_93.jpg",
+  "added": "2026-12-18",
+  "from": "26-7"
  },
  {
   "src": "aic",
@@ -69,140 +149,44 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-27"
- },
- {
-  "src": "aic",
-  "id": "10609",
-  "title": "Border Tile With Vegetal Motif",
-  "artist": "Islamic",
-  "date": "Safavid dynasty (1501-1722), 17th/18th century",
-  "credit": "Islamic. Border Tile With Vegetal Motif, Safavid dynasty (1501-1722), 17th/18th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/10609",
-  "crop": [
-   450,
-   450,
-   450
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "26-28"
+  "from": "26-8"
  },
  {
   "src": "met",
-  "id": "446928",
+  "id": "448434",
+  "crop": [
+   0,
+   0,
+   410
+  ],
   "title": "Dish",
   "artist": "",
-  "date": "second half 15th century",
-  "credit": "Unknown. Dish, second half 15th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/446928",
-  "crop": [
-   516,
-   1032,
-   774
-  ],
-  "hires": true,
+  "date": "16th–17th century",
+  "credit": "Unknown. Dish, 16th–17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/448434",
   "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "26-29"
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/sf30-95-163a.jpg",
+  "added": "2026-12-18",
+  "from": "26-9"
  },
  {
   "src": "aic",
-  "id": "71962",
-  "title": "Dish with a Landscape Scene",
-  "artist": "Islamic",
-  "date": "Safavid dynasty (1501–1736), Early 17th century",
-  "credit": "Islamic. Dish with a Landscape Scene, Safavid dynasty (1501–1736), Early 17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/71962",
+  "id": "69081",
   "crop": [
-   968,
-   968,
-   728
+   196,
+   410,
+   553
   ],
-  "hires": true,
+  "title": "Tile with Calligraphic and Vegetal Design",
+  "artist": "Islamic",
+  "date": "Safavid dynasty (1501–1722), Early 17th century",
+  "credit": "Islamic. Tile with Calligraphic and Vegetal Design, Safavid dynasty (1501–1722), Early 17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/69081",
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true,
-  "from": "26-30"
- },
- {
-  "src": "aic",
-  "id": "6762",
-  "title": "Serving Dish (Tabaq) with Vegetal and Fish-Scale Patterns",
-  "artist": "Islamic",
-  "date": "Ottoman dynasty (1299–1923), 16th century",
-  "credit": "Islamic. Serving Dish (Tabaq) with Vegetal and Fish-Scale Patterns, Ottoman dynasty (1299–1923), 16th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/6762",
-  "crop": [
-   702,
-   702,
-   703
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "26-31"
- },
- {
-  "src": "aic",
-  "id": "10520",
-  "title": "Plate",
-  "artist": "Talavera Poblana",
-  "date": "1800–50",
-  "credit": "Talavera Poblana. Plate, 1800–50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/10520",
-  "crop": [
-   1470,
-   735,
-   736
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "26-34"
- },
- {
-  "src": "aic",
-  "id": "12297",
-  "title": "Roof Tile with Guardian Figure",
-  "artist": "",
-  "date": "Ming dynasty (1368–1644) or Qing dynasty (1644–1911), c. 17th century",
-  "credit": "Unknown. Roof Tile with Guardian Figure, Ming dynasty (1368–1644) or Qing dynasty (1644–1911), c. 17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/12297",
-  "crop": [
-   712,
-   712,
-   536
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "26-35"
- },
- {
-  "src": "aic",
-  "id": "69095",
-  "title": "Large shallow dish",
-  "artist": "",
-  "date": "18th/19th century",
-  "credit": "Unknown. Large shallow dish, 18th/19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/69095",
-  "crop": [
-   772,
-   579,
-   581
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "26-38"
+  "trimmed": true,
+  "from": "26-10"
  },
  {
   "src": "met",
@@ -221,84 +205,45 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-39"
+  "from": "26-11"
  },
  {
   "src": "aic",
-  "id": "10592",
-  "title": "Tile with Floral Motifs",
-  "artist": "Islamic",
-  "date": "Safavid dynasty (1521-1722), Late 16th/17th century",
-  "credit": "Islamic. Tile with Floral Motifs, Safavid dynasty (1521-1722), Late 16th/17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/10592",
+  "id": "12297",
+  "title": "Roof Tile with Guardian Figure",
+  "artist": "",
+  "date": "Ming dynasty (1368–1644) or Qing dynasty (1644–1911), c. 17th century",
+  "credit": "Unknown. Roof Tile with Guardian Figure, Ming dynasty (1368–1644) or Qing dynasty (1644–1911), c. 17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/12297",
   "crop": [
-   1335,
-   534,
-   803
+   712,
+   712,
+   536
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-40"
+  "from": "26-12"
  },
  {
   "src": "met",
-  "id": "457791",
-  "title": "Ka'ba Tile",
-  "artist": "Osman Ibn Mehmed",
-  "date": "ca. 1720–30",
-  "credit": "Osman Ibn Mehmed. Ka'ba Tile, ca. 1720–30. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/457791",
-  "crop": [
-   227,
-   388,
-   507
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true,
-  "from": "26-41"
- },
- {
-  "src": "aic",
-  "id": "86358",
-  "title": "Tile with Grape Cluster",
+  "id": "452854",
+  "title": "Tile with 'Saz' Leaf Design",
   "artist": "",
-  "date": "Ottoman dynasty (1299–1923), 16th/17th century",
-  "credit": "Unknown. Tile with Grape Cluster, Ottoman dynasty (1299–1923), 16th/17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/86358",
+  "date": "ca. 1545–55",
+  "credit": "Unknown. Tile with 'Saz' Leaf Design, ca. 1545–55. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/452854",
   "crop": [
-   1260,
-   1260,
-   757
+   220,
+   1100,
+   661
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-42"
- },
- {
-  "src": "met",
-  "id": "444876",
-  "title": "Blue-ground Ewer with Floral, Tiger-stripe and 'Cintamani' Designs",
-  "artist": "",
-  "date": "ca. 1580–85",
-  "credit": "Unknown. Blue-ground Ewer with Floral, Tiger-stripe and 'Cintamani' Designs, ca. 1580–85. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/444876",
-  "crop": [
-   276,
-   276,
-   414
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "26-43"
+  "from": "26-13"
  },
  {
   "src": "aic",
@@ -317,45 +262,157 @@
   "converter": "sandify_hi",
   "colours": 3,
   "detail": true,
-  "from": "26-47"
+  "from": "26-14"
  },
  {
-  "src": "met",
-  "id": "452946",
-  "title": "Dish with Bird, Rabbit, and Quadruped Design",
-  "artist": "",
-  "date": "last quarter 16th century",
-  "credit": "Unknown. Dish with Bird, Rabbit, and Quadruped Design, last quarter 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/452946",
+  "src": "aic",
+  "id": "10592",
+  "title": "Tile with Floral Motifs",
+  "artist": "Islamic",
+  "date": "Safavid dynasty (1521-1722), Late 16th/17th century",
+  "credit": "Islamic. Tile with Floral Motifs, Safavid dynasty (1521-1722), Late 16th/17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/10592",
   "crop": [
-   328,
-   820,
-   493
+   1335,
+   534,
+   803
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-49"
+  "from": "26-15"
  },
  {
   "src": "met",
-  "id": "450434",
-  "title": "Star-Shaped Tile",
-  "artist": "",
-  "date": "13th–14th century",
-  "credit": "Unknown. Star-Shaped Tile, 13th–14th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/450434",
+  "id": "447247",
   "crop": [
-   468,
-   312,
-   469
+   0,
+   0,
+   420
+  ],
+  "title": "Tile",
+  "artist": "",
+  "date": "second half 17th century",
+  "credit": "Unknown. Tile, second half 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447247",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/sf20-120-173.jpg",
+  "added": "2026-12-18",
+  "from": "26-16"
+ },
+ {
+  "src": "met",
+  "id": "444876",
+  "title": "Blue-ground Ewer with Floral, Tiger-stripe and 'Cintamani' Designs",
+  "artist": "",
+  "date": "ca. 1580–85",
+  "credit": "Unknown. Blue-ground Ewer with Floral, Tiger-stripe and 'Cintamani' Designs, ca. 1580–85. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/444876",
+  "crop": [
+   276,
+   276,
+   414
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-50"
+  "from": "26-17"
+ },
+ {
+  "src": "met",
+  "id": "447070",
+  "title": "Ewer with Sailing-Ship Design",
+  "artist": "",
+  "date": "early 17th century",
+  "credit": "Unknown. Ewer with Sailing-Ship Design, early 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447070",
+  "crop": [
+   217,
+   434,
+   651
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-18"
+ },
+ {
+  "src": "met",
+  "id": "451739",
+  "title": "Tile with Saz Leave, Tulips, and Hyacinth Flowers",
+  "artist": "",
+  "date": "third quarter 16th century",
+  "credit": "Unknown. Tile with Saz Leave, Tulips, and Hyacinth Flowers, third quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/451739",
+  "crop": [
+   227,
+   681,
+   682
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-19"
+ },
+ {
+  "src": "aic",
+  "id": "16160",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Tile with Floral Design",
+  "artist": "Islamic",
+  "date": "Ottoman dynasty (1299–1923), 16th/17th century",
+  "credit": "Islamic. Tile with Floral Design, Ottoman dynasty (1299–1923), 16th/17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16160",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "26-20"
+ },
+ {
+  "src": "met",
+  "id": "446928",
+  "title": "Dish",
+  "artist": "",
+  "date": "second half 15th century",
+  "credit": "Unknown. Dish, second half 15th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446928",
+  "crop": [
+   516,
+   1032,
+   774
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-21"
+ },
+ {
+  "src": "aic",
+  "id": "86358",
+  "title": "Tile with Grape Cluster",
+  "artist": "",
+  "date": "Ottoman dynasty (1299–1923), 16th/17th century",
+  "credit": "Unknown. Tile with Grape Cluster, Ottoman dynasty (1299–1923), 16th/17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/86358",
+  "crop": [
+   1260,
+   1260,
+   757
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-22"
  },
  {
   "src": "aic",
@@ -375,7 +432,26 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "26-51"
+  "from": "26-23"
+ },
+ {
+  "src": "met",
+  "id": "452946",
+  "title": "Dish with Bird, Rabbit, and Quadruped Design",
+  "artist": "",
+  "date": "last quarter 16th century",
+  "credit": "Unknown. Dish with Bird, Rabbit, and Quadruped Design, last quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/452946",
+  "crop": [
+   328,
+   820,
+   493
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-24"
  },
  {
   "src": "met",
@@ -395,7 +471,27 @@
   "colours": 5,
   "detail": true,
   "trimmed": true,
-  "from": "26-52"
+  "from": "26-25"
+ },
+ {
+  "src": "met",
+  "id": "457791",
+  "title": "Ka'ba Tile",
+  "artist": "Osman Ibn Mehmed",
+  "date": "ca. 1720–30",
+  "credit": "Osman Ibn Mehmed. Ka'ba Tile, ca. 1720–30. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/457791",
+  "crop": [
+   227,
+   388,
+   507
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "trimmed": true,
+  "from": "26-26"
  },
  {
   "src": "aic",
@@ -415,45 +511,45 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "26-59"
+  "from": "26-27"
  },
  {
   "src": "met",
-  "id": "452854",
-  "title": "Tile with 'Saz' Leaf Design",
+  "id": "450434",
+  "title": "Star-Shaped Tile",
   "artist": "",
-  "date": "ca. 1545–55",
-  "credit": "Unknown. Tile with 'Saz' Leaf Design, ca. 1545–55. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/452854",
+  "date": "13th–14th century",
+  "credit": "Unknown. Star-Shaped Tile, 13th–14th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/450434",
   "crop": [
-   220,
-   1100,
-   661
+   468,
+   312,
+   469
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-63"
+  "from": "26-28"
  },
  {
-  "src": "met",
-  "id": "451739",
-  "title": "Tile with Saz Leave, Tulips, and Hyacinth Flowers",
-  "artist": "",
-  "date": "third quarter 16th century",
-  "credit": "Unknown. Tile with Saz Leave, Tulips, and Hyacinth Flowers, third quarter 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/451739",
+  "src": "aic",
+  "id": "71962",
+  "title": "Dish with a Landscape Scene",
+  "artist": "Islamic",
+  "date": "Safavid dynasty (1501–1736), Early 17th century",
+  "credit": "Islamic. Dish with a Landscape Scene, Safavid dynasty (1501–1736), Early 17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/71962",
   "crop": [
-   227,
-   681,
-   682
+   968,
+   968,
+   728
   ],
   "hires": true,
   "converter": "sandify_hi",
-  "colours": 6,
+  "colours": 5,
   "detail": true,
-  "from": "26-64"
+  "from": "26-29"
  },
  {
   "src": "met",
@@ -473,177 +569,81 @@
   "colours": 4,
   "detail": true,
   "trimmed": true,
-  "from": "26-69"
+  "from": "26-30"
  },
  {
-  "src": "met",
-  "id": "447070",
-  "title": "Ewer with Sailing-Ship Design",
-  "artist": "",
-  "date": "early 17th century",
-  "credit": "Unknown. Ewer with Sailing-Ship Design, early 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447070",
+  "src": "aic",
+  "id": "14002",
   "crop": [
-   217,
-   434,
-   651
+   230,
+   99,
+   443
+  ],
+  "title": "Dish with Floral Motifs",
+  "artist": "Islamic",
+  "date": "Safavid dynasty (1501–1722), 16th century",
+  "credit": "Islamic. Dish with Floral Motifs, Safavid dynasty (1501–1722), 16th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/14002",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "26-31"
+ },
+ {
+  "src": "aic",
+  "id": "69095",
+  "title": "Large shallow dish",
+  "artist": "",
+  "date": "18th/19th century",
+  "credit": "Unknown. Large shallow dish, 18th/19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/69095",
+  "crop": [
+   772,
+   579,
+   581
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-70"
+  "from": "26-32"
  },
  {
   "src": "aic",
-  "id": "10586",
+  "id": "10520",
+  "title": "Plate",
+  "artist": "Talavera Poblana",
+  "date": "1800–50",
+  "credit": "Talavera Poblana. Plate, 1800–50. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/10520",
   "crop": [
-   0,
-   0,
-   585
+   1470,
+   735,
+   736
   ],
-  "title": "Polygonal Tile",
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-33"
+ },
+ {
+  "src": "aic",
+  "id": "6762",
+  "title": "Serving Dish (Tabaq) with Vegetal and Fish-Scale Patterns",
   "artist": "Islamic",
-  "date": "Safavid dynasty (1521-1722), Late 16th/17th century",
-  "credit": "Islamic. Polygonal Tile, Safavid dynasty (1521-1722), Late 16th/17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/10586",
+  "date": "Ottoman dynasty (1299–1923), 16th century",
+  "credit": "Islamic. Serving Dish (Tabaq) with Vegetal and Fish-Scale Patterns, Ottoman dynasty (1299–1923), 16th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/6762",
+  "crop": [
+   702,
+   702,
+   703
+  ],
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/7e4a9c4d-2a8c-5788-1c93-572bb71bab23/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/10586.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "cma",
-  "id": "95128",
-  "crop": [
-   208,
-   208,
-   625
-  ],
-  "title": "Wall Tile",
-  "artist": "Iran, Safavid period (1501–1722)",
-  "date": "1600s",
-  "credit": "Iran, Safavid period (1501–1722). Wall Tile, 1600s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1915.650",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1915.650/1915.650_web.jpg",
-  "img": "/root/museum-cache/cma/95128.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "cma",
-  "id": "95127",
-  "crop": [
-   0,
-   0,
-   858
-  ],
-  "title": "Wall Tile",
-  "artist": "Iran, Ilkhanid period (1256–1353)",
-  "date": "1300s",
-  "credit": "Iran, Ilkhanid period (1256–1353). Wall Tile, 1300s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1915.649",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://openaccess-cdn.clevelandart.org/1915.649/1915.649_web.jpg",
-  "img": "/root/museum-cache/cma/95127.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "448434",
-  "crop": [
-   0,
-   0,
-   410
-  ],
-  "title": "Dish",
-  "artist": "",
-  "date": "16th–17th century",
-  "credit": "Unknown. Dish, 16th–17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/448434",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/sf30-95-163a.jpg",
-  "img": "/root/museum-cache/met/448434.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "447246",
-  "crop": [
-   117,
-   117,
-   352
-  ],
-  "title": "Tile",
-  "artist": "",
-  "date": "second half 17th century",
-  "credit": "Unknown. Tile, second half 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447246",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/DP328571.jpg",
-  "img": "/root/museum-cache/met/447246.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "447247",
-  "crop": [
-   0,
-   0,
-   420
-  ],
-  "title": "Tile",
-  "artist": "",
-  "date": "second half 17th century",
-  "credit": "Unknown. Tile, second half 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447247",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/sf20-120-173.jpg",
-  "img": "/root/museum-cache/met/447247.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "447809",
-  "crop": [
-   0,
-   137,
-   413
-  ],
-  "title": "Tile with Niche Design",
-  "artist": "",
-  "date": "dated 712 AH/1312–13 CE",
-  "credit": "Unknown. Tile with Niche Design, dated 712 AH/1312–13 CE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447809",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/LC-25_93.jpg",
-  "img": "/root/museum-cache/met/447809.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "449493",
-  "crop": [
-   109,
-   0,
-   328
-  ],
-  "title": "Bowl",
-  "artist": "",
-  "date": "10th century",
-  "credit": "Unknown. Bowl, 10th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/449493",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/dg-38.40.288_1.jpg",
-  "img": "/root/museum-cache/met/449493.jpg",
-  "added": "2026-12-18"
+  "detail": true,
+  "from": "26-34"
  }
 ]

@@ -1,115 +1,5 @@
 [
  {
-  "src": "aic",
-  "id": "102082",
-  "crop": [
-   196,
-   196,
-   590
-  ],
-  "title": "Hydria (Water Jar)",
-  "artist": "Iliupersis Painter",
-  "date": "360-350 BCE",
-  "credit": "Iliupersis Painter. Hydria (Water Jar), 360-350 BCE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/102082",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "30-14"
- },
- {
-  "src": "met",
-  "id": "254889",
-  "crop": [
-   139,
-   0,
-   417
-  ],
-  "title": "Terracotta hydria: kalpis (water jar)",
-  "artist": "Greek, Attic",
-  "date": "ca. 510 BCE",
-  "credit": "Greek, Attic. Terracotta hydria: kalpis (water jar), ca. 510 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/254889",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "30-25"
- },
- {
-  "src": "met",
-  "id": "255528",
-  "title": "Terracotta neck-amphora (jar)",
-  "artist": "Greek, Attic",
-  "date": "ca. 520 BCE",
-  "credit": "Greek, Attic. Terracotta neck-amphora (jar), ca. 520 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/255528",
-  "crop": [
-   675,
-   1125,
-   675
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "30-27"
- },
- {
-  "src": "met",
-  "id": "254859",
-  "title": "Terracotta amphora (jar)",
-  "artist": "Orvieto Painter",
-  "date": "ca. 540 BCE",
-  "credit": "Orvieto Painter. Terracotta amphora (jar), ca. 540 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/254859",
-  "crop": [
-   896,
-   1344,
-   673
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "30-28"
- },
- {
-  "src": "met",
-  "id": "247956",
-  "title": "Terracotta column-krater (bowl for mixing wine and water)",
-  "artist": "Lykomedes Painter",
-  "date": "ca. 520–510 BCE",
-  "credit": "Lykomedes Painter. Terracotta column-krater (bowl for mixing wine and water), ca. 520–510 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/247956",
-  "crop": [
-   562,
-   843,
-   843
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "30-29"
- },
- {
-  "src": "met",
-  "id": "251804",
-  "title": "Terracotta kylix: eye-cup (drinking cup)",
-  "artist": "Lydos",
-  "date": "ca. 540 BCE",
-  "credit": "Lydos. Terracotta kylix: eye-cup (drinking cup), ca. 540 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/251804",
-  "crop": [
-   1105,
-   442,
-   663
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "30-30"
- },
- {
   "src": "met",
   "id": "255720",
   "title": "Terracotta plate",
@@ -126,121 +16,7 @@
   "converter": "sandify_hi",
   "colours": 4,
   "detail": true,
-  "from": "30-31"
- },
- {
-  "src": "cma",
-  "id": "109291",
-  "title": "Black-Figure Amphora (Type B; Storage Vessel): Battling Warriors (A); Dionysos and Satyrs (B)",
-  "artist": "The Bateman Group, Lysippides Painter",
-  "date": "c. 530–520 BCE",
-  "credit": "The Bateman Group, Lysippides Painter. Black-Figure Amphora (Type B; Storage Vessel): Battling Warriors (A); Dionysos and Satyrs (B), c. 530–520 BCE. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1927.433",
-  "crop": [
-   368,
-   920,
-   552
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "30-33"
- },
- {
-  "src": "met",
-  "id": "248176",
-  "title": "Terracotta kylix (drinking cup)",
-  "artist": "Washing Painter",
-  "date": "ca. 420 BCE",
-  "credit": "Washing Painter. Terracotta kylix (drinking cup), ca. 420 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/248176",
-  "crop": [
-   1326,
-   442,
-   663
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "30-34"
- },
- {
-  "src": "cma",
-  "id": "148008",
-  "title": "Black-Figure Hydria (Water Vessel): Frontal Quadriga (Body); Theseus and Minotaur (Shoulder)",
-  "artist": "Antimenes Painter",
-  "date": "c. 520 BCE",
-  "credit": "Antimenes Painter. Black-Figure Hydria (Water Vessel): Frontal Quadriga (Body); Theseus and Minotaur (Shoulder), c. 520 BCE. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1975.1",
-  "crop": [
-   768,
-   1024,
-   770
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "30-35"
- },
- {
-  "src": "aic",
-  "id": "158",
-  "title": "Pelike (Storage Jar)",
-  "artist": "Ancient Greek",
-  "date": "about 510-500 BCE",
-  "credit": "Ancient Greek. Pelike (Storage Jar), about 510-500 BCE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/158",
-  "crop": [
-   705,
-   940,
-   707
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "30-36"
- },
- {
-  "src": "aic",
-  "id": "84551",
-  "title": "Bell Krater (Mixing Bowl)",
-  "artist": "Ancient Greek",
-  "date": "about 450 BCE",
-  "credit": "Ancient Greek. Bell Krater (Mixing Bowl), about 450 BCE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/84551",
-  "crop": [
-   940,
-   705,
-   707
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "30-38"
- },
- {
-  "src": "cma",
-  "id": "108535",
-  "title": "Black-Figure Neck-Amphora (Storage Vessel): Departing Warriors (A); Dionysos and Satyrs (B)",
-  "artist": "Greek, Attic",
-  "date": "c. 520–510 BCE",
-  "credit": "Greek, Attic. Black-Figure Neck-Amphora (Storage Vessel): Departing Warriors (A); Dionysos and Satyrs (B), c. 520–510 BCE. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1926.241",
-  "crop": [
-   440,
-   660,
-   660
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "30-39"
+  "from": "30-1"
  },
  {
   "src": "met",
@@ -259,26 +35,440 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "30-41"
+  "from": "30-2"
  },
  {
-  "src": "cma",
-  "id": "147608",
-  "title": "Black-Figure Nikosthenic Amphora (Storage Vessel): Dancing Youths; Sphinxes and Lions; Satyrs and Maenads",
-  "artist": "Nikosthenes, Painter N, Thiasos Group",
-  "date": "c. 530–510 BCE",
-  "credit": "Nikosthenes, Painter N, Thiasos Group. Black-Figure Nikosthenic Amphora (Storage Vessel): Dancing Youths; Sphinxes and Lions; Satyrs and Maenads, c. 530–510 BCE. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1974.10",
+  "src": "met",
+  "id": "255528",
+  "title": "Terracotta neck-amphora (jar)",
+  "artist": "Greek, Attic",
+  "date": "ca. 520 BCE",
+  "credit": "Greek, Attic. Terracotta neck-amphora (jar), ca. 520 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/255528",
   "crop": [
-   378,
-   756,
-   567
+   675,
+   1125,
+   675
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "30-3"
+ },
+ {
+  "src": "met",
+  "id": "246575",
+  "crop": [
+   140,
+   140,
+   420
+  ],
+  "title": "Terracotta bell-krater (mixing bowl)",
+  "artist": "Pisticci Painter",
+  "date": "ca. 430–410 BCE",
+  "credit": "Pisticci Painter. Terracotta bell-krater (mixing bowl), ca. 430–410 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/246575",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP145994.jpg",
+  "added": "2026-12-18",
+  "from": "30-4"
+ },
+ {
+  "src": "met",
+  "id": "251413",
+  "title": "Terracotta bell-krater (bowl for mixing wine and water)",
+  "artist": "Danaë Painter",
+  "date": "ca. 460 BCE",
+  "credit": "Danaë Painter. Terracotta bell-krater (bowl for mixing wine and water), ca. 460 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/251413",
+  "crop": [
+   774,
+   1161,
+   1161
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "30-5"
+ },
+ {
+  "src": "met",
+  "id": "248176",
+  "title": "Terracotta kylix (drinking cup)",
+  "artist": "Washing Painter",
+  "date": "ca. 420 BCE",
+  "credit": "Washing Painter. Terracotta kylix (drinking cup), ca. 420 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/248176",
+  "crop": [
+   1326,
+   442,
+   663
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "30-6"
+ },
+ {
+  "src": "met",
+  "id": "247966",
+  "crop": [
+   129,
+   129,
+   389
+  ],
+  "title": "Terracotta calyx-krater (bowl for mixing wine and water)",
+  "artist": "Painter of the Berlin Hydria",
+  "date": "ca. 460–450 BCE",
+  "credit": "Painter of the Berlin Hydria. Terracotta calyx-krater (bowl for mixing wine and water), ca. 460–450 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/247966",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP116942.jpg",
+  "added": "2026-12-18",
+  "from": "30-7"
+ },
+ {
+  "src": "met",
+  "id": "247224",
+  "crop": [
+   210,
+   105,
+   315
+  ],
+  "title": "Terracotta onos (leg guard used in carding wool)",
+  "artist": "Greek, Attic",
+  "date": "last quarter of 6th century BCE",
+  "credit": "Greek, Attic. Terracotta onos (leg guard used in carding wool), last quarter of 6th century BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/247224",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP226813.jpg",
+  "added": "2026-12-18",
+  "from": "30-8"
+ },
+ {
+  "src": "met",
+  "id": "255531",
+  "crop": [
+   0,
+   218,
+   327
+  ],
+  "title": "Terracotta oinochoe (jug)",
+  "artist": "Andokides Painter",
+  "date": "ca. 530 BCE",
+  "credit": "Andokides Painter. Terracotta oinochoe (jug), ca. 530 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/255531",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP-17385-001.jpg",
+  "added": "2026-12-18",
+  "from": "30-9"
+ },
+ {
+  "src": "met",
+  "id": "247316",
+  "crop": [
+   140,
+   140,
+   420
+  ],
+  "title": "Terracotta column-krater (bowl for mixing wine and water)",
+  "artist": "Pig Painter",
+  "date": "ca. 475–465 BCE",
+  "credit": "Pig Painter. Terracotta column-krater (bowl for mixing wine and water), ca. 475–465 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/247316",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP118140.jpg",
+  "added": "2026-12-18",
+  "from": "30-10"
+ },
+ {
+  "src": "met",
+  "id": "247945",
+  "crop": [
+   140,
+   0,
+   420
+  ],
+  "title": "Terracotta column-krater (bowl for mixing wine and water)",
+  "artist": "Marlay Painter",
+  "date": "ca. 430 BCE",
+  "credit": "Marlay Painter. Terracotta column-krater (bowl for mixing wine and water), ca. 430 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/247945",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP109243.jpg",
+  "added": "2026-12-18",
+  "from": "30-11"
+ },
+ {
+  "src": "met",
+  "id": "254967",
+  "title": "Terracotta pelike (jar)",
+  "artist": "Greek, Corinthian",
+  "date": "late 5th century BCE",
+  "credit": "Greek, Corinthian. Terracotta pelike (jar), late 5th century BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/254967",
+  "crop": [
+   960,
+   960,
+   720
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "30-12"
+ },
+ {
+  "src": "met",
+  "id": "251804",
+  "title": "Terracotta kylix: eye-cup (drinking cup)",
+  "artist": "Lydos",
+  "date": "ca. 540 BCE",
+  "credit": "Lydos. Terracotta kylix: eye-cup (drinking cup), ca. 540 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/251804",
+  "crop": [
+   1105,
+   442,
+   663
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "30-46"
+  "from": "30-13"
+ },
+ {
+  "src": "met",
+  "id": "254930",
+  "crop": [
+   140,
+   0,
+   420
+  ],
+  "title": "Terracotta calyx-krater (bowl for mixing wine and water)",
+  "artist": "Greek, Boeotian",
+  "date": "early 4th century BCE",
+  "credit": "Greek, Boeotian. Terracotta calyx-krater (bowl for mixing wine and water), early 4th century BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/254930",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP114397.jpg",
+  "added": "2026-12-18",
+  "from": "30-14"
+ },
+ {
+  "src": "met",
+  "id": "255214",
+  "crop": [
+   0,
+   140,
+   420
+  ],
+  "title": "Terracotta lekythos (oil flask)",
+  "artist": "Sappho Painter",
+  "date": "ca. 500–490 BCE",
+  "credit": "Sappho Painter. Terracotta lekythos (oil flask), ca. 500–490 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/255214",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP1057.jpg",
+  "added": "2026-12-18",
+  "from": "30-15"
+ },
+ {
+  "src": "met",
+  "id": "254889",
+  "crop": [
+   139,
+   0,
+   417
+  ],
+  "title": "Terracotta hydria: kalpis (water jar)",
+  "artist": "Greek, Attic",
+  "date": "ca. 510 BCE",
+  "credit": "Greek, Attic. Terracotta hydria: kalpis (water jar), ca. 510 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/254889",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "30-16"
+ },
+ {
+  "src": "met",
+  "id": "251255",
+  "crop": [
+   117,
+   117,
+   351
+  ],
+  "title": "Terracotta amphora (jar)",
+  "artist": "Painter of Munich 833",
+  "date": "ca. 530–525 BCE",
+  "credit": "Painter of Munich 833. Terracotta amphora (jar), ca. 530–525 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/251255",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP245967.jpg",
+  "added": "2026-12-18",
+  "from": "30-17"
+ },
+ {
+  "src": "aic",
+  "id": "102082",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Hydria (Water Jar)",
+  "artist": "Iliupersis Painter",
+  "date": "360-350 BCE",
+  "credit": "Iliupersis Painter. Hydria (Water Jar), 360-350 BCE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/102082",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "30-18"
+ },
+ {
+  "src": "met",
+  "id": "254894",
+  "crop": [
+   125,
+   0,
+   375
+  ],
+  "title": "Terracotta kylix: eye-cup (drinking cup)",
+  "artist": "Greek, Attic",
+  "date": "ca. 520 BCE",
+  "credit": "Greek, Attic. Terracotta kylix: eye-cup (drinking cup), ca. 520 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/254894",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP278896.jpg",
+  "added": "2026-12-18",
+  "from": "30-19"
+ },
+ {
+  "src": "cma",
+  "id": "149680",
+  "crop": [
+   202,
+   0,
+   607
+  ],
+  "title": "Red-Figure Janiform Kantharos (Two-Sided Head-Shaped Drinking Cup): Satyr and African",
+  "artist": "Class K",
+  "date": "c. 470–460 BCE",
+  "credit": "Class K. Red-Figure Janiform Kantharos (Two-Sided Head-Shaped Drinking Cup): Satyr and African, c. 470–460 BCE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1979.69",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1979.69/1979.69_web.jpg",
+  "added": "2026-12-18",
+  "from": "30-20"
+ },
+ {
+  "src": "met",
+  "id": "248902",
+  "title": "Terracotta Panathenaic prize amphora",
+  "artist": "Euphiletos Painter",
+  "date": "ca. 530 BCE",
+  "credit": "Euphiletos Painter. Terracotta Panathenaic prize amphora, ca. 530 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/248902",
+  "crop": [
+   239,
+   478,
+   717
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "30-21"
+ },
+ {
+  "src": "cma",
+  "id": "106464",
+  "title": "Red-Figure Column Krater (Mixing Vessel): Satyrs Pursuing Maenads",
+  "artist": "Naples Painter",
+  "date": "440–430 BCE",
+  "credit": "Naples Painter. Red-Figure Column Krater (Mixing Vessel): Satyrs Pursuing Maenads, 440–430 BCE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1924.533",
+  "crop": [
+   648,
+   1296,
+   972
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "30-22"
+ },
+ {
+  "src": "met",
+  "id": "255719",
+  "crop": [
+   131,
+   131,
+   394
+  ],
+  "title": "Terracotta oinochoe (jug)",
+  "artist": "Euthymides, Potter",
+  "date": "ca. 520–510 BCE",
+  "credit": "Euthymides, Potter. Terracotta oinochoe (jug), ca. 520–510 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/255719",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP271289.jpg",
+  "added": "2026-12-18",
+  "from": "30-23"
+ },
+ {
+  "src": "met",
+  "id": "247956",
+  "title": "Terracotta column-krater (bowl for mixing wine and water)",
+  "artist": "Lykomedes Painter",
+  "date": "ca. 520–510 BCE",
+  "credit": "Lykomedes Painter. Terracotta column-krater (bowl for mixing wine and water), ca. 520–510 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/247956",
+  "crop": [
+   562,
+   843,
+   843
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "30-24"
+ },
+ {
+  "src": "met",
+  "id": "247958",
+  "crop": [
+   140,
+   140,
+   420
+  ],
+  "title": "Terracotta amphora (jar)",
+  "artist": "Eucharides Painter",
+  "date": "ca. 490 BCE",
+  "credit": "Eucharides Painter. Terracotta amphora (jar), ca. 490 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/247958",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP114809.jpg",
+  "added": "2026-12-18",
+  "from": "30-25"
  },
  {
   "src": "met",
@@ -297,26 +487,26 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP-19168-001.jpg",
   "trimmed": true,
-  "from": "30-47"
+  "from": "30-26"
  },
  {
   "src": "cma",
-  "id": "111499",
-  "title": "Black-Figure Trefoil Oinochoe (Wine Jug): Europa on Bull",
-  "artist": "Class of Vatican 440",
-  "date": "c. 530 BCE",
-  "credit": "Class of Vatican 440. Black-Figure Trefoil Oinochoe (Wine Jug): Europa on Bull, c. 530 BCE. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1929.978",
+  "id": "108535",
+  "title": "Black-Figure Neck-Amphora (Storage Vessel): Departing Warriors (A); Dionysos and Satyrs (B)",
+  "artist": "Greek, Attic",
+  "date": "c. 520–510 BCE",
+  "credit": "Greek, Attic. Black-Figure Neck-Amphora (Storage Vessel): Departing Warriors (A); Dionysos and Satyrs (B), c. 520–510 BCE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1926.241",
   "crop": [
-   546,
-   1092,
-   821
+   440,
+   660,
+   660
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "30-48"
+  "from": "30-27"
  },
  {
   "src": "aic",
@@ -335,26 +525,64 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "30-49"
+  "from": "30-28"
  },
  {
   "src": "cma",
-  "id": "155665",
-  "title": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B)",
-  "artist": "Policoro Painter",
-  "date": "c. 400 BCE",
-  "credit": "Policoro Painter. Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B), c. 400 BCE. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1991.1",
+  "id": "538229",
+  "title": "Red-Figure Stamnos (Mixing/Storage Vessel): Komos (Musicians and Revelers)",
+  "artist": "Kleophon Painter",
+  "date": "c. 435–425 BCE",
+  "credit": "Kleophon Painter. Red-Figure Stamnos (Mixing/Storage Vessel): Komos (Musicians and Revelers), c. 435–425 BCE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2023.3",
   "crop": [
-   795,
-   795,
-   796
+   734,
+   367,
+   1102
   ],
   "hires": true,
   "converter": "sandify_hi",
-  "colours": 4,
+  "colours": 6,
   "detail": true,
-  "from": "30-50"
+  "from": "30-29"
+ },
+ {
+  "src": "cma",
+  "id": "147608",
+  "title": "Black-Figure Nikosthenic Amphora (Storage Vessel): Dancing Youths; Sphinxes and Lions; Satyrs and Maenads",
+  "artist": "Nikosthenes, Painter N, Thiasos Group",
+  "date": "c. 530–510 BCE",
+  "credit": "Nikosthenes, Painter N, Thiasos Group. Black-Figure Nikosthenic Amphora (Storage Vessel): Dancing Youths; Sphinxes and Lions; Satyrs and Maenads, c. 530–510 BCE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1974.10",
+  "crop": [
+   378,
+   756,
+   567
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "30-30"
+ },
+ {
+  "src": "met",
+  "id": "254846",
+  "crop": [
+   140,
+   0,
+   420
+  ],
+  "title": "Terracotta neck-amphora (storage jar)",
+  "artist": "Prometheus Painter",
+  "date": "ca. 570–560 BCE",
+  "credit": "Prometheus Painter. Terracotta neck-amphora (storage jar), ca. 570–560 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/254846",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP115330.jpg",
+  "added": "2026-12-18",
+  "from": "30-31"
  },
  {
   "src": "cma",
@@ -374,64 +602,102 @@
   "colours": 5,
   "detail": true,
   "trimmed": true,
-  "from": "30-51"
- },
- {
-  "src": "met",
-  "id": "248902",
-  "title": "Terracotta Panathenaic prize amphora",
-  "artist": "Euphiletos Painter",
-  "date": "ca. 530 BCE",
-  "credit": "Euphiletos Painter. Terracotta Panathenaic prize amphora, ca. 530 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/248902",
-  "crop": [
-   239,
-   478,
-   717
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "30-58"
- },
- {
-  "src": "met",
-  "id": "251413",
-  "title": "Terracotta bell-krater (bowl for mixing wine and water)",
-  "artist": "Danaë Painter",
-  "date": "ca. 460 BCE",
-  "credit": "Danaë Painter. Terracotta bell-krater (bowl for mixing wine and water), ca. 460 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/251413",
-  "crop": [
-   774,
-   1161,
-   1161
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "30-61"
+  "from": "30-32"
  },
  {
   "src": "cma",
-  "id": "106464",
-  "title": "Red-Figure Column Krater (Mixing Vessel): Satyrs Pursuing Maenads",
-  "artist": "Naples Painter",
-  "date": "440–430 BCE",
-  "credit": "Naples Painter. Red-Figure Column Krater (Mixing Vessel): Satyrs Pursuing Maenads, 440–430 BCE. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1924.533",
+  "id": "155665",
+  "title": "Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B)",
+  "artist": "Policoro Painter",
+  "date": "c. 400 BCE",
+  "credit": "Policoro Painter. Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B), c. 400 BCE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1991.1",
   "crop": [
-   648,
-   1296,
-   972
+   795,
+   795,
+   796
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "30-33"
+ },
+ {
+  "src": "met",
+  "id": "254859",
+  "title": "Terracotta amphora (jar)",
+  "artist": "Orvieto Painter",
+  "date": "ca. 540 BCE",
+  "credit": "Orvieto Painter. Terracotta amphora (jar), ca. 540 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/254859",
+  "crop": [
+   896,
+   1344,
+   673
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "30-64"
+  "from": "30-34"
+ },
+ {
+  "src": "aic",
+  "id": "84551",
+  "title": "Bell Krater (Mixing Bowl)",
+  "artist": "Ancient Greek",
+  "date": "about 450 BCE",
+  "credit": "Ancient Greek. Bell Krater (Mixing Bowl), about 450 BCE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/84551",
+  "crop": [
+   940,
+   705,
+   707
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "30-35"
+ },
+ {
+  "src": "cma",
+  "id": "109291",
+  "title": "Black-Figure Amphora (Type B; Storage Vessel): Battling Warriors (A); Dionysos and Satyrs (B)",
+  "artist": "The Bateman Group, Lysippides Painter",
+  "date": "c. 530–520 BCE",
+  "credit": "The Bateman Group, Lysippides Painter. Black-Figure Amphora (Type B; Storage Vessel): Battling Warriors (A); Dionysos and Satyrs (B), c. 530–520 BCE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1927.433",
+  "crop": [
+   368,
+   920,
+   552
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "30-36"
+ },
+ {
+  "src": "aic",
+  "id": "158",
+  "title": "Pelike (Storage Jar)",
+  "artist": "Ancient Greek",
+  "date": "about 510-500 BCE",
+  "credit": "Ancient Greek. Pelike (Storage Jar), about 510-500 BCE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/158",
+  "crop": [
+   705,
+   940,
+   707
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "30-37"
  },
  {
   "src": "cma",
@@ -451,7 +717,7 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "30-65"
+  "from": "30-38"
  },
  {
   "src": "cma",
@@ -470,310 +736,44 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "30-67"
- },
- {
-  "src": "met",
-  "id": "254967",
-  "title": "Terracotta pelike (jar)",
-  "artist": "Greek, Corinthian",
-  "date": "late 5th century BCE",
-  "credit": "Greek, Corinthian. Terracotta pelike (jar), late 5th century BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/254967",
-  "crop": [
-   960,
-   960,
-   720
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "30-69"
+  "from": "30-39"
  },
  {
   "src": "cma",
-  "id": "538229",
-  "title": "Red-Figure Stamnos (Mixing/Storage Vessel): Komos (Musicians and Revelers)",
-  "artist": "Kleophon Painter",
-  "date": "c. 435–425 BCE",
-  "credit": "Kleophon Painter. Red-Figure Stamnos (Mixing/Storage Vessel): Komos (Musicians and Revelers), c. 435–425 BCE. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2023.3",
+  "id": "111499",
+  "title": "Black-Figure Trefoil Oinochoe (Wine Jug): Europa on Bull",
+  "artist": "Class of Vatican 440",
+  "date": "c. 530 BCE",
+  "credit": "Class of Vatican 440. Black-Figure Trefoil Oinochoe (Wine Jug): Europa on Bull, c. 530 BCE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1929.978",
   "crop": [
-   734,
-   367,
-   1102
+   546,
+   1092,
+   821
   ],
   "hires": true,
   "converter": "sandify_hi",
-  "colours": 6,
+  "colours": 5,
   "detail": true,
-  "from": "30-70"
- },
- {
-  "src": "met",
-  "id": "255531",
-  "crop": [
-   0,
-   218,
-   327
-  ],
-  "title": "Terracotta oinochoe (jug)",
-  "artist": "Andokides Painter",
-  "date": "ca. 530 BCE",
-  "credit": "Andokides Painter. Terracotta oinochoe (jug), ca. 530 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/255531",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP-17385-001.jpg",
-  "img": "/root/museum-cache/met/255531.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "246575",
-  "crop": [
-   140,
-   140,
-   420
-  ],
-  "title": "Terracotta bell-krater (mixing bowl)",
-  "artist": "Pisticci Painter",
-  "date": "ca. 430–410 BCE",
-  "credit": "Pisticci Painter. Terracotta bell-krater (mixing bowl), ca. 430–410 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/246575",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP145994.jpg",
-  "img": "/root/museum-cache/met/246575.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "247316",
-  "crop": [
-   140,
-   140,
-   420
-  ],
-  "title": "Terracotta column-krater (bowl for mixing wine and water)",
-  "artist": "Pig Painter",
-  "date": "ca. 475–465 BCE",
-  "credit": "Pig Painter. Terracotta column-krater (bowl for mixing wine and water), ca. 475–465 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/247316",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP118140.jpg",
-  "img": "/root/museum-cache/met/247316.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "247224",
-  "crop": [
-   210,
-   105,
-   315
-  ],
-  "title": "Terracotta onos (leg guard used in carding wool)",
-  "artist": "Greek, Attic",
-  "date": "last quarter of 6th century BCE",
-  "credit": "Greek, Attic. Terracotta onos (leg guard used in carding wool), last quarter of 6th century BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/247224",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP226813.jpg",
-  "img": "/root/museum-cache/met/247224.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "251255",
-  "crop": [
-   117,
-   117,
-   351
-  ],
-  "title": "Terracotta amphora (jar)",
-  "artist": "Painter of Munich 833",
-  "date": "ca. 530–525 BCE",
-  "credit": "Painter of Munich 833. Terracotta amphora (jar), ca. 530–525 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/251255",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP245967.jpg",
-  "img": "/root/museum-cache/met/251255.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "255719",
-  "crop": [
-   131,
-   131,
-   394
-  ],
-  "title": "Terracotta oinochoe (jug)",
-  "artist": "Euthymides, Potter",
-  "date": "ca. 520–510 BCE",
-  "credit": "Euthymides, Potter. Terracotta oinochoe (jug), ca. 520–510 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/255719",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP271289.jpg",
-  "img": "/root/museum-cache/met/255719.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "247945",
-  "crop": [
-   140,
-   0,
-   420
-  ],
-  "title": "Terracotta column-krater (bowl for mixing wine and water)",
-  "artist": "Marlay Painter",
-  "date": "ca. 430 BCE",
-  "credit": "Marlay Painter. Terracotta column-krater (bowl for mixing wine and water), ca. 430 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/247945",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP109243.jpg",
-  "img": "/root/museum-cache/met/247945.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "247966",
-  "crop": [
-   129,
-   129,
-   389
-  ],
-  "title": "Terracotta calyx-krater (bowl for mixing wine and water)",
-  "artist": "Painter of the Berlin Hydria",
-  "date": "ca. 460–450 BCE",
-  "credit": "Painter of the Berlin Hydria. Terracotta calyx-krater (bowl for mixing wine and water), ca. 460–450 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/247966",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP116942.jpg",
-  "img": "/root/museum-cache/met/247966.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "254846",
-  "crop": [
-   140,
-   0,
-   420
-  ],
-  "title": "Terracotta neck-amphora (storage jar)",
-  "artist": "Prometheus Painter",
-  "date": "ca. 570–560 BCE",
-  "credit": "Prometheus Painter. Terracotta neck-amphora (storage jar), ca. 570–560 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/254846",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP115330.jpg",
-  "img": "/root/museum-cache/met/254846.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "254930",
-  "crop": [
-   140,
-   0,
-   420
-  ],
-  "title": "Terracotta calyx-krater (bowl for mixing wine and water)",
-  "artist": "Greek, Boeotian",
-  "date": "early 4th century BCE",
-  "credit": "Greek, Boeotian. Terracotta calyx-krater (bowl for mixing wine and water), early 4th century BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/254930",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP114397.jpg",
-  "img": "/root/museum-cache/met/254930.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "247958",
-  "crop": [
-   140,
-   140,
-   420
-  ],
-  "title": "Terracotta amphora (jar)",
-  "artist": "Eucharides Painter",
-  "date": "ca. 490 BCE",
-  "credit": "Eucharides Painter. Terracotta amphora (jar), ca. 490 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/247958",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP114809.jpg",
-  "img": "/root/museum-cache/met/247958.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "254894",
-  "crop": [
-   125,
-   0,
-   375
-  ],
-  "title": "Terracotta kylix: eye-cup (drinking cup)",
-  "artist": "Greek, Attic",
-  "date": "ca. 520 BCE",
-  "credit": "Greek, Attic. Terracotta kylix: eye-cup (drinking cup), ca. 520 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/254894",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP278896.jpg",
-  "img": "/root/museum-cache/met/254894.jpg",
-  "added": "2026-12-18"
+  "from": "30-40"
  },
  {
   "src": "cma",
-  "id": "149680",
+  "id": "148008",
+  "title": "Black-Figure Hydria (Water Vessel): Frontal Quadriga (Body); Theseus and Minotaur (Shoulder)",
+  "artist": "Antimenes Painter",
+  "date": "c. 520 BCE",
+  "credit": "Antimenes Painter. Black-Figure Hydria (Water Vessel): Frontal Quadriga (Body); Theseus and Minotaur (Shoulder), c. 520 BCE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1975.1",
   "crop": [
-   202,
-   0,
-   607
+   768,
+   1024,
+   770
   ],
-  "title": "Red-Figure Janiform Kantharos (Two-Sided Head-Shaped Drinking Cup): Satyr and African",
-  "artist": "Class K",
-  "date": "c. 470–460 BCE",
-  "credit": "Class K. Red-Figure Janiform Kantharos (Two-Sided Head-Shaped Drinking Cup): Satyr and African, c. 470–460 BCE. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1979.69",
+  "hires": true,
   "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1979.69/1979.69_web.jpg",
-  "img": "/root/museum-cache/cma/149680.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "255214",
-  "crop": [
-   0,
-   140,
-   420
-  ],
-  "title": "Terracotta lekythos (oil flask)",
-  "artist": "Sappho Painter",
-  "date": "ca. 500–490 BCE",
-  "credit": "Sappho Painter. Terracotta lekythos (oil flask), ca. 500–490 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/255214",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP1057.jpg",
-  "img": "/root/museum-cache/met/255214.jpg",
-  "added": "2026-12-18"
+  "colours": 5,
+  "detail": true,
+  "from": "30-41"
  }
 ]

@@ -1,21 +1,229 @@
 [
  {
-  "src": "met",
-  "id": "452562",
+  "src": "cma",
+  "id": "95492",
+  "title": "Embroidered Cushion Cover",
+  "artist": "Turkey, 18th century",
+  "date": "18th century",
+  "credit": "Turkey, 18th century. Embroidered Cushion Cover, 18th century. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1916.1228",
   "crop": [
-   26,
-   130,
-   327
+   552,
+   690,
+   416
   ],
-  "title": "Carpet",
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "27-1"
+ },
+ {
+  "src": "aic",
+  "id": "1897",
+  "crop": [
+   436,
+   109,
+   329
+  ],
+  "title": "Fragment",
   "artist": "",
-  "date": "17th century",
-  "credit": "Unknown. Carpet, 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/452562",
+  "date": "1601/25",
+  "credit": "Unknown. Fragment, 1601/25. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/1897",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://www.artic.edu/iiif/2/9fd78ddb-6260-a568-1b6a-7a651631314f/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "27-2"
+ },
+ {
+  "src": "aic",
+  "id": "1995",
+  "crop": [
+   40,
+   82,
+   750
+  ],
+  "title": "Fragment of Velvet",
+  "artist": "",
+  "date": "Mid-15th-early 16th century",
+  "credit": "Unknown. Fragment of Velvet, Mid-15th-early 16th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/1995",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "trimmed": true,
+  "from": "27-3"
+ },
+ {
+  "src": "cma",
+  "id": "111312",
+  "title": "Two-color Velvet with Gold in a Double Curved Lattice Pattern",
+  "artist": "Italy, possibly Florence, 15th century",
+  "date": "1450–1500",
+  "credit": "Italy, possibly Florence, 15th century. Two-color Velvet with Gold in a Double Curved Lattice Pattern, 1450–1500. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1929.82",
+  "crop": [
+   174,
+   696,
+   524
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "27-4"
+ },
+ {
+  "src": "met",
+  "id": "447572",
+  "title": "\"Bellini\" Carpet",
+  "artist": "",
+  "date": "16th–17th century",
+  "credit": "Unknown. \"Bellini\" Carpet, 16th–17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447572",
+  "crop": [
+   924,
+   924,
+   693
+  ],
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
+  "detail": true,
+  "from": "27-5"
+ },
+ {
+  "src": "aic",
+  "id": "30627",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "Carpet known as a \"Ryijy\" or \"Rya\"",
+  "artist": "",
+  "date": "1798",
+  "credit": "Unknown. Carpet known as a \"Ryijy\" or \"Rya\", 1798. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/30627",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "27-6"
+ },
+ {
+  "src": "cma",
+  "id": "95509",
+  "crop": [
+   0,
+   0,
+   680
+  ],
+  "title": "Embroidered Square",
+  "artist": "Turkey, 18th-19th century",
+  "date": "18th-19th century",
+  "credit": "Turkey, 18th-19th century. Embroidered Square, 18th-19th century. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1916.1243",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://openaccess-cdn.clevelandart.org/1916.1243/1916.1243_web.jpg",
+  "added": "2026-12-18",
+  "from": "27-7"
+ },
+ {
+  "src": "aic",
+  "id": "80191",
+  "crop": [
+   0,
+   843,
+   843
+  ],
+  "title": "Panel",
+  "artist": "",
+  "date": "1550‒75",
+  "credit": "Unknown. Panel, 1550‒75. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/80191",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://www.artic.edu/iiif/2/9df544d6-640d-c23c-86dd-6647107febed/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "27-8"
+ },
+ {
+  "src": "met",
+  "id": "446882",
+  "title": "Fragment of a White-Ground Velvet Carpet",
+  "artist": "",
+  "date": "17th century",
+  "credit": "Unknown. Fragment of a White-Ground Velvet Carpet, 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446882",
+  "crop": [
+   1172,
+   879,
+   881
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "27-9"
+ },
+ {
+  "src": "met",
+  "id": "446221",
+  "title": "Fragment of a Cover",
+  "artist": "",
+  "date": "17th century",
+  "credit": "Unknown. Fragment of a Cover, 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446221",
+  "crop": [
+   171,
+   156,
+   957
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
   "trimmed": true,
-  "from": "27-1"
+  "from": "27-10"
+ },
+ {
+  "src": "aic",
+  "id": "80195",
+  "crop": [
+   0,
+   1190,
+   716
+  ],
+  "title": "Panel",
+  "artist": "",
+  "date": "1601‒25",
+  "credit": "Unknown. Panel, 1601‒25. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/80195",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://www.artic.edu/iiif/2/94498c1a-afe2-18b1-c15f-68d3f7f6b367/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "27-11"
+ },
+ {
+  "src": "aic",
+  "id": "65473",
+  "crop": [
+   0,
+   0,
+   590
+  ],
+  "title": "Cushion Cover",
+  "artist": "",
+  "date": "1601‒50",
+  "credit": "Unknown. Cushion Cover, 1601‒50. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/65473",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://www.artic.edu/iiif/2/d84506e1-1267-265e-fd45-9f5595f291b7/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "27-12"
  },
  {
   "src": "aic",
@@ -32,59 +240,64 @@
   "page": "https://www.artic.edu/artworks/65990",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "27-4"
+  "from": "27-13"
  },
  {
   "src": "cma",
-  "id": "95561",
+  "id": "124971",
+  "title": "Lampas with floral medallions in ogival lattice",
+  "artist": "Turkey, Istanbul or Bursa",
+  "date": "1550–75",
+  "credit": "Turkey, Istanbul or Bursa. Lampas with floral medallions in ogival lattice, 1550–75. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1946.419",
+  "crop": [
+   950,
+   1520,
+   572
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "27-14"
+ },
+ {
+  "src": "cma",
+  "id": "134200",
+  "crop": [
+   130,
+   130,
+   391
+  ],
+  "title": "Embroidered Towel",
+  "artist": "Turkey ?, 19th century",
+  "date": "19th century",
+  "credit": "Turkey ?, 19th century. Embroidered Towel, 19th century. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1956.686",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1956.686/1956.686_web.jpg",
+  "added": "2026-12-18",
+  "from": "27-15"
+ },
+ {
+  "src": "cma",
+  "id": "95514",
   "crop": [
    0,
    0,
-   625
+   499
   ],
-  "title": "Cover",
+  "title": "Coverlet",
   "artist": "Turkey",
-  "date": "1500s",
-  "credit": "Turkey. Cover, 1500s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1916.1284",
+  "date": "1800s",
+  "credit": "Turkey. Coverlet, 1800s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1916.1248",
   "converter": "sandify_hi",
-  "colours": 6,
-  "from": "27-7"
- },
- {
-  "src": "met",
-  "id": "787769",
-  "crop": [
-   0,
-   0,
-   450
-  ],
-  "title": "Shahsevan Small Bag",
-  "artist": "",
-  "date": "ca. 1870",
-  "credit": "Unknown. Shahsevan Small Bag, ca. 1870. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/787769",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "27-9"
- },
- {
-  "src": "aic",
-  "id": "65458",
-  "crop": [
-   79,
-   75,
-   637
-  ],
-  "title": "Fragment",
-  "artist": "",
-  "date": "about 1550",
-  "credit": "Unknown. Fragment, about 1550. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/65458",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "27-11"
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1916.1248/1916.1248_web.jpg",
+  "added": "2026-12-18",
+  "from": "27-16"
  },
  {
   "src": "cma",
@@ -102,42 +315,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "27-12"
- },
- {
-  "src": "aic",
-  "id": "30627",
-  "crop": [
-   0,
-   0,
-   843
-  ],
-  "title": "Carpet known as a \"Ryijy\" or \"Rya\"",
-  "artist": "",
-  "date": "1798",
-  "credit": "Unknown. Carpet known as a \"Ryijy\" or \"Rya\", 1798. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/30627",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "27-14"
- },
- {
-  "src": "aic",
-  "id": "65474",
-  "crop": [
-   93,
-   372,
-   662
-  ],
-  "title": "Cushion Cover",
-  "artist": "",
-  "date": "17th century",
-  "credit": "Unknown. Cushion Cover, 17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/65474",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "27-16"
+  "from": "27-17"
  },
  {
   "src": "met",
@@ -157,22 +335,42 @@
   "from": "27-18"
  },
  {
-  "src": "aic",
-  "id": "1995",
+  "src": "met",
+  "id": "451099",
   "crop": [
-   40,
-   82,
-   750
+   0,
+   128,
+   385
   ],
-  "title": "Fragment of Velvet",
+  "title": "Textile Fragment",
   "artist": "",
-  "date": "Mid-15th-early 16th century",
-  "credit": "Unknown. Fragment of Velvet, Mid-15th-early 16th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/1995",
+  "date": "16th century",
+  "credit": "Unknown. Textile Fragment, 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/451099",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/DP230056.jpg",
+  "added": "2026-12-18",
+  "from": "27-19"
+ },
+ {
+  "src": "met",
+  "id": "446873",
+  "title": "Rectangular Textile Fragment",
+  "artist": "",
+  "date": "second half 16th century",
+  "credit": "Unknown. Rectangular Textile Fragment, second half 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446873",
+  "crop": [
+   1155,
+   924,
+   693
+  ],
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "trimmed": true,
-  "from": "27-21"
+  "detail": true,
+  "from": "27-20"
  },
  {
   "src": "met",
@@ -191,82 +389,171 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
+  "from": "27-21"
+ },
+ {
+  "src": "met",
+  "id": "452566",
+  "crop": [
+   111,
+   111,
+   334
+  ],
+  "title": "Carpet",
+  "artist": "",
+  "date": "17th century",
+  "credit": "Unknown. Carpet, 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/452566",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-1974.149.14.JPG",
+  "from": "27-22"
+ },
+ {
+  "src": "cma",
+  "id": "95497",
+  "title": "Embroidered Square",
+  "artist": "Turkey",
+  "date": "1700s–1800s",
+  "credit": "Turkey. Embroidered Square, 1700s–1800s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1916.1232",
+  "crop": [
+   103,
+   874,
+   719
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "trimmed": true,
+  "from": "27-23"
+ },
+ {
+  "src": "met",
+  "id": "452562",
+  "crop": [
+   26,
+   130,
+   327
+  ],
+  "title": "Carpet",
+  "artist": "",
+  "date": "17th century",
+  "credit": "Unknown. Carpet, 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/452562",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
   "from": "27-24"
  },
  {
   "src": "met",
-  "id": "447572",
-  "title": "\"Bellini\" Carpet",
-  "artist": "",
-  "date": "16th–17th century",
-  "credit": "Unknown. \"Bellini\" Carpet, 16th–17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447572",
+  "id": "443025",
   "crop": [
-   924,
-   924,
-   693
+   0,
+   120,
+   362
   ],
-  "hires": true,
+  "title": "Cover or Hanging",
+  "artist": "",
+  "date": "early 19th century",
+  "credit": "Unknown. Cover or Hanging, early 19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/443025",
   "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-79.1.27.JPG",
   "from": "27-25"
  },
  {
-  "src": "cma",
-  "id": "95492",
-  "title": "Embroidered Cushion Cover",
-  "artist": "Turkey, 18th century",
-  "date": "18th century",
-  "credit": "Turkey, 18th century. Embroidered Cushion Cover, 18th century. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1916.1228",
+  "src": "met",
+  "id": "787769",
   "crop": [
-   552,
-   690,
-   416
+   0,
+   0,
+   450
   ],
-  "hires": true,
+  "title": "Shahsevan Small Bag",
+  "artist": "",
+  "date": "ca. 1870",
+  "credit": "Unknown. Shahsevan Small Bag, ca. 1870. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/787769",
   "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
+  "colours": 6,
   "from": "27-26"
  },
  {
-  "src": "cma",
-  "id": "167541",
-  "title": "Brocaded velvet cushion cover with crescents",
-  "artist": "Turkey, Istanbul or Bursa",
-  "date": "1525–75",
-  "credit": "Turkey, Istanbul or Bursa. Brocaded velvet cushion cover with crescents, 1525–75. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2009.282",
+  "src": "aic",
+  "id": "65471",
   "crop": [
-   710,
-   1278,
-   426
+   0,
+   0,
+   843
   ],
-  "hires": true,
+  "title": "Cushion Cover",
+  "artist": "",
+  "date": "1601‒50",
+  "credit": "Unknown. Cushion Cover, 1601‒50. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/65471",
   "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "27-29"
+  "colours": 4,
+  "url": "https://www.artic.edu/iiif/2/25039355-11ee-ca39-7d66-a4611d14c4a0/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "27-27"
+ },
+ {
+  "src": "aic",
+  "id": "65208",
+  "crop": [
+   196,
+   588,
+   590
+  ],
+  "title": "Cover",
+  "artist": "",
+  "date": "17th century",
+  "credit": "Unknown. Cover, 17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/65208",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/8d57c2f0-b14f-ce0d-9b75-743207f5605f/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "27-28"
  },
  {
   "src": "met",
-  "id": "451470",
-  "title": "Silk Kashan Carpet",
-  "artist": "",
-  "date": "16th century",
-  "credit": "Unknown. Silk Kashan Carpet, 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/451470",
+  "id": "452093",
   "crop": [
-   609,
-   1015,
-   611
+   53,
+   66,
+   244
   ],
-  "hires": true,
+  "title": "Textile Fragment",
+  "artist": "",
+  "date": "17th century",
+  "credit": "Unknown. Textile Fragment, 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/452093",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/DT223981.jpg",
+  "trimmed": true,
+  "from": "27-29"
+ },
+ {
+  "src": "cma",
+  "id": "95561",
+  "crop": [
+   0,
+   0,
+   625
+  ],
+  "title": "Cover",
+  "artist": "Turkey",
+  "date": "1500s",
+  "credit": "Turkey. Cover, 1500s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1916.1284",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
   "from": "27-30"
  },
  {
@@ -289,17 +576,35 @@
   "from": "27-31"
  },
  {
-  "src": "cma",
-  "id": "124971",
-  "title": "Lampas with floral medallions in ogival lattice",
-  "artist": "Turkey, Istanbul or Bursa",
-  "date": "1550–75",
-  "credit": "Turkey, Istanbul or Bursa. Lampas with floral medallions in ogival lattice, 1550–75. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1946.419",
+  "src": "aic",
+  "id": "65474",
   "crop": [
-   950,
-   1520,
-   572
+   93,
+   372,
+   662
+  ],
+  "title": "Cushion Cover",
+  "artist": "",
+  "date": "17th century",
+  "credit": "Unknown. Cushion Cover, 17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/65474",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "27-32"
+ },
+ {
+  "src": "cma",
+  "id": "167541",
+  "title": "Brocaded velvet cushion cover with crescents",
+  "artist": "Turkey, Istanbul or Bursa",
+  "date": "1525–75",
+  "credit": "Turkey, Istanbul or Bursa. Brocaded velvet cushion cover with crescents, 1525–75. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2009.282",
+  "crop": [
+   710,
+   1278,
+   426
   ],
   "hires": true,
   "converter": "sandify_hi",
@@ -308,62 +613,41 @@
   "from": "27-33"
  },
  {
-  "src": "cma",
-  "id": "95497",
-  "title": "Embroidered Square",
-  "artist": "Turkey",
-  "date": "1700s–1800s",
-  "credit": "Turkey. Embroidered Square, 1700s–1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1916.1232",
+  "src": "met",
+  "id": "451470",
+  "title": "Silk Kashan Carpet",
+  "artist": "",
+  "date": "16th century",
+  "credit": "Unknown. Silk Kashan Carpet, 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/451470",
   "crop": [
-   103,
-   874,
-   719
+   609,
+   1015,
+   611
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true,
   "from": "27-34"
  },
  {
-  "src": "cma",
-  "id": "111312",
-  "title": "Two-color Velvet with Gold in a Double Curved Lattice Pattern",
-  "artist": "Italy, possibly Florence, 15th century",
-  "date": "1450–1500",
-  "credit": "Italy, possibly Florence, 15th century. Two-color Velvet with Gold in a Double Curved Lattice Pattern, 1450–1500. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1929.82",
+  "src": "aic",
+  "id": "65458",
   "crop": [
-   174,
-   696,
-   524
+   79,
+   75,
+   637
   ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "27-36"
- },
- {
-  "src": "met",
-  "id": "446882",
-  "title": "Fragment of a White-Ground Velvet Carpet",
+  "title": "Fragment",
   "artist": "",
-  "date": "17th century",
-  "credit": "Unknown. Fragment of a White-Ground Velvet Carpet, 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/446882",
-  "crop": [
-   1172,
-   879,
-   881
-  ],
-  "hires": true,
+  "date": "about 1550",
+  "credit": "Unknown. Fragment, about 1550. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/65458",
   "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "27-38"
+  "colours": 6,
+  "trimmed": true,
+  "from": "27-35"
  },
  {
   "src": "met",
@@ -382,290 +666,6 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "27-40"
- },
- {
-  "src": "met",
-  "id": "446873",
-  "title": "Rectangular Textile Fragment",
-  "artist": "",
-  "date": "second half 16th century",
-  "credit": "Unknown. Rectangular Textile Fragment, second half 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/446873",
-  "crop": [
-   1155,
-   924,
-   693
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "27-43"
- },
- {
-  "src": "met",
-  "id": "452093",
-  "crop": [
-   53,
-   66,
-   244
-  ],
-  "title": "Textile Fragment",
-  "artist": "",
-  "date": "17th century",
-  "credit": "Unknown. Textile Fragment, 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/452093",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/DT223981.jpg",
-  "trimmed": true,
-  "from": "27-47"
- },
- {
-  "src": "met",
-  "id": "446221",
-  "title": "Fragment of a Cover",
-  "artist": "",
-  "date": "17th century",
-  "credit": "Unknown. Fragment of a Cover, 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/446221",
-  "crop": [
-   171,
-   156,
-   957
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "trimmed": true,
-  "from": "27-50"
- },
- {
-  "src": "met",
-  "id": "443025",
-  "crop": [
-   0,
-   120,
-   362
-  ],
-  "title": "Cover or Hanging",
-  "artist": "",
-  "date": "early 19th century",
-  "credit": "Unknown. Cover or Hanging, early 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/443025",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-79.1.27.JPG",
-  "from": "27-54"
- },
- {
-  "src": "met",
-  "id": "452566",
-  "crop": [
-   111,
-   111,
-   334
-  ],
-  "title": "Carpet",
-  "artist": "",
-  "date": "17th century",
-  "credit": "Unknown. Carpet, 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/452566",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-1974.149.14.JPG",
-  "from": "27-63"
- },
- {
-  "src": "aic",
-  "id": "1897",
-  "crop": [
-   436,
-   109,
-   329
-  ],
-  "title": "Fragment",
-  "artist": "",
-  "date": "1601/25",
-  "credit": "Unknown. Fragment, 1601/25. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/1897",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "url": "https://www.artic.edu/iiif/2/9fd78ddb-6260-a568-1b6a-7a651631314f/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/1897.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "aic",
-  "id": "80191",
-  "crop": [
-   0,
-   843,
-   843
-  ],
-  "title": "Panel",
-  "artist": "",
-  "date": "1550‒75",
-  "credit": "Unknown. Panel, 1550‒75. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/80191",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "url": "https://www.artic.edu/iiif/2/9df544d6-640d-c23c-86dd-6647107febed/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/80191.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "cma",
-  "id": "95514",
-  "crop": [
-   0,
-   0,
-   499
-  ],
-  "title": "Coverlet",
-  "artist": "Turkey",
-  "date": "1800s",
-  "credit": "Turkey. Coverlet, 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1916.1248",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://openaccess-cdn.clevelandart.org/1916.1248/1916.1248_web.jpg",
-  "img": "/root/museum-cache/cma/95514.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "aic",
-  "id": "65471",
-  "crop": [
-   0,
-   0,
-   843
-  ],
-  "title": "Cushion Cover",
-  "artist": "",
-  "date": "1601‒50",
-  "credit": "Unknown. Cushion Cover, 1601‒50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/65471",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://www.artic.edu/iiif/2/25039355-11ee-ca39-7d66-a4611d14c4a0/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/65471.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "cma",
-  "id": "95509",
-  "crop": [
-   0,
-   0,
-   680
-  ],
-  "title": "Embroidered Square",
-  "artist": "Turkey, 18th-19th century",
-  "date": "18th-19th century",
-  "credit": "Turkey, 18th-19th century. Embroidered Square, 18th-19th century. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1916.1243",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://openaccess-cdn.clevelandart.org/1916.1243/1916.1243_web.jpg",
-  "img": "/root/museum-cache/cma/95509.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "aic",
-  "id": "65473",
-  "crop": [
-   0,
-   0,
-   590
-  ],
-  "title": "Cushion Cover",
-  "artist": "",
-  "date": "1601‒50",
-  "credit": "Unknown. Cushion Cover, 1601‒50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/65473",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://www.artic.edu/iiif/2/d84506e1-1267-265e-fd45-9f5595f291b7/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/65473.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "451099",
-  "crop": [
-   0,
-   128,
-   385
-  ],
-  "title": "Textile Fragment",
-  "artist": "",
-  "date": "16th century",
-  "credit": "Unknown. Textile Fragment, 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/451099",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/DP230056.jpg",
-  "img": "/root/museum-cache/met/451099.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "aic",
-  "id": "80195",
-  "crop": [
-   0,
-   1190,
-   716
-  ],
-  "title": "Panel",
-  "artist": "",
-  "date": "1601‒25",
-  "credit": "Unknown. Panel, 1601‒25. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/80195",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://www.artic.edu/iiif/2/94498c1a-afe2-18b1-c15f-68d3f7f6b367/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/80195.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "cma",
-  "id": "134200",
-  "crop": [
-   130,
-   130,
-   391
-  ],
-  "title": "Embroidered Towel",
-  "artist": "Turkey ?, 19th century",
-  "date": "19th century",
-  "credit": "Turkey ?, 19th century. Embroidered Towel, 19th century. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1956.686",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1956.686/1956.686_web.jpg",
-  "img": "/root/museum-cache/cma/134200.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "aic",
-  "id": "65208",
-  "crop": [
-   196,
-   588,
-   590
-  ],
-  "title": "Cover",
-  "artist": "",
-  "date": "17th century",
-  "credit": "Unknown. Cover, 17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/65208",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/8d57c2f0-b14f-ce0d-9b75-743207f5605f/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/65208.jpg",
-  "added": "2026-12-18"
+  "from": "27-36"
  }
 ]

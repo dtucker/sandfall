@@ -1,19 +1,278 @@
 [
  {
-  "src": "met",
-  "id": "851520",
+  "src": "cma",
+  "id": "127079",
+  "title": "Polyanthus or Cluster Narcissus (Botanical: Narcissus tazetta)",
+  "artist": "Pancrace Bessa",
+  "date": "1836",
+  "credit": "Pancrace Bessa. Polyanthus or Cluster Narcissus (Botanical: Narcissus tazetta), 1836. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1949.411",
   "crop": [
-   32,
-   168,
-   341
+   386,
+   193,
+   580
   ],
-  "title": "Poison Ivy from the Plants series",
-  "artist": "Louis Prang & Co.",
-  "date": "1862–69",
-  "credit": "Louis Prang & Co.. Poison Ivy from the Plants series, 1862–69. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/851520",
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-1"
+ },
+ {
+  "src": "cma",
+  "id": "141708",
+  "title": "The Roses:  Rosa Gallica Purpurea Velutina Parva",
+  "artist": "Langlois, Pierre-Joseph Redouté, Henri Joseph Redouté",
+  "date": "1817–24",
+  "credit": "Langlois, Pierre-Joseph Redouté, Henri Joseph Redouté. The Roses:  Rosa Gallica Purpurea Velutina Parva, 1817–24. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1965.293",
+  "crop": [
+   444,
+   444,
+   666
+  ],
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
+  "detail": true,
+  "from": "17-2"
+ },
+ {
+  "src": "met",
+  "id": "400593",
+  "title": "Iris (Iris Germanica), from the Flowers series for Old Judge Cigarettes",
+  "artist": "Goodwin & Company",
+  "date": "1890",
+  "credit": "Goodwin & Company. Iris (Iris Germanica), from the Flowers series for Old Judge Cigarettes, 1890. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/400593",
+  "crop": [
+   164,
+   656,
+   493
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-3"
+ },
+ {
+  "src": "met",
+  "id": "400554",
+  "title": "Daisy (Chrysanthemum leucanthemum), from the Flowers series for Old Judge Cigarettes",
+  "artist": "Goodwin & Company",
+  "date": "1890",
+  "credit": "Goodwin & Company. Daisy (Chrysanthemum leucanthemum), from the Flowers series for Old Judge Cigarettes, 1890. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/400554",
+  "crop": [
+   163,
+   1793,
+   490
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-4"
+ },
+ {
+  "src": "met",
+  "id": "402476",
+  "title": "The Birds of America from Drawings Made in the United States",
+  "artist": "John James Audubon",
+  "date": "1842",
+  "credit": "John James Audubon. The Birds of America from Drawings Made in the United States, 1842. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/402476",
+  "crop": [
+   561,
+   1122,
+   561
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-5"
+ },
+ {
+  "src": "cma",
+  "id": "135597",
+  "title": "Cabbage Rose (Rosa Centifolia Simplex)",
+  "artist": "Pierre-Joseph Redouté",
+  "date": "1817–24",
+  "credit": "Pierre-Joseph Redouté. Cabbage Rose (Rosa Centifolia Simplex), 1817–24. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1959.14",
+  "crop": [
+   606,
+   606,
+   607
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-6"
+ },
+ {
+  "src": "cma",
+  "id": "132873",
+  "title": "Choix des plus belles fleurs...plus beaux fruits:  Grenade",
+  "artist": "Henri Joseph Redouté",
+  "date": "1827",
+  "credit": "Henri Joseph Redouté. Choix des plus belles fleurs...plus beaux fruits:  Grenade, 1827. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1955.331",
+  "crop": [
+   584,
+   876,
+   877
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-7"
+ },
+ {
+  "src": "cma",
+  "id": "127080",
+  "crop": [
+   136,
+   272,
+   410
+  ],
+  "title": "(Botanical: Maurándia semperflorens)",
+  "artist": "Pancrace Bessa",
+  "date": "1836",
+  "credit": "Pancrace Bessa. (Botanical: Maurándia semperflorens), 1836. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1949.412",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "17-8"
+ },
+ {
+  "src": "cma",
+  "id": "163991",
+  "title": "The Botanical Magazine or Flower Garden Displayed: Plate 892, Althaea Flexuosa. Seringapatam A Hollyhock . [Althea rosea] ",
+  "artist": "Francis Sansom, Thomas Curtis, Sydenham Edwards",
+  "date": "1805",
+  "credit": "Francis Sansom, Thomas Curtis, Sydenham Edwards. The Botanical Magazine or Flower Garden Displayed: Plate 892, Althaea Flexuosa. Seringapatam A Hollyhock . [Althea rosea] , 1805. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2005.333",
+  "crop": [
+   256,
+   512,
+   769
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-9"
+ },
+ {
+  "src": "met",
+  "id": "908466",
+  "crop": [
+   106,
+   212,
+   319
+  ],
+  "title": "A tulip, a butterfly of the species Arctia caja (garden tiger moth), and a beetle (possibly a longhorn)",
+  "artist": "Barbara Regina Dietzsch",
+  "date": "ca. 1750-60",
+  "credit": "Barbara Regina Dietzsch. A tulip, a butterfly of the species Arctia caja (garden tiger moth), and a beetle (possibly a longhorn), ca. 1750-60. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/908466",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "17-10"
+ },
+ {
+  "src": "cma",
+  "id": "122875",
+  "crop": [
+   92,
+   352,
+   369
+  ],
+  "title": "The Roses: China or Bengal Rose",
+  "artist": "Henri Joseph Redouté, Bessin, Pierre-Joseph Redouté",
+  "date": "1817–24",
+  "credit": "Henri Joseph Redouté, Bessin, Pierre-Joseph Redouté. The Roses: China or Bengal Rose, 1817–24. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1943.138",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "17-11"
+ },
+ {
+  "src": "met",
+  "id": "400579",
+  "title": "Violet (Viola Canina), from the Flowers series for Old Judge Cigarettes",
+  "artist": "Goodwin & Company",
+  "date": "1890",
+  "credit": "Goodwin & Company. Violet (Viola Canina), from the Flowers series for Old Judge Cigarettes, 1890. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/400579",
+  "crop": [
+   805,
+   1288,
+   484
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-12"
+ },
+ {
+  "src": "cma",
+  "id": "118187",
+  "crop": [
+   0,
+   0,
+   696
+  ],
+  "title": "The Dragon Arum, Black Calla or Solomon's Lily",
+  "artist": "Robert John Thornton, William Ward",
+  "date": "1799–1807",
+  "credit": "Robert John Thornton, William Ward. The Dragon Arum, Black Calla or Solomon's Lily, 1799–1807. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1939.291",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "17-13"
+ },
+ {
+  "src": "met",
+  "id": "918304",
+  "crop": [
+   122,
+   122,
+   366
+  ],
+  "title": "Whip-Poor-Will. Caprimulgus vociferus [current name: Eastern Whip-poor-will. Caprimulgus vociferus], from \"The Birds of America,\" plate 82 [later LXXXII]",
+  "artist": "John James Audubon",
+  "date": "1830",
+  "credit": "John James Audubon. Whip-Poor-Will. Caprimulgus vociferus [current name: Eastern Whip-poor-will. Caprimulgus vociferus], from \"The Birds of America,\" plate 82 [later LXXXII], 1830. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/918304",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "17-14"
+ },
+ {
+  "src": "aic",
+  "id": "21184",
+  "title": "Two Birds on Hibiscus Tree",
+  "artist": "Isoda Koryusai",
+  "date": "c. 1770",
+  "credit": "Isoda Koryusai. Two Birds on Hibiscus Tree, c. 1770. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/21184",
+  "crop": [
+   902,
+   35,
+   630
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
   "trimmed": true,
   "from": "17-15"
  },
@@ -33,182 +292,45 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
+  "from": "17-16"
+ },
+ {
+  "src": "cma",
+  "id": "141705",
+  "title": "Les Roses:  Rosa Lucida",
+  "artist": "Henri Joseph Redouté",
+  "date": "1817–1824",
+  "credit": "Henri Joseph Redouté. Les Roses:  Rosa Lucida, 1817–1824. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1965.290",
+  "crop": [
+   669,
+   446,
+   669
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
   "from": "17-17"
  },
  {
   "src": "met",
-  "id": "851519",
-  "crop": [
-   32,
-   44,
-   338
-  ],
-  "title": "Poison Hemlock from the Plants series",
-  "artist": "Louis Prang & Co.",
-  "date": "1862–69",
-  "credit": "Louis Prang & Co.. Poison Hemlock from the Plants series, 1862–69. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/851519",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "17-18"
- },
- {
-  "src": "cma",
-  "id": "118189",
-  "crop": [
-   35,
-   226,
-   602
-  ],
-  "title": "The Blue Passion-flower",
-  "artist": "Robert John Thornton",
-  "date": "1799–1807",
-  "credit": "Robert John Thornton. The Blue Passion-flower, 1799–1807. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1939.293",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "17-19"
- },
- {
-  "src": "cma",
-  "id": "122875",
-  "crop": [
-   92,
-   352,
-   369
-  ],
-  "title": "The Roses: China or Bengal Rose",
-  "artist": "Henri Joseph Redouté, Bessin, Pierre-Joseph Redouté",
-  "date": "1817–24",
-  "credit": "Henri Joseph Redouté, Bessin, Pierre-Joseph Redouté. The Roses: China or Bengal Rose, 1817–24. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1943.138",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "17-22"
- },
- {
-  "src": "cma",
-  "id": "127082",
-  "crop": [
-   71,
-   318,
-   353
-  ],
-  "title": "Plantae et Papiliones rariores:  Martynia",
-  "artist": "Georg Dionysius Ehret",
-  "date": "1748",
-  "credit": "Georg Dionysius Ehret. Plantae et Papiliones rariores:  Martynia, 1748. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1949.414",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "trimmed": true,
-  "from": "17-23"
- },
- {
-  "src": "cma",
-  "id": "127080",
-  "crop": [
-   136,
-   272,
-   410
-  ],
-  "title": "(Botanical: Maurándia semperflorens)",
-  "artist": "Pancrace Bessa",
-  "date": "1836",
-  "credit": "Pancrace Bessa. (Botanical: Maurándia semperflorens), 1836. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1949.412",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "17-24"
- },
- {
-  "src": "met",
-  "id": "908466",
-  "crop": [
-   106,
-   212,
-   319
-  ],
-  "title": "A tulip, a butterfly of the species Arctia caja (garden tiger moth), and a beetle (possibly a longhorn)",
-  "artist": "Barbara Regina Dietzsch",
-  "date": "ca. 1750-60",
-  "credit": "Barbara Regina Dietzsch. A tulip, a butterfly of the species Arctia caja (garden tiger moth), and a beetle (possibly a longhorn), ca. 1750-60. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/908466",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "17-25"
- },
- {
-  "src": "cma",
-  "id": "118187",
-  "crop": [
-   0,
-   0,
-   696
-  ],
-  "title": "The Dragon Arum, Black Calla or Solomon's Lily",
-  "artist": "Robert John Thornton, William Ward",
-  "date": "1799–1807",
-  "credit": "Robert John Thornton, William Ward. The Dragon Arum, Black Calla or Solomon's Lily, 1799–1807. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1939.291",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "17-27"
- },
- {
-  "src": "cma",
-  "id": "133036",
-  "crop": [
-   151,
-   151,
-   454
-  ],
-  "title": "A Collection of Flowers Drawn from Nature:  Large Double China Aster",
-  "artist": "John Edwards",
-  "date": "1798",
-  "credit": "John Edwards. A Collection of Flowers Drawn from Nature:  Large Double China Aster, 1798. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1955.460",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "17-28"
- },
- {
-  "src": "cma",
-  "id": "133045",
-  "crop": [
-   92,
-   195,
-   357
-  ],
-  "title": "Les Roses:  Rosa alpina pendulina",
-  "artist": "Henri Joseph Redouté",
-  "date": "1817–1824",
-  "credit": "Henri Joseph Redouté. Les Roses:  Rosa alpina pendulina, 1817–1824. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1955.469",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "17-32"
- },
- {
-  "src": "met",
-  "id": "918304",
-  "crop": [
-   122,
-   122,
-   366
-  ],
-  "title": "Whip-Poor-Will. Caprimulgus vociferus [current name: Eastern Whip-poor-will. Caprimulgus vociferus], from \"The Birds of America,\" plate 82 [later LXXXII]",
+  "id": "918294",
+  "title": "Cat Bird. Turdus felivox [current name: Gray Catbird. Dumetella carolinensis], from \"The Birds of America,\" plate  CXXVIII",
   "artist": "John James Audubon",
-  "date": "1830",
-  "credit": "John James Audubon. Whip-Poor-Will. Caprimulgus vociferus [current name: Eastern Whip-poor-will. Caprimulgus vociferus], from \"The Birds of America,\" plate 82 [later LXXXII], 1830. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/918304",
+  "date": "1827–38",
+  "credit": "John James Audubon. Cat Bird. Turdus felivox [current name: Gray Catbird. Dumetella carolinensis], from \"The Birds of America,\" plate  CXXVIII, 1827–38. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/918294",
+  "crop": [
+   784,
+   784,
+   590
+  ],
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "17-36"
+  "detail": true,
+  "from": "17-18"
  },
  {
   "src": "aic",
@@ -226,23 +348,360 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
+  "from": "17-19"
+ },
+ {
+  "src": "met",
+  "id": "851522",
+  "title": "Purple Foxglove from the Plants series",
+  "artist": "Louis Prang & Co.",
+  "date": "1862–69",
+  "credit": "Louis Prang & Co.. Purple Foxglove from the Plants series, 1862–69. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/851522",
+  "crop": [
+   543,
+   1267,
+   544
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-20"
+ },
+ {
+  "src": "cma",
+  "id": "135638",
+  "title": "Brier Bush Rose or Dog Rose (Rosa Leucantha)",
+  "artist": "Pierre-Joseph Redouté",
+  "date": "1817–24",
+  "credit": "Pierre-Joseph Redouté. Brier Bush Rose or Dog Rose (Rosa Leucantha), 1817–24. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1959.17",
+  "crop": [
+   474,
+   328,
+   502
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "trimmed": true,
+  "from": "17-21"
+ },
+ {
+  "src": "cma",
+  "id": "134670",
+  "title": "Plantae Selectae:  No. 5 - Anona",
+  "artist": "Georg Dionysius Ehret, Christopher Jacob Trew",
+  "date": "published 1750–73",
+  "credit": "Georg Dionysius Ehret, Christopher Jacob Trew. Plantae Selectae:  No. 5 - Anona, published 1750–73. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1957.191",
+  "crop": [
+   852,
+   1065,
+   640
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-22"
+ },
+ {
+  "src": "cma",
+  "id": "122879",
+  "title": "Moss Rose",
+  "artist": "Henri Joseph Redouté",
+  "date": "1817–1824",
+  "credit": "Henri Joseph Redouté. Moss Rose, 1817–1824. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1943.141",
+  "crop": [
+   448,
+   896,
+   672
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-23"
+ },
+ {
+  "src": "met",
+  "id": "385749",
+  "title": "Winged passionflower (Passiflora alata)",
+  "artist": "Sydenham Teak Edwards",
+  "date": "1799",
+  "credit": "Sydenham Teak Edwards. Winged passionflower (Passiflora alata), 1799. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/385749",
+  "crop": [
+   474,
+   948,
+   712
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-24"
+ },
+ {
+  "src": "cma",
+  "id": "133045",
+  "crop": [
+   92,
+   195,
+   357
+  ],
+  "title": "Les Roses:  Rosa alpina pendulina",
+  "artist": "Henri Joseph Redouté",
+  "date": "1817–1824",
+  "credit": "Henri Joseph Redouté. Les Roses:  Rosa alpina pendulina, 1817–1824. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1955.469",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "17-25"
+ },
+ {
+  "src": "met",
+  "id": "762055",
+  "title": "‘Empress Josephine’ or Frankfort Rose (Rosa turbinata), from \"Les Roses\" by Claude-Antoine Thory",
+  "artist": "Pierre Joseph Redouté",
+  "date": "1817–24",
+  "credit": "Pierre Joseph Redouté. ‘Empress Josephine’ or Frankfort Rose (Rosa turbinata), from \"Les Roses\" by Claude-Antoine Thory, 1817–24. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/762055",
+  "crop": [
+   675,
+   450,
+   677
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-26"
+ },
+ {
+  "src": "cma",
+  "id": "132620",
+  "crop": [
+   159,
+   26,
+   412
+  ],
+  "title": "The Botanical Magazine or Flower Garden Displayed:  Umbel-Flowering Bulb-Bearing Orange-Lily",
+  "artist": "Thomas Curtis",
+  "date": "1807",
+  "credit": "Thomas Curtis. The Botanical Magazine or Flower Garden Displayed:  Umbel-Flowering Bulb-Bearing Orange-Lily, 1807. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1955.144",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1955.144/1955.144_web.jpg",
+  "trimmed": true,
+  "from": "17-27"
+ },
+ {
+  "src": "met",
+  "id": "918306",
+  "crop": [
+   55,
+   144,
+   296
+  ],
+  "title": "Traill's Flycatcher. Muscicapa trailii [current name: Willow Flycatcher. Empidonax traillii], from \"The Birds of America,\" plate 45 [later XLV]",
+  "artist": "John James Audubon",
+  "date": "1828",
+  "credit": "John James Audubon. Traill's Flycatcher. Muscicapa trailii [current name: Willow Flycatcher. Empidonax traillii], from \"The Birds of America,\" plate 45 [later XLV], 1828. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/918306",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "17-28"
+ },
+ {
+  "src": "met",
+  "id": "400599",
+  "title": "Heliotrope (Heliotropium Peruvianum), from the Flowers series for Old Judge Cigarettes",
+  "artist": "Goodwin & Company",
+  "date": "1890",
+  "credit": "Goodwin & Company. Heliotrope (Heliotropium Peruvianum), from the Flowers series for Old Judge Cigarettes, 1890. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/400599",
+  "crop": [
+   656,
+   1804,
+   493
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-29"
+ },
+ {
+  "src": "cma",
+  "id": "135672",
+  "title": "Agatha Rose (Rosa Gallica Agatha)",
+  "artist": "Henri Joseph Redouté",
+  "date": "1817–1824",
+  "credit": "Henri Joseph Redouté. Agatha Rose (Rosa Gallica Agatha), 1817–1824. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1959.20",
+  "crop": [
+   615,
+   615,
+   616
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-30"
+ },
+ {
+  "src": "cma",
+  "id": "156160",
+  "title": "Birds and Flowers",
+  "artist": "Korea, Joseon dynasty (1392–1910)",
+  "date": "late 1800s",
+  "credit": "Korea, Joseon dynasty (1392–1910). Birds and Flowers, late 1800s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1991.80",
+  "crop": [
+   276,
+   276,
+   414
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "17-31"
+ },
+ {
+  "src": "cma",
+  "id": "132622",
+  "crop": [
+   151,
+   151,
+   455
+  ],
+  "title": "The Botanical Magazine or Flower Garden Displayed:  The Mountain Lake Lily",
+  "artist": "S. Curtis",
+  "date": "1827",
+  "credit": "S. Curtis. The Botanical Magazine or Flower Garden Displayed:  The Mountain Lake Lily, 1827. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1955.146",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1955.146/1955.146_web.jpg",
+  "from": "17-32"
+ },
+ {
+  "src": "met",
+  "id": "400542",
+  "title": "Golden Rod (Solidago Canadensis), from the Flowers series for Old Judge Cigarettes",
+  "artist": "Goodwin & Company",
+  "date": "1890",
+  "credit": "Goodwin & Company. Golden Rod (Solidago Canadensis), from the Flowers series for Old Judge Cigarettes, 1890. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/400542",
+  "crop": [
+   322,
+   322,
+   485
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-33"
+ },
+ {
+  "src": "met",
+  "id": "395106",
+  "title": "The Blue Egyptian Water Lily, from \"The Temple of Flora, or Garden of Nature\"",
+  "artist": "Joseph Constantine Stadler",
+  "date": "September 11, 1804",
+  "credit": "Joseph Constantine Stadler. The Blue Egyptian Water Lily, from \"The Temple of Flora, or Garden of Nature\", September 11, 1804. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/395106",
+  "crop": [
+   936,
+   702,
+   704
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-34"
+ },
+ {
+  "src": "cma",
+  "id": "141711",
+  "title": "Les Roses:  Rosa Villosa Terebenthina",
+  "artist": "Henri Joseph Redouté",
+  "date": "1817–1824",
+  "credit": "Henri Joseph Redouté. Les Roses:  Rosa Villosa Terebenthina, 1817–1824. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1965.296",
+  "crop": [
+   678,
+   904,
+   680
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "17-35"
+ },
+ {
+  "src": "cma",
+  "id": "133036",
+  "crop": [
+   151,
+   151,
+   454
+  ],
+  "title": "A Collection of Flowers Drawn from Nature:  Large Double China Aster",
+  "artist": "John Edwards",
+  "date": "1798",
+  "credit": "John Edwards. A Collection of Flowers Drawn from Nature:  Large Double China Aster, 1798. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1955.460",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "17-36"
+ },
+ {
+  "src": "cma",
+  "id": "127082",
+  "crop": [
+   71,
+   318,
+   353
+  ],
+  "title": "Plantae et Papiliones rariores:  Martynia",
+  "artist": "Georg Dionysius Ehret",
+  "date": "1748",
+  "credit": "Georg Dionysius Ehret. Plantae et Papiliones rariores:  Martynia, 1748. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1949.414",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "trimmed": true,
   "from": "17-37"
  },
  {
   "src": "aic",
-  "id": "46477",
+  "id": "69533",
   "crop": [
-   0,
-   1372,
+   196,
+   196,
    590
   ],
-  "title": "Crested Myna Birds and Chrysanthemums",
-  "artist": "Xugu",
-  "date": "Qing dynasty (1644–1911), c. 1892",
-  "credit": "Xugu. Crested Myna Birds and Chrysanthemums, Qing dynasty (1644–1911), c. 1892. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/46477",
+  "title": "Bird's Nest and Ferns",
+  "artist": "Fidelia Bridges",
+  "date": "1863",
+  "credit": "Fidelia Bridges. Bird's Nest and Ferns, 1863. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/69533",
   "converter": "sandify_hi",
-  "colours": 4,
+  "colours": 6,
   "from": "17-38"
  },
  {
@@ -263,134 +722,40 @@
   "from": "17-39"
  },
  {
-  "src": "aic",
-  "id": "69533",
+  "src": "cma",
+  "id": "118189",
   "crop": [
-   196,
-   196,
-   590
+   35,
+   226,
+   602
   ],
-  "title": "Bird's Nest and Ferns",
-  "artist": "Fidelia Bridges",
-  "date": "1863",
-  "credit": "Fidelia Bridges. Bird's Nest and Ferns, 1863. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/69533",
+  "title": "The Blue Passion-flower",
+  "artist": "Robert John Thornton",
+  "date": "1799–1807",
+  "credit": "Robert John Thornton. The Blue Passion-flower, 1799–1807. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1939.293",
   "converter": "sandify_hi",
   "colours": 6,
+  "trimmed": true,
   "from": "17-40"
  },
  {
   "src": "met",
-  "id": "918306",
+  "id": "851520",
   "crop": [
-   55,
-   144,
-   296
+   32,
+   168,
+   341
   ],
-  "title": "Traill's Flycatcher. Muscicapa trailii [current name: Willow Flycatcher. Empidonax traillii], from \"The Birds of America,\" plate 45 [later XLV]",
-  "artist": "John James Audubon",
-  "date": "1828",
-  "credit": "John James Audubon. Traill's Flycatcher. Muscicapa trailii [current name: Willow Flycatcher. Empidonax traillii], from \"The Birds of America,\" plate 45 [later XLV], 1828. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/918306",
+  "title": "Poison Ivy from the Plants series",
+  "artist": "Louis Prang & Co.",
+  "date": "1862–69",
+  "credit": "Louis Prang & Co.. Poison Ivy from the Plants series, 1862–69. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/851520",
   "converter": "sandify_hi",
   "colours": 5,
   "trimmed": true,
-  "from": "17-42"
- },
- {
-  "src": "cma",
-  "id": "127079",
-  "title": "Polyanthus or Cluster Narcissus (Botanical: Narcissus tazetta)",
-  "artist": "Pancrace Bessa",
-  "date": "1836",
-  "credit": "Pancrace Bessa. Polyanthus or Cluster Narcissus (Botanical: Narcissus tazetta), 1836. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1949.411",
-  "crop": [
-   386,
-   193,
-   580
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-43"
- },
- {
-  "src": "met",
-  "id": "400593",
-  "title": "Iris (Iris Germanica), from the Flowers series for Old Judge Cigarettes",
-  "artist": "Goodwin & Company",
-  "date": "1890",
-  "credit": "Goodwin & Company. Iris (Iris Germanica), from the Flowers series for Old Judge Cigarettes, 1890. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/400593",
-  "crop": [
-   164,
-   656,
-   493
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-44"
- },
- {
-  "src": "cma",
-  "id": "163991",
-  "title": "The Botanical Magazine or Flower Garden Displayed: Plate 892, Althaea Flexuosa. Seringapatam A Hollyhock . [Althea rosea] ",
-  "artist": "Francis Sansom, Thomas Curtis, Sydenham Edwards",
-  "date": "1805",
-  "credit": "Francis Sansom, Thomas Curtis, Sydenham Edwards. The Botanical Magazine or Flower Garden Displayed: Plate 892, Althaea Flexuosa. Seringapatam A Hollyhock . [Althea rosea] , 1805. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2005.333",
-  "crop": [
-   256,
-   512,
-   769
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-45"
- },
- {
-  "src": "met",
-  "id": "400554",
-  "title": "Daisy (Chrysanthemum leucanthemum), from the Flowers series for Old Judge Cigarettes",
-  "artist": "Goodwin & Company",
-  "date": "1890",
-  "credit": "Goodwin & Company. Daisy (Chrysanthemum leucanthemum), from the Flowers series for Old Judge Cigarettes, 1890. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/400554",
-  "crop": [
-   163,
-   1793,
-   490
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-46"
- },
- {
-  "src": "met",
-  "id": "400542",
-  "title": "Golden Rod (Solidago Canadensis), from the Flowers series for Old Judge Cigarettes",
-  "artist": "Goodwin & Company",
-  "date": "1890",
-  "credit": "Goodwin & Company. Golden Rod (Solidago Canadensis), from the Flowers series for Old Judge Cigarettes, 1890. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/400542",
-  "crop": [
-   322,
-   322,
-   485
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-47"
+  "from": "17-41"
  },
  {
   "src": "cma",
@@ -409,141 +774,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "17-48"
- },
- {
-  "src": "cma",
-  "id": "135597",
-  "title": "Cabbage Rose (Rosa Centifolia Simplex)",
-  "artist": "Pierre-Joseph Redouté",
-  "date": "1817–24",
-  "credit": "Pierre-Joseph Redouté. Cabbage Rose (Rosa Centifolia Simplex), 1817–24. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1959.14",
-  "crop": [
-   606,
-   606,
-   607
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-49"
- },
- {
-  "src": "met",
-  "id": "400579",
-  "title": "Violet (Viola Canina), from the Flowers series for Old Judge Cigarettes",
-  "artist": "Goodwin & Company",
-  "date": "1890",
-  "credit": "Goodwin & Company. Violet (Viola Canina), from the Flowers series for Old Judge Cigarettes, 1890. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/400579",
-  "crop": [
-   805,
-   1288,
-   484
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-50"
- },
- {
-  "src": "met",
-  "id": "402476",
-  "title": "The Birds of America from Drawings Made in the United States",
-  "artist": "John James Audubon",
-  "date": "1842",
-  "credit": "John James Audubon. The Birds of America from Drawings Made in the United States, 1842. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/402476",
-  "crop": [
-   561,
-   1122,
-   561
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-51"
- },
- {
-  "src": "met",
-  "id": "385749",
-  "title": "Winged passionflower (Passiflora alata)",
-  "artist": "Sydenham Teak Edwards",
-  "date": "1799",
-  "credit": "Sydenham Teak Edwards. Winged passionflower (Passiflora alata), 1799. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/385749",
-  "crop": [
-   474,
-   948,
-   712
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-52"
- },
- {
-  "src": "met",
-  "id": "400599",
-  "title": "Heliotrope (Heliotropium Peruvianum), from the Flowers series for Old Judge Cigarettes",
-  "artist": "Goodwin & Company",
-  "date": "1890",
-  "credit": "Goodwin & Company. Heliotrope (Heliotropium Peruvianum), from the Flowers series for Old Judge Cigarettes, 1890. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/400599",
-  "crop": [
-   656,
-   1804,
-   493
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-53"
- },
- {
-  "src": "aic",
-  "id": "21184",
-  "title": "Two Birds on Hibiscus Tree",
-  "artist": "Isoda Koryusai",
-  "date": "c. 1770",
-  "credit": "Isoda Koryusai. Two Birds on Hibiscus Tree, c. 1770. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/21184",
-  "crop": [
-   902,
-   35,
-   630
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true,
-  "from": "17-54"
- },
- {
-  "src": "cma",
-  "id": "141705",
-  "title": "Les Roses:  Rosa Lucida",
-  "artist": "Henri Joseph Redouté",
-  "date": "1817–1824",
-  "credit": "Henri Joseph Redouté. Les Roses:  Rosa Lucida, 1817–1824. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1965.290",
-  "crop": [
-   669,
-   446,
-   669
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-55"
+  "from": "17-42"
  },
  {
   "src": "cma",
@@ -562,254 +793,42 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "17-56"
+  "from": "17-43"
  },
  {
-  "src": "met",
-  "id": "851522",
-  "title": "Purple Foxglove from the Plants series",
-  "artist": "Louis Prang & Co.",
-  "date": "1862–69",
-  "credit": "Louis Prang & Co.. Purple Foxglove from the Plants series, 1862–69. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/851522",
+  "src": "aic",
+  "id": "46477",
   "crop": [
-   543,
-   1267,
-   544
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-57"
- },
- {
-  "src": "met",
-  "id": "762055",
-  "title": "‘Empress Josephine’ or Frankfort Rose (Rosa turbinata), from \"Les Roses\" by Claude-Antoine Thory",
-  "artist": "Pierre Joseph Redouté",
-  "date": "1817–24",
-  "credit": "Pierre Joseph Redouté. ‘Empress Josephine’ or Frankfort Rose (Rosa turbinata), from \"Les Roses\" by Claude-Antoine Thory, 1817–24. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/762055",
-  "crop": [
-   675,
-   450,
-   677
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-58"
- },
- {
-  "src": "met",
-  "id": "395106",
-  "title": "The Blue Egyptian Water Lily, from \"The Temple of Flora, or Garden of Nature\"",
-  "artist": "Joseph Constantine Stadler",
-  "date": "September 11, 1804",
-  "credit": "Joseph Constantine Stadler. The Blue Egyptian Water Lily, from \"The Temple of Flora, or Garden of Nature\", September 11, 1804. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/395106",
-  "crop": [
-   936,
-   702,
-   704
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-59"
- },
- {
-  "src": "cma",
-  "id": "135672",
-  "title": "Agatha Rose (Rosa Gallica Agatha)",
-  "artist": "Henri Joseph Redouté",
-  "date": "1817–1824",
-  "credit": "Henri Joseph Redouté. Agatha Rose (Rosa Gallica Agatha), 1817–1824. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1959.20",
-  "crop": [
-   615,
-   615,
-   616
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-60"
- },
- {
-  "src": "cma",
-  "id": "132873",
-  "title": "Choix des plus belles fleurs...plus beaux fruits:  Grenade",
-  "artist": "Henri Joseph Redouté",
-  "date": "1827",
-  "credit": "Henri Joseph Redouté. Choix des plus belles fleurs...plus beaux fruits:  Grenade, 1827. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1955.331",
-  "crop": [
-   584,
-   876,
-   877
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-61"
- },
- {
-  "src": "met",
-  "id": "918294",
-  "title": "Cat Bird. Turdus felivox [current name: Gray Catbird. Dumetella carolinensis], from \"The Birds of America,\" plate  CXXVIII",
-  "artist": "John James Audubon",
-  "date": "1827–38",
-  "credit": "John James Audubon. Cat Bird. Turdus felivox [current name: Gray Catbird. Dumetella carolinensis], from \"The Birds of America,\" plate  CXXVIII, 1827–38. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/918294",
-  "crop": [
-   784,
-   784,
+   0,
+   1372,
    590
   ],
-  "hires": true,
+  "title": "Crested Myna Birds and Chrysanthemums",
+  "artist": "Xugu",
+  "date": "Qing dynasty (1644–1911), c. 1892",
+  "credit": "Xugu. Crested Myna Birds and Chrysanthemums, Qing dynasty (1644–1911), c. 1892. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/46477",
   "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-62"
+  "colours": 4,
+  "from": "17-44"
  },
  {
-  "src": "cma",
-  "id": "122879",
-  "title": "Moss Rose",
-  "artist": "Henri Joseph Redouté",
-  "date": "1817–1824",
-  "credit": "Henri Joseph Redouté. Moss Rose, 1817–1824. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1943.141",
+  "src": "met",
+  "id": "851519",
   "crop": [
-   448,
-   896,
-   672
+   32,
+   44,
+   338
   ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-63"
- },
- {
-  "src": "cma",
-  "id": "141708",
-  "title": "The Roses:  Rosa Gallica Purpurea Velutina Parva",
-  "artist": "Langlois, Pierre-Joseph Redouté, Henri Joseph Redouté",
-  "date": "1817–24",
-  "credit": "Langlois, Pierre-Joseph Redouté, Henri Joseph Redouté. The Roses:  Rosa Gallica Purpurea Velutina Parva, 1817–24. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1965.293",
-  "crop": [
-   444,
-   444,
-   666
-  ],
-  "hires": true,
+  "title": "Poison Hemlock from the Plants series",
+  "artist": "Louis Prang & Co.",
+  "date": "1862–69",
+  "credit": "Louis Prang & Co.. Poison Hemlock from the Plants series, 1862–69. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/851519",
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true,
-  "from": "17-64"
- },
- {
-  "src": "cma",
-  "id": "141711",
-  "title": "Les Roses:  Rosa Villosa Terebenthina",
-  "artist": "Henri Joseph Redouté",
-  "date": "1817–1824",
-  "credit": "Henri Joseph Redouté. Les Roses:  Rosa Villosa Terebenthina, 1817–1824. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1965.296",
-  "crop": [
-   678,
-   904,
-   680
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-65"
- },
- {
-  "src": "cma",
-  "id": "134670",
-  "title": "Plantae Selectae:  No. 5 - Anona",
-  "artist": "Georg Dionysius Ehret, Christopher Jacob Trew",
-  "date": "published 1750–73",
-  "credit": "Georg Dionysius Ehret, Christopher Jacob Trew. Plantae Selectae:  No. 5 - Anona, published 1750–73. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1957.191",
-  "crop": [
-   852,
-   1065,
-   640
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "17-66"
- },
- {
-  "src": "cma",
-  "id": "135638",
-  "title": "Brier Bush Rose or Dog Rose (Rosa Leucantha)",
-  "artist": "Pierre-Joseph Redouté",
-  "date": "1817–24",
-  "credit": "Pierre-Joseph Redouté. Brier Bush Rose or Dog Rose (Rosa Leucantha), 1817–24. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1959.17",
-  "crop": [
-   474,
-   328,
-   502
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
   "trimmed": true,
-  "from": "17-67"
- },
- {
-  "src": "cma",
-  "id": "132620",
-  "crop": [
-   159,
-   26,
-   412
-  ],
-  "title": "The Botanical Magazine or Flower Garden Displayed:  Umbel-Flowering Bulb-Bearing Orange-Lily",
-  "artist": "Thomas Curtis",
-  "date": "1807",
-  "credit": "Thomas Curtis. The Botanical Magazine or Flower Garden Displayed:  Umbel-Flowering Bulb-Bearing Orange-Lily, 1807. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1955.144",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1955.144/1955.144_web.jpg",
-  "trimmed": true,
-  "from": "17-68"
- },
- {
-  "src": "cma",
-  "id": "132622",
-  "crop": [
-   151,
-   151,
-   455
-  ],
-  "title": "The Botanical Magazine or Flower Garden Displayed:  The Mountain Lake Lily",
-  "artist": "S. Curtis",
-  "date": "1827",
-  "credit": "S. Curtis. The Botanical Magazine or Flower Garden Displayed:  The Mountain Lake Lily, 1827. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1955.146",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1955.146/1955.146_web.jpg",
-  "from": "17-69"
+  "from": "17-45"
  },
  {
   "src": "cma",
@@ -827,25 +846,6 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://openaccess-cdn.clevelandart.org/1955.147/1955.147_web.jpg",
-  "from": "17-70"
- },
- {
-  "src": "cma",
-  "id": "156160",
-  "title": "Birds and Flowers",
-  "artist": "Korea, Joseon dynasty (1392–1910)",
-  "date": "late 1800s",
-  "credit": "Korea, Joseon dynasty (1392–1910). Birds and Flowers, late 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1991.80",
-  "crop": [
-   276,
-   276,
-   414
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "17-71"
+  "from": "17-46"
  }
 ]

@@ -1,35 +1,125 @@
 [
  {
   "src": "cma",
-  "id": "161884",
+  "id": "314122",
+  "title": "Taking of the toll, Dana-Lila",
+  "artist": "Northern India, Pahari kingdoms",
+  "date": "c. 1760",
+  "credit": "Northern India, Pahari kingdoms. Taking of the toll, Dana-Lila, c. 1760. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.86",
   "crop": [
-   36,
-   18,
-   456
+   0,
+   0,
+   1233
   ],
-  "title": "Worship of Dvaraka Nathji at Kankroli",
-  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Kota",
-  "date": "c. 1880",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Kota. Worship of Dvaraka Nathji at Kankroli, c. 1880. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2001.161",
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true,
+  "detail": true,
+  "from": "23-1"
+ },
+ {
+  "src": "cma",
+  "id": "169253",
+  "title": "The Marriage of Rukmini [Mangal]",
+  "artist": "India, Pahari Hills, Garhwal school, 18th century",
+  "date": "1775",
+  "credit": "India, Pahari Hills, Garhwal school, 18th century. The Marriage of Rukmini [Mangal], 1775. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.138",
+  "crop": [
+   0,
+   884,
+   663
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "23-2"
+ },
+ {
+  "src": "cma",
+  "id": "314247",
+  "title": "Descent of the Ganges",
+  "artist": "Northern India, Pahari kingdoms",
+  "date": "c. 1700–1710",
+  "credit": "Northern India, Pahari kingdoms. Descent of the Ganges, c. 1700–1710. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.111",
+  "crop": [
+   1248,
+   208,
+   626
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "23-3"
+ },
+ {
+  "src": "cma",
+  "id": "314242",
+  "crop": [
+   0,
+   450,
+   450
+  ],
+  "title": "Heroine with attendant and a pair of deer",
+  "artist": "Northern India, Pahari kingdoms",
+  "date": "c. 1710–20",
+  "credit": "Northern India, Pahari kingdoms. Heroine with attendant and a pair of deer, c. 1710–20. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.108",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-4"
+ },
+ {
+  "src": "met",
+  "id": "37876",
+  "crop": [
+   0,
+   0,
+   489
+  ],
+  "title": "Portrait of Thakur Utham Ram",
+  "artist": "India (Rajasthan, Jhilai)",
+  "date": "ca. 1760",
+  "credit": "India (Rajasthan, Jhilai). Portrait of Thakur Utham Ram, ca. 1760. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/37876",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-5"
+ },
+ {
+  "src": "cma",
+  "id": "314478",
+  "crop": [
+   0,
+   0,
+   603
+  ],
+  "title": "Portrait of Gadadhar Prasad",
+  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Alwar",
+  "date": "1881",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Alwar. Portrait of Gadadhar Prasad, 1881. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.173",
+  "converter": "sandify_hi",
+  "colours": 6,
   "from": "23-6"
  },
  {
   "src": "cma",
-  "id": "314246",
+  "id": "167578",
   "crop": [
    0,
    0,
-   839
+   479
   ],
-  "title": "A couple seated against two pillows engaged in sex, from an erotic series",
+  "title": "King Bali gives a gift of land to Vamana",
   "artist": "Northern India, Pahari kingdoms",
-  "date": "c. 1700–1710",
-  "credit": "Northern India, Pahari kingdoms. A couple seated against two pillows engaged in sex, from an erotic series, c. 1700–1710. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.110",
+  "date": "1700s",
+  "credit": "Northern India, Pahari kingdoms. King Bali gives a gift of land to Vamana, 1700s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2009.315",
   "converter": "sandify_hi",
   "colours": 6,
   "from": "23-7"
@@ -53,6 +143,127 @@
  },
  {
   "src": "cma",
+  "id": "314366",
+  "crop": [
+   0,
+   0,
+   644
+  ],
+  "title": "The Morning Toilette",
+  "artist": "Northern India, Pahari kingdoms",
+  "date": "1810–25",
+  "credit": "Northern India, Pahari kingdoms. The Morning Toilette, 1810–25. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.115",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-9"
+ },
+ {
+  "src": "cma",
+  "id": "438621",
+  "crop": [
+   0,
+   0,
+   590
+  ],
+  "title": "Prince Shreyamsa dreams of the coming of Rishabha, from a Panchakalyanaka (Five Auspicious Events)",
+  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Amber",
+  "date": "1670–80",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Amber. Prince Shreyamsa dreams of the coming of Rishabha, from a Panchakalyanaka (Five Auspicious Events), 1670–80. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2021.12",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-10"
+ },
+ {
+  "src": "cma",
+  "id": "137401",
+  "crop": [
+   134,
+   0,
+   402
+  ],
+  "title": "The daughter-in-law of the king of Banaras, charmed by the music of a vagabond, comes down to meet him, from a Tuti-nama (Tales of a Parrot): Sixteenth Night",
+  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
+  "date": "c. 1560",
+  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The daughter-in-law of the king of Banaras, charmed by the music of a vagabond, comes down to meet him, from a Tuti-nama (Tales of a Parrot): Sixteenth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.119.b",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-11"
+ },
+ {
+  "src": "cma",
+  "id": "136476",
+  "title": "A Young, Angry Heroine, Folio 28 from a Rasamanjari",
+  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar",
+  "date": "c. 1615–20",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar. A Young, Angry Heroine, Folio 28 from a Rasamanjari, c. 1615–20. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1960.52",
+  "crop": [
+   460,
+   1380,
+   692
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "23-12"
+ },
+ {
+  "src": "met",
+  "id": "38012",
+  "crop": [
+   0,
+   0,
+   525
+  ],
+  "title": "Melancholy Courtesan",
+  "artist": "India (Rajasthan, Bundi, or Kota [?])",
+  "date": "ca. 1750",
+  "credit": "India (Rajasthan, Bundi, or Kota [?]). Melancholy Courtesan, ca. 1750. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/38012",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-13"
+ },
+ {
+  "src": "cma",
+  "id": "137509",
+  "crop": [
+   136,
+   408,
+   409
+  ],
+  "title": "The disguised Arab, substituting for Habbaza, is whipped by her husband for refusing a bowl of milk, from a Tuti-nama (Tales of a Parrot): Twenty-fourth Night",
+  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
+  "date": "c. 1560",
+  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The disguised Arab, substituting for Habbaza, is whipped by her husband for refusing a bowl of milk, from a Tuti-nama (Tales of a Parrot): Twenty-fourth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.169.b",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-14"
+ },
+ {
+  "src": "cma",
+  "id": "314219",
+  "crop": [
+   447,
+   0,
+   448
+  ],
+  "title": "Madhava plays his vina before five women drawing water from a well, folio 3 from a Madhavanala-Kamakandala",
+  "artist": "Northern India, Pahari kingdoms",
+  "date": "c. 1720",
+  "credit": "Northern India, Pahari kingdoms. Madhava plays his vina before five women drawing water from a well, folio 3 from a Madhavanala-Kamakandala, c. 1720. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.93",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-15"
+ },
+ {
+  "src": "cma",
   "id": "314222",
   "crop": [
    354,
@@ -66,129 +277,148 @@
   "page": "https://clevelandart.org/art/2018.95",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "23-9"
+  "from": "23-16"
+ },
+ {
+  "src": "cma",
+  "id": "314488",
+  "crop": [
+   0,
+   0,
+   806
+  ],
+  "title": "Noblewoman at a Jharokha Window Holding a Rose, from a Portraits of Women series",
+  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Sawar",
+  "date": "c. 1730",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Sawar. Noblewoman at a Jharokha Window Holding a Rose, from a Portraits of Women series, c. 1730. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.182",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-17"
+ },
+ {
+  "src": "cma",
+  "id": "137922",
+  "title": "A woman asks her lover to leave her house, brandishing his sword and feigning rage in order to deceive her husband who has just arrived, from a Tuti-nama (Tales of a Parrot): Eighth Night",
+  "artist": "Gujarati",
+  "date": "c. 1560",
+  "credit": "Gujarati. A woman asks her lover to leave her house, brandishing his sword and feigning rage in order to deceive her husband who has just arrived, from a Tuti-nama (Tales of a Parrot): Eighth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.58.a",
+  "crop": [
+   900,
+   900,
+   542
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "23-18"
+ },
+ {
+  "src": "cma",
+  "id": "137980",
+  "crop": [
+   0,
+   408,
+   410
+  ],
+  "title": "The monk returns the magic parrot to its rightful owner, the merchant, from a Tuti-nama (Tales of a Parrot): Tenth Night",
+  "artist": "Lalu",
+  "date": "c. 1560",
+  "credit": "Lalu. The monk returns the magic parrot to its rightful owner, the merchant, from a Tuti-nama (Tales of a Parrot): Tenth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.84.a",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-19"
  },
  {
   "src": "met",
-  "id": "37926",
+  "id": "37937",
+  "title": "Three Polo Players",
+  "artist": "India (Rajasthan, Bikaner)",
+  "date": "early 17th century (?)",
+  "credit": "India (Rajasthan, Bikaner). Three Polo Players, early 17th century (?). The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/37937",
   "crop": [
-   28,
-   24,
-   329
+   486,
+   324,
+   486
   ],
-  "title": "Priests before Shri Nathji",
-  "artist": "India (Rajasthan, Kota)",
-  "date": "ca. 1820",
-  "credit": "India (Rajasthan, Kota). Priests before Shri Nathji, ca. 1820. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/37926",
+  "hires": true,
   "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "23-10"
+  "colours": 6,
+  "detail": true,
+  "from": "23-20"
  },
  {
   "src": "cma",
-  "id": "314217",
-  "crop": [
-   358,
-   20,
-   499
-  ],
-  "title": "A group of women in ecstasy before Madhava, folio 4 from a Madhavanala-Kamakandala",
-  "artist": "Northern India, Pahari kingdoms",
-  "date": "c. 1720",
-  "credit": "Northern India, Pahari kingdoms. A group of women in ecstasy before Madhava, folio 4 from a Madhavanala-Kamakandala, c. 1720. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.91",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "23-11"
- },
- {
-  "src": "met",
-  "id": "37876",
-  "crop": [
-   0,
-   0,
-   489
-  ],
-  "title": "Portrait of Thakur Utham Ram",
-  "artist": "India (Rajasthan, Jhilai)",
-  "date": "ca. 1760",
-  "credit": "India (Rajasthan, Jhilai). Portrait of Thakur Utham Ram, ca. 1760. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/37876",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-12"
- },
- {
-  "src": "cma",
-  "id": "314242",
-  "crop": [
-   0,
-   450,
-   450
-  ],
-  "title": "Heroine with attendant and a pair of deer",
-  "artist": "Northern India, Pahari kingdoms",
-  "date": "c. 1710–20",
-  "credit": "Northern India, Pahari kingdoms. Heroine with attendant and a pair of deer, c. 1710–20. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.108",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-13"
- },
- {
-  "src": "cma",
-  "id": "167578",
-  "crop": [
-   0,
-   0,
-   479
-  ],
-  "title": "King Bali gives a gift of land to Vamana",
-  "artist": "Northern India, Pahari kingdoms",
-  "date": "1700s",
-  "credit": "Northern India, Pahari kingdoms. King Bali gives a gift of land to Vamana, 1700s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2009.315",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-14"
- },
- {
-  "src": "cma",
-  "id": "137513",
+  "id": "137966",
   "crop": [
    136,
-   408,
-   409
+   136,
+   408
   ],
-  "title": "Habbaza’s sister, who is sent to console her, discovers the disguised Arab in her place, from a Tuti-nama (Tales of a Parrot): Twenty-fourth Night",
-  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
+  "title": "The old man eats of the fruit of the Tree of Life, but drops dead, from a Tuti-nama (Tales of a Parrot): Ninth Night",
+  "artist": "Lalu",
   "date": "c. 1560",
-  "credit": "Mughal India, court of Akbar (reigned 1556–1605). Habbaza’s sister, who is sent to console her, discovers the disguised Arab in her place, from a Tuti-nama (Tales of a Parrot): Twenty-fourth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.170.b",
+  "credit": "Lalu. The old man eats of the fruit of the Tree of Life, but drops dead, from a Tuti-nama (Tales of a Parrot): Ninth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.78.a",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "23-15"
+  "from": "23-21"
  },
  {
-  "src": "met",
-  "id": "54184",
+  "src": "cma",
+  "id": "161884",
   "crop": [
-   31,
-   248,
-   317
+   36,
+   18,
+   456
   ],
-  "title": "A Female Musician Charms an Antelope",
-  "artist": "Western India, Rajasthan, Kota",
-  "date": "ca. 1825",
-  "credit": "Western India, Rajasthan, Kota. A Female Musician Charms an Antelope, ca. 1825. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/54184",
+  "title": "Worship of Dvaraka Nathji at Kankroli",
+  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Kota",
+  "date": "c. 1880",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Kota. Worship of Dvaraka Nathji at Kankroli, c. 1880. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2001.161",
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "23-16"
+  "from": "23-22"
+ },
+ {
+  "src": "cma",
+  "id": "314465",
+  "crop": [
+   152,
+   0,
+   458
+  ],
+  "title": "Sultan Ibrahim ibn Adham of Balkh Visited by Angels",
+  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Bundi",
+  "date": "c. 1740",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Bundi. Sultan Ibrahim ibn Adham of Balkh Visited by Angels, c. 1740. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.160",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-23"
+ },
+ {
+  "src": "cma",
+  "id": "124010",
+  "crop": [
+   0,
+   0,
+   714
+  ],
+  "title": "Portrait Jewel of Emperor Jahangir",
+  "artist": "Mughal India, court of Jahangir (reigned 1605–27)",
+  "date": "early 1600s",
+  "credit": "Mughal India, court of Jahangir (reigned 1605–27). Portrait Jewel of Emperor Jahangir, early 1600s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1944.496",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-24"
  },
  {
   "src": "cma",
@@ -206,195 +436,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "23-17"
- },
- {
-  "src": "met",
-  "id": "38012",
-  "crop": [
-   0,
-   0,
-   525
-  ],
-  "title": "Melancholy Courtesan",
-  "artist": "India (Rajasthan, Bundi, or Kota [?])",
-  "date": "ca. 1750",
-  "credit": "India (Rajasthan, Bundi, or Kota [?]). Melancholy Courtesan, ca. 1750. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/38012",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-18"
- },
- {
-  "src": "cma",
-  "id": "137509",
-  "crop": [
-   136,
-   408,
-   409
-  ],
-  "title": "The disguised Arab, substituting for Habbaza, is whipped by her husband for refusing a bowl of milk, from a Tuti-nama (Tales of a Parrot): Twenty-fourth Night",
-  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
-  "date": "c. 1560",
-  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The disguised Arab, substituting for Habbaza, is whipped by her husband for refusing a bowl of milk, from a Tuti-nama (Tales of a Parrot): Twenty-fourth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.169.b",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-19"
- },
- {
-  "src": "cma",
-  "id": "314366",
-  "crop": [
-   0,
-   0,
-   644
-  ],
-  "title": "The Morning Toilette",
-  "artist": "Northern India, Pahari kingdoms",
-  "date": "1810–25",
-  "credit": "Northern India, Pahari kingdoms. The Morning Toilette, 1810–25. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.115",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-20"
- },
- {
-  "src": "cma",
-  "id": "137423",
-  "crop": [
-   35,
-   26,
-   374
-  ],
-  "title": "The false Mansur punished before the judge and expelled from the city, from a Tuti-nama (Tales of a Parrot): Seventeenth Night",
-  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
-  "date": "c. 1560",
-  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The false Mansur punished before the judge and expelled from the city, from a Tuti-nama (Tales of a Parrot): Seventeenth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.129.b",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "23-21"
- },
- {
-  "src": "cma",
-  "id": "314465",
-  "crop": [
-   152,
-   0,
-   458
-  ],
-  "title": "Sultan Ibrahim ibn Adham of Balkh Visited by Angels",
-  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Bundi",
-  "date": "c. 1740",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Bundi. Sultan Ibrahim ibn Adham of Balkh Visited by Angels, c. 1740. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.160",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-22"
- },
- {
-  "src": "cma",
-  "id": "314219",
-  "crop": [
-   447,
-   0,
-   448
-  ],
-  "title": "Madhava plays his vina before five women drawing water from a well, folio 3 from a Madhavanala-Kamakandala",
-  "artist": "Northern India, Pahari kingdoms",
-  "date": "c. 1720",
-  "credit": "Northern India, Pahari kingdoms. Madhava plays his vina before five women drawing water from a well, folio 3 from a Madhavanala-Kamakandala, c. 1720. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.93",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-23"
- },
- {
-  "src": "cma",
-  "id": "314478",
-  "crop": [
-   0,
-   0,
-   603
-  ],
-  "title": "Portrait of Gadadhar Prasad",
-  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Alwar",
-  "date": "1881",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Alwar. Portrait of Gadadhar Prasad, 1881. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.173",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-24"
- },
- {
-  "src": "cma",
-  "id": "137940",
-  "crop": [
-   140,
-   0,
-   421
-  ],
-  "title": "The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales of a Parrot): Eighth Night",
-  "artist": "Ghulam 'Ali",
-  "date": "c. 1560",
-  "credit": "Ghulam 'Ali. The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales of a Parrot): Eighth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.66.a",
-  "converter": "sandify_hi",
-  "colours": 6,
   "from": "23-25"
- },
- {
-  "src": "cma",
-  "id": "132821",
-  "crop": [
-   157,
-   0,
-   472
-  ],
-  "title": "Princess and attendant in trompe l’oeil window",
-  "artist": "Aqil Khan",
-  "date": "c. 1765",
-  "credit": "Aqil Khan. Princess and attendant in trompe l’oeil window, c. 1765. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1955.297",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-26"
- },
- {
-  "src": "cma",
-  "id": "137945",
-  "crop": [
-   132,
-   264,
-   397
-  ],
-  "title": "The deceitful wife persuades her husband to sleep in the same place where she had previously slept with her lover, from a Tuti-nama (Tales of a Parrot): Eighth Night",
-  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
-  "date": "c. 1560",
-  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The deceitful wife persuades her husband to sleep in the same place where she had previously slept with her lover, from a Tuti-nama (Tales of a Parrot): Eighth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.68.b",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-27"
- },
- {
-  "src": "cma",
-  "id": "137794",
-  "crop": [
-   136,
-   408,
-   409
-  ],
-  "title": "The young man of Baghdad solicits advice from a friend as his slave girl, who is adept at music, awaits, from a Tuti-nama (Tales of a Parrot): Forty-eighth Night",
-  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
-  "date": "c. 1560",
-  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The young man of Baghdad solicits advice from a friend as his slave girl, who is adept at music, awaits, from a Tuti-nama (Tales of a Parrot): Forty-eighth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.305.a",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-28"
  },
  {
   "src": "cma",
@@ -412,143 +454,25 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "23-30"
+  "from": "23-26"
  },
  {
   "src": "cma",
-  "id": "137998",
+  "id": "137423",
   "crop": [
-   139,
-   278,
-   417
+   35,
+   26,
+   374
   ],
-  "title": "The king of the Ocean, having assumed human form, arrives at the court of the Raja, from a Tuti-nama (Tales of a Parrot): Eleventh Night",
-  "artist": "Ghulam 'Ali",
-  "date": "c. 1560",
-  "credit": "Ghulam 'Ali. The king of the Ocean, having assumed human form, arrives at the court of the Raja, from a Tuti-nama (Tales of a Parrot): Eleventh Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.92.a",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-31"
- },
- {
-  "src": "cma",
-  "id": "314506",
-  "crop": [
-   0,
-   162,
-   488
-  ],
-  "title": "Bagalamukhi, the eighth Mahavidya, from a Dashamahavidya series",
-  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Sirohi; or Northern Deccan, Aurangabad",
-  "date": "c. 1725",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Sirohi; or Northern Deccan, Aurangabad. Bagalamukhi, the eighth Mahavidya, from a Dashamahavidya series, c. 1725. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.200",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-32"
- },
- {
-  "src": "cma",
-  "id": "137966",
-  "crop": [
-   136,
-   136,
-   408
-  ],
-  "title": "The old man eats of the fruit of the Tree of Life, but drops dead, from a Tuti-nama (Tales of a Parrot): Ninth Night",
-  "artist": "Lalu",
-  "date": "c. 1560",
-  "credit": "Lalu. The old man eats of the fruit of the Tree of Life, but drops dead, from a Tuti-nama (Tales of a Parrot): Ninth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.78.a",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-33"
- },
- {
-  "src": "cma",
-  "id": "170866",
-  "crop": [
-   0,
-   196,
-   589
-  ],
-  "title": "A Princess on a Terrace with Attendants at Night (recto)",
-  "artist": "India, Farrukhabad, Mughal, 18th century",
-  "date": "c. 1760",
-  "credit": "India, Farrukhabad, Mughal, 18th century. A Princess on a Terrace with Attendants at Night (recto), c. 1760. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2013.341.a",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-34"
- },
- {
-  "src": "cma",
-  "id": "124010",
-  "crop": [
-   0,
-   0,
-   714
-  ],
-  "title": "Portrait Jewel of Emperor Jahangir",
-  "artist": "Mughal India, court of Jahangir (reigned 1605–27)",
-  "date": "early 1600s",
-  "credit": "Mughal India, court of Jahangir (reigned 1605–27). Portrait Jewel of Emperor Jahangir, early 1600s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1944.496",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-35"
- },
- {
-  "src": "cma",
-  "id": "137931",
-  "crop": [
-   129,
-   129,
-   387
-  ],
-  "title": "The handmaiden again appeals for justice and the prince is led to the place of execution for the third time, from a Tuti-nama (Tales of a Parrot): Eighth Night",
-  "artist": "Gujarati",
-  "date": "c. 1560",
-  "credit": "Gujarati. The handmaiden again appeals for justice and the prince is led to the place of execution for the third time, from a Tuti-nama (Tales of a Parrot): Eighth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.61.b",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-36"
- },
- {
-  "src": "cma",
-  "id": "170813",
-  "crop": [
-   0,
-   298,
-   448
-  ],
-  "title": "A female figure standing in a landscape holding a four-stringed “khuuchir” and a lotus",
-  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
-  "date": "c. 1590",
-  "credit": "Mughal India, court of Akbar (reigned 1556–1605). A female figure standing in a landscape holding a four-stringed “khuuchir” and a lotus, c. 1590. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2013.311",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-37"
- },
- {
-  "src": "cma",
-  "id": "137401",
-  "crop": [
-   134,
-   0,
-   402
-  ],
-  "title": "The daughter-in-law of the king of Banaras, charmed by the music of a vagabond, comes down to meet him, from a Tuti-nama (Tales of a Parrot): Sixteenth Night",
+  "title": "The false Mansur punished before the judge and expelled from the city, from a Tuti-nama (Tales of a Parrot): Seventeenth Night",
   "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
   "date": "c. 1560",
-  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The daughter-in-law of the king of Banaras, charmed by the music of a vagabond, comes down to meet him, from a Tuti-nama (Tales of a Parrot): Sixteenth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.119.b",
+  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The false Mansur punished before the judge and expelled from the city, from a Tuti-nama (Tales of a Parrot): Seventeenth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.129.b",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "23-38"
+  "trimmed": true,
+  "from": "23-27"
  },
  {
   "src": "cma",
@@ -565,24 +489,41 @@
   "page": "https://clevelandart.org/art/2005.145.30.a",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "23-39"
+  "from": "23-28"
  },
  {
   "src": "cma",
-  "id": "138001",
+  "id": "137970",
   "crop": [
-   139,
-   417,
-   417
+   0,
+   411,
+   411
   ],
-  "title": "The Brahman, unable to select from the four gifts of the king of the Ocean seeks the Raja’s advice, from a Tuti-nama (Tales of a Parrot): Eleventh Night",
+  "title": "Khujasta kills the pet mynah who advises her not to be unfaithful to Maymun, her husband, from a Tuti-nama (Tales of the Parrot): First Night",
   "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
   "date": "c. 1560",
-  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The Brahman, unable to select from the four gifts of the king of the Ocean seeks the Raja’s advice, from a Tuti-nama (Tales of a Parrot): Eleventh Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.93.b",
+  "credit": "Mughal India, court of Akbar (reigned 1556–1605). Khujasta kills the pet mynah who advises her not to be unfaithful to Maymun, her husband, from a Tuti-nama (Tales of the Parrot): First Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.8.a",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "23-40"
+  "from": "23-29"
+ },
+ {
+  "src": "cma",
+  "id": "137998",
+  "crop": [
+   139,
+   278,
+   417
+  ],
+  "title": "The king of the Ocean, having assumed human form, arrives at the court of the Raja, from a Tuti-nama (Tales of a Parrot): Eleventh Night",
+  "artist": "Ghulam 'Ali",
+  "date": "c. 1560",
+  "credit": "Ghulam 'Ali. The king of the Ocean, having assumed human form, arrives at the court of the Raja, from a Tuti-nama (Tales of a Parrot): Eleventh Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.92.a",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-30"
  },
  {
   "src": "cma",
@@ -599,58 +540,24 @@
   "page": "https://clevelandart.org/art/1962.279.63.b",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "23-41"
+  "from": "23-31"
  },
  {
   "src": "cma",
-  "id": "137981",
+  "id": "137940",
   "crop": [
-   141,
-   423,
-   423
+   140,
+   0,
+   421
   ],
-  "title": "The magic parrot of the merchant talks to the vizier’s son, from a Tuti-nama (Tales of a Parrot): Tenth Night",
-  "artist": "Lalu",
+  "title": "The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales of a Parrot): Eighth Night",
+  "artist": "Ghulam 'Ali",
   "date": "c. 1560",
-  "credit": "Lalu. The magic parrot of the merchant talks to the vizier’s son, from a Tuti-nama (Tales of a Parrot): Tenth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.84.b",
+  "credit": "Ghulam 'Ali. The prince’s ordeal continues, he is ordered away to be executed for the fifth time, from a Tuti-nama (Tales of a Parrot): Eighth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.66.a",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "23-42"
- },
- {
-  "src": "cma",
-  "id": "314227",
-  "crop": [
-   0,
-   0,
-   601
-  ],
-  "title": "Goddess standing on a mountaintop",
-  "artist": "Master of the court of Mandi",
-  "date": "c. 1720",
-  "credit": "Master of the court of Mandi. Goddess standing on a mountaintop, c. 1720. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.98",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-43"
- },
- {
-  "src": "cma",
-  "id": "142520",
-  "crop": [
-   0,
-   0,
-   640
-  ],
-  "title": "Man Dhata in Yogi Position",
-  "artist": "India, Pahari, Nurpur, late 17th Century",
-  "date": "c. 1690–1700",
-  "credit": "India, Pahari, Nurpur, late 17th Century. Man Dhata in Yogi Position, c. 1690–1700. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1966.27",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-44"
+  "from": "23-32"
  },
  {
   "src": "cma",
@@ -668,143 +575,75 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "23-45"
+  "from": "23-33"
  },
  {
   "src": "cma",
-  "id": "170861",
+  "id": "142520",
   "crop": [
    0,
    0,
-   393
+   640
   ],
-  "title": "A princess reclining on a terrace with attendants",
-  "artist": "India, Mughal, 18th century",
-  "date": "c. 1730–1740",
-  "credit": "India, Mughal, 18th century. A princess reclining on a terrace with attendants, c. 1730–1740. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2013.338",
+  "title": "Man Dhata in Yogi Position",
+  "artist": "India, Pahari, Nurpur, late 17th Century",
+  "date": "c. 1690–1700",
+  "credit": "India, Pahari, Nurpur, late 17th Century. Man Dhata in Yogi Position, c. 1690–1700. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1966.27",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "23-46"
+  "from": "23-34"
  },
  {
   "src": "cma",
-  "id": "170795",
-  "crop": [
-   120,
-   360,
-   360
-  ],
-  "title": "A feast for Babur hosted by his half-brother Jahangir Mirza in Ghazni in May 1505, from a Babur-nama (Memoirs of Babur)",
-  "artist": "Basavana, Madhav Khurd",
-  "date": "c. 1589; outer margins added c. mid-1900s",
-  "credit": "Basavana, Madhav Khurd. A feast for Babur hosted by his half-brother Jahangir Mirza in Ghazni in May 1505, from a Babur-nama (Memoirs of Babur), c. 1589; outer margins added c. mid-1900s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2013.300",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-47"
- },
- {
-  "src": "cma",
-  "id": "137970",
+  "id": "170813",
   "crop": [
    0,
-   411,
-   411
+   298,
+   448
   ],
-  "title": "Khujasta kills the pet mynah who advises her not to be unfaithful to Maymun, her husband, from a Tuti-nama (Tales of the Parrot): First Night",
+  "title": "A female figure standing in a landscape holding a four-stringed “khuuchir” and a lotus",
   "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
-  "date": "c. 1560",
-  "credit": "Mughal India, court of Akbar (reigned 1556–1605). Khujasta kills the pet mynah who advises her not to be unfaithful to Maymun, her husband, from a Tuti-nama (Tales of the Parrot): First Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.8.a",
+  "date": "c. 1590",
+  "credit": "Mughal India, court of Akbar (reigned 1556–1605). A female figure standing in a landscape holding a four-stringed “khuuchir” and a lotus, c. 1590. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2013.311",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "23-48"
+  "from": "23-35"
  },
  {
   "src": "cma",
-  "id": "146193",
+  "id": "137794",
   "crop": [
-   141,
-   423,
-   425
-  ],
-  "title": "Girls Spraying Each Other at Holi",
-  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Bikaner",
-  "date": "c. 1640–50",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Bikaner. Girls Spraying Each Other at Holi, c. 1640–50. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1971.83",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-49"
- },
- {
-  "src": "cma",
-  "id": "438621",
-  "crop": [
-   0,
-   0,
-   590
-  ],
-  "title": "Prince Shreyamsa dreams of the coming of Rishabha, from a Panchakalyanaka (Five Auspicious Events)",
-  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Amber",
-  "date": "1670–80",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Amber. Prince Shreyamsa dreams of the coming of Rishabha, from a Panchakalyanaka (Five Auspicious Events), 1670–80. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2021.12",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-50"
- },
- {
-  "src": "cma",
-  "id": "314488",
-  "crop": [
-   0,
-   0,
-   806
-  ],
-  "title": "Noblewoman at a Jharokha Window Holding a Rose, from a Portraits of Women series",
-  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Sawar",
-  "date": "c. 1730",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Sawar. Noblewoman at a Jharokha Window Holding a Rose, from a Portraits of Women series, c. 1730. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.182",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "23-51"
- },
- {
-  "src": "cma",
-  "id": "137505",
-  "crop": [
-   0,
+   136,
    408,
    409
   ],
-  "title": "Bashir confides his love for Habbaza to an Arab friend, and sends him to her with a message, from a Tuti-nama (Tales of a Parrot): Twenty-fourth Night",
+  "title": "The young man of Baghdad solicits advice from a friend as his slave girl, who is adept at music, awaits, from a Tuti-nama (Tales of a Parrot): Forty-eighth Night",
   "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
   "date": "c. 1560",
-  "credit": "Mughal India, court of Akbar (reigned 1556–1605). Bashir confides his love for Habbaza to an Arab friend, and sends him to her with a message, from a Tuti-nama (Tales of a Parrot): Twenty-fourth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.167.b",
+  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The young man of Baghdad solicits advice from a friend as his slave girl, who is adept at music, awaits, from a Tuti-nama (Tales of a Parrot): Forty-eighth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.305.a",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "23-52"
+  "from": "23-36"
  },
  {
   "src": "cma",
-  "id": "137875",
+  "id": "314227",
   "crop": [
-   145,
    0,
-   436
+   0,
+   601
   ],
-  "title": "The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama (Tales of a Parrot): Fifth Night",
-  "artist": "Basavana",
-  "date": "c. 1560",
-  "credit": "Basavana. The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama (Tales of a Parrot): Fifth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.36.b",
+  "title": "Goddess standing on a mountaintop",
+  "artist": "Master of the court of Mandi",
+  "date": "c. 1720",
+  "credit": "Master of the court of Mandi. Goddess standing on a mountaintop, c. 1720. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.98",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "23-53"
+  "from": "23-37"
  },
  {
   "src": "cma",
@@ -821,7 +660,264 @@
   "page": "https://clevelandart.org/art/1962.279.75.b",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "23-54"
+  "from": "23-38"
+ },
+ {
+  "src": "cma",
+  "id": "170861",
+  "crop": [
+   0,
+   0,
+   393
+  ],
+  "title": "A princess reclining on a terrace with attendants",
+  "artist": "India, Mughal, 18th century",
+  "date": "c. 1730–1740",
+  "credit": "India, Mughal, 18th century. A princess reclining on a terrace with attendants, c. 1730–1740. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2013.338",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-39"
+ },
+ {
+  "src": "cma",
+  "id": "314506",
+  "crop": [
+   0,
+   162,
+   488
+  ],
+  "title": "Bagalamukhi, the eighth Mahavidya, from a Dashamahavidya series",
+  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Sirohi; or Northern Deccan, Aurangabad",
+  "date": "c. 1725",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Sirohi; or Northern Deccan, Aurangabad. Bagalamukhi, the eighth Mahavidya, from a Dashamahavidya series, c. 1725. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.200",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-40"
+ },
+ {
+  "src": "cma",
+  "id": "137896",
+  "crop": [
+   129,
+   258,
+   387
+  ],
+  "title": "The dervish brings the King of Kings before the king of Bahilistan, from a Tuti-nama (Tales of a Parrot): Seventh Night",
+  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
+  "date": "c. 1560",
+  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The dervish brings the King of Kings before the king of Bahilistan, from a Tuti-nama (Tales of a Parrot): Seventh Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.46.a",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-41"
+ },
+ {
+  "src": "cma",
+  "id": "137513",
+  "crop": [
+   136,
+   408,
+   409
+  ],
+  "title": "Habbaza’s sister, who is sent to console her, discovers the disguised Arab in her place, from a Tuti-nama (Tales of a Parrot): Twenty-fourth Night",
+  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
+  "date": "c. 1560",
+  "credit": "Mughal India, court of Akbar (reigned 1556–1605). Habbaza’s sister, who is sent to console her, discovers the disguised Arab in her place, from a Tuti-nama (Tales of a Parrot): Twenty-fourth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.170.b",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-42"
+ },
+ {
+  "src": "cma",
+  "id": "137728",
+  "crop": [
+   0,
+   272,
+   408
+  ],
+  "title": "Repenting his conduct, ‘Ubaid falls at the feet of his parents, from a Tuti-nama (Tales of a Parrot): Forty-second Night",
+  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
+  "date": "c. 1560",
+  "credit": "Mughal India, court of Akbar (reigned 1556–1605). Repenting his conduct, ‘Ubaid falls at the feet of his parents, from a Tuti-nama (Tales of a Parrot): Forty-second Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.275.a",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-43"
+ },
+ {
+  "src": "cma",
+  "id": "314246",
+  "crop": [
+   0,
+   0,
+   839
+  ],
+  "title": "A couple seated against two pillows engaged in sex, from an erotic series",
+  "artist": "Northern India, Pahari kingdoms",
+  "date": "c. 1700–1710",
+  "credit": "Northern India, Pahari kingdoms. A couple seated against two pillows engaged in sex, from an erotic series, c. 1700–1710. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.110",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-44"
+ },
+ {
+  "src": "cma",
+  "id": "137931",
+  "crop": [
+   129,
+   129,
+   387
+  ],
+  "title": "The handmaiden again appeals for justice and the prince is led to the place of execution for the third time, from a Tuti-nama (Tales of a Parrot): Eighth Night",
+  "artist": "Gujarati",
+  "date": "c. 1560",
+  "credit": "Gujarati. The handmaiden again appeals for justice and the prince is led to the place of execution for the third time, from a Tuti-nama (Tales of a Parrot): Eighth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.61.b",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-45"
+ },
+ {
+  "src": "cma",
+  "id": "137505",
+  "crop": [
+   0,
+   408,
+   409
+  ],
+  "title": "Bashir confides his love for Habbaza to an Arab friend, and sends him to her with a message, from a Tuti-nama (Tales of a Parrot): Twenty-fourth Night",
+  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
+  "date": "c. 1560",
+  "credit": "Mughal India, court of Akbar (reigned 1556–1605). Bashir confides his love for Habbaza to an Arab friend, and sends him to her with a message, from a Tuti-nama (Tales of a Parrot): Twenty-fourth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.167.b",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-46"
+ },
+ {
+  "src": "cma",
+  "id": "314217",
+  "crop": [
+   358,
+   20,
+   499
+  ],
+  "title": "A group of women in ecstasy before Madhava, folio 4 from a Madhavanala-Kamakandala",
+  "artist": "Northern India, Pahari kingdoms",
+  "date": "c. 1720",
+  "credit": "Northern India, Pahari kingdoms. A group of women in ecstasy before Madhava, folio 4 from a Madhavanala-Kamakandala, c. 1720. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.91",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "23-47"
+ },
+ {
+  "src": "cma",
+  "id": "170859",
+  "crop": [
+   146,
+   146,
+   439
+  ],
+  "title": "A Princess and Demons before a Nobleman: A Leaf from a Poetical Romance Relating to Shah Alam I (recto)",
+  "artist": "Mughal India",
+  "date": "c. 1710",
+  "credit": "Mughal India. A Princess and Demons before a Nobleman: A Leaf from a Poetical Romance Relating to Shah Alam I (recto), c. 1710. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2013.337.a",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-48"
+ },
+ {
+  "src": "cma",
+  "id": "170853",
+  "crop": [
+   146,
+   438,
+   438
+  ],
+  "title": "A prince conversing with a woman while taking refreshments on a terrace (recto)",
+  "artist": "Mughal India",
+  "date": "c. 1710–20",
+  "credit": "Mughal India. A prince conversing with a woman while taking refreshments on a terrace (recto), c. 1710–20. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2013.335.a",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-49"
+ },
+ {
+  "src": "met",
+  "id": "54184",
+  "crop": [
+   31,
+   248,
+   317
+  ],
+  "title": "A Female Musician Charms an Antelope",
+  "artist": "Western India, Rajasthan, Kota",
+  "date": "ca. 1825",
+  "credit": "Western India, Rajasthan, Kota. A Female Musician Charms an Antelope, ca. 1825. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/54184",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "23-50"
+ },
+ {
+  "src": "cma",
+  "id": "132821",
+  "crop": [
+   157,
+   0,
+   472
+  ],
+  "title": "Princess and attendant in trompe l’oeil window",
+  "artist": "Aqil Khan",
+  "date": "c. 1765",
+  "credit": "Aqil Khan. Princess and attendant in trompe l’oeil window, c. 1765. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1955.297",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-51"
+ },
+ {
+  "src": "cma",
+  "id": "138001",
+  "crop": [
+   139,
+   417,
+   417
+  ],
+  "title": "The Brahman, unable to select from the four gifts of the king of the Ocean seeks the Raja’s advice, from a Tuti-nama (Tales of a Parrot): Eleventh Night",
+  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
+  "date": "c. 1560",
+  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The Brahman, unable to select from the four gifts of the king of the Ocean seeks the Raja’s advice, from a Tuti-nama (Tales of a Parrot): Eleventh Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.93.b",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-52"
+ },
+ {
+  "src": "cma",
+  "id": "170866",
+  "crop": [
+   0,
+   196,
+   589
+  ],
+  "title": "A Princess on a Terrace with Attendants at Night (recto)",
+  "artist": "India, Farrukhabad, Mughal, 18th century",
+  "date": "c. 1760",
+  "credit": "India, Farrukhabad, Mughal, 18th century. A Princess on a Terrace with Attendants at Night (recto), c. 1760. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2013.341.a",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "23-53"
  },
  {
   "src": "cma",
@@ -839,38 +935,56 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
+  "from": "23-54"
+ },
+ {
+  "src": "met",
+  "id": "452680",
+  "crop": [
+   138,
+   0,
+   414
+  ],
+  "title": "Reception of a Persian Ambassador by a Mughal Prince",
+  "artist": "",
+  "date": "early 17th century",
+  "credit": "Unknown. Reception of a Persian Ambassador by a Mughal Prince, early 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/452680",
+  "converter": "sandify_hi",
+  "colours": 6,
   "from": "23-55"
  },
  {
-  "src": "cma",
-  "id": "170859",
+  "src": "met",
+  "id": "37926",
   "crop": [
-   146,
-   146,
-   439
+   28,
+   24,
+   329
   ],
-  "title": "A Princess and Demons before a Nobleman: A Leaf from a Poetical Romance Relating to Shah Alam I (recto)",
-  "artist": "Mughal India",
-  "date": "c. 1710",
-  "credit": "Mughal India. A Princess and Demons before a Nobleman: A Leaf from a Poetical Romance Relating to Shah Alam I (recto), c. 1710. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2013.337.a",
+  "title": "Priests before Shri Nathji",
+  "artist": "India (Rajasthan, Kota)",
+  "date": "ca. 1820",
+  "credit": "India (Rajasthan, Kota). Priests before Shri Nathji, ca. 1820. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/37926",
   "converter": "sandify_hi",
-  "colours": 6,
+  "colours": 5,
+  "trimmed": true,
   "from": "23-56"
  },
  {
   "src": "cma",
-  "id": "137954",
+  "id": "137613",
   "crop": [
-   137,
-   137,
-   413
+   0,
+   272,
+   408
   ],
-  "title": "The young prince recounts his experiences to his father, the king, from a Tuti-nama (Tales of a Parrot): Eighth Night",
-  "artist": "Suraju",
+  "title": "Preparation for the marriage of Mahmuda to the Young Vizier, from a Tuti-nama (Tales of a Parrot): Thirty-third Night",
+  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
   "date": "c. 1560",
-  "credit": "Suraju. The young prince recounts his experiences to his father, the king, from a Tuti-nama (Tales of a Parrot): Eighth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.72.a",
+  "credit": "Mughal India, court of Akbar (reigned 1556–1605). Preparation for the marriage of Mahmuda to the Young Vizier, from a Tuti-nama (Tales of a Parrot): Thirty-third Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.219.b",
   "converter": "sandify_hi",
   "colours": 6,
   "from": "23-57"
@@ -894,102 +1008,102 @@
  },
  {
   "src": "cma",
-  "id": "170853",
+  "id": "137875",
   "crop": [
-   146,
-   438,
-   438
+   145,
+   0,
+   436
   ],
-  "title": "A prince conversing with a woman while taking refreshments on a terrace (recto)",
-  "artist": "Mughal India",
-  "date": "c. 1710–20",
-  "credit": "Mughal India. A prince conversing with a woman while taking refreshments on a terrace (recto), c. 1710–20. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2013.335.a",
+  "title": "The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama (Tales of a Parrot): Fifth Night",
+  "artist": "Basavana",
+  "date": "c. 1560",
+  "credit": "Basavana. The hunter offers the mother parrot to the king of Kamarupa, from a Tuti-nama (Tales of a Parrot): Fifth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.36.b",
   "converter": "sandify_hi",
   "colours": 6,
   "from": "23-59"
  },
  {
-  "src": "met",
-  "id": "452680",
+  "src": "cma",
+  "id": "146193",
   "crop": [
-   138,
-   0,
-   414
+   141,
+   423,
+   425
   ],
-  "title": "Reception of a Persian Ambassador by a Mughal Prince",
-  "artist": "",
-  "date": "early 17th century",
-  "credit": "Unknown. Reception of a Persian Ambassador by a Mughal Prince, early 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/452680",
+  "title": "Girls Spraying Each Other at Holi",
+  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Bikaner",
+  "date": "c. 1640–50",
+  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Bikaner. Girls Spraying Each Other at Holi, c. 1640–50. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1971.83",
   "converter": "sandify_hi",
   "colours": 6,
   "from": "23-60"
  },
  {
   "src": "cma",
-  "id": "137896",
+  "id": "137945",
   "crop": [
-   129,
-   258,
-   387
+   132,
+   264,
+   397
   ],
-  "title": "The dervish brings the King of Kings before the king of Bahilistan, from a Tuti-nama (Tales of a Parrot): Seventh Night",
+  "title": "The deceitful wife persuades her husband to sleep in the same place where she had previously slept with her lover, from a Tuti-nama (Tales of a Parrot): Eighth Night",
   "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
   "date": "c. 1560",
-  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The dervish brings the King of Kings before the king of Bahilistan, from a Tuti-nama (Tales of a Parrot): Seventh Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.46.a",
+  "credit": "Mughal India, court of Akbar (reigned 1556–1605). The deceitful wife persuades her husband to sleep in the same place where she had previously slept with her lover, from a Tuti-nama (Tales of a Parrot): Eighth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.68.b",
   "converter": "sandify_hi",
   "colours": 6,
   "from": "23-61"
  },
  {
   "src": "cma",
-  "id": "137613",
+  "id": "170795",
   "crop": [
-   0,
-   272,
-   408
+   120,
+   360,
+   360
   ],
-  "title": "Preparation for the marriage of Mahmuda to the Young Vizier, from a Tuti-nama (Tales of a Parrot): Thirty-third Night",
-  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
-  "date": "c. 1560",
-  "credit": "Mughal India, court of Akbar (reigned 1556–1605). Preparation for the marriage of Mahmuda to the Young Vizier, from a Tuti-nama (Tales of a Parrot): Thirty-third Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.219.b",
+  "title": "A feast for Babur hosted by his half-brother Jahangir Mirza in Ghazni in May 1505, from a Babur-nama (Memoirs of Babur)",
+  "artist": "Basavana, Madhav Khurd",
+  "date": "c. 1589; outer margins added c. mid-1900s",
+  "credit": "Basavana, Madhav Khurd. A feast for Babur hosted by his half-brother Jahangir Mirza in Ghazni in May 1505, from a Babur-nama (Memoirs of Babur), c. 1589; outer margins added c. mid-1900s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2013.300",
   "converter": "sandify_hi",
   "colours": 6,
   "from": "23-62"
  },
  {
   "src": "cma",
-  "id": "137980",
+  "id": "137981",
   "crop": [
-   0,
-   408,
-   410
+   141,
+   423,
+   423
   ],
-  "title": "The monk returns the magic parrot to its rightful owner, the merchant, from a Tuti-nama (Tales of a Parrot): Tenth Night",
+  "title": "The magic parrot of the merchant talks to the vizier’s son, from a Tuti-nama (Tales of a Parrot): Tenth Night",
   "artist": "Lalu",
   "date": "c. 1560",
-  "credit": "Lalu. The monk returns the magic parrot to its rightful owner, the merchant, from a Tuti-nama (Tales of a Parrot): Tenth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.84.a",
+  "credit": "Lalu. The magic parrot of the merchant talks to the vizier’s son, from a Tuti-nama (Tales of a Parrot): Tenth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.84.b",
   "converter": "sandify_hi",
   "colours": 6,
   "from": "23-63"
  },
  {
   "src": "cma",
-  "id": "137728",
+  "id": "137954",
   "crop": [
-   0,
-   272,
-   408
+   137,
+   137,
+   413
   ],
-  "title": "Repenting his conduct, ‘Ubaid falls at the feet of his parents, from a Tuti-nama (Tales of a Parrot): Forty-second Night",
-  "artist": "Mughal India, court of Akbar (reigned 1556–1605)",
+  "title": "The young prince recounts his experiences to his father, the king, from a Tuti-nama (Tales of a Parrot): Eighth Night",
+  "artist": "Suraju",
   "date": "c. 1560",
-  "credit": "Mughal India, court of Akbar (reigned 1556–1605). Repenting his conduct, ‘Ubaid falls at the feet of his parents, from a Tuti-nama (Tales of a Parrot): Forty-second Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.275.a",
+  "credit": "Suraju. The young prince recounts his experiences to his father, the king, from a Tuti-nama (Tales of a Parrot): Eighth Night, c. 1560. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1962.279.72.a",
   "converter": "sandify_hi",
   "colours": 6,
   "from": "23-64"
@@ -1010,119 +1124,5 @@
   "converter": "sandify_hi",
   "colours": 6,
   "from": "23-65"
- },
- {
-  "src": "cma",
-  "id": "136476",
-  "title": "A Young, Angry Heroine, Folio 28 from a Rasamanjari",
-  "artist": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar",
-  "date": "c. 1615–20",
-  "credit": "Northwestern India, Rajasthan, Rajput Kingdom of Mewar. A Young, Angry Heroine, Folio 28 from a Rasamanjari, c. 1615–20. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.52",
-  "crop": [
-   460,
-   1380,
-   692
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "23-66"
- },
- {
-  "src": "met",
-  "id": "37937",
-  "title": "Three Polo Players",
-  "artist": "India (Rajasthan, Bikaner)",
-  "date": "early 17th century (?)",
-  "credit": "India (Rajasthan, Bikaner). Three Polo Players, early 17th century (?). The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/37937",
-  "crop": [
-   486,
-   324,
-   486
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "23-67"
- },
- {
-  "src": "cma",
-  "id": "137922",
-  "title": "A woman asks her lover to leave her house, brandishing his sword and feigning rage in order to deceive her husband who has just arrived, from a Tuti-nama (Tales of a Parrot): Eighth Night",
-  "artist": "Gujarati",
-  "date": "c. 1560",
-  "credit": "Gujarati. A woman asks her lover to leave her house, brandishing his sword and feigning rage in order to deceive her husband who has just arrived, from a Tuti-nama (Tales of a Parrot): Eighth Night, c. 1560. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1962.279.58.a",
-  "crop": [
-   900,
-   900,
-   542
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "23-68"
- },
- {
-  "src": "cma",
-  "id": "314247",
-  "title": "Descent of the Ganges",
-  "artist": "Northern India, Pahari kingdoms",
-  "date": "c. 1700–1710",
-  "credit": "Northern India, Pahari kingdoms. Descent of the Ganges, c. 1700–1710. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.111",
-  "crop": [
-   1248,
-   208,
-   626
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "23-69"
- },
- {
-  "src": "cma",
-  "id": "169253",
-  "title": "The Marriage of Rukmini [Mangal]",
-  "artist": "India, Pahari Hills, Garhwal school, 18th century",
-  "date": "1775",
-  "credit": "India, Pahari Hills, Garhwal school, 18th century. The Marriage of Rukmini [Mangal], 1775. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2011.138",
-  "crop": [
-   0,
-   884,
-   663
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "23-70"
- },
- {
-  "src": "cma",
-  "id": "314122",
-  "title": "Taking of the toll, Dana-Lila",
-  "artist": "Northern India, Pahari kingdoms",
-  "date": "c. 1760",
-  "credit": "Northern India, Pahari kingdoms. Taking of the toll, Dana-Lila, c. 1760. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.86",
-  "crop": [
-   0,
-   0,
-   1233
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "23-71"
  }
 ]

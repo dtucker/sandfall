@@ -1,23 +1,6 @@
 [
  {
   "src": "aic",
-  "id": "9021",
-  "crop": [
-   0,
-   476,
-   716
-  ],
-  "title": "The Bewitched Mill",
-  "artist": "Franz Marc",
-  "date": "1913",
-  "credit": "Franz Marc. The Bewitched Mill, 1913. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/9021",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "9-2"
- },
- {
-  "src": "aic",
   "id": "29979",
   "crop": [
    0,
@@ -31,136 +14,7 @@
   "page": "https://www.artic.edu/artworks/29979",
   "converter": "sandify_hi",
   "colours": 3,
-  "from": "9-10"
- },
- {
-  "src": "loc",
-  "id": "3b48270",
-  "crop": [
-   0,
-   0,
-   464
-  ],
-  "title": "Der Neue Kunstsalon",
-  "artist": "[Designed by] E. Heckel und E.L. Kirchner",
-  "date": "[1912?]",
-  "credit": "[Designed by] E. Heckel und E.L. Kirchner. Der Neue Kunstsalon, [1912?]. Library of Congress.",
-  "page": "https://www.loc.gov/pictures/item/2002720093/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "9-13"
- },
- {
-  "src": "aic",
-  "id": "93399",
-  "crop": [
-   97,
-   351,
-   632
-  ],
-  "title": "Nurse with a Boy/The Mother and the Crying Child",
-  "artist": "Edvard Munch",
-  "date": "1902",
-  "credit": "Edvard Munch. Nurse with a Boy/The Mother and the Crying Child, 1902. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/93399",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "trimmed": true,
-  "from": "9-22"
- },
- {
-  "src": "aic",
-  "id": "129849",
-  "crop": [
-   302,
-   151,
-   454
-  ],
-  "title": "Houses at Murnau",
-  "artist": "Vasily Kandinsky",
-  "date": "1909",
-  "credit": "Vasily Kandinsky. Houses at Murnau, 1909. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/129849",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/3f732b69-0ae7-7d1e-ad53-e20b0cc2de72/full/843,/0/default.jpg",
-  "from": "9-29"
- },
- {
-  "src": "aic",
-  "id": "8980",
-  "title": "Landscape with Two Poplars",
-  "artist": "Vasily Kandinsky",
-  "date": "1912",
-  "credit": "Vasily Kandinsky. Landscape with Two Poplars, 1912. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/8980",
-  "crop": [
-   314,
-   942,
-   942
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "9-30"
- },
- {
-  "src": "cma",
-  "id": "151336",
-  "title": "Woman with Red Hair and Green Eyes (The Sin)",
-  "artist": "Edvard Munch",
-  "date": "1901",
-  "credit": "Edvard Munch. Woman with Red Hair and Green Eyes (The Sin), 1901. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1983.185",
-  "crop": [
-   705,
-   1410,
-   705
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "9-33"
- },
- {
-  "src": "cma",
-  "id": "142792",
-  "title": "Wrestlers in a Circus",
-  "artist": "Ernst Ludwig Kirchner",
-  "date": "1909",
-  "credit": "Ernst Ludwig Kirchner. Wrestlers in a Circus, 1909. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1966.49",
-  "crop": [
-   502,
-   0,
-   754
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "9-34"
- },
- {
-  "src": "aic",
-  "id": "8991",
-  "title": "Improvisation No. 30 (Cannons)",
-  "artist": "Vasily Kandinsky",
-  "date": "1913",
-  "credit": "Vasily Kandinsky. Improvisation No. 30 (Cannons), 1913. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/8991",
-  "crop": [
-   1172,
-   0,
-   879
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "9-35"
+  "from": "9-1"
  },
  {
   "src": "aic",
@@ -179,200 +33,82 @@
   "converter": "sandify_hi",
   "colours": 4,
   "detail": true,
-  "from": "9-36"
+  "from": "9-2"
  },
  {
   "src": "aic",
-  "id": "72685",
-  "title": "Neutralia",
-  "artist": "Edvard Munch",
-  "date": "1915",
-  "credit": "Edvard Munch. Neutralia, 1915. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/72685",
+  "id": "8987",
+  "title": "Painting with Green Center",
+  "artist": "Vasily Kandinsky",
+  "date": "1913",
+  "credit": "Vasily Kandinsky. Painting with Green Center, 1913. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/8987",
   "crop": [
-   1165,
-   932,
-   700
+   1035,
+   690,
+   1035
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "9-37"
- },
- {
-  "src": "cma",
-  "id": "147653",
-  "title": "The Sea near Staberhuk",
-  "artist": "Ernst Ludwig Kirchner",
-  "date": "1908",
-  "credit": "Ernst Ludwig Kirchner. The Sea near Staberhuk, 1908. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1974.104",
-  "crop": [
-   456,
-   456,
-   1370
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "9-38"
+  "from": "9-3"
  },
  {
   "src": "aic",
-  "id": "93403",
-  "title": "The House",
+  "id": "8980",
+  "title": "Landscape with Two Poplars",
+  "artist": "Vasily Kandinsky",
+  "date": "1912",
+  "credit": "Vasily Kandinsky. Landscape with Two Poplars, 1912. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/8980",
+  "crop": [
+   314,
+   942,
+   942
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "9-4"
+ },
+ {
+  "src": "cma",
+  "id": "142792",
+  "title": "Wrestlers in a Circus",
+  "artist": "Ernst Ludwig Kirchner",
+  "date": "1909",
+  "credit": "Ernst Ludwig Kirchner. Wrestlers in a Circus, 1909. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1966.49",
+  "crop": [
+   502,
+   0,
+   754
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "9-5"
+ },
+ {
+  "src": "aic",
+  "id": "93399",
+  "crop": [
+   97,
+   351,
+   632
+  ],
+  "title": "Nurse with a Boy/The Mother and the Crying Child",
   "artist": "Edvard Munch",
   "date": "1902",
-  "credit": "Edvard Munch. The House, 1902. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/93403",
-  "crop": [
-   436,
-   654,
-   655
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "9-39"
- },
- {
-  "src": "aic",
-  "id": "17251",
-  "title": "Self-Portrait in Moonlight",
-  "artist": "Edvard Munch",
-  "date": "1904–06",
-  "credit": "Edvard Munch. Self-Portrait in Moonlight, 1904–06. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/17251",
-  "crop": [
-   254,
-   801,
-   759
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "trimmed": true,
-  "from": "9-41"
- },
- {
-  "src": "aic",
-  "id": "83832",
-  "title": "Village Street",
-  "artist": "Ernst Ludwig Kirchner",
-  "date": "1906–09",
-  "credit": "Ernst Ludwig Kirchner. Village Street, 1906–09. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/83832",
-  "crop": [
-   721,
-   357,
-   511
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "trimmed": true,
-  "from": "9-42"
- },
- {
-  "src": "aic",
-  "id": "17299",
-  "title": "Jealousy",
-  "artist": "Edvard Munch",
-  "date": "1914",
-  "credit": "Edvard Munch. Jealousy, 1914. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/17299",
-  "crop": [
-   1074,
-   358,
-   1074
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "9-43"
- },
- {
-  "src": "aic",
-  "id": "17255",
-  "title": "The Kiss IV",
-  "artist": "Edvard Munch",
-  "date": "1902",
-  "credit": "Edvard Munch. The Kiss IV, 1902. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/17255",
-  "crop": [
-   0,
-   0,
-   1395
-  ],
-  "hires": true,
+  "credit": "Edvard Munch. Nurse with a Boy/The Mother and the Crying Child, 1902. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/93399",
   "converter": "sandify_hi",
   "colours": 3,
-  "detail": true,
-  "from": "9-46"
- },
- {
-  "src": "cma",
-  "id": "147504",
-  "title": "Dune Landscape with a Curving Bay",
-  "artist": "Ernst Ludwig Kirchner",
-  "date": "1913",
-  "credit": "Ernst Ludwig Kirchner. Dune Landscape with a Curving Bay, 1913. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1973.235",
-  "crop": [
-   432,
-   864,
-   1296
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 3,
-  "detail": true,
-  "from": "9-47"
- },
- {
-  "src": "cma",
-  "id": "133680",
-  "title": "Wehrlin, Facing front",
-  "artist": "Ernst Ludwig Kirchner",
-  "date": "1924",
-  "credit": "Ernst Ludwig Kirchner. Wehrlin, Facing front, 1924. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1956.297",
-  "crop": [
-   74,
-   1219,
-   1109
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 3,
-  "detail": true,
   "trimmed": true,
-  "from": "9-48"
- },
- {
-  "src": "aic",
-  "id": "40123",
-  "title": "The Violin Concert",
-  "artist": "Edvard Munch",
-  "date": "1903",
-  "credit": "Edvard Munch. The Violin Concert, 1903. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/40123",
-  "crop": [
-   508,
-   508,
-   764
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "9-49"
+  "from": "9-6"
  },
  {
   "src": "aic",
@@ -392,7 +128,26 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "9-50"
+  "from": "9-7"
+ },
+ {
+  "src": "cma",
+  "id": "147504",
+  "title": "Dune Landscape with a Curving Bay",
+  "artist": "Ernst Ludwig Kirchner",
+  "date": "1913",
+  "credit": "Ernst Ludwig Kirchner. Dune Landscape with a Curving Bay, 1913. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1973.235",
+  "crop": [
+   432,
+   864,
+   1296
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true,
+  "from": "9-8"
  },
  {
   "src": "aic",
@@ -411,46 +166,45 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "9-51"
+  "from": "9-9"
  },
  {
   "src": "aic",
-  "id": "8987",
-  "title": "Painting with Green Center",
-  "artist": "Vasily Kandinsky",
-  "date": "1913",
-  "credit": "Vasily Kandinsky. Painting with Green Center, 1913. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/8987",
-  "crop": [
-   1035,
-   690,
-   1035
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "9-54"
- },
- {
-  "src": "aic",
-  "id": "17315",
-  "title": "Sunbathing I",
+  "id": "17255",
+  "title": "The Kiss IV",
   "artist": "Edvard Munch",
-  "date": "1915",
-  "credit": "Edvard Munch. Sunbathing I, 1915. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/17315",
+  "date": "1902",
+  "credit": "Edvard Munch. The Kiss IV, 1902. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/17255",
   "crop": [
-   637,
-   365,
-   849
+   0,
+   0,
+   1395
   ],
   "hires": true,
   "converter": "sandify_hi",
-  "colours": 6,
+  "colours": 3,
   "detail": true,
-  "trimmed": true,
-  "from": "9-57"
+  "from": "9-10"
+ },
+ {
+  "src": "cma",
+  "id": "151336",
+  "title": "Woman with Red Hair and Green Eyes (The Sin)",
+  "artist": "Edvard Munch",
+  "date": "1901",
+  "credit": "Edvard Munch. Woman with Red Hair and Green Eyes (The Sin), 1901. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1983.185",
+  "crop": [
+   705,
+   1410,
+   705
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "9-11"
  },
  {
   "src": "aic",
@@ -469,7 +223,86 @@
   "colours": 3,
   "url": "https://www.artic.edu/iiif/2/78cd98eb-6b72-f03b-0644-52db0b24cf9a/full/843,/0/default.jpg",
   "trimmed": true,
-  "from": "9-63"
+  "from": "9-12"
+ },
+ {
+  "src": "aic",
+  "id": "17251",
+  "title": "Self-Portrait in Moonlight",
+  "artist": "Edvard Munch",
+  "date": "1904–06",
+  "credit": "Edvard Munch. Self-Portrait in Moonlight, 1904–06. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/17251",
+  "crop": [
+   254,
+   801,
+   759
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "trimmed": true,
+  "from": "9-13"
+ },
+ {
+  "src": "aic",
+  "id": "8991",
+  "title": "Improvisation No. 30 (Cannons)",
+  "artist": "Vasily Kandinsky",
+  "date": "1913",
+  "credit": "Vasily Kandinsky. Improvisation No. 30 (Cannons), 1913. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/8991",
+  "crop": [
+   1172,
+   0,
+   879
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "9-14"
+ },
+ {
+  "src": "aic",
+  "id": "83832",
+  "title": "Village Street",
+  "artist": "Ernst Ludwig Kirchner",
+  "date": "1906–09",
+  "credit": "Ernst Ludwig Kirchner. Village Street, 1906–09. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/83832",
+  "crop": [
+   721,
+   357,
+   511
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "trimmed": true,
+  "from": "9-15"
+ },
+ {
+  "src": "cma",
+  "id": "133680",
+  "title": "Wehrlin, Facing front",
+  "artist": "Ernst Ludwig Kirchner",
+  "date": "1924",
+  "credit": "Ernst Ludwig Kirchner. Wehrlin, Facing front, 1924. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1956.297",
+  "crop": [
+   74,
+   1219,
+   1109
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true,
+  "trimmed": true,
+  "from": "9-16"
  },
  {
   "src": "cma",
@@ -489,7 +322,99 @@
   "colours": 3,
   "detail": true,
   "trimmed": true,
-  "from": "9-64"
+  "from": "9-17"
+ },
+ {
+  "src": "aic",
+  "id": "72685",
+  "title": "Neutralia",
+  "artist": "Edvard Munch",
+  "date": "1915",
+  "credit": "Edvard Munch. Neutralia, 1915. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/72685",
+  "crop": [
+   1165,
+   932,
+   700
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "9-18"
+ },
+ {
+  "src": "aic",
+  "id": "9021",
+  "crop": [
+   0,
+   476,
+   716
+  ],
+  "title": "The Bewitched Mill",
+  "artist": "Franz Marc",
+  "date": "1913",
+  "credit": "Franz Marc. The Bewitched Mill, 1913. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/9021",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "9-19"
+ },
+ {
+  "src": "loc",
+  "id": "3b48270",
+  "crop": [
+   0,
+   0,
+   464
+  ],
+  "title": "Der Neue Kunstsalon",
+  "artist": "[Designed by] E. Heckel und E.L. Kirchner",
+  "date": "[1912?]",
+  "credit": "[Designed by] E. Heckel und E.L. Kirchner. Der Neue Kunstsalon, [1912?]. Library of Congress.",
+  "page": "https://www.loc.gov/pictures/item/2002720093/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "9-20"
+ },
+ {
+  "src": "aic",
+  "id": "17315",
+  "title": "Sunbathing I",
+  "artist": "Edvard Munch",
+  "date": "1915",
+  "credit": "Edvard Munch. Sunbathing I, 1915. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/17315",
+  "crop": [
+   637,
+   365,
+   849
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "trimmed": true,
+  "from": "9-21"
+ },
+ {
+  "src": "aic",
+  "id": "40123",
+  "title": "The Violin Concert",
+  "artist": "Edvard Munch",
+  "date": "1903",
+  "credit": "Edvard Munch. The Violin Concert, 1903. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/40123",
+  "crop": [
+   508,
+   508,
+   764
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "9-22"
  },
  {
   "src": "aic",
@@ -508,7 +433,7 @@
   "converter": "sandify_hi",
   "colours": 4,
   "detail": true,
-  "from": "9-68"
+  "from": "9-23"
  },
  {
   "src": "aic",
@@ -526,7 +451,82 @@
   "converter": "sandify_hi",
   "colours": 5,
   "url": "https://www.artic.edu/iiif/2/2fd266c8-342b-e19d-d3b5-827209fb25ba/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/88398.jpg",
-  "added": "2026-12-18"
+  "added": "2026-12-18",
+  "from": "9-24"
+ },
+ {
+  "src": "aic",
+  "id": "93403",
+  "title": "The House",
+  "artist": "Edvard Munch",
+  "date": "1902",
+  "credit": "Edvard Munch. The House, 1902. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/93403",
+  "crop": [
+   436,
+   654,
+   655
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "9-25"
+ },
+ {
+  "src": "aic",
+  "id": "17299",
+  "title": "Jealousy",
+  "artist": "Edvard Munch",
+  "date": "1914",
+  "credit": "Edvard Munch. Jealousy, 1914. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/17299",
+  "crop": [
+   1074,
+   358,
+   1074
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "9-26"
+ },
+ {
+  "src": "aic",
+  "id": "129849",
+  "crop": [
+   302,
+   151,
+   454
+  ],
+  "title": "Houses at Murnau",
+  "artist": "Vasily Kandinsky",
+  "date": "1909",
+  "credit": "Vasily Kandinsky. Houses at Murnau, 1909. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/129849",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/3f732b69-0ae7-7d1e-ad53-e20b0cc2de72/full/843,/0/default.jpg",
+  "from": "9-27"
+ },
+ {
+  "src": "cma",
+  "id": "147653",
+  "title": "The Sea near Staberhuk",
+  "artist": "Ernst Ludwig Kirchner",
+  "date": "1908",
+  "credit": "Ernst Ludwig Kirchner. The Sea near Staberhuk, 1908. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1974.104",
+  "crop": [
+   456,
+   456,
+   1370
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "9-28"
  }
 ]

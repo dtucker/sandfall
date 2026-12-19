@@ -1,55 +1,60 @@
 [
  {
   "src": "aic",
-  "id": "214315",
+  "id": "52819",
+  "title": "Box Office",
+  "artist": "Félix Edouard Vallotton",
+  "date": "1893, published 1894",
+  "credit": "Félix Edouard Vallotton. Box Office, 1893, published 1894. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/52819",
   "crop": [
-   240,
+   768,
    0,
-   360
+   1152
   ],
-  "title": "Untitled Drawing for Frame Cartouche (Salamander)",
-  "artist": "Theodore Roussel",
-  "date": "1899/1908",
-  "credit": "Theodore Roussel. Untitled Drawing for Frame Cartouche (Salamander), 1899/1908. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/214315",
+  "hires": true,
   "converter": "sandify_hi",
-  "colours": 6,
-  "from": "5-2"
+  "colours": 4,
+  "detail": true,
+  "from": "5-1"
  },
  {
   "src": "cma",
-  "id": "81391",
+  "id": "84662",
+  "title": "The Orange Christ",
+  "artist": "Maurice Denis",
+  "date": "1889",
+  "credit": "Maurice Denis. The Orange Christ, 1889. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.107",
   "crop": [
    0,
    0,
-   790
+   1299
   ],
-  "title": "Drying the Linen, or Moonrise at the Priory",
-  "artist": "Maurice Denis",
-  "date": "1894",
-  "credit": "Maurice Denis. Drying the Linen, or Moonrise at the Priory, 1894. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2020.109",
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "5-13"
+  "detail": true,
+  "from": "5-2"
  },
  {
   "src": "aic",
-  "id": "211055",
+  "id": "44446",
   "crop": [
-   196,
-   422,
-   531
+   0,
+   0,
+   545
   ],
-  "title": "A Window Seen Through a Window",
-  "artist": "Theodore Roussel",
-  "date": "1897",
-  "credit": "Theodore Roussel. A Window Seen Through a Window, 1897. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/211055",
+  "title": "Print Fanciers",
+  "artist": "Félix Edouard Vallotton",
+  "date": "1892",
+  "credit": "Félix Edouard Vallotton. Print Fanciers, 1892. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/44446",
   "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "5-14"
+  "colours": 3,
+  "url": "https://www.artic.edu/iiif/2/cbde0f3a-e5ae-c9bf-730b-483d966fd64f/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "5-3"
  },
  {
   "src": "aic",
@@ -66,42 +71,26 @@
   "page": "https://www.artic.edu/artworks/116238",
   "converter": "sandify_hi",
   "colours": 3,
-  "from": "5-26"
+  "from": "5-4"
  },
  {
   "src": "cma",
-  "id": "448813",
+  "id": "169677",
+  "title": "You shall conjugate...",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. You shall conjugate..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.483",
   "crop": [
-   0,
-   199,
-   599
+   843,
+   1124,
+   843
   ],
-  "title": "Morning Bouquet, Tears",
-  "artist": "Maurice Denis, August Clot, Ambroise Vollard",
-  "date": "1899",
-  "credit": "Maurice Denis, August Clot, Ambroise Vollard. Morning Bouquet, Tears, 1899. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2021.170.4",
+  "hires": true,
   "converter": "sandify_hi",
-  "colours": 6,
-  "from": "5-28"
- },
- {
-  "src": "aic",
-  "id": "36825",
-  "crop": [
-   24,
-   49,
-   794
-  ],
-  "title": "Project for a Cover of a Printed Portfolio",
-  "artist": "Édouard Jean Vuillard",
-  "date": "c. 1899",
-  "credit": "Édouard Jean Vuillard. Project for a Cover of a Printed Portfolio, c. 1899. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/36825",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "5-30"
+  "colours": 3,
+  "detail": true,
+  "from": "5-5"
  },
  {
   "src": "cma",
@@ -120,63 +109,81 @@
   "converter": "sandify_hi",
   "colours": 4,
   "detail": true,
-  "from": "5-32"
+  "from": "5-6"
  },
  {
-  "src": "aic",
-  "id": "12181",
-  "title": "Bicycle",
-  "artist": "Édouard Jean Vuillard",
-  "date": "c. 1894",
-  "credit": "Édouard Jean Vuillard. Bicycle, c. 1894. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/12181",
+  "src": "cma",
+  "id": "162947",
   "crop": [
    0,
-   1547,
-   663
+   0,
+   759
   ],
-  "hires": true,
+  "title": "The Prodigal Son: page 17",
+  "artist": "Henri Rivière, E. Flammarion",
+  "date": "1895",
+  "credit": "Henri Rivière, E. Flammarion. The Prodigal Son: page 17, 1895. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.396.h",
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true,
-  "from": "5-34"
+  "url": "https://openaccess-cdn.clevelandart.org/2003.396.h/2003.396.h_web.jpg",
+  "added": "2026-12-18",
+  "from": "5-7"
  },
  {
-  "src": "aic",
-  "id": "52819",
-  "title": "Box Office",
-  "artist": "Félix Edouard Vallotton",
-  "date": "1893, published 1894",
-  "credit": "Félix Edouard Vallotton. Box Office, 1893, published 1894. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/52819",
+  "src": "cma",
+  "id": "169672",
   "crop": [
-   768,
    0,
-   1152
+   0,
+   646
   ],
-  "hires": true,
+  "title": "You'll learn...",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. You'll learn..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.479",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://openaccess-cdn.clevelandart.org/2011.479/2011.479_web.jpg",
+  "added": "2026-12-18",
+  "from": "5-8"
+ },
+ {
+  "src": "cma",
+  "id": "169678",
+  "crop": [
+   0,
+   0,
+   646
+  ],
+  "title": "You give me your money...",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. You give me your money..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.484",
   "converter": "sandify_hi",
   "colours": 4,
-  "detail": true,
-  "from": "5-35"
+  "url": "https://openaccess-cdn.clevelandart.org/2011.484/2011.484_web.jpg",
+  "added": "2026-12-18",
+  "from": "5-9"
  },
  {
   "src": "aic",
-  "id": "22729",
+  "id": "214315",
   "crop": [
+   240,
    0,
-   392,
-   590
+   360
   ],
-  "title": "Interior with Pink Wallpaper II, plate six from Landscapes and Interiors",
-  "artist": "Édouard Jean Vuillard",
-  "date": "1899",
-  "credit": "Édouard Jean Vuillard. Interior with Pink Wallpaper II, plate six from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/22729",
+  "title": "Untitled Drawing for Frame Cartouche (Salamander)",
+  "artist": "Theodore Roussel",
+  "date": "1899/1908",
+  "credit": "Theodore Roussel. Untitled Drawing for Frame Cartouche (Salamander), 1899/1908. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/214315",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/944a4f77-5e9f-0646-4924-85bc420408ed/full/843,/0/default.jpg",
-  "from": "5-38"
+  "from": "5-10"
  },
  {
   "src": "cma",
@@ -196,294 +203,7 @@
   "colours": 5,
   "detail": true,
   "trimmed": true,
-  "from": "5-40"
- },
- {
-  "src": "cma",
-  "id": "162932",
-  "title": "The Progress of the Stars: Les Pêcheurs",
-  "artist": "Henri Rivière, C. Marpon & Flammarion",
-  "date": "1890",
-  "credit": "Henri Rivière, C. Marpon & Flammarion. The Progress of the Stars: Les Pêcheurs, 1890. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2003.395.n",
-  "crop": [
-   610,
-   698,
-   925
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true,
-  "from": "5-41"
- },
- {
-  "src": "aic",
-  "id": "211047",
-  "title": "Anemonies",
-  "artist": "Theodore Roussel",
-  "date": "1897",
-  "credit": "Theodore Roussel. Anemonies, 1897. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/211047",
-  "crop": [
-   392,
-   588,
-   590
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "5-42"
- },
- {
-  "src": "aic",
-  "id": "222002",
-  "title": "A Woman at the Élysée Montmartre (Femme à l’Élysée Montmartre)",
-  "artist": "Louis Anquetin",
-  "date": "1888",
-  "credit": "Louis Anquetin. A Woman at the Élysée Montmartre (Femme à l’Élysée Montmartre), 1888. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/222002",
-  "crop": [
-   693,
-   1848,
-   695
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "5-43"
- },
- {
-  "src": "cma",
-  "id": "169677",
-  "title": "You shall conjugate...",
-  "artist": "Félix Vallotton",
-  "date": "1901, published 1902",
-  "credit": "Félix Vallotton. You shall conjugate..., 1901, published 1902. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2011.483",
-  "crop": [
-   843,
-   1124,
-   843
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 3,
-  "detail": true,
-  "from": "5-45"
- },
- {
-  "src": "cma",
-  "id": "135518",
-  "title": "At the Café",
-  "artist": "Édouard Vuillard",
-  "date": "c. 1897–99",
-  "credit": "Édouard Vuillard. At the Café, c. 1897–99. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1958.57",
-  "crop": [
-   0,
-   394,
-   613
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true,
-  "from": "5-46"
- },
- {
-  "src": "cma",
-  "id": "169674",
-  "title": "All right, so he's dead!...",
-  "artist": "Félix Vallotton",
-  "date": "1901, published 1902",
-  "credit": "Félix Vallotton. All right, so he's dead!..., 1901, published 1902. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2011.480",
-  "crop": [
-   0,
-   770,
-   1156
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 3,
-  "detail": true,
-  "from": "5-47"
- },
- {
-  "src": "cma",
-  "id": "448810",
-  "title": "Title Page",
-  "artist": "Maurice Denis, August Clot, Ambroise Vollard",
-  "date": "1899",
-  "credit": "Maurice Denis, August Clot, Ambroise Vollard. Title Page, 1899. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2021.170.1",
-  "crop": [
-   936,
-   624,
-   937
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "5-48"
- },
- {
-  "src": "aic",
-  "id": "94241",
-  "title": "The Red Room, Etretat",
-  "artist": "Félix Edouard Vallotton",
-  "date": "1899",
-  "credit": "Félix Edouard Vallotton. The Red Room, Etretat, 1899. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/94241",
-  "crop": [
-   385,
-   770,
-   1155
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "5-49"
- },
- {
-  "src": "cma",
-  "id": "133659",
-  "title": "Cover",
-  "artist": "Maurice Denis, Auguste Clot, Ambroise Vollard",
-  "date": "1898, published 1899",
-  "credit": "Maurice Denis, Auguste Clot, Ambroise Vollard. Cover, 1898, published 1899. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1956.278",
-  "crop": [
-   1135,
-   681,
-   682
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "5-51"
- },
- {
-  "src": "aic",
-  "id": "212300",
-  "title": "The Beach of Les Grands Sables at Le Pouldu",
-  "artist": "Paul Sérusier",
-  "date": "1890",
-  "credit": "Paul Sérusier. The Beach of Les Grands Sables at Le Pouldu, 1890. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/212300",
-  "crop": [
-   0,
-   1260,
-   756
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "5-52"
- },
- {
-  "src": "aic",
-  "id": "111862",
-  "title": "Across the Fields, plate three from Landscapes and Interiors",
-  "artist": "Édouard Jean Vuillard",
-  "date": "1899",
-  "credit": "Édouard Jean Vuillard. Across the Fields, plate three from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/111862",
-  "crop": [
-   616,
-   616,
-   924
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "5-53"
- },
- {
-  "src": "aic",
-  "id": "22744",
-  "title": "The Cook, plate eleven from Landscapes and Interiors",
-  "artist": "Édouard Jean Vuillard",
-  "date": "1899",
-  "credit": "Édouard Jean Vuillard. The Cook, plate eleven from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/22744",
-  "crop": [
-   470,
-   705,
-   707
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "5-54"
- },
- {
-  "src": "cma",
-  "id": "162397",
-  "title": "Eva Meurier in a Green Dress",
-  "artist": "Maurice Denis",
-  "date": "1891",
-  "credit": "Maurice Denis. Eva Meurier in a Green Dress, 1891. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2002.92",
-  "crop": [
-   816,
-   612,
-   613
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "5-55"
- },
- {
-  "src": "cma",
-  "id": "162905",
-  "title": "The Woods, Winter",
-  "artist": "Henri Rivière, Eugene Verneau",
-  "date": "1898",
-  "credit": "Henri Rivière, Eugene Verneau. The Woods, Winter, 1898. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2003.383",
-  "crop": [
-   582,
-   388,
-   584
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "5-56"
- },
- {
-  "src": "cma",
-  "id": "130457",
-  "title": "Under the Trees (from \"The Public Gardens\")",
-  "artist": "Édouard Vuillard",
-  "date": "1894",
-  "credit": "Édouard Vuillard. Under the Trees (from \"The Public Gardens\"), 1894. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1953.212",
-  "crop": [
-   0,
-   729,
-   729
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "5-57"
+  "from": "5-11"
  },
  {
   "src": "aic",
@@ -503,63 +223,45 @@
   "colours": 5,
   "detail": true,
   "trimmed": true,
-  "from": "5-58"
- },
- {
-  "src": "cma",
-  "id": "162940",
-  "title": "The Prodigal Son: Cover",
-  "artist": "Henri Rivière, E. Flammarion",
-  "date": "1895",
-  "credit": "Henri Rivière, E. Flammarion. The Prodigal Son: Cover, 1895. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2003.396.a",
-  "crop": [
-   0,
-   909,
-   910
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "5-59"
- },
- {
-  "src": "cma",
-  "id": "130525",
-  "title": "The Boulevards",
-  "artist": "Pierre Bonnard, Insel Verlag",
-  "date": "1900",
-  "credit": "Pierre Bonnard, Insel Verlag. The Boulevards, 1900. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1953.265",
-  "crop": [
-   924,
-   924,
-   924
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "5-60"
+  "from": "5-12"
  },
  {
   "src": "aic",
-  "id": "52817",
-  "crop": [
-   169,
-   0,
-   509
-  ],
-  "title": "The Singers",
+  "id": "94241",
+  "title": "The Red Room, Etretat",
   "artist": "Félix Edouard Vallotton",
-  "date": "1893",
-  "credit": "Félix Edouard Vallotton. The Singers, 1893. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/52817",
+  "date": "1899",
+  "credit": "Félix Edouard Vallotton. The Red Room, Etretat, 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/94241",
+  "crop": [
+   385,
+   770,
+   1155
+  ],
+  "hires": true,
   "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://www.artic.edu/iiif/2/7e4d36c2-38e3-3ae7-3d62-0a80a47cd32e/full/843,/0/default.jpg",
-  "from": "5-61"
+  "colours": 6,
+  "detail": true,
+  "from": "5-13"
+ },
+ {
+  "src": "aic",
+  "id": "222002",
+  "title": "A Woman at the Élysée Montmartre (Femme à l’Élysée Montmartre)",
+  "artist": "Louis Anquetin",
+  "date": "1888",
+  "credit": "Louis Anquetin. A Woman at the Élysée Montmartre (Femme à l’Élysée Montmartre), 1888. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/222002",
+  "crop": [
+   693,
+   1848,
+   695
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "5-14"
  },
  {
   "src": "aic",
@@ -578,26 +280,344 @@
   "colours": 4,
   "url": "https://www.artic.edu/iiif/2/ef41394c-83ea-3f16-2bb0-474745b9725f/full/843,/0/default.jpg",
   "trimmed": true,
-  "from": "5-66"
+  "from": "5-15"
  },
  {
   "src": "cma",
-  "id": "84662",
-  "title": "The Orange Christ",
+  "id": "162397",
+  "title": "Eva Meurier in a Green Dress",
   "artist": "Maurice Denis",
-  "date": "1889",
-  "credit": "Maurice Denis. The Orange Christ, 1889. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2020.107",
+  "date": "1891",
+  "credit": "Maurice Denis. Eva Meurier in a Green Dress, 1891. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2002.92",
+  "crop": [
+   816,
+   612,
+   613
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "5-16"
+ },
+ {
+  "src": "cma",
+  "id": "169670",
+  "crop": [
+   0,
+   218,
+   655
+  ],
+  "title": "Help! My cutlet's being stolen!",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. Help! My cutlet's being stolen!, 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.477",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://openaccess-cdn.clevelandart.org/2011.477/2011.477_web.jpg",
+  "added": "2026-12-18",
+  "from": "5-17"
+ },
+ {
+  "src": "cma",
+  "id": "169674",
+  "title": "All right, so he's dead!...",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. All right, so he's dead!..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.480",
+  "crop": [
+   0,
+   770,
+   1156
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true,
+  "from": "5-18"
+ },
+ {
+  "src": "cma",
+  "id": "84370",
   "crop": [
    0,
    0,
-   1299
+   622
+  ],
+  "title": "The Bistro",
+  "artist": "Félix Vallotton",
+  "date": "c. 1895",
+  "credit": "Félix Vallotton. The Bistro, c. 1895. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.114",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/2020.114/2020.114_web.jpg",
+  "added": "2026-12-18",
+  "from": "5-19"
+ },
+ {
+  "src": "cma",
+  "id": "162940",
+  "title": "The Prodigal Son: Cover",
+  "artist": "Henri Rivière, E. Flammarion",
+  "date": "1895",
+  "credit": "Henri Rivière, E. Flammarion. The Prodigal Son: Cover, 1895. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.396.a",
+  "crop": [
+   0,
+   909,
+   910
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "5-20"
+ },
+ {
+  "src": "cma",
+  "id": "133659",
+  "title": "Cover",
+  "artist": "Maurice Denis, Auguste Clot, Ambroise Vollard",
+  "date": "1898, published 1899",
+  "credit": "Maurice Denis, Auguste Clot, Ambroise Vollard. Cover, 1898, published 1899. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1956.278",
+  "crop": [
+   1135,
+   681,
+   682
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "5-21"
+ },
+ {
+  "src": "cma",
+  "id": "162932",
+  "title": "The Progress of the Stars: Les Pêcheurs",
+  "artist": "Henri Rivière, C. Marpon & Flammarion",
+  "date": "1890",
+  "credit": "Henri Rivière, C. Marpon & Flammarion. The Progress of the Stars: Les Pêcheurs, 1890. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.395.n",
+  "crop": [
+   610,
+   698,
+   925
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "5-67"
+  "trimmed": true,
+  "from": "5-22"
+ },
+ {
+  "src": "aic",
+  "id": "212300",
+  "title": "The Beach of Les Grands Sables at Le Pouldu",
+  "artist": "Paul Sérusier",
+  "date": "1890",
+  "credit": "Paul Sérusier. The Beach of Les Grands Sables at Le Pouldu, 1890. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/212300",
+  "crop": [
+   0,
+   1260,
+   756
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "5-23"
+ },
+ {
+  "src": "cma",
+  "id": "448813",
+  "crop": [
+   0,
+   199,
+   599
+  ],
+  "title": "Morning Bouquet, Tears",
+  "artist": "Maurice Denis, August Clot, Ambroise Vollard",
+  "date": "1899",
+  "credit": "Maurice Denis, August Clot, Ambroise Vollard. Morning Bouquet, Tears, 1899. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2021.170.4",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "5-24"
+ },
+ {
+  "src": "aic",
+  "id": "52817",
+  "crop": [
+   169,
+   0,
+   509
+  ],
+  "title": "The Singers",
+  "artist": "Félix Edouard Vallotton",
+  "date": "1893",
+  "credit": "Félix Edouard Vallotton. The Singers, 1893. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/52817",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://www.artic.edu/iiif/2/7e4d36c2-38e3-3ae7-3d62-0a80a47cd32e/full/843,/0/default.jpg",
+  "from": "5-25"
+ },
+ {
+  "src": "aic",
+  "id": "22729",
+  "crop": [
+   0,
+   392,
+   590
+  ],
+  "title": "Interior with Pink Wallpaper II, plate six from Landscapes and Interiors",
+  "artist": "Édouard Jean Vuillard",
+  "date": "1899",
+  "credit": "Édouard Jean Vuillard. Interior with Pink Wallpaper II, plate six from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/22729",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/944a4f77-5e9f-0646-4924-85bc420408ed/full/843,/0/default.jpg",
+  "from": "5-26"
+ },
+ {
+  "src": "cma",
+  "id": "448810",
+  "title": "Title Page",
+  "artist": "Maurice Denis, August Clot, Ambroise Vollard",
+  "date": "1899",
+  "credit": "Maurice Denis, August Clot, Ambroise Vollard. Title Page, 1899. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2021.170.1",
+  "crop": [
+   936,
+   624,
+   937
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "5-27"
+ },
+ {
+  "src": "aic",
+  "id": "12181",
+  "title": "Bicycle",
+  "artist": "Édouard Jean Vuillard",
+  "date": "c. 1894",
+  "credit": "Édouard Jean Vuillard. Bicycle, c. 1894. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/12181",
+  "crop": [
+   0,
+   1547,
+   663
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "5-28"
+ },
+ {
+  "src": "aic",
+  "id": "111862",
+  "title": "Across the Fields, plate three from Landscapes and Interiors",
+  "artist": "Édouard Jean Vuillard",
+  "date": "1899",
+  "credit": "Édouard Jean Vuillard. Across the Fields, plate three from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/111862",
+  "crop": [
+   616,
+   616,
+   924
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "5-29"
+ },
+ {
+  "src": "cma",
+  "id": "81391",
+  "crop": [
+   0,
+   0,
+   790
+  ],
+  "title": "Drying the Linen, or Moonrise at the Priory",
+  "artist": "Maurice Denis",
+  "date": "1894",
+  "credit": "Maurice Denis. Drying the Linen, or Moonrise at the Priory, 1894. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.109",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "5-30"
+ },
+ {
+  "src": "cma",
+  "id": "135518",
+  "title": "At the Café",
+  "artist": "Édouard Vuillard",
+  "date": "c. 1897–99",
+  "credit": "Édouard Vuillard. At the Café, c. 1897–99. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1958.57",
+  "crop": [
+   0,
+   394,
+   613
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "trimmed": true,
+  "from": "5-31"
+ },
+ {
+  "src": "aic",
+  "id": "211055",
+  "crop": [
+   196,
+   422,
+   531
+  ],
+  "title": "A Window Seen Through a Window",
+  "artist": "Theodore Roussel",
+  "date": "1897",
+  "credit": "Theodore Roussel. A Window Seen Through a Window, 1897. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/211055",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "5-32"
+ },
+ {
+  "src": "aic",
+  "id": "211047",
+  "title": "Anemonies",
+  "artist": "Theodore Roussel",
+  "date": "1897",
+  "credit": "Theodore Roussel. Anemonies, 1897. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/211047",
+  "crop": [
+   392,
+   588,
+   590
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "5-33"
  },
  {
   "src": "aic",
@@ -617,7 +637,63 @@
   "colours": 4,
   "detail": true,
   "trimmed": true,
-  "from": "5-68"
+  "from": "5-34"
+ },
+ {
+  "src": "aic",
+  "id": "36825",
+  "crop": [
+   24,
+   49,
+   794
+  ],
+  "title": "Project for a Cover of a Printed Portfolio",
+  "artist": "Édouard Jean Vuillard",
+  "date": "c. 1899",
+  "credit": "Édouard Jean Vuillard. Project for a Cover of a Printed Portfolio, c. 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/36825",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "5-35"
+ },
+ {
+  "src": "aic",
+  "id": "22744",
+  "title": "The Cook, plate eleven from Landscapes and Interiors",
+  "artist": "Édouard Jean Vuillard",
+  "date": "1899",
+  "credit": "Édouard Jean Vuillard. The Cook, plate eleven from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/22744",
+  "crop": [
+   470,
+   705,
+   707
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "5-36"
+ },
+ {
+  "src": "cma",
+  "id": "130525",
+  "title": "The Boulevards",
+  "artist": "Pierre Bonnard, Insel Verlag",
+  "date": "1900",
+  "credit": "Pierre Bonnard, Insel Verlag. The Boulevards, 1900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1953.265",
+  "crop": [
+   924,
+   924,
+   924
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "5-37"
  },
  {
   "src": "cma",
@@ -636,120 +712,44 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "5-69"
- },
- {
-  "src": "aic",
-  "id": "44446",
-  "crop": [
-   0,
-   0,
-   545
-  ],
-  "title": "Print Fanciers",
-  "artist": "Félix Edouard Vallotton",
-  "date": "1892",
-  "credit": "Félix Edouard Vallotton. Print Fanciers, 1892. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/44446",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "url": "https://www.artic.edu/iiif/2/cbde0f3a-e5ae-c9bf-730b-483d966fd64f/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/44446.jpg",
-  "added": "2026-12-18"
+  "from": "5-38"
  },
  {
   "src": "cma",
-  "id": "169672",
+  "id": "162905",
+  "title": "The Woods, Winter",
+  "artist": "Henri Rivière, Eugene Verneau",
+  "date": "1898",
+  "credit": "Henri Rivière, Eugene Verneau. The Woods, Winter, 1898. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.383",
   "crop": [
-   0,
-   0,
-   646
+   582,
+   388,
+   584
   ],
-  "title": "You'll learn...",
-  "artist": "Félix Vallotton",
-  "date": "1901, published 1902",
-  "credit": "Félix Vallotton. You'll learn..., 1901, published 1902. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2011.479",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "url": "https://openaccess-cdn.clevelandart.org/2011.479/2011.479_web.jpg",
-  "img": "/root/museum-cache/cma/169672.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "cma",
-  "id": "162947",
-  "crop": [
-   0,
-   0,
-   759
-  ],
-  "title": "The Prodigal Son: page 17",
-  "artist": "Henri Rivière, E. Flammarion",
-  "date": "1895",
-  "credit": "Henri Rivière, E. Flammarion. The Prodigal Son: page 17, 1895. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2003.396.h",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://openaccess-cdn.clevelandart.org/2003.396.h/2003.396.h_web.jpg",
-  "img": "/root/museum-cache/cma/162947.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "cma",
-  "id": "169678",
-  "crop": [
-   0,
-   0,
-   646
-  ],
-  "title": "You give me your money...",
-  "artist": "Félix Vallotton",
-  "date": "1901, published 1902",
-  "credit": "Félix Vallotton. You give me your money..., 1901, published 1902. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2011.484",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://openaccess-cdn.clevelandart.org/2011.484/2011.484_web.jpg",
-  "img": "/root/museum-cache/cma/169678.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "cma",
-  "id": "84370",
-  "crop": [
-   0,
-   0,
-   622
-  ],
-  "title": "The Bistro",
-  "artist": "Félix Vallotton",
-  "date": "c. 1895",
-  "credit": "Félix Vallotton. The Bistro, c. 1895. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2020.114",
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/2020.114/2020.114_web.jpg",
-  "img": "/root/museum-cache/cma/84370.jpg",
-  "added": "2026-12-18"
+  "detail": true,
+  "from": "5-39"
  },
  {
   "src": "cma",
-  "id": "169670",
+  "id": "130457",
+  "title": "Under the Trees (from \"The Public Gardens\")",
+  "artist": "Édouard Vuillard",
+  "date": "1894",
+  "credit": "Édouard Vuillard. Under the Trees (from \"The Public Gardens\"), 1894. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1953.212",
   "crop": [
    0,
-   218,
-   655
+   729,
+   729
   ],
-  "title": "Help! My cutlet's being stolen!",
-  "artist": "Félix Vallotton",
-  "date": "1901, published 1902",
-  "credit": "Félix Vallotton. Help! My cutlet's being stolen!, 1901, published 1902. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2011.477",
+  "hires": true,
   "converter": "sandify_hi",
-  "colours": 3,
-  "url": "https://openaccess-cdn.clevelandart.org/2011.477/2011.477_web.jpg",
-  "img": "/root/museum-cache/cma/169670.jpg",
-  "added": "2026-12-18"
+  "colours": 6,
+  "detail": true,
+  "from": "5-40"
  }
 ]

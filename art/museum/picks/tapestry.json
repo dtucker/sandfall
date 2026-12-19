@@ -1,6 +1,44 @@
 [
  {
   "src": "aic",
+  "id": "30590",
+  "title": "Armorial with an Unidentified Coat of Arms",
+  "artist": "",
+  "date": "c. 1550",
+  "credit": "Unknown. Armorial with an Unidentified Coat of Arms, c. 1550. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/30590",
+  "crop": [
+   690,
+   1035,
+   1037
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "34-1"
+ },
+ {
+  "src": "aic",
+  "id": "195732",
+  "title": "Altar Frontal",
+  "artist": "",
+  "date": "c. 1450",
+  "credit": "Unknown. Altar Frontal, c. 1450. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/195732",
+  "crop": [
+   146,
+   146,
+   438
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "34-2"
+ },
+ {
+  "src": "aic",
   "id": "58661",
   "crop": [
    174,
@@ -32,64 +70,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/md/web-large/DP-41344-001.jpg",
-  "from": "34-12"
- },
- {
-  "src": "aic",
-  "id": "30590",
-  "title": "Armorial with an Unidentified Coat of Arms",
-  "artist": "",
-  "date": "c. 1550",
-  "credit": "Unknown. Armorial with an Unidentified Coat of Arms, c. 1550. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/30590",
-  "crop": [
-   690,
-   1035,
-   1037
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "34-18"
- },
- {
-  "src": "cma",
-  "id": "136288",
-  "title": "Chateau de Chaumont Set",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512–1515",
-  "credit": "France, Lyon(?), early 16th century. Chateau de Chaumont Set, 1512–1515. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176",
-  "crop": [
-   462,
-   0,
-   1388
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "34-23"
- },
- {
-  "src": "cma",
-  "id": "118039",
-  "title": "Virgin and Child with Four Saints",
-  "artist": "Germany or Switzerland, Upper Rhine",
-  "date": "c. 1500",
-  "credit": "Germany or Switzerland, Upper Rhine. Virgin and Child with Four Saints, c. 1500. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1939.162",
-  "crop": [
-   664,
-   664,
-   500
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "34-25"
+  "from": "34-4"
  },
  {
   "src": "cma",
@@ -108,26 +89,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "34-30"
- },
- {
-  "src": "aic",
-  "id": "79796",
-  "title": "The Meeting of Jacob and Rebecca, and Isaac Blessing Jacob from The Story of Jacob",
-  "artist": "Workshop of Jan van Tieghem",
-  "date": "1560/68",
-  "credit": "Workshop of Jan van Tieghem. The Meeting of Jacob and Rebecca, and Isaac Blessing Jacob from The Story of Jacob, 1560/68. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/79796",
-  "crop": [
-   1390,
-   834,
-   835
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "34-32"
+  "from": "34-5"
  },
  {
   "src": "cma",
@@ -146,7 +108,63 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "34-35"
+  "from": "34-6"
+ },
+ {
+  "src": "aic",
+  "id": "79796",
+  "title": "The Meeting of Jacob and Rebecca, and Isaac Blessing Jacob from The Story of Jacob",
+  "artist": "Workshop of Jan van Tieghem",
+  "date": "1560/68",
+  "credit": "Workshop of Jan van Tieghem. The Meeting of Jacob and Rebecca, and Isaac Blessing Jacob from The Story of Jacob, 1560/68. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/79796",
+  "crop": [
+   1390,
+   834,
+   835
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "34-7"
+ },
+ {
+  "src": "aic",
+  "id": "96746",
+  "crop": [
+   0,
+   588,
+   590
+  ],
+  "title": "Moses",
+  "artist": "",
+  "date": "1460-1470",
+  "credit": "Unknown. Moses, 1460-1470. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/96746",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/9186bb94-4af5-f575-85cf-a279aea8a9e5/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "34-8"
+ },
+ {
+  "src": "cma",
+  "id": "130167",
+  "crop": [
+   0,
+   0,
+   885
+  ],
+  "title": "Summer: Harvest Scene",
+  "artist": "Gobelins Manufactory",
+  "date": "designed c. 1535, woven mid- to late 1600s",
+  "credit": "Gobelins Manufactory. Summer: Harvest Scene, designed c. 1535, woven mid- to late 1600s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1952.544.2",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1952.544.2/1952.544.2_web.jpg",
+  "from": "34-9"
  },
  {
   "src": "cma",
@@ -165,26 +183,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "34-39"
+  "from": "34-10"
  },
  {
-  "src": "aic",
-  "id": "195732",
-  "title": "Altar Frontal",
-  "artist": "",
-  "date": "c. 1450",
-  "credit": "Unknown. Altar Frontal, c. 1450. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/195732",
+  "src": "cma",
+  "id": "118039",
+  "title": "Virgin and Child with Four Saints",
+  "artist": "Germany or Switzerland, Upper Rhine",
+  "date": "c. 1500",
+  "credit": "Germany or Switzerland, Upper Rhine. Virgin and Child with Four Saints, c. 1500. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1939.162",
   "crop": [
-   146,
-   146,
-   438
+   664,
+   664,
+   500
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "34-41"
+  "from": "34-11"
  },
  {
   "src": "aic",
@@ -203,99 +221,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "34-42"
- },
- {
-  "src": "aic",
-  "id": "6789",
-  "title": "The Lovers",
-  "artist": "",
-  "date": "1490/1500",
-  "credit": "Unknown. The Lovers, 1490/1500. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/6789",
-  "crop": [
-   442,
-   442,
-   665
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "34-47"
- },
- {
-  "src": "cma",
-  "id": "130167",
-  "crop": [
-   0,
-   0,
-   885
-  ],
-  "title": "Summer: Harvest Scene",
-  "artist": "Gobelins Manufactory",
-  "date": "designed c. 1535, woven mid- to late 1600s",
-  "credit": "Gobelins Manufactory. Summer: Harvest Scene, designed c. 1535, woven mid- to late 1600s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1952.544.2",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1952.544.2/1952.544.2_web.jpg",
-  "from": "34-52"
- },
- {
-  "src": "cma",
-  "id": "130169",
-  "crop": [
-   272,
-   136,
-   408
-  ],
-  "title": "Winter: Skating Scene",
-  "artist": "Gobelins Manufactory",
-  "date": "designed c. 1535, woven mid- to late 1600s",
-  "credit": "Gobelins Manufactory. Winter: Skating Scene, designed c. 1535, woven mid- to late 1600s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1952.544.4",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1952.544.4/1952.544.4_web.jpg",
-  "from": "34-53"
- },
- {
-  "src": "aic",
-  "id": "6792",
-  "crop": [
-   310,
-   155,
-   467
-  ],
-  "title": "A Falconer with Two Ladies and a Foot Soldier",
-  "artist": "",
-  "date": "c. 1500",
-  "credit": "Unknown. A Falconer with Two Ladies and a Foot Soldier, c. 1500. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/6792",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/cd0f60d9-2f55-d570-ba9b-fc74f31b0ef3/full/843,/0/default.jpg",
-  "from": "34-54"
- },
- {
-  "src": "aic",
-  "id": "94608",
-  "title": "Table Carpet (Depicting Scenes from the Life of Christ)",
-  "artist": "",
-  "date": "1600/50",
-  "credit": "Unknown. Table Carpet (Depicting Scenes from the Life of Christ), 1600/50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/94608",
-  "crop": [
-   2002,
-   546,
-   546
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "34-55"
+  "from": "34-12"
  },
  {
   "src": "cma",
@@ -314,26 +240,120 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "34-62"
+  "from": "34-13"
  },
  {
-  "src": "cma",
-  "id": "103847",
-  "title": "Moses and Jethro's Daughter",
-  "artist": "Flanders",
-  "date": "1600s",
-  "credit": "Flanders. Moses and Jethro's Daughter, 1600s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1921.934",
+  "src": "aic",
+  "id": "6789",
+  "title": "The Lovers",
+  "artist": "",
+  "date": "1490/1500",
+  "credit": "Unknown. The Lovers, 1490/1500. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/6789",
   "crop": [
-   287,
-   1435,
-   862
+   442,
+   442,
+   665
   ],
   "hires": true,
   "converter": "sandify_hi",
-  "colours": 5,
+  "colours": 6,
   "detail": true,
-  "from": "34-64"
+  "from": "34-14"
+ },
+ {
+  "src": "cma",
+  "id": "136288",
+  "title": "Chateau de Chaumont Set",
+  "artist": "France, Lyon(?), early 16th century",
+  "date": "1512–1515",
+  "credit": "France, Lyon(?), early 16th century. Chateau de Chaumont Set, 1512–1515. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1960.176",
+  "crop": [
+   462,
+   0,
+   1388
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "34-15"
+ },
+ {
+  "src": "aic",
+  "id": "94608",
+  "title": "Table Carpet (Depicting Scenes from the Life of Christ)",
+  "artist": "",
+  "date": "1600/50",
+  "credit": "Unknown. Table Carpet (Depicting Scenes from the Life of Christ), 1600/50. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/94608",
+  "crop": [
+   2002,
+   546,
+   546
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "34-16"
+ },
+ {
+  "src": "aic",
+  "id": "54748",
+  "crop": [
+   133,
+   133,
+   401
+  ],
+  "title": "The Resurrection from The Allegory of the Redemption of Man",
+  "artist": "",
+  "date": "c. 1500-1510",
+  "credit": "Unknown. The Resurrection from The Allegory of the Redemption of Man, c. 1500-1510. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/54748",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/fd23fe5d-4e8d-8b88-63fc-3b2ae77aa98c/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "34-17"
+ },
+ {
+  "src": "cma",
+  "id": "95618",
+  "crop": [
+   0,
+   510,
+   308
+  ],
+  "title": "Tapestry",
+  "artist": "China, Ming Period (1368-1644)",
+  "date": "1368–1644",
+  "credit": "China, Ming Period (1368-1644). Tapestry, 1368–1644. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1916.1334",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1916.1334/1916.1334_web.jpg",
+  "added": "2026-12-18",
+  "from": "34-18"
+ },
+ {
+  "src": "cma",
+  "id": "130169",
+  "crop": [
+   272,
+   136,
+   408
+  ],
+  "title": "Winter: Skating Scene",
+  "artist": "Gobelins Manufactory",
+  "date": "designed c. 1535, woven mid- to late 1600s",
+  "credit": "Gobelins Manufactory. Winter: Skating Scene, designed c. 1535, woven mid- to late 1600s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1952.544.4",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1952.544.4/1952.544.4_web.jpg",
+  "from": "34-19"
  },
  {
   "src": "met",
@@ -352,45 +372,7 @@
   "converter": "sandify_hi",
   "colours": 4,
   "detail": true,
-  "from": "34-68"
- },
- {
-  "src": "aic",
-  "id": "54748",
-  "crop": [
-   133,
-   133,
-   401
-  ],
-  "title": "The Resurrection from The Allegory of the Redemption of Man",
-  "artist": "",
-  "date": "c. 1500-1510",
-  "credit": "Unknown. The Resurrection from The Allegory of the Redemption of Man, c. 1500-1510. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/54748",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/fd23fe5d-4e8d-8b88-63fc-3b2ae77aa98c/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/54748.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "aic",
-  "id": "96746",
-  "crop": [
-   0,
-   588,
-   590
-  ],
-  "title": "Moses",
-  "artist": "",
-  "date": "1460-1470",
-  "credit": "Unknown. Moses, 1460-1470. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/96746",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/9186bb94-4af5-f575-85cf-a279aea8a9e5/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/96746.jpg",
-  "added": "2026-12-18"
+  "from": "34-20"
  },
  {
   "src": "cma",
@@ -408,26 +390,44 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://openaccess-cdn.clevelandart.org/1985.32/1985.32_web.jpg",
-  "img": "/root/museum-cache/cma/152498.jpg",
-  "added": "2026-12-18"
+  "added": "2026-12-18",
+  "from": "34-21"
+ },
+ {
+  "src": "aic",
+  "id": "6792",
+  "crop": [
+   310,
+   155,
+   467
+  ],
+  "title": "A Falconer with Two Ladies and a Foot Soldier",
+  "artist": "",
+  "date": "c. 1500",
+  "credit": "Unknown. A Falconer with Two Ladies and a Foot Soldier, c. 1500. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/6792",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/cd0f60d9-2f55-d570-ba9b-fc74f31b0ef3/full/843,/0/default.jpg",
+  "from": "34-22"
  },
  {
   "src": "cma",
-  "id": "95618",
+  "id": "103847",
+  "title": "Moses and Jethro's Daughter",
+  "artist": "Flanders",
+  "date": "1600s",
+  "credit": "Flanders. Moses and Jethro's Daughter, 1600s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1921.934",
   "crop": [
-   0,
-   510,
-   308
+   287,
+   1435,
+   862
   ],
-  "title": "Tapestry",
-  "artist": "China, Ming Period (1368-1644)",
-  "date": "1368–1644",
-  "credit": "China, Ming Period (1368-1644). Tapestry, 1368–1644. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1916.1334",
+  "hires": true,
   "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1916.1334/1916.1334_web.jpg",
-  "img": "/root/museum-cache/cma/95618.jpg",
-  "added": "2026-12-18"
+  "colours": 5,
+  "detail": true,
+  "from": "34-23"
  }
 ]

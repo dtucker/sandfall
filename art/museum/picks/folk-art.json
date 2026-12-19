@@ -1,95 +1,6 @@
 [
  {
   "src": "aic",
-  "id": "108740",
-  "crop": [
-   196,
-   287,
-   408
-  ],
-  "title": "Ship Figurehead, Male Figure",
-  "artist": "Artist unknown",
-  "date": "1830–40",
-  "credit": "Artist unknown. Ship Figurehead, Male Figure, 1830–40. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/108740",
-  "converter": "sandify_hi",
-  "q": 5.28,
-  "trimmed": true,
-  "from": "13-3"
- },
- {
-  "src": "met",
-  "id": "524",
-  "crop": [
-   0,
-   0,
-   513
-  ],
-  "title": "Birth and Baptismal Certificate",
-  "artist": "American",
-  "date": "1789",
-  "credit": "American. Birth and Baptismal Certificate, 1789. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/524",
-  "converter": "sandify_hi",
-  "q": 4.5,
-  "from": "13-18"
- },
- {
-  "src": "aic",
-  "id": "56199",
-  "crop": [
-   405,
-   214,
-   221
-  ],
-  "title": "Box",
-  "artist": "Artist unknown",
-  "date": "1789",
-  "credit": "Artist unknown. Box, 1789. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/56199",
-  "converter": "sandify_hi",
-  "q": 4.32,
-  "trimmed": true,
-  "from": "13-20"
- },
- {
-  "src": "met",
-  "id": "8806",
-  "crop": [
-   32,
-   140,
-   341
-  ],
-  "title": "Drawing of Tree with Birds and Fruit",
-  "artist": "American",
-  "date": "1770–1800",
-  "credit": "American. Drawing of Tree with Birds and Fruit, 1770–1800. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/8806",
-  "converter": "sandify_hi",
-  "q": 4.27,
-  "trimmed": true,
-  "from": "13-21"
- },
- {
-  "src": "aic",
-  "id": "189131",
-  "crop": [
-   212,
-   96,
-   494
-  ],
-  "title": "Chest of Drawers",
-  "artist": "John Dunlap",
-  "date": "1780–1810",
-  "credit": "John Dunlap. Chest of Drawers, 1780–1810. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/189131",
-  "converter": "sandify_hi",
-  "q": 4.09,
-  "trimmed": true,
-  "from": "13-24"
- },
- {
-  "src": "aic",
   "id": "196439",
   "crop": [
    213,
@@ -104,253 +15,7 @@
   "converter": "sandify_hi",
   "q": 4.05,
   "trimmed": true,
-  "from": "13-25"
- },
- {
-  "src": "aic",
-  "id": "208078",
-  "crop": [
-   79,
-   46,
-   537
-  ],
-  "title": "Fireboard",
-  "artist": "",
-  "date": "c. 1820",
-  "credit": "Unknown. Fireboard, c. 1820. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/208078",
-  "converter": "sandify_hi",
-  "q": 3.97,
-  "trimmed": true,
-  "from": "13-27"
- },
- {
-  "src": "aic",
-  "id": "133967",
-  "title": "Chest",
-  "artist": "Artist unknown",
-  "date": "c. 1830",
-  "credit": "Artist unknown. Chest, c. 1830. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/133967",
-  "crop": [
-   1241,
-   596,
-   798
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "trimmed": true,
-  "from": "13-29"
- },
- {
-  "src": "aic",
-  "id": "107939",
-  "crop": [
-   153,
-   153,
-   461
-  ],
-  "title": "Mrs. Noah Smith and Family",
-  "artist": "Ezra Ames",
-  "date": "c. 1830",
-  "credit": "Ezra Ames. Mrs. Noah Smith and Family, c. 1830. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/107939",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/68415b1d-baec-303a-1c09-4c6b7ccb575c/full/843,/0/default.jpg",
-  "from": "13-33"
- },
- {
-  "src": "met",
-  "id": "3395",
-  "title": "Chest",
-  "artist": "American",
-  "date": "ca. 1780",
-  "credit": "American. Chest, ca. 1780. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/3395",
-  "crop": [
-   1344,
-   672,
-   674
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "13-34"
- },
- {
-  "src": "aic",
-  "id": "109694",
-  "title": "Chest",
-  "artist": "Valdés family",
-  "date": "1780–1830",
-  "credit": "Valdés family. Chest, 1780–1830. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/109694",
-  "crop": [
-   880,
-   880,
-   662
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "13-36"
- },
- {
-  "src": "met",
-  "id": "528",
-  "title": "Birth and Baptismal Certificate",
-  "artist": "American",
-  "date": "1822",
-  "credit": "American. Birth and Baptismal Certificate, 1822. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/528",
-  "crop": [
-   1808,
-   452,
-   678
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "13-37"
- },
- {
-  "src": "aic",
-  "id": "188559",
-  "title": "Running Horse Weather Vane",
-  "artist": "Alvin L. Jewell",
-  "date": "c. 1860",
-  "credit": "Alvin L. Jewell. Running Horse Weather Vane, c. 1860. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/188559",
-  "crop": [
-   1326,
-   884,
-   663
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "13-38"
- },
- {
-  "src": "met",
-  "id": "525",
-  "title": "Birth and Baptismal Certificate",
-  "artist": "American",
-  "date": "1795",
-  "credit": "American. Birth and Baptismal Certificate, 1795. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/525",
-  "crop": [
-   1470,
-   210,
-   632
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "13-39"
- },
- {
-  "src": "met",
-  "id": "701639",
-  "title": "Figure of a Lion",
-  "artist": "John Bell",
-  "date": "1845–55",
-  "credit": "John Bell. Figure of a Lion, 1845–55. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/701639",
-  "crop": [
-   678,
-   226,
-   679
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "13-40"
- },
- {
-  "src": "aic",
-  "id": "108741",
-  "title": "Ship Figurehead: Native American Bust",
-  "artist": "Artist unknown",
-  "date": "c. 1860",
-  "credit": "Artist unknown. Ship Figurehead: Native American Bust, c. 1860. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/108741",
-  "crop": [
-   0,
-   348,
-   1046
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "13-41"
- },
- {
-  "src": "cma",
-  "id": "300130",
-  "title": "Cigar Box",
-  "artist": "Feodor Ivanovich Rückert, House of Fabergé",
-  "date": "c. 1896–1908",
-  "credit": "Feodor Ivanovich Rückert, House of Fabergé. Cigar Box, c. 1896–1908. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.28",
-  "crop": [
-   550,
-   825,
-   825
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "13-42"
- },
- {
-  "src": "met",
-  "id": "2738",
-  "title": "Drawing of the Crucifixion",
-  "artist": "American",
-  "date": "1800",
-  "credit": "American. Drawing of the Crucifixion, 1800. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/2738",
-  "crop": [
-   585,
-   1170,
-   587
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "13-43"
- },
- {
-  "src": "met",
-  "id": "3410",
-  "title": "Fraktur",
-  "artist": "Johann Heinrich Otto",
-  "date": "ca. 1770–1800",
-  "credit": "Johann Heinrich Otto. Fraktur, ca. 1770–1800. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/3410",
-  "crop": [
-   235,
-   235,
-   706
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "13-44"
+  "from": "13-1"
  },
  {
   "src": "met",
@@ -370,25 +35,45 @@
   "colours": 5,
   "detail": true,
   "trimmed": true,
-  "from": "13-45"
+  "from": "13-2"
  },
  {
   "src": "met",
-  "id": "11764",
+  "id": "528",
+  "title": "Birth and Baptismal Certificate",
+  "artist": "American",
+  "date": "1822",
+  "credit": "American. Birth and Baptismal Certificate, 1822. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/528",
   "crop": [
-   0,
-   133,
-   401
+   1808,
+   452,
+   678
   ],
-  "title": "Mrs. Mayer and Daughter",
-  "artist": "Ammi Phillips",
-  "date": "1835–40",
-  "credit": "Ammi Phillips. Mrs. Mayer and Daughter, 1835–40. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/11764",
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT2063.jpg",
-  "from": "13-46"
+  "detail": true,
+  "from": "13-3"
+ },
+ {
+  "src": "aic",
+  "id": "120103",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "Man with a Pen",
+  "artist": "Jonas Welch Holman",
+  "date": "1827–30",
+  "credit": "Jonas Welch Holman. Man with a Pen, 1827–30. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/120103",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/b2f75a32-a859-e514-3715-2700ed54550b/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "13-4"
  },
  {
   "src": "met",
@@ -408,26 +93,44 @@
   "colours": 5,
   "detail": true,
   "trimmed": true,
-  "from": "13-47"
+  "from": "13-5"
+ },
+ {
+  "src": "aic",
+  "id": "70008",
+  "crop": [
+   408,
+   54,
+   328
+  ],
+  "title": "General Andrew Jackson",
+  "artist": "Miner Kilbourne Kellogg",
+  "date": "c. 1840",
+  "credit": "Miner Kilbourne Kellogg. General Andrew Jackson, c. 1840. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/70008",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/5dea894d-9d91-f917-0257-22efdc84c18d/full/843,/0/default.jpg",
+  "trimmed": true,
+  "from": "13-6"
  },
  {
   "src": "met",
-  "id": "529",
-  "title": "Birth and Baptismal Certificate",
-  "artist": "American",
-  "date": "1784",
-  "credit": "American. Birth and Baptismal Certificate, 1784. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/529",
+  "id": "11764",
   "crop": [
-   139,
-   139,
-   417
+   0,
+   133,
+   401
   ],
-  "hires": true,
+  "title": "Mrs. Mayer and Daughter",
+  "artist": "Ammi Phillips",
+  "date": "1835–40",
+  "credit": "Ammi Phillips. Mrs. Mayer and Daughter, 1835–40. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/11764",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "from": "13-48"
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT2063.jpg",
+  "from": "13-7"
  },
  {
   "src": "aic",
@@ -447,46 +150,26 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "13-49"
+  "from": "13-8"
  },
  {
   "src": "met",
-  "id": "534",
-  "title": "Birth and Baptismal Certificate",
-  "artist": "Johann Heinrich Otto",
-  "date": "1782",
-  "credit": "Johann Heinrich Otto. Birth and Baptismal Certificate, 1782. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/534",
+  "id": "701989",
   "crop": [
-   1092,
-   209,
-   534
+   0,
+   234,
+   351
   ],
-  "hires": true,
+  "title": "Emma Van Name",
+  "artist": "Joshua Johnson",
+  "date": "ca. 1805",
+  "credit": "Joshua Johnson. Emma Van Name, ca. 1805. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/701989",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "trimmed": true,
-  "from": "13-50"
- },
- {
-  "src": "aic",
-  "id": "22938",
-  "title": "Drawing Lots for Prizes (Ho biki)",
-  "artist": "Kitagawa Utamaro",
-  "date": "c. 1798",
-  "credit": "Kitagawa Utamaro. Drawing Lots for Prizes (Ho biki), c. 1798. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/22938",
-  "crop": [
-   1520,
-   608,
-   457
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "13-52"
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-952-001.jpg",
+  "added": "2026-12-18",
+  "from": "13-9"
  },
  {
   "src": "aic",
@@ -506,84 +189,121 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "13-53"
- },
- {
-  "src": "aic",
-  "id": "61117",
-  "crop": [
-   304,
-   0,
-   457
-  ],
-  "title": "Emblems for Royal Crown Lodge No. 22",
-  "artist": "Artist unknown",
-  "date": "1810–15",
-  "credit": "Artist unknown. Emblems for Royal Crown Lodge No. 22, 1810–15. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/61117",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/5da9b6e8-6ef8-d408-3261-2097eb0561e2/full/843,/0/default.jpg",
-  "from": "13-54"
- },
- {
-  "src": "aic",
-  "id": "70008",
-  "crop": [
-   408,
-   54,
-   328
-  ],
-  "title": "General Andrew Jackson",
-  "artist": "Miner Kilbourne Kellogg",
-  "date": "c. 1840",
-  "credit": "Miner Kilbourne Kellogg. General Andrew Jackson, c. 1840. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/70008",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/5dea894d-9d91-f917-0257-22efdc84c18d/full/843,/0/default.jpg",
-  "trimmed": true,
-  "from": "13-55"
- },
- {
-  "src": "aic",
-  "id": "190415",
-  "title": "Trinket Box",
-  "artist": "Artist unknown",
-  "date": "c. 1820",
-  "credit": "Artist unknown. Trinket Box, c. 1820. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/190415",
-  "crop": [
-   198,
-   362,
-   593
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true,
-  "from": "13-58"
+  "from": "13-10"
  },
  {
   "src": "met",
-  "id": "3409",
-  "title": "Fraktur Motifs",
-  "artist": "Johann Heinrich Otto",
-  "date": "ca. 1780",
-  "credit": "Johann Heinrich Otto. Fraktur Motifs, ca. 1780. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/3409",
+  "id": "2738",
+  "title": "Drawing of the Crucifixion",
+  "artist": "American",
+  "date": "1800",
+  "credit": "American. Drawing of the Crucifixion, 1800. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/2738",
   "crop": [
-   632,
-   164,
-   661
+   585,
+   1170,
+   587
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
+  "from": "13-11"
+ },
+ {
+  "src": "aic",
+  "id": "188559",
+  "title": "Running Horse Weather Vane",
+  "artist": "Alvin L. Jewell",
+  "date": "c. 1860",
+  "credit": "Alvin L. Jewell. Running Horse Weather Vane, c. 1860. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/188559",
+  "crop": [
+   1326,
+   884,
+   663
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "13-12"
+ },
+ {
+  "src": "met",
+  "id": "701639",
+  "title": "Figure of a Lion",
+  "artist": "John Bell",
+  "date": "1845–55",
+  "credit": "John Bell. Figure of a Lion, 1845–55. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/701639",
+  "crop": [
+   678,
+   226,
+   679
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "13-13"
+ },
+ {
+  "src": "aic",
+  "id": "133967",
+  "title": "Chest",
+  "artist": "Artist unknown",
+  "date": "c. 1830",
+  "credit": "Artist unknown. Chest, c. 1830. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/133967",
+  "crop": [
+   1241,
+   596,
+   798
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
   "trimmed": true,
-  "from": "13-59"
+  "from": "13-14"
+ },
+ {
+  "src": "aic",
+  "id": "156596",
+  "crop": [
+   164,
+   0,
+   494
+  ],
+  "title": "Fruit Piece",
+  "artist": "Hannah Brown Skeele",
+  "date": "1860",
+  "credit": "Hannah Brown Skeele. Fruit Piece, 1860. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/156596",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/998674f9-207f-6b56-8ece-79a6a5039a2a/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "13-15"
+ },
+ {
+  "src": "aic",
+  "id": "189131",
+  "crop": [
+   212,
+   96,
+   494
+  ],
+  "title": "Chest of Drawers",
+  "artist": "John Dunlap",
+  "date": "1780–1810",
+  "credit": "John Dunlap. Chest of Drawers, 1780–1810. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/189131",
+  "converter": "sandify_hi",
+  "q": 4.09,
+  "trimmed": true,
+  "from": "13-16"
  },
  {
   "src": "aic",
@@ -603,102 +323,43 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "13-62"
+  "from": "13-17"
  },
  {
   "src": "aic",
-  "id": "156596",
+  "id": "22938",
+  "title": "Drawing Lots for Prizes (Ho biki)",
+  "artist": "Kitagawa Utamaro",
+  "date": "c. 1798",
+  "credit": "Kitagawa Utamaro. Drawing Lots for Prizes (Ho biki), c. 1798. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/22938",
   "crop": [
-   164,
-   0,
-   494
+   1520,
+   608,
+   457
   ],
-  "title": "Fruit Piece",
-  "artist": "Hannah Brown Skeele",
-  "date": "1860",
-  "credit": "Hannah Brown Skeele. Fruit Piece, 1860. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/156596",
+  "hires": true,
   "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/998674f9-207f-6b56-8ece-79a6a5039a2a/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/156596.jpg",
-  "added": "2026-12-18"
+  "colours": 5,
+  "detail": true,
+  "from": "13-18"
  },
  {
   "src": "met",
-  "id": "701989",
-  "crop": [
-   0,
-   234,
-   351
-  ],
-  "title": "Emma Van Name",
-  "artist": "Joshua Johnson",
-  "date": "ca. 1805",
-  "credit": "Joshua Johnson. Emma Van Name, ca. 1805. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/701989",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-952-001.jpg",
-  "img": "/root/museum-cache/met/701989.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "aic",
-  "id": "120103",
+  "id": "524",
   "crop": [
    0,
    0,
-   843
+   513
   ],
-  "title": "Man with a Pen",
-  "artist": "Jonas Welch Holman",
-  "date": "1827–30",
-  "credit": "Jonas Welch Holman. Man with a Pen, 1827–30. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/120103",
+  "title": "Birth and Baptismal Certificate",
+  "artist": "American",
+  "date": "1789",
+  "credit": "American. Birth and Baptismal Certificate, 1789. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/524",
   "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/b2f75a32-a859-e514-3715-2700ed54550b/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/120103.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "aic",
-  "id": "105474",
-  "crop": [
-   0,
-   0,
-   448
-  ],
-  "title": "Houses on the Fox River, Illinois",
-  "artist": "Artist unknown",
-  "date": "1881–90",
-  "credit": "Artist unknown. Houses on the Fox River, Illinois, 1881–90. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/105474",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/fbccf7dc-9251-6d0b-1c4b-ef7a08218f64/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/105474.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "aic",
-  "id": "55692",
-  "crop": [
-   369,
-   123,
-   371
-  ],
-  "title": "New England Country Seat",
-  "artist": "Artist unknown",
-  "date": "1800–20",
-  "credit": "Artist unknown. New England Country Seat, 1800–20. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/55692",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/e10efc2c-b1a4-92c2-6180-813866c58c38/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/55692.jpg",
-  "added": "2026-12-18"
+  "q": 4.5,
+  "from": "13-19"
  },
  {
   "src": "aic",
@@ -716,7 +377,346 @@
   "converter": "sandify_hi",
   "colours": 5,
   "url": "https://www.artic.edu/iiif/2/942257ef-6f95-3c91-d62f-a17841912b26/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/61112.jpg",
-  "added": "2026-12-18"
+  "added": "2026-12-18",
+  "from": "13-20"
+ },
+ {
+  "src": "cma",
+  "id": "300130",
+  "title": "Cigar Box",
+  "artist": "Feodor Ivanovich Rückert, House of Fabergé",
+  "date": "c. 1896–1908",
+  "credit": "Feodor Ivanovich Rückert, House of Fabergé. Cigar Box, c. 1896–1908. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.28",
+  "crop": [
+   550,
+   825,
+   825
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "13-21"
+ },
+ {
+  "src": "aic",
+  "id": "109694",
+  "title": "Chest",
+  "artist": "Valdés family",
+  "date": "1780–1830",
+  "credit": "Valdés family. Chest, 1780–1830. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/109694",
+  "crop": [
+   880,
+   880,
+   662
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "13-22"
+ },
+ {
+  "src": "aic",
+  "id": "190415",
+  "title": "Trinket Box",
+  "artist": "Artist unknown",
+  "date": "c. 1820",
+  "credit": "Artist unknown. Trinket Box, c. 1820. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/190415",
+  "crop": [
+   198,
+   362,
+   593
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "trimmed": true,
+  "from": "13-23"
+ },
+ {
+  "src": "met",
+  "id": "8806",
+  "crop": [
+   32,
+   140,
+   341
+  ],
+  "title": "Drawing of Tree with Birds and Fruit",
+  "artist": "American",
+  "date": "1770–1800",
+  "credit": "American. Drawing of Tree with Birds and Fruit, 1770–1800. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/8806",
+  "converter": "sandify_hi",
+  "q": 4.27,
+  "trimmed": true,
+  "from": "13-24"
+ },
+ {
+  "src": "aic",
+  "id": "108741",
+  "title": "Ship Figurehead: Native American Bust",
+  "artist": "Artist unknown",
+  "date": "c. 1860",
+  "credit": "Artist unknown. Ship Figurehead: Native American Bust, c. 1860. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/108741",
+  "crop": [
+   0,
+   348,
+   1046
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "13-25"
+ },
+ {
+  "src": "aic",
+  "id": "61117",
+  "crop": [
+   304,
+   0,
+   457
+  ],
+  "title": "Emblems for Royal Crown Lodge No. 22",
+  "artist": "Artist unknown",
+  "date": "1810–15",
+  "credit": "Artist unknown. Emblems for Royal Crown Lodge No. 22, 1810–15. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/61117",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/5da9b6e8-6ef8-d408-3261-2097eb0561e2/full/843,/0/default.jpg",
+  "from": "13-26"
+ },
+ {
+  "src": "aic",
+  "id": "55692",
+  "crop": [
+   369,
+   123,
+   371
+  ],
+  "title": "New England Country Seat",
+  "artist": "Artist unknown",
+  "date": "1800–20",
+  "credit": "Artist unknown. New England Country Seat, 1800–20. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/55692",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/e10efc2c-b1a4-92c2-6180-813866c58c38/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "13-27"
+ },
+ {
+  "src": "aic",
+  "id": "208078",
+  "crop": [
+   79,
+   46,
+   537
+  ],
+  "title": "Fireboard",
+  "artist": "",
+  "date": "c. 1820",
+  "credit": "Unknown. Fireboard, c. 1820. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/208078",
+  "converter": "sandify_hi",
+  "q": 3.97,
+  "trimmed": true,
+  "from": "13-28"
+ },
+ {
+  "src": "met",
+  "id": "3409",
+  "title": "Fraktur Motifs",
+  "artist": "Johann Heinrich Otto",
+  "date": "ca. 1780",
+  "credit": "Johann Heinrich Otto. Fraktur Motifs, ca. 1780. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/3409",
+  "crop": [
+   632,
+   164,
+   661
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "trimmed": true,
+  "from": "13-29"
+ },
+ {
+  "src": "met",
+  "id": "3410",
+  "title": "Fraktur",
+  "artist": "Johann Heinrich Otto",
+  "date": "ca. 1770–1800",
+  "credit": "Johann Heinrich Otto. Fraktur, ca. 1770–1800. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/3410",
+  "crop": [
+   235,
+   235,
+   706
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "13-30"
+ },
+ {
+  "src": "aic",
+  "id": "108740",
+  "crop": [
+   196,
+   287,
+   408
+  ],
+  "title": "Ship Figurehead, Male Figure",
+  "artist": "Artist unknown",
+  "date": "1830–40",
+  "credit": "Artist unknown. Ship Figurehead, Male Figure, 1830–40. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/108740",
+  "converter": "sandify_hi",
+  "q": 5.28,
+  "trimmed": true,
+  "from": "13-31"
+ },
+ {
+  "src": "aic",
+  "id": "107939",
+  "crop": [
+   153,
+   153,
+   461
+  ],
+  "title": "Mrs. Noah Smith and Family",
+  "artist": "Ezra Ames",
+  "date": "c. 1830",
+  "credit": "Ezra Ames. Mrs. Noah Smith and Family, c. 1830. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/107939",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/68415b1d-baec-303a-1c09-4c6b7ccb575c/full/843,/0/default.jpg",
+  "from": "13-32"
+ },
+ {
+  "src": "met",
+  "id": "525",
+  "title": "Birth and Baptismal Certificate",
+  "artist": "American",
+  "date": "1795",
+  "credit": "American. Birth and Baptismal Certificate, 1795. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/525",
+  "crop": [
+   1470,
+   210,
+   632
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "13-33"
+ },
+ {
+  "src": "aic",
+  "id": "56199",
+  "crop": [
+   405,
+   214,
+   221
+  ],
+  "title": "Box",
+  "artist": "Artist unknown",
+  "date": "1789",
+  "credit": "Artist unknown. Box, 1789. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/56199",
+  "converter": "sandify_hi",
+  "q": 4.32,
+  "trimmed": true,
+  "from": "13-34"
+ },
+ {
+  "src": "met",
+  "id": "529",
+  "title": "Birth and Baptismal Certificate",
+  "artist": "American",
+  "date": "1784",
+  "credit": "American. Birth and Baptismal Certificate, 1784. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/529",
+  "crop": [
+   139,
+   139,
+   417
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "13-35"
+ },
+ {
+  "src": "aic",
+  "id": "105474",
+  "crop": [
+   0,
+   0,
+   448
+  ],
+  "title": "Houses on the Fox River, Illinois",
+  "artist": "Artist unknown",
+  "date": "1881–90",
+  "credit": "Artist unknown. Houses on the Fox River, Illinois, 1881–90. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/105474",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/fbccf7dc-9251-6d0b-1c4b-ef7a08218f64/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "13-36"
+ },
+ {
+  "src": "met",
+  "id": "3395",
+  "title": "Chest",
+  "artist": "American",
+  "date": "ca. 1780",
+  "credit": "American. Chest, ca. 1780. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/3395",
+  "crop": [
+   1344,
+   672,
+   674
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "13-37"
+ },
+ {
+  "src": "met",
+  "id": "534",
+  "title": "Birth and Baptismal Certificate",
+  "artist": "Johann Heinrich Otto",
+  "date": "1782",
+  "credit": "Johann Heinrich Otto. Birth and Baptismal Certificate, 1782. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/534",
+  "crop": [
+   1092,
+   209,
+   534
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "trimmed": true,
+  "from": "13-38"
  }
 ]

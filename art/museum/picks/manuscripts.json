@@ -1,762 +1,22 @@
 [
  {
-  "src": "met",
-  "id": "460342",
-  "crop": [
-   114,
-   17,
-   300
-  ],
-  "title": "Coronation of the Virgin",
-  "artist": "France",
-  "date": "ca. 1455–60",
-  "credit": "France. Coronation of the Virgin, ca. 1455–60. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/460342",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "32-3"
- },
- {
-  "src": "aic",
-  "id": "31882",
-  "crop": [
-   196,
-   392,
-   590
-  ],
-  "title": "Snails, Strawberries and a Flower in a Decorated Initial \"A\" from a Manuscript",
-  "artist": "",
-  "date": "n.d.",
-  "credit": "Unknown. Snails, Strawberries and a Flower in a Decorated Initial \"A\" from a Manuscript, n.d.. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/31882",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-5"
- },
- {
-  "src": "aic",
-  "id": "71543",
-  "crop": [
-   0,
-   0,
-   843
-  ],
-  "title": "Prophet in a Historiated Initial \"O\" from a Gradual",
-  "artist": "Silvestro dei Gherarducci",
-  "date": "1392/99",
-  "credit": "Silvestro dei Gherarducci. Prophet in a Historiated Initial \"O\" from a Gradual, 1392/99. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/71543",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-6"
- },
- {
-  "src": "aic",
-  "id": "235544",
-  "crop": [
-   0,
-   196,
-   590
-  ],
-  "title": "Christ Blessing Three Young Men, initial M from a Gradual",
-  "artist": "Maestro Daddesco",
-  "date": "1320/30",
-  "credit": "Maestro Daddesco. Christ Blessing Three Young Men, initial M from a Gradual, 1320/30. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/235544",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-7"
- },
- {
-  "src": "aic",
-  "id": "7579",
-  "crop": [
-   0,
-   188,
-   564
-  ],
-  "title": "The Stoning of Saint Stephen in a Historiated Initial \"A\" or \"C\" from a Gradual",
-  "artist": "Master of Jacques de Besançon",
-  "date": "c. 1500",
-  "credit": "Master of Jacques de Besançon. The Stoning of Saint Stephen in a Historiated Initial \"A\" or \"C\" from a Gradual, c. 1500. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/7579",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-9"
- },
- {
-  "src": "aic",
-  "id": "105764",
-  "crop": [
-   196,
-   196,
-   590
-  ],
-  "title": "Two Marys Discover the Empty Tomb in a Historiated Initial “M”",
-  "artist": "Bonifacio Bembo, workshop of",
-  "date": "1475/99",
-  "credit": "Bonifacio Bembo, workshop of. Two Marys Discover the Empty Tomb in a Historiated Initial “M”, 1475/99. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/105764",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-10"
- },
- {
-  "src": "met",
-  "id": "461124",
-  "crop": [
-   19,
-   15,
-   305
-  ],
-  "title": "Saint  Anthony",
-  "artist": "France",
-  "date": "ca. 1480–85",
-  "credit": "France. Saint  Anthony, ca. 1480–85. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/461124",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "32-11"
- },
- {
-  "src": "aic",
-  "id": "7582",
-  "crop": [
-   188,
-   188,
-   566
-  ],
-  "title": "The Birth of the Virgin in a Historiated Initial \"G\" from an Antiphonal",
-  "artist": "Master of Jacques de Besançon",
-  "date": "c. 1500",
-  "credit": "Master of Jacques de Besançon. The Birth of the Virgin in a Historiated Initial \"G\" from an Antiphonal, c. 1500. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/7582",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-12"
- },
- {
-  "src": "aic",
-  "id": "71541",
-  "crop": [
-   196,
-   213,
-   556
-  ],
-  "title": "The Assumption of the Virgin in a Historiated Initial \"A\" from an Antiphonary",
-  "artist": "",
-  "date": "15th century",
-  "credit": "Unknown. The Assumption of the Virgin in a Historiated Initial \"A\" from an Antiphonary, 15th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/71541",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "32-15"
- },
- {
-  "src": "aic",
-  "id": "14694",
-  "crop": [
-   0,
-   0,
-   716
-  ],
-  "title": "St. Francis of Assisi with Donors in a Historiated Initial from an Unidentified Manuscript",
-  "artist": "",
-  "date": "c. 1400",
-  "credit": "Unknown. St. Francis of Assisi with Donors in a Historiated Initial from an Unidentified Manuscript, c. 1400. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/14694",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-16"
- },
- {
-  "src": "aic",
-  "id": "71527",
-  "crop": [
-   0,
-   181,
-   543
-  ],
-  "title": "The Virgin Adored by Saints in a Historiated Initial \"R\" from an Antiphonary",
-  "artist": "",
-  "date": "15th century",
-  "credit": "Unknown. The Virgin Adored by Saints in a Historiated Initial \"R\" from an Antiphonary, 15th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/71527",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-18"
- },
- {
-  "src": "met",
-  "id": "461161",
-  "crop": [
-   0,
-   128,
-   385
-  ],
-  "title": "Virgin and Child",
-  "artist": "Master of Guillaume Lambert",
-  "date": "ca. 1485",
-  "credit": "Master of Guillaume Lambert. Virgin and Child, ca. 1485. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/461161",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-21"
- },
- {
-  "src": "aic",
-  "id": "95393",
-  "crop": [
-   0,
-   196,
-   590
-  ],
-  "title": "The Annunciation in a Historiated Initial \"M\" from an Antiphonary",
-  "artist": "",
-  "date": "15th century",
-  "credit": "Unknown. The Annunciation in a Historiated Initial \"M\" from an Antiphonary, 15th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/95393",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-24"
- },
- {
-  "src": "aic",
-  "id": "149018",
-  "crop": [
-   196,
-   0,
-   590
-  ],
-  "title": "Nativity in an Initial H",
-  "artist": "Zanino di Pietro",
-  "date": "1430/40",
-  "credit": "Zanino di Pietro. Nativity in an Initial H, 1430/40. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/149018",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-26"
- },
- {
   "src": "cma",
-  "id": "127218",
+  "id": "169716",
+  "title": "Initial \"B\" (eatus Vir) from a Choir Psalter",
+  "artist": "Master of the 'Vitae Imperatorum'",
+  "date": "c. 1430–1450",
+  "credit": "Master of the 'Vitae Imperatorum'. Initial \"B\" (eatus Vir) from a Choir Psalter, c. 1430–1450. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.50",
   "crop": [
-   203,
-   203,
-   611
-  ],
-  "title": "Initial D[eus in loco] with a Prophet Excised from a Gradual",
-  "artist": "Lorenzo Monaco",
-  "date": "1409–10",
-  "credit": "Lorenzo Monaco. Initial D[eus in loco] with a Prophet Excised from a Gradual, 1409–10. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1949.536",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-27"
- },
- {
-  "src": "met",
-  "id": "466192",
-  "crop": [
-   111,
-   220,
-   262
-  ],
-  "title": "Leaf from a Beatus Manuscript: the Sixth Angel Delivers the Four Angels that had been Bound at the River Euphrates; an Altar Appears in the Heavens as the Enthroned Christ Raises His Hand in Blessing",
-  "artist": "Spanish",
-  "date": "ca. 1180",
-  "credit": "Spanish. Leaf from a Beatus Manuscript: the Sixth Angel Delivers the Four Angels that had been Bound at the River Euphrates; an Altar Appears in the Heavens as the Enthroned Christ Raises His Hand in Blessing, ca. 1180. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/466192",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "32-28"
- },
- {
-  "src": "met",
-  "id": "32832",
-  "crop": [
-   113,
-   113,
-   340
-  ],
-  "title": "Initial A with the Battle of the Maccabees",
-  "artist": "Italian",
-  "date": "ca. 1360–70",
-  "credit": "Italian. Initial A with the Battle of the Maccabees, ca. 1360–70. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/32832",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-29"
- },
- {
-  "src": "cma",
-  "id": "160828",
-  "crop": [
-   0,
-   0,
-   795
-  ],
-  "title": "Cutting from a Missal: Initial O with Christ Performing an Exorcism",
-  "artist": "Matteo da Milano",
-  "date": "c. 1520",
-  "credit": "Matteo da Milano. Cutting from a Missal: Initial O with Christ Performing an Exorcism, c. 1520. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1999.135",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-30"
- },
- {
-  "src": "met",
-  "id": "460799",
-  "crop": [
-   50,
-   253,
-   292
-  ],
-  "title": "Saint Michael Presenting a Donor to Christ as Salvator Mundi",
-  "artist": "Southern Netherlands",
-  "date": "ca. 1400–1410",
-  "credit": "Southern Netherlands. Saint Michael Presenting a Donor to Christ as Salvator Mundi, ca. 1400–1410. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/460799",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "32-31"
- },
- {
-  "src": "cma",
-  "id": "130312",
-  "crop": [
-   160,
-   160,
-   480
-  ],
-  "title": "Leaf from a Gradual with Historiated Initial (M): Saints Peter and Andrew",
-  "artist": "Master of Isaac and Esau",
-  "date": "c. 1320–40",
-  "credit": "Master of Isaac and Esau. Leaf from a Gradual with Historiated Initial (M): Saints Peter and Andrew, c. 1320–40. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1952.87",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-32"
- },
- {
-  "src": "met",
-  "id": "32831",
-  "crop": [
-   117,
-   234,
-   352
-  ],
-  "title": "Initial S with Saint Peter Liberated from Prison",
-  "artist": "Italian",
-  "date": "first half 14th century",
-  "credit": "Italian. Initial S with Saint Peter Liberated from Prison, first half 14th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/32831",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-33"
- },
- {
-  "src": "cma",
-  "id": "127219",
-  "crop": [
-   0,
-   214,
-   644
-  ],
-  "title": "Cutting from an Antiphonary:  Initial G[loria tibi Trinitas]: The Trinity",
-  "artist": "Bohemia, Prague, early 15th Century",
-  "date": "c. 1410",
-  "credit": "Bohemia, Prague, early 15th Century. Cutting from an Antiphonary:  Initial G[loria tibi Trinitas]: The Trinity, c. 1410. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1949.537",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-34"
- },
- {
-  "src": "met",
-  "id": "471840",
-  "crop": [
-   120,
-   0,
-   360
-  ],
-  "title": "The Annunciation from the Hours of Charles of France",
-  "artist": "Master of Charles of France",
-  "date": "1465",
-  "credit": "Master of Charles of France. The Annunciation from the Hours of Charles of France, 1465. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/471840",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-35"
- },
- {
-  "src": "met",
-  "id": "469038",
-  "crop": [
-   0,
-   124,
-   373
-  ],
-  "title": "Missal",
-  "artist": "German",
-  "date": "1472",
-  "credit": "German. Missal, 1472. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/469038",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-36"
- },
- {
-  "src": "cma",
-  "id": "131667",
-  "crop": [
-   69,
-   65,
-   621
-  ],
-  "title": "Initial S from a Gradual: Saint Augustine",
-  "artist": "Master of the Murano Gradual",
-  "date": "c. 1420",
-  "credit": "Master of the Murano Gradual. Initial S from a Gradual: Saint Augustine, c. 1420. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1954.257",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "32-37"
- },
- {
-  "src": "aic",
-  "id": "102615",
-  "crop": [
-   191,
-   191,
-   574
-  ],
-  "title": "Saints Barbara, Catherine, Andrew, John the Baptist, Lawrence and Thomas à Beckett in a Historiated Initial \"E\" from a Missal or Breviary",
-  "artist": "",
-  "date": "1460/70",
-  "credit": "Unknown. Saints Barbara, Catherine, Andrew, John the Baptist, Lawrence and Thomas à Beckett in a Historiated Initial \"E\" from a Missal or Breviary, 1460/70. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/102615",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-38"
- },
- {
-  "src": "cma",
-  "id": "130492",
-  "crop": [
-   148,
-   148,
-   444
-  ],
-  "title": "Leaf from an Antiphonary: Coronation of the Virgin",
-  "artist": "Master of the Beffi Triptych",
-  "date": "1400s",
-  "credit": "Master of the Beffi Triptych. Leaf from an Antiphonary: Coronation of the Virgin, 1400s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1953.24",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-39"
- },
- {
-  "src": "cma",
-  "id": "140146",
-  "crop": [
-   34,
-   171,
-   428
-  ],
-  "title": "Leaf from a Psalter with Historiated Initial (B): King David",
-  "artist": "Italy, Florence",
-  "date": "c. 1450",
-  "credit": "Italy, Florence. Leaf from a Psalter with Historiated Initial (B): King David, c. 1450. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1964.149",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "32-40"
- },
- {
-  "src": "cma",
-  "id": "143747",
-  "crop": [
-   199,
-   199,
-   597
-  ],
-  "title": "Miniature from a Latin Bible: Saint Luke",
-  "artist": "France, Burgundy, Abbey of Cluny",
-  "date": "c. 1100",
-  "credit": "France, Burgundy, Abbey of Cluny. Miniature from a Latin Bible: Saint Luke, c. 1100. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1968.190",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-41"
- },
- {
-  "src": "aic",
-  "id": "146857",
-  "crop": [
-   0,
-   196,
-   590
-  ],
-  "title": "Scene from the Story of Buddha Ushnisha, from a Set of Initiation Cards (Tsakali)",
-  "artist": "",
-  "date": "14th/15th century",
-  "credit": "Unknown. Scene from the Story of Buddha Ushnisha, from a Set of Initiation Cards (Tsakali), 14th/15th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/146857",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-42"
- },
- {
-  "src": "met",
-  "id": "461010",
-  "crop": [
-   106,
-   212,
-   319
-  ],
-  "title": "Pietà",
-  "artist": "Simon Bening",
-  "date": "probably 1522–23",
-  "credit": "Simon Bening. Pietà, probably 1522–23. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/461010",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-43"
- },
- {
-  "src": "met",
-  "id": "32947",
-  "crop": [
-   134,
-   134,
-   402
-  ],
-  "title": "Manuscript Leaf Showing an Illuminated Initial R with The Resurrection",
-  "artist": "Rhenish",
-  "date": "late 13th century",
-  "credit": "Rhenish. Manuscript Leaf Showing an Illuminated Initial R with The Resurrection, late 13th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/32947",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-44"
- },
- {
-  "src": "cma",
-  "id": "108995",
-  "crop": [
-   165,
-   330,
-   497
-  ],
-  "title": "Full Page Miniature: The Agony in the Garden",
-  "artist": "Timoteo Viti",
-  "date": "1490–1500",
-  "credit": "Timoteo Viti. Full Page Miniature: The Agony in the Garden, 1490–1500. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1927.161",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-45"
- },
- {
-  "src": "met",
-  "id": "478665",
-  "crop": [
-   214,
-   0,
-   321
-  ],
-  "title": "Four Gospels in Armenian",
-  "artist": "Armenian",
-  "date": "1434/35",
-  "credit": "Armenian. Four Gospels in Armenian, 1434/35. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/478665",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-46"
- },
- {
-  "src": "cma",
-  "id": "131351",
-  "crop": [
-   0,
-   344,
-   516
-  ],
-  "title": "Historiated Initial Excised from a Bible (set of nine)",
-  "artist": "Italy",
-  "date": "1200s",
-  "credit": "Italy. Historiated Initial Excised from a Bible (set of nine), 1200s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1954.131",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-47"
- },
- {
-  "src": "met",
-  "id": "32830",
-  "crop": [
-   126,
-   126,
-   380
-  ],
-  "title": "Initial P with the Martyrdom of Saint Peter Martyr",
-  "artist": "Italian",
-  "date": "second half 13th century",
-  "credit": "Italian. Initial P with the Martyrdom of Saint Peter Martyr, second half 13th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/32830",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "32-48"
- },
- {
-  "src": "aic",
-  "id": "13230",
-  "crop": [
-   196,
-   196,
-   590
-  ],
-  "title": "The Flagellation and The Crucifixion, from a Psalter",
-  "artist": "",
-  "date": "about 1239",
-  "credit": "Unknown. The Flagellation and The Crucifixion, from a Psalter, about 1239. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/13230",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-49"
- },
- {
-  "src": "cma",
-  "id": "160833",
-  "crop": [
-   127,
-   139,
-   358
-  ],
-  "title": "Three Cuttings from a Missal: Initial L with the Annunciation to the Shepherds",
-  "artist": "Germany, Franconia or Saxony (?) or Silesia (?), 15th century",
-  "date": "c. 1470–1500",
-  "credit": "Germany, Franconia or Saxony (?) or Silesia (?), 15th century. Three Cuttings from a Missal: Initial L with the Annunciation to the Shepherds, c. 1470–1500. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1999.137.1",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "32-50"
- },
- {
-  "src": "cma",
-  "id": "165008",
-  "crop": [
-   230,
-   49,
-   566
-  ],
-  "title": "Medallion from the Border of a Latin Bible: The Sixth Day of Creation",
-  "artist": "Primo Miniatore di San Domenico",
-  "date": "early 1300s",
-  "credit": "Primo Miniatore di San Domenico. Medallion from the Border of a Latin Bible: The Sixth Day of Creation, early 1300s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2006.9",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "32-51"
- },
- {
-  "src": "aic",
-  "id": "71554",
-  "crop": [
-   0,
-   0,
-   843
-  ],
-  "title": "Saint Francis in a Historiated Initial \"P\"",
-  "artist": "",
-  "date": "1375/99",
-  "credit": "Unknown. Saint Francis in a Historiated Initial \"P\", 1375/99. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/71554",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-53"
- },
- {
-  "src": "aic",
-  "id": "146860",
-  "crop": [
-   0,
-   196,
-   590
-  ],
-  "title": "Lady Offering Food to a Monk, From a Set of Initiation Cards (Tsakali)",
-  "artist": "",
-  "date": "14th/15th century",
-  "credit": "Unknown. Lady Offering Food to a Monk, From a Set of Initiation Cards (Tsakali), 14th/15th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/146860",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-54"
- },
- {
-  "src": "met",
-  "id": "466070",
-  "crop": [
-   0,
-   101,
-   303
-  ],
-  "title": "Manuscript Leaf with the Crucifixion, from a Missal",
-  "artist": "French",
-  "date": "ca. 1270–80",
-  "credit": "French. Manuscript Leaf with the Crucifixion, from a Missal, ca. 1270–80. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/466070",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-55"
- },
- {
-  "src": "cma",
-  "id": "159748",
-  "crop": [
-   142,
-   142,
-   426
-  ],
-  "title": "Miniature from a Compendium of Saints' Lives: Saint Catherine of Alexandria Disputing with the Fifty Philosophers",
-  "artist": "Northeastern France, early 13th Century",
-  "date": "c. 1200–1210",
-  "credit": "Northeastern France, early 13th Century. Miniature from a Compendium of Saints' Lives: Saint Catherine of Alexandria Disputing with the Fifty Philosophers, c. 1200–1210. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1997.12",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "32-56"
- },
- {
-  "src": "aic",
-  "id": "235546",
-  "title": "Nehemiah before King Artaxerxes, initial ‘C’ from a Bible",
-  "artist": "",
-  "date": "about 1430",
-  "credit": "Unknown. Nehemiah before King Artaxerxes, initial ‘C’ from a Bible, about 1430. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/235546",
-  "crop": [
-   984,
-   984,
-   739
+   1140,
+   1140,
+   857
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "32-57"
+  "from": "32-1"
  },
  {
   "src": "met",
@@ -775,102 +35,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "32-58"
- },
- {
-  "src": "met",
-  "id": "32838",
-  "title": "Manuscript Leaf Cutting showing an Illuminated Initial R with St. Protasius and St. Gervasius",
-  "artist": "Olivetan Master",
-  "date": "mid-15th century",
-  "credit": "Olivetan Master. Manuscript Leaf Cutting showing an Illuminated Initial R with St. Protasius and St. Gervasius, mid-15th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/32838",
-  "crop": [
-   562,
-   843,
-   844
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "32-59"
- },
- {
-  "src": "met",
-  "id": "468423",
-  "title": "The Temple in Jerusalem, from the \"Postilla Litteralis (Literal Commentary)\" of Nicholas of Lyra",
-  "artist": "Netherlandish",
-  "date": "1450–75",
-  "credit": "Netherlandish. The Temple in Jerusalem, from the \"Postilla Litteralis (Literal Commentary)\" of Nicholas of Lyra, 1450–75. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/468423",
-  "crop": [
-   627,
-   836,
-   628
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "32-60"
- },
- {
-  "src": "aic",
-  "id": "14710",
-  "title": "Decorated Initial \"Q\" in Blue with Four Oak Leaves from a Manuscript",
-  "artist": "",
-  "date": "14th century or modern, c. 1920",
-  "credit": "Unknown. Decorated Initial \"Q\" in Blue with Four Oak Leaves from a Manuscript, 14th century or modern, c. 1920. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/14710",
-  "crop": [
-   254,
-   1016,
-   762
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "32-61"
- },
- {
-  "src": "cma",
-  "id": "105931",
-  "title": "Single Leaf from a Missal: The Crucifixion",
-  "artist": "Nicolò da Bologna",
-  "date": "c. 1390",
-  "credit": "Nicolò da Bologna. Single Leaf from a Missal: The Crucifixion, c. 1390. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1924.1013",
-  "crop": [
-   295,
-   1180,
-   886
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "32-62"
- },
- {
-  "src": "met",
-  "id": "470306",
-  "title": "The Belles Heures of Jean de France, duc de Berry",
-  "artist": "The Limbourg Brothers",
-  "date": "1405–1408/1409",
-  "credit": "The Limbourg Brothers. The Belles Heures of Jean de France, duc de Berry, 1405–1408/1409. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/470306",
-  "crop": [
-   860,
-   860,
-   647
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "32-65"
+  "from": "32-2"
  },
  {
   "src": "cma",
@@ -890,26 +55,24 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "32-66"
+  "from": "32-3"
  },
  {
-  "src": "cma",
-  "id": "106344",
-  "title": "Miniature Excised from a Psalter: The Nativity",
-  "artist": "England, London(?), 13th century",
-  "date": "c. 1270",
-  "credit": "England, London(?), 13th century. Miniature Excised from a Psalter: The Nativity, c. 1270. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1924.427",
+  "src": "aic",
+  "id": "14694",
   "crop": [
-   1824,
-   228,
-   684
+   0,
+   0,
+   716
   ],
-  "hires": true,
+  "title": "St. Francis of Assisi with Donors in a Historiated Initial from an Unidentified Manuscript",
+  "artist": "",
+  "date": "c. 1400",
+  "credit": "Unknown. St. Francis of Assisi with Donors in a Historiated Initial from an Unidentified Manuscript, c. 1400. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/14694",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "from": "32-67"
+  "from": "32-4"
  },
  {
   "src": "cma",
@@ -929,45 +92,59 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "32-68"
+  "from": "32-5"
  },
  {
-  "src": "cma",
-  "id": "151522",
-  "title": "Miniatures from a Manuscript of the Apocalypse",
-  "artist": "France, Lorraine",
-  "date": "c. 1295",
-  "credit": "France, Lorraine. Miniatures from a Manuscript of the Apocalypse, c. 1295. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1983.73",
+  "src": "aic",
+  "id": "235544",
   "crop": [
-   636,
-   636,
-   636
+   0,
+   196,
+   590
   ],
-  "hires": true,
+  "title": "Christ Blessing Three Young Men, initial M from a Gradual",
+  "artist": "Maestro Daddesco",
+  "date": "1320/30",
+  "credit": "Maestro Daddesco. Christ Blessing Three Young Men, initial M from a Gradual, 1320/30. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/235544",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "from": "32-69"
+  "from": "32-6"
  },
  {
-  "src": "cma",
-  "id": "169716",
-  "title": "Initial \"B\" (eatus Vir) from a Choir Psalter",
-  "artist": "Master of the 'Vitae Imperatorum'",
-  "date": "c. 1430–1450",
-  "credit": "Master of the 'Vitae Imperatorum'. Initial \"B\" (eatus Vir) from a Choir Psalter, c. 1430–1450. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2011.50",
+  "src": "met",
+  "id": "461161",
   "crop": [
-   1140,
-   1140,
-   857
+   0,
+   128,
+   385
   ],
-  "hires": true,
+  "title": "Virgin and Child",
+  "artist": "Master of Guillaume Lambert",
+  "date": "ca. 1485",
+  "credit": "Master of Guillaume Lambert. Virgin and Child, ca. 1485. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/461161",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "from": "32-70"
+  "from": "32-7"
+ },
+ {
+  "src": "met",
+  "id": "461124",
+  "crop": [
+   19,
+   15,
+   305
+  ],
+  "title": "Saint  Anthony",
+  "artist": "France",
+  "date": "ca. 1480–85",
+  "credit": "France. Saint  Anthony, ca. 1480–85. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/461124",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "32-8"
  },
  {
   "src": "cma",
@@ -986,6 +163,829 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "32-71"
+  "from": "32-9"
+ },
+ {
+  "src": "cma",
+  "id": "105931",
+  "title": "Single Leaf from a Missal: The Crucifixion",
+  "artist": "Nicolò da Bologna",
+  "date": "c. 1390",
+  "credit": "Nicolò da Bologna. Single Leaf from a Missal: The Crucifixion, c. 1390. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1924.1013",
+  "crop": [
+   295,
+   1180,
+   886
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "32-10"
+ },
+ {
+  "src": "met",
+  "id": "32838",
+  "title": "Manuscript Leaf Cutting showing an Illuminated Initial R with St. Protasius and St. Gervasius",
+  "artist": "Olivetan Master",
+  "date": "mid-15th century",
+  "credit": "Olivetan Master. Manuscript Leaf Cutting showing an Illuminated Initial R with St. Protasius and St. Gervasius, mid-15th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/32838",
+  "crop": [
+   562,
+   843,
+   844
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "32-11"
+ },
+ {
+  "src": "cma",
+  "id": "151522",
+  "title": "Miniatures from a Manuscript of the Apocalypse",
+  "artist": "France, Lorraine",
+  "date": "c. 1295",
+  "credit": "France, Lorraine. Miniatures from a Manuscript of the Apocalypse, c. 1295. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1983.73",
+  "crop": [
+   636,
+   636,
+   636
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "32-12"
+ },
+ {
+  "src": "aic",
+  "id": "14710",
+  "title": "Decorated Initial \"Q\" in Blue with Four Oak Leaves from a Manuscript",
+  "artist": "",
+  "date": "14th century or modern, c. 1920",
+  "credit": "Unknown. Decorated Initial \"Q\" in Blue with Four Oak Leaves from a Manuscript, 14th century or modern, c. 1920. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/14710",
+  "crop": [
+   254,
+   1016,
+   762
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "32-13"
+ },
+ {
+  "src": "cma",
+  "id": "165008",
+  "crop": [
+   230,
+   49,
+   566
+  ],
+  "title": "Medallion from the Border of a Latin Bible: The Sixth Day of Creation",
+  "artist": "Primo Miniatore di San Domenico",
+  "date": "early 1300s",
+  "credit": "Primo Miniatore di San Domenico. Medallion from the Border of a Latin Bible: The Sixth Day of Creation, early 1300s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2006.9",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "32-14"
+ },
+ {
+  "src": "cma",
+  "id": "130312",
+  "crop": [
+   160,
+   160,
+   480
+  ],
+  "title": "Leaf from a Gradual with Historiated Initial (M): Saints Peter and Andrew",
+  "artist": "Master of Isaac and Esau",
+  "date": "c. 1320–40",
+  "credit": "Master of Isaac and Esau. Leaf from a Gradual with Historiated Initial (M): Saints Peter and Andrew, c. 1320–40. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1952.87",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-15"
+ },
+ {
+  "src": "aic",
+  "id": "105764",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Two Marys Discover the Empty Tomb in a Historiated Initial “M”",
+  "artist": "Bonifacio Bembo, workshop of",
+  "date": "1475/99",
+  "credit": "Bonifacio Bembo, workshop of. Two Marys Discover the Empty Tomb in a Historiated Initial “M”, 1475/99. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/105764",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-16"
+ },
+ {
+  "src": "aic",
+  "id": "7579",
+  "crop": [
+   0,
+   188,
+   564
+  ],
+  "title": "The Stoning of Saint Stephen in a Historiated Initial \"A\" or \"C\" from a Gradual",
+  "artist": "Master of Jacques de Besançon",
+  "date": "c. 1500",
+  "credit": "Master of Jacques de Besançon. The Stoning of Saint Stephen in a Historiated Initial \"A\" or \"C\" from a Gradual, c. 1500. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/7579",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-17"
+ },
+ {
+  "src": "cma",
+  "id": "127219",
+  "crop": [
+   0,
+   214,
+   644
+  ],
+  "title": "Cutting from an Antiphonary:  Initial G[loria tibi Trinitas]: The Trinity",
+  "artist": "Bohemia, Prague, early 15th Century",
+  "date": "c. 1410",
+  "credit": "Bohemia, Prague, early 15th Century. Cutting from an Antiphonary:  Initial G[loria tibi Trinitas]: The Trinity, c. 1410. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1949.537",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-18"
+ },
+ {
+  "src": "aic",
+  "id": "146860",
+  "crop": [
+   0,
+   196,
+   590
+  ],
+  "title": "Lady Offering Food to a Monk, From a Set of Initiation Cards (Tsakali)",
+  "artist": "",
+  "date": "14th/15th century",
+  "credit": "Unknown. Lady Offering Food to a Monk, From a Set of Initiation Cards (Tsakali), 14th/15th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/146860",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-19"
+ },
+ {
+  "src": "aic",
+  "id": "146857",
+  "crop": [
+   0,
+   196,
+   590
+  ],
+  "title": "Scene from the Story of Buddha Ushnisha, from a Set of Initiation Cards (Tsakali)",
+  "artist": "",
+  "date": "14th/15th century",
+  "credit": "Unknown. Scene from the Story of Buddha Ushnisha, from a Set of Initiation Cards (Tsakali), 14th/15th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/146857",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-20"
+ },
+ {
+  "src": "met",
+  "id": "461010",
+  "crop": [
+   106,
+   212,
+   319
+  ],
+  "title": "Pietà",
+  "artist": "Simon Bening",
+  "date": "probably 1522–23",
+  "credit": "Simon Bening. Pietà, probably 1522–23. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/461010",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-21"
+ },
+ {
+  "src": "met",
+  "id": "32831",
+  "crop": [
+   117,
+   234,
+   352
+  ],
+  "title": "Initial S with Saint Peter Liberated from Prison",
+  "artist": "Italian",
+  "date": "first half 14th century",
+  "credit": "Italian. Initial S with Saint Peter Liberated from Prison, first half 14th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/32831",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-22"
+ },
+ {
+  "src": "cma",
+  "id": "108995",
+  "crop": [
+   165,
+   330,
+   497
+  ],
+  "title": "Full Page Miniature: The Agony in the Garden",
+  "artist": "Timoteo Viti",
+  "date": "1490–1500",
+  "credit": "Timoteo Viti. Full Page Miniature: The Agony in the Garden, 1490–1500. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1927.161",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-23"
+ },
+ {
+  "src": "aic",
+  "id": "71527",
+  "crop": [
+   0,
+   181,
+   543
+  ],
+  "title": "The Virgin Adored by Saints in a Historiated Initial \"R\" from an Antiphonary",
+  "artist": "",
+  "date": "15th century",
+  "credit": "Unknown. The Virgin Adored by Saints in a Historiated Initial \"R\" from an Antiphonary, 15th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/71527",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-24"
+ },
+ {
+  "src": "met",
+  "id": "460799",
+  "crop": [
+   50,
+   253,
+   292
+  ],
+  "title": "Saint Michael Presenting a Donor to Christ as Salvator Mundi",
+  "artist": "Southern Netherlands",
+  "date": "ca. 1400–1410",
+  "credit": "Southern Netherlands. Saint Michael Presenting a Donor to Christ as Salvator Mundi, ca. 1400–1410. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/460799",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "32-25"
+ },
+ {
+  "src": "met",
+  "id": "470306",
+  "title": "The Belles Heures of Jean de France, duc de Berry",
+  "artist": "The Limbourg Brothers",
+  "date": "1405–1408/1409",
+  "credit": "The Limbourg Brothers. The Belles Heures of Jean de France, duc de Berry, 1405–1408/1409. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/470306",
+  "crop": [
+   860,
+   860,
+   647
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "32-26"
+ },
+ {
+  "src": "cma",
+  "id": "131351",
+  "crop": [
+   0,
+   344,
+   516
+  ],
+  "title": "Historiated Initial Excised from a Bible (set of nine)",
+  "artist": "Italy",
+  "date": "1200s",
+  "credit": "Italy. Historiated Initial Excised from a Bible (set of nine), 1200s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1954.131",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-27"
+ },
+ {
+  "src": "cma",
+  "id": "160833",
+  "crop": [
+   127,
+   139,
+   358
+  ],
+  "title": "Three Cuttings from a Missal: Initial L with the Annunciation to the Shepherds",
+  "artist": "Germany, Franconia or Saxony (?) or Silesia (?), 15th century",
+  "date": "c. 1470–1500",
+  "credit": "Germany, Franconia or Saxony (?) or Silesia (?), 15th century. Three Cuttings from a Missal: Initial L with the Annunciation to the Shepherds, c. 1470–1500. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1999.137.1",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "32-28"
+ },
+ {
+  "src": "cma",
+  "id": "106344",
+  "title": "Miniature Excised from a Psalter: The Nativity",
+  "artist": "England, London(?), 13th century",
+  "date": "c. 1270",
+  "credit": "England, London(?), 13th century. Miniature Excised from a Psalter: The Nativity, c. 1270. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1924.427",
+  "crop": [
+   1824,
+   228,
+   684
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "32-29"
+ },
+ {
+  "src": "aic",
+  "id": "235546",
+  "title": "Nehemiah before King Artaxerxes, initial ‘C’ from a Bible",
+  "artist": "",
+  "date": "about 1430",
+  "credit": "Unknown. Nehemiah before King Artaxerxes, initial ‘C’ from a Bible, about 1430. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/235546",
+  "crop": [
+   984,
+   984,
+   739
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "32-30"
+ },
+ {
+  "src": "aic",
+  "id": "71554",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "Saint Francis in a Historiated Initial \"P\"",
+  "artist": "",
+  "date": "1375/99",
+  "credit": "Unknown. Saint Francis in a Historiated Initial \"P\", 1375/99. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/71554",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-31"
+ },
+ {
+  "src": "cma",
+  "id": "140146",
+  "crop": [
+   34,
+   171,
+   428
+  ],
+  "title": "Leaf from a Psalter with Historiated Initial (B): King David",
+  "artist": "Italy, Florence",
+  "date": "c. 1450",
+  "credit": "Italy, Florence. Leaf from a Psalter with Historiated Initial (B): King David, c. 1450. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1964.149",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "32-32"
+ },
+ {
+  "src": "cma",
+  "id": "131667",
+  "crop": [
+   69,
+   65,
+   621
+  ],
+  "title": "Initial S from a Gradual: Saint Augustine",
+  "artist": "Master of the Murano Gradual",
+  "date": "c. 1420",
+  "credit": "Master of the Murano Gradual. Initial S from a Gradual: Saint Augustine, c. 1420. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1954.257",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "32-33"
+ },
+ {
+  "src": "met",
+  "id": "466070",
+  "crop": [
+   0,
+   101,
+   303
+  ],
+  "title": "Manuscript Leaf with the Crucifixion, from a Missal",
+  "artist": "French",
+  "date": "ca. 1270–80",
+  "credit": "French. Manuscript Leaf with the Crucifixion, from a Missal, ca. 1270–80. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/466070",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-34"
+ },
+ {
+  "src": "aic",
+  "id": "71543",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "Prophet in a Historiated Initial \"O\" from a Gradual",
+  "artist": "Silvestro dei Gherarducci",
+  "date": "1392/99",
+  "credit": "Silvestro dei Gherarducci. Prophet in a Historiated Initial \"O\" from a Gradual, 1392/99. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/71543",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-35"
+ },
+ {
+  "src": "met",
+  "id": "466192",
+  "crop": [
+   111,
+   220,
+   262
+  ],
+  "title": "Leaf from a Beatus Manuscript: the Sixth Angel Delivers the Four Angels that had been Bound at the River Euphrates; an Altar Appears in the Heavens as the Enthroned Christ Raises His Hand in Blessing",
+  "artist": "Spanish",
+  "date": "ca. 1180",
+  "credit": "Spanish. Leaf from a Beatus Manuscript: the Sixth Angel Delivers the Four Angels that had been Bound at the River Euphrates; an Altar Appears in the Heavens as the Enthroned Christ Raises His Hand in Blessing, ca. 1180. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/466192",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "32-36"
+ },
+ {
+  "src": "cma",
+  "id": "160828",
+  "crop": [
+   0,
+   0,
+   795
+  ],
+  "title": "Cutting from a Missal: Initial O with Christ Performing an Exorcism",
+  "artist": "Matteo da Milano",
+  "date": "c. 1520",
+  "credit": "Matteo da Milano. Cutting from a Missal: Initial O with Christ Performing an Exorcism, c. 1520. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1999.135",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-37"
+ },
+ {
+  "src": "met",
+  "id": "32947",
+  "crop": [
+   134,
+   134,
+   402
+  ],
+  "title": "Manuscript Leaf Showing an Illuminated Initial R with The Resurrection",
+  "artist": "Rhenish",
+  "date": "late 13th century",
+  "credit": "Rhenish. Manuscript Leaf Showing an Illuminated Initial R with The Resurrection, late 13th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/32947",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-38"
+ },
+ {
+  "src": "aic",
+  "id": "95393",
+  "crop": [
+   0,
+   196,
+   590
+  ],
+  "title": "The Annunciation in a Historiated Initial \"M\" from an Antiphonary",
+  "artist": "",
+  "date": "15th century",
+  "credit": "Unknown. The Annunciation in a Historiated Initial \"M\" from an Antiphonary, 15th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/95393",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-39"
+ },
+ {
+  "src": "aic",
+  "id": "7582",
+  "crop": [
+   188,
+   188,
+   566
+  ],
+  "title": "The Birth of the Virgin in a Historiated Initial \"G\" from an Antiphonal",
+  "artist": "Master of Jacques de Besançon",
+  "date": "c. 1500",
+  "credit": "Master of Jacques de Besançon. The Birth of the Virgin in a Historiated Initial \"G\" from an Antiphonal, c. 1500. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/7582",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-40"
+ },
+ {
+  "src": "cma",
+  "id": "127218",
+  "crop": [
+   203,
+   203,
+   611
+  ],
+  "title": "Initial D[eus in loco] with a Prophet Excised from a Gradual",
+  "artist": "Lorenzo Monaco",
+  "date": "1409–10",
+  "credit": "Lorenzo Monaco. Initial D[eus in loco] with a Prophet Excised from a Gradual, 1409–10. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1949.536",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-41"
+ },
+ {
+  "src": "met",
+  "id": "478665",
+  "crop": [
+   214,
+   0,
+   321
+  ],
+  "title": "Four Gospels in Armenian",
+  "artist": "Armenian",
+  "date": "1434/35",
+  "credit": "Armenian. Four Gospels in Armenian, 1434/35. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/478665",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-42"
+ },
+ {
+  "src": "aic",
+  "id": "149018",
+  "crop": [
+   196,
+   0,
+   590
+  ],
+  "title": "Nativity in an Initial H",
+  "artist": "Zanino di Pietro",
+  "date": "1430/40",
+  "credit": "Zanino di Pietro. Nativity in an Initial H, 1430/40. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/149018",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-43"
+ },
+ {
+  "src": "met",
+  "id": "460342",
+  "crop": [
+   114,
+   17,
+   300
+  ],
+  "title": "Coronation of the Virgin",
+  "artist": "France",
+  "date": "ca. 1455–60",
+  "credit": "France. Coronation of the Virgin, ca. 1455–60. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/460342",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "32-44"
+ },
+ {
+  "src": "aic",
+  "id": "71541",
+  "crop": [
+   196,
+   213,
+   556
+  ],
+  "title": "The Assumption of the Virgin in a Historiated Initial \"A\" from an Antiphonary",
+  "artist": "",
+  "date": "15th century",
+  "credit": "Unknown. The Assumption of the Virgin in a Historiated Initial \"A\" from an Antiphonary, 15th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/71541",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "32-45"
+ },
+ {
+  "src": "met",
+  "id": "469038",
+  "crop": [
+   0,
+   124,
+   373
+  ],
+  "title": "Missal",
+  "artist": "German",
+  "date": "1472",
+  "credit": "German. Missal, 1472. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/469038",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-46"
+ },
+ {
+  "src": "cma",
+  "id": "143747",
+  "crop": [
+   199,
+   199,
+   597
+  ],
+  "title": "Miniature from a Latin Bible: Saint Luke",
+  "artist": "France, Burgundy, Abbey of Cluny",
+  "date": "c. 1100",
+  "credit": "France, Burgundy, Abbey of Cluny. Miniature from a Latin Bible: Saint Luke, c. 1100. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1968.190",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-47"
+ },
+ {
+  "src": "met",
+  "id": "471840",
+  "crop": [
+   120,
+   0,
+   360
+  ],
+  "title": "The Annunciation from the Hours of Charles of France",
+  "artist": "Master of Charles of France",
+  "date": "1465",
+  "credit": "Master of Charles of France. The Annunciation from the Hours of Charles of France, 1465. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/471840",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-48"
+ },
+ {
+  "src": "met",
+  "id": "32832",
+  "crop": [
+   113,
+   113,
+   340
+  ],
+  "title": "Initial A with the Battle of the Maccabees",
+  "artist": "Italian",
+  "date": "ca. 1360–70",
+  "credit": "Italian. Initial A with the Battle of the Maccabees, ca. 1360–70. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/32832",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-49"
+ },
+ {
+  "src": "met",
+  "id": "468423",
+  "title": "The Temple in Jerusalem, from the \"Postilla Litteralis (Literal Commentary)\" of Nicholas of Lyra",
+  "artist": "Netherlandish",
+  "date": "1450–75",
+  "credit": "Netherlandish. The Temple in Jerusalem, from the \"Postilla Litteralis (Literal Commentary)\" of Nicholas of Lyra, 1450–75. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/468423",
+  "crop": [
+   627,
+   836,
+   628
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "32-50"
+ },
+ {
+  "src": "met",
+  "id": "32830",
+  "crop": [
+   126,
+   126,
+   380
+  ],
+  "title": "Initial P with the Martyrdom of Saint Peter Martyr",
+  "artist": "Italian",
+  "date": "second half 13th century",
+  "credit": "Italian. Initial P with the Martyrdom of Saint Peter Martyr, second half 13th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/32830",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "32-51"
+ },
+ {
+  "src": "aic",
+  "id": "102615",
+  "crop": [
+   191,
+   191,
+   574
+  ],
+  "title": "Saints Barbara, Catherine, Andrew, John the Baptist, Lawrence and Thomas à Beckett in a Historiated Initial \"E\" from a Missal or Breviary",
+  "artist": "",
+  "date": "1460/70",
+  "credit": "Unknown. Saints Barbara, Catherine, Andrew, John the Baptist, Lawrence and Thomas à Beckett in a Historiated Initial \"E\" from a Missal or Breviary, 1460/70. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/102615",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-52"
+ },
+ {
+  "src": "aic",
+  "id": "13230",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "The Flagellation and The Crucifixion, from a Psalter",
+  "artist": "",
+  "date": "about 1239",
+  "credit": "Unknown. The Flagellation and The Crucifixion, from a Psalter, about 1239. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/13230",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-53"
+ },
+ {
+  "src": "cma",
+  "id": "159748",
+  "crop": [
+   142,
+   142,
+   426
+  ],
+  "title": "Miniature from a Compendium of Saints' Lives: Saint Catherine of Alexandria Disputing with the Fifty Philosophers",
+  "artist": "Northeastern France, early 13th Century",
+  "date": "c. 1200–1210",
+  "credit": "Northeastern France, early 13th Century. Miniature from a Compendium of Saints' Lives: Saint Catherine of Alexandria Disputing with the Fifty Philosophers, c. 1200–1210. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1997.12",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-54"
+ },
+ {
+  "src": "aic",
+  "id": "31882",
+  "crop": [
+   196,
+   392,
+   590
+  ],
+  "title": "Snails, Strawberries and a Flower in a Decorated Initial \"A\" from a Manuscript",
+  "artist": "",
+  "date": "n.d.",
+  "credit": "Unknown. Snails, Strawberries and a Flower in a Decorated Initial \"A\" from a Manuscript, n.d.. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/31882",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-55"
+ },
+ {
+  "src": "cma",
+  "id": "130492",
+  "crop": [
+   148,
+   148,
+   444
+  ],
+  "title": "Leaf from an Antiphonary: Coronation of the Virgin",
+  "artist": "Master of the Beffi Triptych",
+  "date": "1400s",
+  "credit": "Master of the Beffi Triptych. Leaf from an Antiphonary: Coronation of the Virgin, 1400s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1953.24",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "32-56"
  }
 ]

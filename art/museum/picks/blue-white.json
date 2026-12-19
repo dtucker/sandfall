@@ -1,191 +1,41 @@
 [
  {
   "src": "aic",
-  "id": "92241",
+  "id": "107453",
   "crop": [
-   196,
-   196,
-   590
+   190,
+   190,
+   570
   ],
-  "title": "Tobacco Jar",
+  "title": "Plate",
   "artist": "",
-  "date": "c. 1800",
-  "credit": "Unknown. Tobacco Jar, c. 1800. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/92241",
+  "date": "c. 1700",
+  "credit": "Unknown. Plate, c. 1700. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/107453",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "21-12"
+  "url": "https://www.artic.edu/iiif/2/c71d8d43-951e-6387-d2b6-47cda78d43a7/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "21-1"
  },
  {
   "src": "aic",
-  "id": "117775",
-  "title": "Baluster Vase with Figures and Pavillions amid Moutaineous Landscape",
+  "id": "107440",
+  "crop": [
+   168,
+   0,
+   506
+  ],
+  "title": "Plate",
   "artist": "",
-  "date": "Qing dynasty (1644–1911), Kangxi period (1662–1722)",
-  "credit": "Unknown. Baluster Vase with Figures and Pavillions amid Moutaineous Landscape, Qing dynasty (1644–1911), Kangxi period (1662–1722). The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/117775",
-  "crop": [
-   483,
-   966,
-   483
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "21-19"
- },
- {
-  "src": "aic",
-  "id": "94181",
-  "title": "One of a Pair of Blue and White 'Phoenix' Bowls",
-  "artist": "",
-  "date": "Ming dynasty (1368–1644), Wanli reign mark and period (1572–1620)",
-  "credit": "Unknown. One of a Pair of Blue and White 'Phoenix' Bowls, Ming dynasty (1368–1644), Wanli reign mark and period (1572–1620). The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/94181",
-  "crop": [
-   1365,
-   390,
-   585
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "21-21"
- },
- {
-  "src": "met",
-  "id": "187871",
-  "title": "Jar with chrysanthemums and rocks",
-  "artist": "De drie Vergulde Astonnenkens",
-  "date": "ca. 1700–1705",
-  "credit": "De drie Vergulde Astonnenkens. Jar with chrysanthemums and rocks, ca. 1700–1705. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/187871",
-  "crop": [
-   442,
-   884,
-   663
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "21-22"
- },
- {
-  "src": "aic",
-  "id": "58075",
-  "title": "Dish with Floral and Animal Decoration",
-  "artist": "Islamic",
-  "date": "Safavid dynasty (1501–1722), 17th century",
-  "credit": "Islamic. Dish with Floral and Animal Decoration, Safavid dynasty (1501–1722), 17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/58075",
-  "crop": [
-   579,
-   386,
-   579
-  ],
-  "hires": true,
+  "date": "c. 1725/40",
+  "credit": "Unknown. Plate, c. 1725/40. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/107440",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "from": "21-27"
- },
- {
-  "src": "aic",
-  "id": "58053",
-  "title": "Moon Flask (Bianhu) with Lotus Scroll and Central Floret,Ruyi Mushrooms (base) and Plantain Leaves",
-  "artist": "",
-  "date": "Qing dynasty (1644–1911), Qianlong reign mark and period (1736–1795)",
-  "credit": "Unknown. Moon Flask (Bianhu) with Lotus Scroll and Central Floret,Ruyi Mushrooms (base) and Plantain Leaves, Qing dynasty (1644–1911), Qianlong reign mark and period (1736–1795). The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/58053",
-  "crop": [
-   756,
-   504,
-   758
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "21-30"
- },
- {
-  "src": "aic",
-  "id": "84711",
-  "title": "Lobed Dish with Bouquet of Lotus and Saggitaria",
-  "artist": "",
-  "date": "Ming dynasty (1368–1644), Xuande reign mark and period (1426–1435)",
-  "credit": "Unknown. Lobed Dish with Bouquet of Lotus and Saggitaria, Ming dynasty (1368–1644), Xuande reign mark and period (1426–1435). The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/84711",
-  "crop": [
-   414,
-   1035,
-   621
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "21-32"
- },
- {
-  "src": "aic",
-  "id": "42879",
-  "title": "Dish with Europeans Playing Musical Instruments",
-  "artist": "",
-  "date": "Qing dynasty (1644–1911), Kangxi period (1661–1722)",
-  "credit": "Unknown. Dish with Europeans Playing Musical Instruments, Qing dynasty (1644–1911), Kangxi period (1661–1722). The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/42879",
-  "crop": [
-   882,
-   882,
-   884
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "21-39"
- },
- {
-  "src": "met",
-  "id": "49313",
-  "title": "Deep Dish with Birds, Flowers, and Insects",
-  "artist": "Japan",
-  "date": "first half 18th century",
-  "credit": "Japan. Deep Dish with Birds, Flowers, and Insects, first half 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/49313",
-  "crop": [
-   660,
-   660,
-   662
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "21-46"
- },
- {
-  "src": "aic",
-  "id": "9734",
-  "title": "Circular Box with Peacocks, Peonies, and Auspicious Motifs",
-  "artist": "",
-  "date": "Ming dynasty (1368–1644), Wanli period (1573–1620)",
-  "credit": "Unknown. Circular Box with Peacocks, Peonies, and Auspicious Motifs, Ming dynasty (1368–1644), Wanli period (1573–1620). The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/9734",
-  "crop": [
-   1232,
-   616,
-   925
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "21-52"
+  "url": "https://www.artic.edu/iiif/2/b48ef7f8-80d2-a418-3d27-3f5058496f57/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "21-2"
  },
  {
   "src": "met",
@@ -204,46 +54,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "21-56"
+  "from": "21-3"
  },
  {
   "src": "aic",
-  "id": "10393",
-  "title": "Deep Dish with Peony, Pine Branches, Plum Blossoms, Chrysanthemum, Cherry, and Lotus Flowers",
-  "artist": "",
-  "date": "Qing dynasty (1644–1911), 19th century",
-  "credit": "Unknown. Deep Dish with Peony, Pine Branches, Plum Blossoms, Chrysanthemum, Cherry, and Lotus Flowers, Qing dynasty (1644–1911), 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/10393",
+  "id": "6585",
   "crop": [
-   1210,
-   888,
-   837
+   189,
+   189,
+   569
   ],
-  "hires": true,
+  "title": "Soup Plate from the \"Hope Service\" Made for the Duke of Clarence",
+  "artist": "Worcester Porcelain Factory",
+  "date": "c. 1792",
+  "credit": "Worcester Porcelain Factory. Soup Plate from the \"Hope Service\" Made for the Duke of Clarence, c. 1792. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/6585",
   "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "trimmed": true,
-  "from": "21-57"
- },
- {
-  "src": "met",
-  "id": "52230",
-  "title": "One of Ten Bowls (Hachi) with Egrets",
-  "artist": "Japan",
-  "date": "1639",
-  "credit": "Japan. One of Ten Bowls (Hachi) with Egrets, 1639. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/52230",
-  "crop": [
-   897,
-   598,
-   897
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "21-58"
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/27381860-be5c-1dba-25a1-dccc5aff3d04/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "21-4"
  },
  {
   "src": "aic",
@@ -262,7 +92,119 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "21-65"
+  "from": "21-5"
+ },
+ {
+  "src": "met",
+  "id": "49313",
+  "title": "Deep Dish with Birds, Flowers, and Insects",
+  "artist": "Japan",
+  "date": "first half 18th century",
+  "credit": "Japan. Deep Dish with Birds, Flowers, and Insects, first half 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/49313",
+  "crop": [
+   660,
+   660,
+   662
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "21-6"
+ },
+ {
+  "src": "aic",
+  "id": "147031",
+  "crop": [
+   0,
+   0,
+   716
+  ],
+  "title": "Jar with Lotus and Peony Scrolls and Lion-Mask Handles",
+  "artist": "",
+  "date": "Ming dynasty (1368–1644), inscription dated 1437",
+  "credit": "Unknown. Jar with Lotus and Peony Scrolls and Lion-Mask Handles, Ming dynasty (1368–1644), inscription dated 1437. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/147031",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://www.artic.edu/iiif/2/a16ea89e-e175-8d14-b297-60d05c79fef0/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "21-7"
+ },
+ {
+  "src": "met",
+  "id": "187871",
+  "title": "Jar with chrysanthemums and rocks",
+  "artist": "De drie Vergulde Astonnenkens",
+  "date": "ca. 1700–1705",
+  "credit": "De drie Vergulde Astonnenkens. Jar with chrysanthemums and rocks, ca. 1700–1705. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/187871",
+  "crop": [
+   442,
+   884,
+   663
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "21-8"
+ },
+ {
+  "src": "aic",
+  "id": "92241",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Tobacco Jar",
+  "artist": "",
+  "date": "c. 1800",
+  "credit": "Unknown. Tobacco Jar, c. 1800. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/92241",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "21-9"
+ },
+ {
+  "src": "met",
+  "id": "48195",
+  "title": "Dish with scene of a family",
+  "artist": "China",
+  "date": "early 18th century",
+  "credit": "China. Dish with scene of a family, early 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/48195",
+  "crop": [
+   1490,
+   596,
+   895
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "21-10"
+ },
+ {
+  "src": "met",
+  "id": "63038",
+  "crop": [
+   104,
+   104,
+   314
+  ],
+  "title": "Dish with Sacred Jewels, Pine, Bamboo, and Plum",
+  "artist": "Japan",
+  "date": "ca. 1690–1720s",
+  "credit": "Japan. Dish with Sacred Jewels, Pine, Bamboo, and Plum, ca. 1690–1720s. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/63038",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP366455.jpg",
+  "added": "2026-12-18",
+  "from": "21-11"
  },
  {
   "src": "met",
@@ -282,120 +224,178 @@
   "colours": 5,
   "detail": true,
   "trimmed": true,
-  "from": "21-66"
+  "from": "21-12"
  },
  {
   "src": "met",
-  "id": "48195",
-  "title": "Dish with scene of a family",
-  "artist": "China",
-  "date": "early 18th century",
-  "credit": "China. Dish with scene of a family, early 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/48195",
+  "id": "52230",
+  "title": "One of Ten Bowls (Hachi) with Egrets",
+  "artist": "Japan",
+  "date": "1639",
+  "credit": "Japan. One of Ten Bowls (Hachi) with Egrets, 1639. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/52230",
   "crop": [
-   1490,
-   596,
-   895
+   897,
+   598,
+   897
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "21-13"
+ },
+ {
+  "src": "aic",
+  "id": "10393",
+  "title": "Deep Dish with Peony, Pine Branches, Plum Blossoms, Chrysanthemum, Cherry, and Lotus Flowers",
+  "artist": "",
+  "date": "Qing dynasty (1644–1911), 19th century",
+  "credit": "Unknown. Deep Dish with Peony, Pine Branches, Plum Blossoms, Chrysanthemum, Cherry, and Lotus Flowers, Qing dynasty (1644–1911), 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/10393",
+  "crop": [
+   1210,
+   888,
+   837
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "trimmed": true,
+  "from": "21-14"
+ },
+ {
+  "src": "aic",
+  "id": "117775",
+  "title": "Baluster Vase with Figures and Pavillions amid Moutaineous Landscape",
+  "artist": "",
+  "date": "Qing dynasty (1644–1911), Kangxi period (1662–1722)",
+  "credit": "Unknown. Baluster Vase with Figures and Pavillions amid Moutaineous Landscape, Qing dynasty (1644–1911), Kangxi period (1662–1722). The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/117775",
+  "crop": [
+   483,
+   966,
+   483
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "21-15"
+ },
+ {
+  "src": "aic",
+  "id": "84711",
+  "title": "Lobed Dish with Bouquet of Lotus and Saggitaria",
+  "artist": "",
+  "date": "Ming dynasty (1368–1644), Xuande reign mark and period (1426–1435)",
+  "credit": "Unknown. Lobed Dish with Bouquet of Lotus and Saggitaria, Ming dynasty (1368–1644), Xuande reign mark and period (1426–1435). The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/84711",
+  "crop": [
+   414,
+   1035,
+   621
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "21-16"
+ },
+ {
+  "src": "aic",
+  "id": "58053",
+  "title": "Moon Flask (Bianhu) with Lotus Scroll and Central Floret,Ruyi Mushrooms (base) and Plantain Leaves",
+  "artist": "",
+  "date": "Qing dynasty (1644–1911), Qianlong reign mark and period (1736–1795)",
+  "credit": "Unknown. Moon Flask (Bianhu) with Lotus Scroll and Central Floret,Ruyi Mushrooms (base) and Plantain Leaves, Qing dynasty (1644–1911), Qianlong reign mark and period (1736–1795). The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/58053",
+  "crop": [
+   756,
+   504,
+   758
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "21-17"
+ },
+ {
+  "src": "aic",
+  "id": "94181",
+  "title": "One of a Pair of Blue and White 'Phoenix' Bowls",
+  "artist": "",
+  "date": "Ming dynasty (1368–1644), Wanli reign mark and period (1572–1620)",
+  "credit": "Unknown. One of a Pair of Blue and White 'Phoenix' Bowls, Ming dynasty (1368–1644), Wanli reign mark and period (1572–1620). The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/94181",
+  "crop": [
+   1365,
+   390,
+   585
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "21-18"
+ },
+ {
+  "src": "aic",
+  "id": "42879",
+  "title": "Dish with Europeans Playing Musical Instruments",
+  "artist": "",
+  "date": "Qing dynasty (1644–1911), Kangxi period (1661–1722)",
+  "credit": "Unknown. Dish with Europeans Playing Musical Instruments, Qing dynasty (1644–1911), Kangxi period (1661–1722). The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/42879",
+  "crop": [
+   882,
+   882,
+   884
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "21-19"
+ },
+ {
+  "src": "aic",
+  "id": "58075",
+  "title": "Dish with Floral and Animal Decoration",
+  "artist": "Islamic",
+  "date": "Safavid dynasty (1501–1722), 17th century",
+  "credit": "Islamic. Dish with Floral and Animal Decoration, Safavid dynasty (1501–1722), 17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/58075",
+  "crop": [
+   579,
+   386,
+   579
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "21-69"
+  "from": "21-20"
  },
  {
   "src": "aic",
-  "id": "107440",
-  "crop": [
-   168,
-   0,
-   506
-  ],
-  "title": "Plate",
+  "id": "9734",
+  "title": "Circular Box with Peacocks, Peonies, and Auspicious Motifs",
   "artist": "",
-  "date": "c. 1725/40",
-  "credit": "Unknown. Plate, c. 1725/40. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/107440",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/b48ef7f8-80d2-a418-3d27-3f5058496f57/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/107440.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "aic",
-  "id": "147031",
+  "date": "Ming dynasty (1368–1644), Wanli period (1573–1620)",
+  "credit": "Unknown. Circular Box with Peacocks, Peonies, and Auspicious Motifs, Ming dynasty (1368–1644), Wanli period (1573–1620). The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/9734",
   "crop": [
-   0,
-   0,
-   716
+   1232,
+   616,
+   925
   ],
-  "title": "Jar with Lotus and Peony Scrolls and Lion-Mask Handles",
-  "artist": "",
-  "date": "Ming dynasty (1368–1644), inscription dated 1437",
-  "credit": "Unknown. Jar with Lotus and Peony Scrolls and Lion-Mask Handles, Ming dynasty (1368–1644), inscription dated 1437. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/147031",
+  "hires": true,
   "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://www.artic.edu/iiif/2/a16ea89e-e175-8d14-b297-60d05c79fef0/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/147031.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "aic",
-  "id": "6585",
-  "crop": [
-   189,
-   189,
-   569
-  ],
-  "title": "Soup Plate from the \"Hope Service\" Made for the Duke of Clarence",
-  "artist": "Worcester Porcelain Factory",
-  "date": "c. 1792",
-  "credit": "Worcester Porcelain Factory. Soup Plate from the \"Hope Service\" Made for the Duke of Clarence, c. 1792. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/6585",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/27381860-be5c-1dba-25a1-dccc5aff3d04/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/6585.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "aic",
-  "id": "107453",
-  "crop": [
-   190,
-   190,
-   570
-  ],
-  "title": "Plate",
-  "artist": "",
-  "date": "c. 1700",
-  "credit": "Unknown. Plate, c. 1700. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/107453",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/c71d8d43-951e-6387-d2b6-47cda78d43a7/full/843,/0/default.jpg",
-  "img": "/root/museum-cache/aic/107453.jpg",
-  "added": "2026-12-18"
- },
- {
-  "src": "met",
-  "id": "63038",
-  "crop": [
-   104,
-   104,
-   314
-  ],
-  "title": "Dish with Sacred Jewels, Pine, Bamboo, and Plum",
-  "artist": "Japan",
-  "date": "ca. 1690–1720s",
-  "credit": "Japan. Dish with Sacred Jewels, Pine, Bamboo, and Plum, ca. 1690–1720s. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/63038",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP366455.jpg",
-  "img": "/root/museum-cache/met/63038.jpg",
-  "added": "2026-12-18"
+  "colours": 5,
+  "detail": true,
+  "from": "21-21"
  }
 ]

@@ -1,5 +1,289 @@
 [
  {
+  "src": "aic",
+  "id": "233221",
+  "crop": [
+   236,
+   20,
+   285
+  ],
+  "title": "Kilim with Six Double-Niches",
+  "artist": "",
+  "date": "early 19th century",
+  "credit": "Unknown. Kilim with Six Double-Niches, early 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/233221",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "28-1"
+ },
+ {
+  "src": "aic",
+  "id": "77973",
+  "crop": [
+   0,
+   109,
+   329
+  ],
+  "title": "Rug",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. Rug, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77973",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/a4f89f36-e686-1b14-d4c5-c5320a69c413/full/843,/0/default.jpg",
+  "from": "28-2"
+ },
+ {
+  "src": "met",
+  "id": "458739",
+  "crop": [
+   0,
+   0,
+   450
+  ],
+  "title": "Prayer Rug with Niche Design",
+  "artist": "",
+  "date": "late 18th–early 19th century",
+  "credit": "Unknown. Prayer Rug with Niche Design, late 18th–early 19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/458739",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "28-3"
+ },
+ {
+  "src": "aic",
+  "id": "156597",
+  "crop": [
+   196,
+   0,
+   590
+  ],
+  "title": "Rug",
+  "artist": "",
+  "date": "1875‒1900",
+  "credit": "Unknown. Rug, 1875‒1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/156597",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/5125164d-7f9e-0a1b-cfd2-1dca0faf5fae/full/843,/0/default.jpg",
+  "from": "28-4"
+ },
+ {
+  "src": "met",
+  "id": "450716",
+  "crop": [
+   0,
+   110,
+   330
+  ],
+  "title": "The Anhalt Medallion Carpet",
+  "artist": "",
+  "date": "probably first half 16th century",
+  "credit": "Unknown. The Anhalt Medallion Carpet, probably first half 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/450716",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "28-5"
+ },
+ {
+  "src": "aic",
+  "id": "150613",
+  "crop": [
+   233,
+   117,
+   356
+  ],
+  "title": "Carpet Fragment",
+  "artist": "",
+  "date": "1870s",
+  "credit": "Unknown. Carpet Fragment, 1870s. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/150613",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "28-6"
+ },
+ {
+  "src": "aic",
+  "id": "103056",
+  "crop": [
+   19,
+   110,
+   284
+  ],
+  "title": "Rug",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. Rug, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/103056",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/c0cb992f-4846-b774-7eda-0919f4c9c46e/full/843,/0/default.jpg",
+  "trimmed": true,
+  "from": "28-7"
+ },
+ {
+  "src": "aic",
+  "id": "238762",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Kilim with Bands of \"Star\" Motifs",
+  "artist": "",
+  "date": "1st quarter of the 18th century",
+  "credit": "Unknown. Kilim with Bands of \"Star\" Motifs, 1st quarter of the 18th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/238762",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "28-8"
+ },
+ {
+  "src": "met",
+  "id": "787748",
+  "crop": [
+   122,
+   0,
+   366
+  ],
+  "title": "Qarabagh Small Bag",
+  "artist": "",
+  "date": "ca. 1880",
+  "credit": "Unknown. Qarabagh Small Bag, ca. 1880. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/787748",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "28-9"
+ },
+ {
+  "src": "met",
+  "id": "681655",
+  "title": "Face of Half a Double Saddle Bag (Khorjin)",
+  "artist": "",
+  "date": "mid-19th century",
+  "credit": "Unknown. Face of Half a Double Saddle Bag (Khorjin), mid-19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/681655",
+  "crop": [
+   822,
+   822,
+   823
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "28-10"
+ },
+ {
+  "src": "met",
+  "id": "787740",
+  "crop": [
+   0,
+   103,
+   310
+  ],
+  "title": "Shahsevan Double Saddle Bag",
+  "artist": "",
+  "date": "ca. 1880",
+  "credit": "Unknown. Shahsevan Double Saddle Bag, ca. 1880. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/787740",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "28-11"
+ },
+ {
+  "src": "met",
+  "id": "681739",
+  "title": "Double Saddle Bag (Khorjin)",
+  "artist": "",
+  "date": "ca. 1900",
+  "credit": "Unknown. Double Saddle Bag (Khorjin), ca. 1900. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/681739",
+  "crop": [
+   664,
+   664,
+   498
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "28-12"
+ },
+ {
+  "src": "met",
+  "id": "787743",
+  "crop": [
+   0,
+   0,
+   589
+  ],
+  "title": "Shahsevan Saddle Bag Face",
+  "artist": "",
+  "date": "ca. 1870",
+  "credit": "Unknown. Shahsevan Saddle Bag Face, ca. 1870. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/787743",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "28-13"
+ },
+ {
+  "src": "met",
+  "id": "448423",
+  "crop": [
+   0,
+   0,
+   389
+  ],
+  "title": "Fragment of a Garden Carpet",
+  "artist": "",
+  "date": "18th century",
+  "credit": "Unknown. Fragment of a Garden Carpet, 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/448423",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "28-14"
+ },
+ {
+  "src": "met",
+  "id": "447581",
+  "crop": [
+   31,
+   220,
+   275
+  ],
+  "title": "Carpet with Pseudo-Kufic Inscriptions",
+  "artist": "",
+  "date": "probably 17th century",
+  "credit": "Unknown. Carpet with Pseudo-Kufic Inscriptions, probably 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447581",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "28-15"
+ },
+ {
+  "src": "met",
+  "id": "447503",
+  "crop": [
+   244,
+   48,
+   292
+  ],
+  "title": "Yamut Main Carpet",
+  "artist": "",
+  "date": "late 18th–early 19th century",
+  "credit": "Unknown. Yamut Main Carpet, late 18th–early 19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447503",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "28-16"
+ },
+ {
   "src": "met",
   "id": "456980",
   "crop": [
@@ -15,7 +299,224 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/is/web-large/Met_011.JPG",
-  "from": "28-1"
+  "from": "28-17"
+ },
+ {
+  "src": "aic",
+  "id": "37733",
+  "crop": [
+   196,
+   392,
+   590
+  ],
+  "title": "Garden rug",
+  "artist": "",
+  "date": "1890",
+  "credit": "Unknown. Garden rug, 1890. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/37733",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "28-18"
+ },
+ {
+  "src": "aic",
+  "id": "249354",
+  "crop": [
+   0,
+   0,
+   833
+  ],
+  "title": "Needlework Rug",
+  "artist": "",
+  "date": "18th century",
+  "credit": "Unknown. Needlework Rug, 18th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/249354",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/747456ba-a3e7-19e1-03ee-9d91f8a9b174/full/843,/0/default.jpg",
+  "from": "28-19"
+ },
+ {
+  "src": "met",
+  "id": "452578",
+  "title": "Double-Ended Bellini Carpet",
+  "artist": "",
+  "date": "probably late 18th century",
+  "credit": "Unknown. Double-Ended Bellini Carpet, probably late 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/452578",
+  "crop": [
+   522,
+   348,
+   522
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "28-20"
+ },
+ {
+  "src": "met",
+  "id": "681762",
+  "title": "Half a Double Saddle Bag (Khorjin)",
+  "artist": "",
+  "date": "ca. 1875",
+  "credit": "Unknown. Half a Double Saddle Bag (Khorjin), ca. 1875. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/681762",
+  "crop": [
+   1062,
+   83,
+   427
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "trimmed": true,
+  "from": "28-21"
+ },
+ {
+  "src": "met",
+  "id": "452570",
+  "title": "Prayer Rug with Triple Arch Design",
+  "artist": "",
+  "date": "18th century",
+  "credit": "Unknown. Prayer Rug with Triple Arch Design, 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/452570",
+  "crop": [
+   58,
+   638,
+   551
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "trimmed": true,
+  "from": "28-22"
+ },
+ {
+  "src": "aic",
+  "id": "15768",
+  "title": "Mihrab or Jai-namaz Suzani",
+  "artist": "",
+  "date": "18th century",
+  "credit": "Unknown. Mihrab or Jai-namaz Suzani, 18th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/15768",
+  "crop": [
+   203,
+   406,
+   611
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "28-23"
+ },
+ {
+  "src": "met",
+  "id": "447509",
+  "crop": [
+   110,
+   110,
+   330
+  ],
+  "title": "Carpet with Triple-Arch Design",
+  "artist": "",
+  "date": "ca. 1575–90",
+  "credit": "Unknown. Carpet with Triple-Arch Design, ca. 1575–90. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447509",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "28-24"
+ },
+ {
+  "src": "met",
+  "id": "461452",
+  "crop": [
+   0,
+   232,
+   349
+  ],
+  "title": "Indo-Persian carpet with vine scroll and palmette pattern",
+  "artist": "Indo-Persian",
+  "date": "ca. 1625 (or earlier)",
+  "credit": "Indo-Persian. Indo-Persian carpet with vine scroll and palmette pattern, ca. 1625 (or earlier). The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/461452",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "28-25"
+ },
+ {
+  "src": "aic",
+  "id": "86219",
+  "crop": [
+   0,
+   0,
+   590
+  ],
+  "title": "Carpet",
+  "artist": "",
+  "date": "1775/1800",
+  "credit": "Unknown. Carpet, 1775/1800. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/86219",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "28-26"
+ },
+ {
+  "src": "aic",
+  "id": "103057",
+  "crop": [
+   464,
+   116,
+   349
+  ],
+  "title": "Rug",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. Rug, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/103057",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/61eed5ba-ec38-11e6-1675-1c20a6370df7/full/843,/0/default.jpg",
+  "from": "28-27"
+ },
+ {
+  "src": "met",
+  "id": "447525",
+  "crop": [
+   0,
+   112,
+   336
+  ],
+  "title": "Fragment of a Northwest Persian Medallion Carpet",
+  "artist": "",
+  "date": "early 16th century",
+  "credit": "Unknown. Fragment of a Northwest Persian Medallion Carpet, early 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447525",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "28-28"
+ },
+ {
+  "src": "aic",
+  "id": "103083",
+  "crop": [
+   351,
+   117,
+   353
+  ],
+  "title": "Rug",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. Rug, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/103083",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/b55683c1-9b04-c99d-8ca8-58ce73cbfd04/full/843,/0/default.jpg",
+  "from": "28-29"
  },
  {
   "src": "met",
@@ -34,112 +535,45 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/is/web-large/SC44796.jpg",
   "trimmed": true,
-  "from": "28-3"
+  "from": "28-30"
  },
  {
-  "src": "aic",
-  "id": "86219",
+  "src": "cma",
+  "id": "95591",
+  "title": "Curtain or bedcover",
+  "artist": "Tajikistan, Ura Tube",
+  "date": "early 1800s",
+  "credit": "Tajikistan, Ura Tube. Curtain or bedcover, early 1800s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1916.1311",
   "crop": [
    0,
-   0,
-   590
+   750,
+   750
   ],
-  "title": "Carpet",
-  "artist": "",
-  "date": "1775/1800",
-  "credit": "Unknown. Carpet, 1775/1800. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/86219",
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "28-5"
+  "detail": true,
+  "from": "28-31"
  },
  {
   "src": "met",
-  "id": "447503",
-  "crop": [
-   244,
-   48,
-   292
-  ],
-  "title": "Yamut Main Carpet",
+  "id": "447548",
+  "title": "'Transylvanian' Carpet",
   "artist": "",
-  "date": "late 18th–early 19th century",
-  "credit": "Unknown. Yamut Main Carpet, late 18th–early 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447503",
+  "date": "probably 17th century",
+  "credit": "Unknown. 'Transylvanian' Carpet, probably 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447548",
+  "crop": [
+   326,
+   978,
+   490
+  ],
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true,
-  "from": "28-8"
- },
- {
-  "src": "aic",
-  "id": "103083",
-  "crop": [
-   351,
-   117,
-   353
-  ],
-  "title": "Rug",
-  "artist": "",
-  "date": "19th century",
-  "credit": "Unknown. Rug, 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/103083",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/b55683c1-9b04-c99d-8ca8-58ce73cbfd04/full/843,/0/default.jpg",
-  "from": "28-10"
- },
- {
-  "src": "met",
-  "id": "787740",
-  "crop": [
-   0,
-   103,
-   310
-  ],
-  "title": "Shahsevan Double Saddle Bag",
-  "artist": "",
-  "date": "ca. 1880",
-  "credit": "Unknown. Shahsevan Double Saddle Bag, ca. 1880. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/787740",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "28-12"
- },
- {
-  "src": "aic",
-  "id": "238762",
-  "crop": [
-   196,
-   196,
-   590
-  ],
-  "title": "Kilim with Bands of \"Star\" Motifs",
-  "artist": "",
-  "date": "1st quarter of the 18th century",
-  "credit": "Unknown. Kilim with Bands of \"Star\" Motifs, 1st quarter of the 18th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/238762",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "28-13"
- },
- {
-  "src": "aic",
-  "id": "233221",
-  "crop": [
-   236,
-   20,
-   285
-  ],
-  "title": "Kilim with Six Double-Niches",
-  "artist": "",
-  "date": "early 19th century",
-  "credit": "Unknown. Kilim with Six Double-Niches, early 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/233221",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "28-14"
+  "detail": true,
+  "from": "28-32"
  },
  {
   "src": "met",
@@ -158,233 +592,27 @@
   "colours": 5,
   "url": "https://images.metmuseum.org/CRDImages/is/web-large/SC32765.jpg",
   "trimmed": true,
-  "from": "28-15"
+  "from": "28-33"
  },
  {
   "src": "met",
-  "id": "787748",
-  "crop": [
-   122,
-   0,
-   366
-  ],
-  "title": "Qarabagh Small Bag",
+  "id": "447523",
+  "title": "Carpet with Double-Ended Triple Niche",
   "artist": "",
-  "date": "ca. 1880",
-  "credit": "Unknown. Qarabagh Small Bag, ca. 1880. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/787748",
+  "date": "18th century",
+  "credit": "Unknown. Carpet with Double-Ended Triple Niche, 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447523",
+  "crop": [
+   47,
+   1174,
+   448
+  ],
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "28-16"
- },
- {
-  "src": "met",
-  "id": "787736",
-  "crop": [
-   126,
-   25,
-   317
-  ],
-  "title": "Kirghiz Bag Face",
-  "artist": "",
-  "date": "late 19th century",
-  "credit": "Unknown. Kirghiz Bag Face, late 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/787736",
-  "converter": "sandify_hi",
-  "colours": 6,
+  "detail": true,
   "trimmed": true,
-  "from": "28-18"
- },
- {
-  "src": "aic",
-  "id": "37733",
-  "crop": [
-   196,
-   392,
-   590
-  ],
-  "title": "Garden rug",
-  "artist": "",
-  "date": "1890",
-  "credit": "Unknown. Garden rug, 1890. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/37733",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "28-21"
- },
- {
-  "src": "met",
-  "id": "787735",
-  "crop": [
-   0,
-   222,
-   333
-  ],
-  "title": "Neriz Double Saddle Bag",
-  "artist": "",
-  "date": "late 19th century",
-  "credit": "Unknown. Neriz Double Saddle Bag, late 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/787735",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "28-22"
- },
- {
-  "src": "aic",
-  "id": "26006",
-  "crop": [
-   44,
-   610,
-   546
-  ],
-  "title": "Table Carpet with Garlands of Flowers and Rinceaux",
-  "artist": "Manufacture de Aubusson",
-  "date": "1650/75",
-  "credit": "Manufacture de Aubusson. Table Carpet with Garlands of Flowers and Rinceaux, 1650/75. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/26006",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "28-23"
- },
- {
-  "src": "cma",
-  "id": "95575",
-  "crop": [
-   0,
-   0,
-   441
-  ],
-  "title": "Tent Wall Panel(?)",
-  "artist": "Iran, Rasht, Qajar period (1779-1925)",
-  "date": "1800s",
-  "credit": "Iran, Rasht, Qajar period (1779-1925). Tent Wall Panel(?), 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1916.1297",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "28-24"
- },
- {
-  "src": "met",
-  "id": "787743",
-  "crop": [
-   0,
-   0,
-   589
-  ],
-  "title": "Shahsevan Saddle Bag Face",
-  "artist": "",
-  "date": "ca. 1870",
-  "credit": "Unknown. Shahsevan Saddle Bag Face, ca. 1870. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/787743",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "28-26"
- },
- {
-  "src": "met",
-  "id": "447509",
-  "crop": [
-   110,
-   110,
-   330
-  ],
-  "title": "Carpet with Triple-Arch Design",
-  "artist": "",
-  "date": "ca. 1575–90",
-  "credit": "Unknown. Carpet with Triple-Arch Design, ca. 1575–90. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447509",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "28-27"
- },
- {
-  "src": "aic",
-  "id": "226150",
-  "crop": [
-   56,
-   42,
-   534
-  ],
-  "title": "Sewan Kazak Rug",
-  "artist": "",
-  "date": "c. 1875",
-  "credit": "Unknown. Sewan Kazak Rug, c. 1875. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/226150",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "28-28"
- },
- {
-  "src": "met",
-  "id": "447581",
-  "crop": [
-   31,
-   220,
-   275
-  ],
-  "title": "Carpet with Pseudo-Kufic Inscriptions",
-  "artist": "",
-  "date": "probably 17th century",
-  "credit": "Unknown. Carpet with Pseudo-Kufic Inscriptions, probably 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447581",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "28-29"
- },
- {
-  "src": "aic",
-  "id": "16236",
-  "crop": [
-   196,
-   588,
-   590
-  ],
-  "title": "Suzani (large embroidered hanging or cover)",
-  "artist": "",
-  "date": "19th century",
-  "credit": "Unknown. Suzani (large embroidered hanging or cover), 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/16236",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "28-30"
- },
- {
-  "src": "met",
-  "id": "681553",
-  "crop": [
-   106,
-   106,
-   319
-  ],
-  "title": "Double Flour Bag",
-  "artist": "",
-  "date": "ca. 1900",
-  "credit": "Unknown. Double Flour Bag, ca. 1900. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/681553",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "28-31"
- },
- {
-  "src": "aic",
-  "id": "21019",
-  "crop": [
-   238,
-   28,
-   308
-  ],
-  "title": "Portion of a Carpet",
-  "artist": "",
-  "date": "1575‒1625",
-  "credit": "Unknown. Portion of a Carpet, 1575‒1625. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/21019",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "28-32"
+  "from": "28-34"
  },
  {
   "src": "met",
@@ -401,60 +629,7 @@
   "page": "https://www.metmuseum.org/art/collection/search/447554",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "28-33"
- },
- {
-  "src": "met",
-  "id": "451184",
-  "crop": [
-   0,
-   120,
-   362
-  ],
-  "title": "\"Floral and Cloudband\" Carpet",
-  "artist": "",
-  "date": "17th century",
-  "credit": "Unknown. \"Floral and Cloudband\" Carpet, 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/451184",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "28-34"
- },
- {
-  "src": "aic",
-  "id": "155968",
-  "crop": [
-   44,
-   414,
-   546
-  ],
-  "title": "\"Germantown Eye-Dazzler\" Rug",
-  "artist": "Navajo (Diné)",
-  "date": "c. 1800/90",
-  "credit": "Navajo (Diné). \"Germantown Eye-Dazzler\" Rug, c. 1800/90. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/155968",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/3f96e27c-a75d-af79-1615-252dee332787/full/843,/0/default.jpg",
-  "trimmed": true,
   "from": "28-35"
- },
- {
-  "src": "met",
-  "id": "448422",
-  "crop": [
-   0,
-   218,
-   329
-  ],
-  "title": "Carpet with a Geometricized Medallion Design",
-  "artist": "",
-  "date": "18th century",
-  "credit": "Unknown. Carpet with a Geometricized Medallion Design, 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/448422",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "28-36"
  },
  {
   "src": "aic",
@@ -471,23 +646,59 @@
   "page": "https://www.artic.edu/artworks/12304",
   "converter": "sandify_hi",
   "colours": 6,
+  "from": "28-36"
+ },
+ {
+  "src": "met",
+  "id": "447491",
+  "title": "Tribal Carpet with Medallion Design",
+  "artist": "",
+  "date": "18th century",
+  "credit": "Unknown. Tribal Carpet with Medallion Design, 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447491",
+  "crop": [
+   308,
+   1078,
+   464
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "28-37"
+ },
+ {
+  "src": "met",
+  "id": "448422",
+  "crop": [
+   0,
+   218,
+   329
+  ],
+  "title": "Carpet with a Geometricized Medallion Design",
+  "artist": "",
+  "date": "18th century",
+  "credit": "Unknown. Carpet with a Geometricized Medallion Design, 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/448422",
+  "converter": "sandify_hi",
+  "colours": 6,
   "from": "28-38"
  },
  {
   "src": "aic",
-  "id": "73197",
+  "id": "226150",
   "crop": [
-   40,
-   57,
-   755
+   56,
+   42,
+   534
   ],
-  "title": "Incomplete Carpet",
+  "title": "Sewan Kazak Rug",
   "artist": "",
-  "date": "Qing dynasty (1644–1911), 1730s",
-  "credit": "Unknown. Incomplete Carpet, Qing dynasty (1644–1911), 1730s. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/73197",
+  "date": "c. 1875",
+  "credit": "Unknown. Sewan Kazak Rug, c. 1875. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/226150",
   "converter": "sandify_hi",
-  "colours": 5,
+  "colours": 6,
   "trimmed": true,
   "from": "28-39"
  },
@@ -509,211 +720,75 @@
   "from": "28-40"
  },
  {
-  "src": "met",
-  "id": "447525",
+  "src": "aic",
+  "id": "155968",
   "crop": [
-   0,
-   112,
-   336
+   44,
+   414,
+   546
   ],
-  "title": "Fragment of a Northwest Persian Medallion Carpet",
-  "artist": "",
-  "date": "early 16th century",
-  "credit": "Unknown. Fragment of a Northwest Persian Medallion Carpet, early 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447525",
+  "title": "\"Germantown Eye-Dazzler\" Rug",
+  "artist": "Navajo (Diné)",
+  "date": "c. 1800/90",
+  "credit": "Navajo (Diné). \"Germantown Eye-Dazzler\" Rug, c. 1800/90. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/155968",
   "converter": "sandify_hi",
-  "colours": 5,
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/3f96e27c-a75d-af79-1615-252dee332787/full/843,/0/default.jpg",
+  "trimmed": true,
   "from": "28-41"
  },
  {
   "src": "met",
-  "id": "452553",
+  "id": "451184",
   "crop": [
    0,
-   230,
-   345
+   120,
+   362
   ],
-  "title": "Prayer Rug",
+  "title": "\"Floral and Cloudband\" Carpet",
   "artist": "",
-  "date": "late 16th century",
-  "credit": "Unknown. Prayer Rug, late 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/452553",
+  "date": "17th century",
+  "credit": "Unknown. \"Floral and Cloudband\" Carpet, 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/451184",
   "converter": "sandify_hi",
-  "colours": 6,
+  "colours": 5,
   "from": "28-42"
  },
  {
-  "src": "met",
-  "id": "448423",
+  "src": "cma",
+  "id": "95575",
   "crop": [
    0,
    0,
-   389
+   441
   ],
-  "title": "Fragment of a Garden Carpet",
-  "artist": "",
-  "date": "18th century",
-  "credit": "Unknown. Fragment of a Garden Carpet, 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/448423",
+  "title": "Tent Wall Panel(?)",
+  "artist": "Iran, Rasht, Qajar period (1779-1925)",
+  "date": "1800s",
+  "credit": "Iran, Rasht, Qajar period (1779-1925). Tent Wall Panel(?), 1800s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1916.1297",
   "converter": "sandify_hi",
-  "colours": 5,
+  "colours": 6,
   "from": "28-43"
  },
  {
-  "src": "cma",
-  "id": "119771",
+  "src": "met",
+  "id": "787736",
   "crop": [
-   142,
-   426,
-   427
+   126,
+   25,
+   317
   ],
-  "title": "Wall Hanging",
-  "artist": "Uzbekistan, Bukhara or Shahr-i Sabz, 19th century",
-  "date": "1850–1899",
-  "credit": "Uzbekistan, Bukhara or Shahr-i Sabz, 19th century. Wall Hanging, 1850–1899. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1940.602",
+  "title": "Kirghiz Bag Face",
+  "artist": "",
+  "date": "late 19th century",
+  "credit": "Unknown. Kirghiz Bag Face, late 19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/787736",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "28-44"
- },
- {
-  "src": "aic",
-  "id": "150613",
-  "crop": [
-   233,
-   117,
-   356
-  ],
-  "title": "Carpet Fragment",
-  "artist": "",
-  "date": "1870s",
-  "credit": "Unknown. Carpet Fragment, 1870s. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/150613",
-  "converter": "sandify_hi",
-  "colours": 5,
   "trimmed": true,
-  "from": "28-45"
- },
- {
-  "src": "aic",
-  "id": "156597",
-  "crop": [
-   196,
-   0,
-   590
-  ],
-  "title": "Rug",
-  "artist": "",
-  "date": "1875‒1900",
-  "credit": "Unknown. Rug, 1875‒1900. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/156597",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/5125164d-7f9e-0a1b-cfd2-1dca0faf5fae/full/843,/0/default.jpg",
-  "from": "28-46"
- },
- {
-  "src": "met",
-  "id": "445996",
-  "crop": [
-   100,
-   300,
-   301
-  ],
-  "title": "Carpet with a Compartment Design",
-  "artist": "",
-  "date": "first half 16th century",
-  "credit": "Unknown. Carpet with a Compartment Design, first half 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/445996",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "28-47"
- },
- {
-  "src": "met",
-  "id": "451894",
-  "crop": [
-   109,
-   218,
-   328
-  ],
-  "title": "Pictorial Carpet",
-  "artist": "",
-  "date": "17th century",
-  "credit": "Unknown. Pictorial Carpet, 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/451894",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "28-48"
- },
- {
-  "src": "met",
-  "id": "458739",
-  "crop": [
-   0,
-   0,
-   450
-  ],
-  "title": "Prayer Rug with Niche Design",
-  "artist": "",
-  "date": "late 18th–early 19th century",
-  "credit": "Unknown. Prayer Rug with Niche Design, late 18th–early 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/458739",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "28-49"
- },
- {
-  "src": "aic",
-  "id": "77973",
-  "crop": [
-   0,
-   109,
-   329
-  ],
-  "title": "Rug",
-  "artist": "",
-  "date": "19th century",
-  "credit": "Unknown. Rug, 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/77973",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/a4f89f36-e686-1b14-d4c5-c5320a69c413/full/843,/0/default.jpg",
-  "from": "28-50"
- },
- {
-  "src": "met",
-  "id": "450716",
-  "crop": [
-   0,
-   110,
-   330
-  ],
-  "title": "The Anhalt Medallion Carpet",
-  "artist": "",
-  "date": "probably first half 16th century",
-  "credit": "Unknown. The Anhalt Medallion Carpet, probably first half 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/450716",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "28-51"
- },
- {
-  "src": "met",
-  "id": "461452",
-  "crop": [
-   0,
-   232,
-   349
-  ],
-  "title": "Indo-Persian carpet with vine scroll and palmette pattern",
-  "artist": "Indo-Persian",
-  "date": "ca. 1625 (or earlier)",
-  "credit": "Indo-Persian. Indo-Persian carpet with vine scroll and palmette pattern, ca. 1625 (or earlier). The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/461452",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "from": "28-52"
+  "from": "28-44"
  },
  {
   "src": "aic",
@@ -731,142 +806,25 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://www.artic.edu/iiif/2/d1094a3f-a494-6017-a818-18bb7be7c74f/full/843,/0/default.jpg",
-  "from": "28-53"
- },
- {
-  "src": "met",
-  "id": "452570",
-  "title": "Prayer Rug with Triple Arch Design",
-  "artist": "",
-  "date": "18th century",
-  "credit": "Unknown. Prayer Rug with Triple Arch Design, 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/452570",
-  "crop": [
-   58,
-   638,
-   551
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true,
-  "from": "28-54"
- },
- {
-  "src": "met",
-  "id": "447523",
-  "title": "Carpet with Double-Ended Triple Niche",
-  "artist": "",
-  "date": "18th century",
-  "credit": "Unknown. Carpet with Double-Ended Triple Niche, 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447523",
-  "crop": [
-   47,
-   1174,
-   448
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true,
-  "from": "28-55"
+  "from": "28-45"
  },
  {
   "src": "aic",
-  "id": "103056",
+  "id": "26006",
   "crop": [
-   19,
-   110,
-   284
+   44,
+   610,
+   546
   ],
-  "title": "Rug",
-  "artist": "",
-  "date": "19th century",
-  "credit": "Unknown. Rug, 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/103056",
+  "title": "Table Carpet with Garlands of Flowers and Rinceaux",
+  "artist": "Manufacture de Aubusson",
+  "date": "1650/75",
+  "credit": "Manufacture de Aubusson. Table Carpet with Garlands of Flowers and Rinceaux, 1650/75. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/26006",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/c0cb992f-4846-b774-7eda-0919f4c9c46e/full/843,/0/default.jpg",
   "trimmed": true,
-  "from": "28-56"
- },
- {
-  "src": "met",
-  "id": "447491",
-  "title": "Tribal Carpet with Medallion Design",
-  "artist": "",
-  "date": "18th century",
-  "credit": "Unknown. Tribal Carpet with Medallion Design, 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447491",
-  "crop": [
-   308,
-   1078,
-   464
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "28-58"
- },
- {
-  "src": "cma",
-  "id": "95591",
-  "title": "Curtain or bedcover",
-  "artist": "Tajikistan, Ura Tube",
-  "date": "early 1800s",
-  "credit": "Tajikistan, Ura Tube. Curtain or bedcover, early 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1916.1311",
-  "crop": [
-   0,
-   750,
-   750
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "28-59"
- },
- {
-  "src": "met",
-  "id": "452578",
-  "title": "Double-Ended Bellini Carpet",
-  "artist": "",
-  "date": "probably late 18th century",
-  "credit": "Unknown. Double-Ended Bellini Carpet, probably late 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/452578",
-  "crop": [
-   522,
-   348,
-   522
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "28-60"
- },
- {
-  "src": "met",
-  "id": "447548",
-  "title": "'Transylvanian' Carpet",
-  "artist": "",
-  "date": "probably 17th century",
-  "credit": "Unknown. 'Transylvanian' Carpet, probably 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447548",
-  "crop": [
-   326,
-   978,
-   490
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "28-61"
+  "from": "28-46"
  },
  {
   "src": "met",
@@ -885,83 +843,127 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "28-62"
+  "from": "28-47"
  },
  {
   "src": "met",
-  "id": "681762",
-  "title": "Half a Double Saddle Bag (Khorjin)",
-  "artist": "",
-  "date": "ca. 1875",
-  "credit": "Unknown. Half a Double Saddle Bag (Khorjin), ca. 1875. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/681762",
+  "id": "787735",
   "crop": [
-   1062,
-   83,
+   0,
+   222,
+   333
+  ],
+  "title": "Neriz Double Saddle Bag",
+  "artist": "",
+  "date": "late 19th century",
+  "credit": "Unknown. Neriz Double Saddle Bag, late 19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/787735",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "28-48"
+ },
+ {
+  "src": "met",
+  "id": "451894",
+  "crop": [
+   109,
+   218,
+   328
+  ],
+  "title": "Pictorial Carpet",
+  "artist": "",
+  "date": "17th century",
+  "credit": "Unknown. Pictorial Carpet, 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/451894",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "28-49"
+ },
+ {
+  "src": "cma",
+  "id": "119771",
+  "crop": [
+   142,
+   426,
    427
   ],
-  "hires": true,
+  "title": "Wall Hanging",
+  "artist": "Uzbekistan, Bukhara or Shahr-i Sabz, 19th century",
+  "date": "1850–1899",
+  "credit": "Uzbekistan, Bukhara or Shahr-i Sabz, 19th century. Wall Hanging, 1850–1899. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1940.602",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "trimmed": true,
-  "from": "28-63"
- },
- {
-  "src": "aic",
-  "id": "103057",
-  "crop": [
-   464,
-   116,
-   349
-  ],
-  "title": "Rug",
-  "artist": "",
-  "date": "19th century",
-  "credit": "Unknown. Rug, 19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/103057",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/61eed5ba-ec38-11e6-1675-1c20a6370df7/full/843,/0/default.jpg",
-  "from": "28-64"
+  "from": "28-50"
  },
  {
   "src": "met",
-  "id": "681739",
-  "title": "Double Saddle Bag (Khorjin)",
-  "artist": "",
-  "date": "ca. 1900",
-  "credit": "Unknown. Double Saddle Bag (Khorjin), ca. 1900. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/681739",
+  "id": "445996",
   "crop": [
-   664,
-   664,
-   498
+   100,
+   300,
+   301
   ],
-  "hires": true,
+  "title": "Carpet with a Compartment Design",
+  "artist": "",
+  "date": "first half 16th century",
+  "credit": "Unknown. Carpet with a Compartment Design, first half 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/445996",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "from": "28-65"
+  "from": "28-51"
+ },
+ {
+  "src": "met",
+  "id": "681553",
+  "crop": [
+   106,
+   106,
+   319
+  ],
+  "title": "Double Flour Bag",
+  "artist": "",
+  "date": "ca. 1900",
+  "credit": "Unknown. Double Flour Bag, ca. 1900. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/681553",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "28-52"
  },
  {
   "src": "aic",
-  "id": "15768",
-  "title": "Mihrab or Jai-namaz Suzani",
-  "artist": "",
-  "date": "18th century",
-  "credit": "Unknown. Mihrab or Jai-namaz Suzani, 18th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/15768",
+  "id": "73197",
   "crop": [
-   203,
-   406,
-   611
+   40,
+   57,
+   755
   ],
-  "hires": true,
+  "title": "Incomplete Carpet",
+  "artist": "",
+  "date": "Qing dynasty (1644–1911), 1730s",
+  "credit": "Unknown. Incomplete Carpet, Qing dynasty (1644–1911), 1730s. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/73197",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "28-53"
+ },
+ {
+  "src": "aic",
+  "id": "16236",
+  "crop": [
+   196,
+   588,
+   590
+  ],
+  "title": "Suzani (large embroidered hanging or cover)",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. Suzani (large embroidered hanging or cover), 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16236",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "from": "28-67"
+  "from": "28-54"
  },
  {
   "src": "met",
@@ -980,43 +982,41 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-17.120.137.JPG",
   "trimmed": true,
-  "from": "28-69"
- },
- {
-  "src": "met",
-  "id": "681655",
-  "title": "Face of Half a Double Saddle Bag (Khorjin)",
-  "artist": "",
-  "date": "mid-19th century",
-  "credit": "Unknown. Face of Half a Double Saddle Bag (Khorjin), mid-19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/681655",
-  "crop": [
-   822,
-   822,
-   823
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "28-70"
+  "from": "28-55"
  },
  {
   "src": "aic",
-  "id": "249354",
+  "id": "21019",
   "crop": [
-   0,
-   0,
-   833
+   238,
+   28,
+   308
   ],
-  "title": "Needlework Rug",
+  "title": "Portion of a Carpet",
   "artist": "",
-  "date": "18th century",
-  "credit": "Unknown. Needlework Rug, 18th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/249354",
+  "date": "1575‒1625",
+  "credit": "Unknown. Portion of a Carpet, 1575‒1625. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/21019",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/747456ba-a3e7-19e1-03ee-9d91f8a9b174/full/843,/0/default.jpg",
-  "from": "28-71"
+  "trimmed": true,
+  "from": "28-56"
+ },
+ {
+  "src": "met",
+  "id": "452553",
+  "crop": [
+   0,
+   230,
+   345
+  ],
+  "title": "Prayer Rug",
+  "artist": "",
+  "date": "late 16th century",
+  "credit": "Unknown. Prayer Rug, late 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/452553",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "28-57"
  }
 ]
