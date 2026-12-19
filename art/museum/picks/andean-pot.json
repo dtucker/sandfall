@@ -610,5 +610,119 @@
   "colours": 6,
   "detail": true,
   "from": "36-71"
+ },
+ {
+  "src": "met",
+  "id": "309733",
+  "crop": [
+   121,
+   0,
+   364
+  ],
+  "title": "Painted Bowl",
+  "artist": "Nasca",
+  "date": "1st–6th century",
+  "credit": "Nasca. Painted Bowl, 1st–6th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/309733",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/1970.245.17.jpg",
+  "img": "/root/museum-cache/met/309733.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "316720",
+  "crop": [
+   111,
+   111,
+   333
+  ],
+  "title": "Stirrup Spout Bottle: Frog",
+  "artist": "Moche",
+  "date": "2nd–5th century",
+  "credit": "Moche. Stirrup Spout Bottle: Frog, 2nd–5th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/316720",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-23894-001.jpg",
+  "img": "/root/museum-cache/met/316720.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "308541",
+  "crop": [
+   0,
+   234,
+   353
+  ],
+  "title": "Stirrup Spout Bottle with Coca Chewer",
+  "artist": "Moche",
+  "date": "3rd–6th century",
+  "credit": "Moche. Stirrup Spout Bottle with Coca Chewer, 3rd–6th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/308541",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/64.228.40.JPG",
+  "img": "/root/museum-cache/met/308541.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "316271",
+  "crop": [
+   134,
+   134,
+   403
+  ],
+  "title": "Bowl: Crab",
+  "artist": "Nasca",
+  "date": "2nd–4th century",
+  "credit": "Nasca. Bowl: Crab, 2nd–4th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/316271",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-24253-001.jpg",
+  "img": "/root/museum-cache/met/316271.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "313299",
+  "crop": [
+   133,
+   0,
+   401
+  ],
+  "title": "Bowl",
+  "artist": "Nasca",
+  "date": "1st century BCE–4th century CE",
+  "credit": "Nasca. Bowl, 1st century BCE–4th century CE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/313299",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/1979.206.1106_a.jpg",
+  "img": "/root/museum-cache/met/313299.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "310357",
+  "crop": [
+   147,
+   0,
+   442
+  ],
+  "title": "Bowl",
+  "artist": "Nasca",
+  "date": "1st–6th century",
+  "credit": "Nasca. Bowl, 1st–6th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/310357",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/1978.412.64_a.jpg",
+  "img": "/root/museum-cache/met/310357.jpg",
+  "added": "2026-12-18"
  }
 ]

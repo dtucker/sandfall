@@ -625,5 +625,176 @@
   "detail": true,
   "trimmed": true,
   "from": "35-69"
+ },
+ {
+  "src": "cma",
+  "id": "162398",
+  "crop": [
+   532,
+   0,
+   401
+  ],
+  "title": "Feathered Panel",
+  "artist": "Peru, Far South Coast, Pampa Ocoña, 7th-10th century",
+  "date": "600–900",
+  "credit": "Peru, Far South Coast, Pampa Ocoña, 7th-10th century. Feathered Panel, 600–900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2002.93",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://openaccess-cdn.clevelandart.org/2002.93/2002.93_web.jpg",
+  "img": "/root/museum-cache/cma/162398.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "308059",
+  "crop": [
+   0,
+   0,
+   567
+  ],
+  "title": "Embroidered Border Fragment",
+  "artist": "Paracas",
+  "date": "4th century BCE",
+  "credit": "Paracas. Embroidered Border Fragment, 4th century BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/308059",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP18548.jpg",
+  "img": "/root/museum-cache/met/308059.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "308014",
+  "crop": [
+   0,
+   0,
+   340
+  ],
+  "title": "Tunic Fragment",
+  "artist": "Wari",
+  "date": "7th–9th century",
+  "credit": "Wari. Tunic Fragment, 7th–9th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/308014",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/32.32.1.jpg",
+  "img": "/root/museum-cache/met/308014.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "308058",
+  "crop": [
+   0,
+   0,
+   392
+  ],
+  "title": "Embroidered Border Fragment",
+  "artist": "Paracas",
+  "date": "4th–3rd century BCE",
+  "credit": "Paracas. Embroidered Border Fragment, 4th–3rd century BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/308058",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP18549.jpg",
+  "img": "/root/museum-cache/met/308058.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "124739",
+  "crop": [
+   0,
+   0,
+   682
+  ],
+  "title": "Mantle",
+  "artist": "Peru, South Coast, Paracas (Cavernas) style",
+  "date": "c. 300 BCE–200 CE",
+  "credit": "Peru, South Coast, Paracas (Cavernas) style. Mantle, c. 300 BCE–200 CE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1946.226",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://openaccess-cdn.clevelandart.org/1946.226/1946.226_web.jpg",
+  "img": "/root/museum-cache/cma/124739.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "316822",
+  "crop": [
+   0,
+   0,
+   308
+  ],
+  "title": "Feathered Tunic",
+  "artist": "Inca",
+  "date": "15th–early 16th century",
+  "credit": "Inca. Feathered Tunic, 15th–early 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/316822",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/lb1993_474.jpg",
+  "img": "/root/museum-cache/met/316822.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "68593",
+  "crop": [
+   290,
+   145,
+   436
+  ],
+  "title": "Fragment",
+  "artist": "Wari",
+  "date": "600 CE-800 CE",
+  "credit": "Wari. Fragment, 600 CE-800 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/68593",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://www.artic.edu/iiif/2/17fd2a55-514d-2e3d-0df3-84e8aff80f40/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/68593.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "119675",
+  "crop": [
+   182,
+   182,
+   546
+  ],
+  "title": "Tunic",
+  "artist": "Peru, South Coast, Ica Valley, Ocucaje site?, Paracas people",
+  "date": "400–200 BCE",
+  "credit": "Peru, South Coast, Ica Valley, Ocucaje site?, Paracas people. Tunic, 400–200 BCE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1940.514",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1940.514/1940.514_web.jpg",
+  "img": "/root/museum-cache/cma/119675.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "2067",
+  "crop": [
+   0,
+   0,
+   489
+  ],
+  "title": "Fragment",
+  "artist": "Nasca",
+  "date": "700-900",
+  "credit": "Nasca. Fragment, 700-900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/2067",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://www.artic.edu/iiif/2/4eeb68b9-d3cc-abda-bdb4-0b5976ed45e8/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/2067.jpg",
+  "added": "2026-12-18"
  }
 ]

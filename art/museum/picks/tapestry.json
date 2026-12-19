@@ -353,5 +353,81 @@
   "colours": 4,
   "detail": true,
   "from": "34-68"
+ },
+ {
+  "src": "aic",
+  "id": "54748",
+  "crop": [
+   133,
+   133,
+   401
+  ],
+  "title": "The Resurrection from The Allegory of the Redemption of Man",
+  "artist": "",
+  "date": "c. 1500-1510",
+  "credit": "Unknown. The Resurrection from The Allegory of the Redemption of Man, c. 1500-1510. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/54748",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/fd23fe5d-4e8d-8b88-63fc-3b2ae77aa98c/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/54748.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "96746",
+  "crop": [
+   0,
+   588,
+   590
+  ],
+  "title": "Moses",
+  "artist": "",
+  "date": "1460-1470",
+  "credit": "Unknown. Moses, 1460-1470. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/96746",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/9186bb94-4af5-f575-85cf-a279aea8a9e5/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/96746.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "152498",
+  "crop": [
+   154,
+   154,
+   462
+  ],
+  "title": "Rank Badge (buzi)",
+  "artist": "China, Ming dynasty (1368–1644)",
+  "date": "c. 1500–1550",
+  "credit": "China, Ming dynasty (1368–1644). Rank Badge (buzi), c. 1500–1550. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1985.32",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1985.32/1985.32_web.jpg",
+  "img": "/root/museum-cache/cma/152498.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "95618",
+  "crop": [
+   0,
+   510,
+   308
+  ],
+  "title": "Tapestry",
+  "artist": "China, Ming Period (1368-1644)",
+  "date": "1368–1644",
+  "credit": "China, Ming Period (1368-1644). Tapestry, 1368–1644. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1916.1334",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1916.1334/1916.1334_web.jpg",
+  "img": "/root/museum-cache/cma/95618.jpg",
+  "added": "2026-12-18"
  }
 ]

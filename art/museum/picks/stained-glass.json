@@ -506,5 +506,176 @@
   "detail": true,
   "trimmed": true,
   "from": "33-71"
+ },
+ {
+  "src": "met",
+  "id": "467295",
+  "crop": [
+   130,
+   130,
+   392
+  ],
+  "title": "Glass Fragment",
+  "artist": "European",
+  "date": "17th century (?)",
+  "credit": "European. Glass Fragment, 17th century (?). The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467295",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-41.jpg",
+  "img": "/root/museum-cache/met/467295.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "467310",
+  "crop": [
+   210,
+   105,
+   315
+  ],
+  "title": "Glass Fragment",
+  "artist": "South Netherlandish (?)",
+  "date": "16th century",
+  "credit": "South Netherlandish (?). Glass Fragment, 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467310",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-54.jpg",
+  "img": "/root/museum-cache/met/467310.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "467211",
+  "crop": [
+   0,
+   126,
+   378
+  ],
+  "title": "Glass Fragment",
+  "artist": "French or British",
+  "date": "ca. 1300",
+  "credit": "French or British. Glass Fragment, ca. 1300. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467211",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-214.jpg",
+  "img": "/root/museum-cache/met/467211.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "467225",
+  "crop": [
+   138,
+   0,
+   415
+  ],
+  "title": "Glass Fragment",
+  "artist": "European",
+  "date": "probably 15th century",
+  "credit": "European. Glass Fragment, probably 15th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467225",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-227.jpg",
+  "img": "/root/museum-cache/met/467225.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "467265",
+  "crop": [
+   0,
+   110,
+   332
+  ],
+  "title": "Glass Fragment",
+  "artist": "French",
+  "date": "1200–1215",
+  "credit": "French. Glass Fragment, 1200–1215. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467265",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/sf30-73-263ats1.jpg",
+  "img": "/root/museum-cache/met/467265.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "467301",
+  "crop": [
+   138,
+   138,
+   415
+  ],
+  "title": "Glass Fragment",
+  "artist": "European",
+  "date": "15th century (?)",
+  "credit": "European. Glass Fragment, 15th century (?). The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467301",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-46.jpg",
+  "img": "/root/museum-cache/met/467301.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "467088",
+  "crop": [
+   135,
+   135,
+   406
+  ],
+  "title": "Glass Fragment",
+  "artist": "European",
+  "date": "ca.1400",
+  "credit": "European. Glass Fragment, ca.1400. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467088",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-103.jpg",
+  "img": "/root/museum-cache/met/467088.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "467095",
+  "crop": [
+   0,
+   127,
+   382
+  ],
+  "title": "Glass Fragment",
+  "artist": "European",
+  "date": "17th–19th century",
+  "credit": "European. Glass Fragment, 17th–19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467095",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-11ab.jpg",
+  "img": "/root/museum-cache/met/467095.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "125892",
+  "crop": [
+   129,
+   129,
+   389
+  ],
+  "title": "Heart-Shaped Panel: Figure of a Woman with a Banderole (Sibyl ?)",
+  "artist": "Germany, Rhenish (?), late 15th - early 16th centuries",
+  "date": "c. 1480–1520",
+  "credit": "Germany, Rhenish (?), late 15th - early 16th centuries. Heart-Shaped Panel: Figure of a Woman with a Banderole (Sibyl ?), c. 1480–1520. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1948.134",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1948.134/1948.134_web.jpg",
+  "img": "/root/museum-cache/cma/125892.jpg",
+  "added": "2026-12-18"
  }
 ]

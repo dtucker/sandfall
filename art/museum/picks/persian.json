@@ -677,5 +677,138 @@
   "colours": 6,
   "detail": true,
   "from": "22-69"
+ },
+ {
+  "src": "aic",
+  "id": "33055",
+  "crop": [
+   125,
+   125,
+   377
+  ],
+  "title": "Qur'an cover",
+  "artist": "Islamic",
+  "date": "17th century",
+  "credit": "Islamic. Qur'an cover, 17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/33055",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/1a08919d-e70b-6183-cd2f-f4ffc98cd306/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/33055.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "77036",
+  "crop": [
+   315,
+   0,
+   315
+  ],
+  "title": "Illuminated Border with Grotesques and Flora from a Manuscript",
+  "artist": "",
+  "date": "15th or early 16th century",
+  "credit": "Unknown. Illuminated Border with Grotesques and Flora from a Manuscript, 15th or early 16th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77036",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/7aa2ea59-9e28-bea0-b792-e8106a6512ad/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/77036.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "453073",
+  "crop": [
+   106,
+   106,
+   320
+  ],
+  "title": "\"The Husband Beats his Wife's Lover\", Folio from a Kalila wa Dimna",
+  "artist": "",
+  "date": "second quarter 16th century",
+  "credit": "Unknown. \"The Husband Beats his Wife's Lover\", Folio from a Kalila wa Dimna, second quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453073",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/DP300722.jpg",
+  "img": "/root/museum-cache/met/453073.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "77031",
+  "crop": [
+   196,
+   588,
+   590
+  ],
+  "title": "Illuminated Border with Grotesques and Flora from a Manuscript",
+  "artist": "",
+  "date": "15th or early 16th century",
+  "credit": "Unknown. Illuminated Border with Grotesques and Flora from a Manuscript, 15th or early 16th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77031",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://www.artic.edu/iiif/2/038bc14a-e57b-bf0e-f02f-e383eca72298/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/77031.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "77022",
+  "crop": [
+   520,
+   0,
+   314
+  ],
+  "title": "Illuminated Border with Snail, Insect, Bird, Grotesques and Flowers from a Manuscript",
+  "artist": "",
+  "date": "15th or early 16th century",
+  "credit": "Unknown. Illuminated Border with Snail, Insect, Bird, Grotesques and Flowers from a Manuscript, 15th or early 16th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77022",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/b015f022-b1d9-c934-3a14-e6e9a75a51a0/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/77022.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "153826",
+  "crop": [
+   0,
+   146,
+   438
+  ],
+  "title": "Aulad Tied to a Plane Tree, from a Shahnama by Firdausi",
+  "artist": "Sadiqi Bek",
+  "date": "1575–1600",
+  "credit": "Sadiqi Bek. Aulad Tied to a Plane Tree, from a Shahnama by Firdausi, 1575–1600. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1988.101",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1988.101/1988.101_web.jpg",
+  "img": "/root/museum-cache/cma/153826.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "131896",
+  "crop": [
+   167,
+   167,
+   502
+  ],
+  "title": "Double Title Page of a copy of the Shahnama of Firdausi",
+  "artist": "Islamic",
+  "date": "Safavid dynasty (1501–1722), 16th century, c.1550",
+  "credit": "Islamic. Double Title Page of a copy of the Shahnama of Firdausi, Safavid dynasty (1501–1722), 16th century, c.1550. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/131896",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://www.artic.edu/iiif/2/3efc0a83-1f6d-7ee2-4338-22e348424756/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/131896.jpg",
+  "added": "2026-12-18"
  }
 ]

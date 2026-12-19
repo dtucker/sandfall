@@ -609,5 +609,157 @@
   "colours": 6,
   "detail": true,
   "from": "12-69"
+ },
+ {
+  "src": "met",
+  "id": "10578",
+  "crop": [
+   224,
+   112,
+   336
+  ],
+  "title": "Autumn Landscape, Sugar Loaf Mountain, Orange County, New York",
+  "artist": "Jasper Francis Cropsey",
+  "date": "ca. 1870–75",
+  "credit": "Jasper Francis Cropsey. Autumn Landscape, Sugar Loaf Mountain, Orange County, New York, ca. 1870–75. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/10578",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/ap61.262.jpg",
+  "img": "/root/museum-cache/met/10578.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "11308",
+  "crop": [
+   0,
+   0,
+   407
+  ],
+  "title": "A Foggy Sky",
+  "artist": "John Frederick Kensett",
+  "date": "1872",
+  "credit": "John Frederick Kensett. A Foggy Sky, 1872. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/11308",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/APS530.jpg",
+  "img": "/root/museum-cache/met/11308.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "68784",
+  "crop": [
+   186,
+   0,
+   558
+  ],
+  "title": "Summer in the Catskills",
+  "artist": "George Inness",
+  "date": "1867",
+  "credit": "George Inness. Summer in the Catskills, 1867. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/68784",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/8c63372e-dfd6-ab25-cfc8-a6569f25f0c8/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/68784.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "11230",
+  "crop": [
+   204,
+   0,
+   308
+  ],
+  "title": "Evening at Medfield, Massachusetts",
+  "artist": "George Inness",
+  "date": "1875",
+  "credit": "George Inness. Evening at Medfield, Massachusetts, 1875. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/11230",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT11918.jpg",
+  "img": "/root/museum-cache/met/11230.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "11225",
+  "crop": [
+   0,
+   0,
+   397
+  ],
+  "title": "Across the Campagna",
+  "artist": "George Inness",
+  "date": "1872",
+  "credit": "George Inness. Across the Campagna, 1872. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/11225",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/APS2410.jpg",
+  "img": "/root/museum-cache/met/11225.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "10589",
+  "crop": [
+   122,
+   0,
+   368
+  ],
+  "title": "Wyoming Valley, Pennsylvania",
+  "artist": "Jasper Francis Cropsey",
+  "date": "1864",
+  "credit": "Jasper Francis Cropsey. Wyoming Valley, Pennsylvania, 1864. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/10589",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/ap25.110.63.jpg",
+  "img": "/root/museum-cache/met/10589.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "93014",
+  "crop": [
+   438,
+   0,
+   658
+  ],
+  "title": "View of Schroon Mountain, Essex County, New York, After a Storm",
+  "artist": "Thomas Cole",
+  "date": "1838",
+  "credit": "Thomas Cole. View of Schroon Mountain, Essex County, New York, After a Storm, 1838. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1917.1335",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1917.1335/1917.1335_web.jpg",
+  "img": "/root/museum-cache/cma/93014.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "10154",
+  "crop": [
+   0,
+   0,
+   359
+  ],
+  "title": "The Rocky Mountains, Lander's Peak",
+  "artist": "Albert Bierstadt",
+  "date": "1863",
+  "credit": "Albert Bierstadt. The Rocky Mountains, Lander's Peak, 1863. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/10154",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT82.jpg",
+  "img": "/root/museum-cache/met/10154.jpg",
+  "added": "2026-12-18"
  }
 ]

@@ -701,5 +701,119 @@
   "colours": 4,
   "detail": true,
   "from": "3-71"
+ },
+ {
+  "src": "aic",
+  "id": "81527",
+  "crop": [
+   0,
+   238,
+   716
+  ],
+  "title": "Mother's Goodnight Kiss",
+  "artist": "Mary Cassatt",
+  "date": "1888",
+  "credit": "Mary Cassatt. Mother's Goodnight Kiss, 1888. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/81527",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/43c5c42d-510b-c20b-7977-3ff7adb5caf1/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/81527.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "437303",
+  "crop": [
+   0,
+   119,
+   357
+  ],
+  "title": "Washerwoman, Study",
+  "artist": "Camille Pissarro",
+  "date": "1880",
+  "credit": "Camille Pissarro. Washerwoman, Study, 1880. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437303",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-21955-001.jpg",
+  "img": "/root/museum-cache/met/437303.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "149014",
+  "crop": [
+   0,
+   166,
+   500
+  ],
+  "title": "Laundress and Her Child (Aline and Pierre)",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "c. 1886",
+  "credit": "Pierre-Auguste Renoir. Laundress and Her Child (Aline and Pierre), c. 1886. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1977.167",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1977.167/1977.167_web.jpg",
+  "img": "/root/museum-cache/cma/149014.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "101646",
+  "crop": [
+   423,
+   141,
+   425
+  ],
+  "title": "After the Bath",
+  "artist": "Mary Cassatt",
+  "date": "1901",
+  "credit": "Mary Cassatt. After the Bath, 1901. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1920.379",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1920.379/1920.379_web.jpg",
+  "img": "/root/museum-cache/cma/101646.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "436132",
+  "crop": [
+   0,
+   0,
+   551
+  ],
+  "title": "The Dance Lesson",
+  "artist": "Edgar Degas",
+  "date": "ca. 1879",
+  "credit": "Edgar Degas. The Dance Lesson, ca. 1879. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436132",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1883.jpg",
+  "img": "/root/museum-cache/met/436132.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "339772",
+  "crop": [
+   0,
+   0,
+   488
+  ],
+  "title": "Four Geese by the River",
+  "artist": "Alfred Sisley",
+  "date": "1885–97",
+  "credit": "Alfred Sisley. Four Geese by the River, 1885–97. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/339772",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP224970.jpg",
+  "img": "/root/museum-cache/met/339772.jpg",
+  "added": "2026-12-18"
  }
 ]

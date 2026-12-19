@@ -575,5 +575,119 @@
   "colours": 6,
   "detail": true,
   "from": "20-63"
+ },
+ {
+  "src": "aic",
+  "id": "24246",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Single Shoe",
+  "artist": "",
+  "date": "Qing dynasty (1644–1911), c. 1860s",
+  "credit": "Unknown. Single Shoe, Qing dynasty (1644–1911), c. 1860s. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/24246",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/60141616-dd90-8970-f00a-258d1f3e178c/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/24246.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "65362",
+  "crop": [
+   105,
+   0,
+   315
+  ],
+  "title": "Skirt from Theatrical Ensemble for a Female Role",
+  "artist": "China",
+  "date": "18th century",
+  "credit": "China. Skirt from Theatrical Ensemble for a Female Role, 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/65362",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP241376.jpg",
+  "img": "/root/museum-cache/met/65362.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "70806",
+  "crop": [
+   0,
+   0,
+   349
+  ],
+  "title": "Panel with Set of Purses with Theme of the “Hundred Antiques”",
+  "artist": "China",
+  "date": "19th century",
+  "credit": "China. Panel with Set of Purses with Theme of the “Hundred Antiques”, 19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/70806",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP255115.jpg",
+  "img": "/root/museum-cache/met/70806.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "101241",
+  "crop": [
+   0,
+   460,
+   347
+  ],
+  "title": "Fragment",
+  "artist": "China, Qing dynasty (1644-1911)",
+  "date": "1700–1720",
+  "credit": "China, Qing dynasty (1644-1911). Fragment, 1700–1720. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1920.1618.b",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1920.1618.b/1920.1618.b_web.jpg",
+  "img": "/root/museum-cache/cma/101241.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "24243",
+  "crop": [
+   280,
+   140,
+   420
+  ],
+  "title": "Woman's Shoes",
+  "artist": "",
+  "date": "Qing dynasty (1644–1911), 19th century",
+  "credit": "Unknown. Woman's Shoes, Qing dynasty (1644–1911), 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/24243",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/45a85a32-20ad-b220-935c-5c173f3f0333/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/24243.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "22073",
+  "crop": [
+   224,
+   0,
+   336
+  ],
+  "title": "Panel (Furnishing Fabric)",
+  "artist": "Han-Chinese",
+  "date": "Qing dynasty (1644–1911), 1875/1900",
+  "credit": "Han-Chinese. Panel (Furnishing Fabric), Qing dynasty (1644–1911), 1875/1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/22073",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/1195433a-b7b6-a121-2acb-25ef9665b3e5/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/22073.jpg",
+  "added": "2026-12-18"
  }
 ]

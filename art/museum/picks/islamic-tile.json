@@ -493,5 +493,157 @@
   "colours": 6,
   "detail": true,
   "from": "26-70"
+ },
+ {
+  "src": "aic",
+  "id": "10586",
+  "crop": [
+   0,
+   0,
+   585
+  ],
+  "title": "Polygonal Tile",
+  "artist": "Islamic",
+  "date": "Safavid dynasty (1521-1722), Late 16th/17th century",
+  "credit": "Islamic. Polygonal Tile, Safavid dynasty (1521-1722), Late 16th/17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/10586",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/7e4a9c4d-2a8c-5788-1c93-572bb71bab23/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/10586.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "95128",
+  "crop": [
+   208,
+   208,
+   625
+  ],
+  "title": "Wall Tile",
+  "artist": "Iran, Safavid period (1501–1722)",
+  "date": "1600s",
+  "credit": "Iran, Safavid period (1501–1722). Wall Tile, 1600s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1915.650",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1915.650/1915.650_web.jpg",
+  "img": "/root/museum-cache/cma/95128.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "95127",
+  "crop": [
+   0,
+   0,
+   858
+  ],
+  "title": "Wall Tile",
+  "artist": "Iran, Ilkhanid period (1256–1353)",
+  "date": "1300s",
+  "credit": "Iran, Ilkhanid period (1256–1353). Wall Tile, 1300s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1915.649",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1915.649/1915.649_web.jpg",
+  "img": "/root/museum-cache/cma/95127.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "448434",
+  "crop": [
+   0,
+   0,
+   410
+  ],
+  "title": "Dish",
+  "artist": "",
+  "date": "16th–17th century",
+  "credit": "Unknown. Dish, 16th–17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/448434",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/sf30-95-163a.jpg",
+  "img": "/root/museum-cache/met/448434.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "447246",
+  "crop": [
+   117,
+   117,
+   352
+  ],
+  "title": "Tile",
+  "artist": "",
+  "date": "second half 17th century",
+  "credit": "Unknown. Tile, second half 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447246",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/DP328571.jpg",
+  "img": "/root/museum-cache/met/447246.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "447247",
+  "crop": [
+   0,
+   0,
+   420
+  ],
+  "title": "Tile",
+  "artist": "",
+  "date": "second half 17th century",
+  "credit": "Unknown. Tile, second half 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447247",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/sf20-120-173.jpg",
+  "img": "/root/museum-cache/met/447247.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "447809",
+  "crop": [
+   0,
+   137,
+   413
+  ],
+  "title": "Tile with Niche Design",
+  "artist": "",
+  "date": "dated 712 AH/1312–13 CE",
+  "credit": "Unknown. Tile with Niche Design, dated 712 AH/1312–13 CE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447809",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/LC-25_93.jpg",
+  "img": "/root/museum-cache/met/447809.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "449493",
+  "crop": [
+   109,
+   0,
+   328
+  ],
+  "title": "Bowl",
+  "artist": "",
+  "date": "10th century",
+  "credit": "Unknown. Bowl, 10th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/449493",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/dg-38.40.288_1.jpg",
+  "img": "/root/museum-cache/met/449493.jpg",
+  "added": "2026-12-18"
  }
 ]

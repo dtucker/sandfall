@@ -302,5 +302,100 @@
   "colours": 6,
   "detail": true,
   "from": "21-69"
+ },
+ {
+  "src": "aic",
+  "id": "107440",
+  "crop": [
+   168,
+   0,
+   506
+  ],
+  "title": "Plate",
+  "artist": "",
+  "date": "c. 1725/40",
+  "credit": "Unknown. Plate, c. 1725/40. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/107440",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/b48ef7f8-80d2-a418-3d27-3f5058496f57/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/107440.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "147031",
+  "crop": [
+   0,
+   0,
+   716
+  ],
+  "title": "Jar with Lotus and Peony Scrolls and Lion-Mask Handles",
+  "artist": "",
+  "date": "Ming dynasty (1368–1644), inscription dated 1437",
+  "credit": "Unknown. Jar with Lotus and Peony Scrolls and Lion-Mask Handles, Ming dynasty (1368–1644), inscription dated 1437. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/147031",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://www.artic.edu/iiif/2/a16ea89e-e175-8d14-b297-60d05c79fef0/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/147031.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "6585",
+  "crop": [
+   189,
+   189,
+   569
+  ],
+  "title": "Soup Plate from the \"Hope Service\" Made for the Duke of Clarence",
+  "artist": "Worcester Porcelain Factory",
+  "date": "c. 1792",
+  "credit": "Worcester Porcelain Factory. Soup Plate from the \"Hope Service\" Made for the Duke of Clarence, c. 1792. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/6585",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/27381860-be5c-1dba-25a1-dccc5aff3d04/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/6585.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "107453",
+  "crop": [
+   190,
+   190,
+   570
+  ],
+  "title": "Plate",
+  "artist": "",
+  "date": "c. 1700",
+  "credit": "Unknown. Plate, c. 1700. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/107453",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/c71d8d43-951e-6387-d2b6-47cda78d43a7/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/107453.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "63038",
+  "crop": [
+   104,
+   104,
+   314
+  ],
+  "title": "Dish with Sacred Jewels, Pine, Bamboo, and Plum",
+  "artist": "Japan",
+  "date": "ca. 1690–1720s",
+  "credit": "Japan. Dish with Sacred Jewels, Pine, Bamboo, and Plum, ca. 1690–1720s. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/63038",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP366455.jpg",
+  "img": "/root/museum-cache/met/63038.jpg",
+  "added": "2026-12-18"
  }
 ]

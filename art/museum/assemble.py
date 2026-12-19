@@ -60,6 +60,7 @@ for w, key in enumerate(ORDER):
 for r in report: print(*r)
 print('total', sum(sizes))
 json.dump(sizes, open(os.path.join(ROOT, 'build', 'sizes.json'), 'w'))
+json.dump([r[2] for r in report], open(os.path.join(ROOT, 'build', 'world-ease.json'), 'w'))   # median picture ease per world
 if not DRY:
     json.dump(new_art, gzip.open(HI, 'wt'))
     for f in os.listdir(REV):

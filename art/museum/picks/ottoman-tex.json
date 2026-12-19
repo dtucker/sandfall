@@ -477,5 +477,195 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-1974.149.14.JPG",
   "from": "27-63"
+ },
+ {
+  "src": "aic",
+  "id": "1897",
+  "crop": [
+   436,
+   109,
+   329
+  ],
+  "title": "Fragment",
+  "artist": "",
+  "date": "1601/25",
+  "credit": "Unknown. Fragment, 1601/25. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/1897",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://www.artic.edu/iiif/2/9fd78ddb-6260-a568-1b6a-7a651631314f/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/1897.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "80191",
+  "crop": [
+   0,
+   843,
+   843
+  ],
+  "title": "Panel",
+  "artist": "",
+  "date": "1550‒75",
+  "credit": "Unknown. Panel, 1550‒75. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/80191",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://www.artic.edu/iiif/2/9df544d6-640d-c23c-86dd-6647107febed/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/80191.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "95514",
+  "crop": [
+   0,
+   0,
+   499
+  ],
+  "title": "Coverlet",
+  "artist": "Turkey",
+  "date": "1800s",
+  "credit": "Turkey. Coverlet, 1800s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1916.1248",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1916.1248/1916.1248_web.jpg",
+  "img": "/root/museum-cache/cma/95514.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "65471",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "Cushion Cover",
+  "artist": "",
+  "date": "1601‒50",
+  "credit": "Unknown. Cushion Cover, 1601‒50. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/65471",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://www.artic.edu/iiif/2/25039355-11ee-ca39-7d66-a4611d14c4a0/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/65471.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "95509",
+  "crop": [
+   0,
+   0,
+   680
+  ],
+  "title": "Embroidered Square",
+  "artist": "Turkey, 18th-19th century",
+  "date": "18th-19th century",
+  "credit": "Turkey, 18th-19th century. Embroidered Square, 18th-19th century. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1916.1243",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://openaccess-cdn.clevelandart.org/1916.1243/1916.1243_web.jpg",
+  "img": "/root/museum-cache/cma/95509.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "65473",
+  "crop": [
+   0,
+   0,
+   590
+  ],
+  "title": "Cushion Cover",
+  "artist": "",
+  "date": "1601‒50",
+  "credit": "Unknown. Cushion Cover, 1601‒50. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/65473",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://www.artic.edu/iiif/2/d84506e1-1267-265e-fd45-9f5595f291b7/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/65473.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "451099",
+  "crop": [
+   0,
+   128,
+   385
+  ],
+  "title": "Textile Fragment",
+  "artist": "",
+  "date": "16th century",
+  "credit": "Unknown. Textile Fragment, 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/451099",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/DP230056.jpg",
+  "img": "/root/museum-cache/met/451099.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "80195",
+  "crop": [
+   0,
+   1190,
+   716
+  ],
+  "title": "Panel",
+  "artist": "",
+  "date": "1601‒25",
+  "credit": "Unknown. Panel, 1601‒25. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/80195",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://www.artic.edu/iiif/2/94498c1a-afe2-18b1-c15f-68d3f7f6b367/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/80195.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "134200",
+  "crop": [
+   130,
+   130,
+   391
+  ],
+  "title": "Embroidered Towel",
+  "artist": "Turkey ?, 19th century",
+  "date": "19th century",
+  "credit": "Turkey ?, 19th century. Embroidered Towel, 19th century. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1956.686",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1956.686/1956.686_web.jpg",
+  "img": "/root/museum-cache/cma/134200.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "65208",
+  "crop": [
+   196,
+   588,
+   590
+  ],
+  "title": "Cover",
+  "artist": "",
+  "date": "17th century",
+  "credit": "Unknown. Cover, 17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/65208",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/8d57c2f0-b14f-ce0d-9b75-743207f5605f/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/65208.jpg",
+  "added": "2026-12-18"
  }
 ]

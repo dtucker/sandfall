@@ -480,5 +480,100 @@
   "detail": true,
   "trimmed": true,
   "from": "16-70"
+ },
+ {
+  "src": "aic",
+  "id": "4511",
+  "crop": [
+   0,
+   0,
+   580
+  ],
+  "title": "Darning Sampler",
+  "artist": "",
+  "date": "1843",
+  "credit": "Unknown. Darning Sampler, 1843. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/4511",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/c9172c67-a50b-4177-fbe9-09b584b95ae9/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/4511.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "aic",
+  "id": "53130",
+  "crop": [
+   0,
+   0,
+   771
+  ],
+  "title": "Sampler",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. Sampler, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/53130",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://www.artic.edu/iiif/2/a82e858f-ff70-8693-4136-9b8f73411468/full/843,/0/default.jpg",
+  "img": "/root/museum-cache/aic/53130.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "228603",
+  "crop": [
+   0,
+   0,
+   340
+  ],
+  "title": "Sampler",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. Sampler, 19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/228603",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/es/web-large/AR1181.jpg",
+  "img": "/root/museum-cache/met/228603.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "122184",
+  "crop": [
+   0,
+   505,
+   304
+  ],
+  "title": "Long Sampler",
+  "artist": "Germany, late 18th century",
+  "date": "1780",
+  "credit": "Germany, late 18th century. Long Sampler, 1780. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1942.500",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1942.500/1942.500_web.jpg",
+  "img": "/root/museum-cache/cma/122184.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "227937",
+  "crop": [
+   0,
+   0,
+   450
+  ],
+  "title": "Embroidered sampler",
+  "artist": "",
+  "date": "1691",
+  "credit": "Unknown. Embroidered sampler, 1691. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/227937",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/es/web-large/SF57_122_4.jpg",
+  "img": "/root/museum-cache/met/227937.jpg",
+  "added": "2026-12-18"
  }
 ]

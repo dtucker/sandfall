@@ -509,5 +509,271 @@
   "colours": 6,
   "detail": true,
   "from": "30-70"
+ },
+ {
+  "src": "met",
+  "id": "255531",
+  "crop": [
+   0,
+   218,
+   327
+  ],
+  "title": "Terracotta oinochoe (jug)",
+  "artist": "Andokides Painter",
+  "date": "ca. 530 BCE",
+  "credit": "Andokides Painter. Terracotta oinochoe (jug), ca. 530 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/255531",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP-17385-001.jpg",
+  "img": "/root/museum-cache/met/255531.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "246575",
+  "crop": [
+   140,
+   140,
+   420
+  ],
+  "title": "Terracotta bell-krater (mixing bowl)",
+  "artist": "Pisticci Painter",
+  "date": "ca. 430–410 BCE",
+  "credit": "Pisticci Painter. Terracotta bell-krater (mixing bowl), ca. 430–410 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/246575",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP145994.jpg",
+  "img": "/root/museum-cache/met/246575.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "247316",
+  "crop": [
+   140,
+   140,
+   420
+  ],
+  "title": "Terracotta column-krater (bowl for mixing wine and water)",
+  "artist": "Pig Painter",
+  "date": "ca. 475–465 BCE",
+  "credit": "Pig Painter. Terracotta column-krater (bowl for mixing wine and water), ca. 475–465 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/247316",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP118140.jpg",
+  "img": "/root/museum-cache/met/247316.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "247224",
+  "crop": [
+   210,
+   105,
+   315
+  ],
+  "title": "Terracotta onos (leg guard used in carding wool)",
+  "artist": "Greek, Attic",
+  "date": "last quarter of 6th century BCE",
+  "credit": "Greek, Attic. Terracotta onos (leg guard used in carding wool), last quarter of 6th century BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/247224",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP226813.jpg",
+  "img": "/root/museum-cache/met/247224.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "251255",
+  "crop": [
+   117,
+   117,
+   351
+  ],
+  "title": "Terracotta amphora (jar)",
+  "artist": "Painter of Munich 833",
+  "date": "ca. 530–525 BCE",
+  "credit": "Painter of Munich 833. Terracotta amphora (jar), ca. 530–525 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/251255",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP245967.jpg",
+  "img": "/root/museum-cache/met/251255.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "255719",
+  "crop": [
+   131,
+   131,
+   394
+  ],
+  "title": "Terracotta oinochoe (jug)",
+  "artist": "Euthymides, Potter",
+  "date": "ca. 520–510 BCE",
+  "credit": "Euthymides, Potter. Terracotta oinochoe (jug), ca. 520–510 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/255719",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP271289.jpg",
+  "img": "/root/museum-cache/met/255719.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "247945",
+  "crop": [
+   140,
+   0,
+   420
+  ],
+  "title": "Terracotta column-krater (bowl for mixing wine and water)",
+  "artist": "Marlay Painter",
+  "date": "ca. 430 BCE",
+  "credit": "Marlay Painter. Terracotta column-krater (bowl for mixing wine and water), ca. 430 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/247945",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP109243.jpg",
+  "img": "/root/museum-cache/met/247945.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "247966",
+  "crop": [
+   129,
+   129,
+   389
+  ],
+  "title": "Terracotta calyx-krater (bowl for mixing wine and water)",
+  "artist": "Painter of the Berlin Hydria",
+  "date": "ca. 460–450 BCE",
+  "credit": "Painter of the Berlin Hydria. Terracotta calyx-krater (bowl for mixing wine and water), ca. 460–450 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/247966",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP116942.jpg",
+  "img": "/root/museum-cache/met/247966.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "254846",
+  "crop": [
+   140,
+   0,
+   420
+  ],
+  "title": "Terracotta neck-amphora (storage jar)",
+  "artist": "Prometheus Painter",
+  "date": "ca. 570–560 BCE",
+  "credit": "Prometheus Painter. Terracotta neck-amphora (storage jar), ca. 570–560 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/254846",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP115330.jpg",
+  "img": "/root/museum-cache/met/254846.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "254930",
+  "crop": [
+   140,
+   0,
+   420
+  ],
+  "title": "Terracotta calyx-krater (bowl for mixing wine and water)",
+  "artist": "Greek, Boeotian",
+  "date": "early 4th century BCE",
+  "credit": "Greek, Boeotian. Terracotta calyx-krater (bowl for mixing wine and water), early 4th century BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/254930",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP114397.jpg",
+  "img": "/root/museum-cache/met/254930.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "247958",
+  "crop": [
+   140,
+   140,
+   420
+  ],
+  "title": "Terracotta amphora (jar)",
+  "artist": "Eucharides Painter",
+  "date": "ca. 490 BCE",
+  "credit": "Eucharides Painter. Terracotta amphora (jar), ca. 490 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/247958",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP114809.jpg",
+  "img": "/root/museum-cache/met/247958.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "254894",
+  "crop": [
+   125,
+   0,
+   375
+  ],
+  "title": "Terracotta kylix: eye-cup (drinking cup)",
+  "artist": "Greek, Attic",
+  "date": "ca. 520 BCE",
+  "credit": "Greek, Attic. Terracotta kylix: eye-cup (drinking cup), ca. 520 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/254894",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP278896.jpg",
+  "img": "/root/museum-cache/met/254894.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "149680",
+  "crop": [
+   202,
+   0,
+   607
+  ],
+  "title": "Red-Figure Janiform Kantharos (Two-Sided Head-Shaped Drinking Cup): Satyr and African",
+  "artist": "Class K",
+  "date": "c. 470–460 BCE",
+  "credit": "Class K. Red-Figure Janiform Kantharos (Two-Sided Head-Shaped Drinking Cup): Satyr and African, c. 470–460 BCE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1979.69",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1979.69/1979.69_web.jpg",
+  "img": "/root/museum-cache/cma/149680.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "255214",
+  "crop": [
+   0,
+   140,
+   420
+  ],
+  "title": "Terracotta lekythos (oil flask)",
+  "artist": "Sappho Painter",
+  "date": "ca. 500–490 BCE",
+  "credit": "Sappho Painter. Terracotta lekythos (oil flask), ca. 500–490 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/255214",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/gr/web-large/DP1057.jpg",
+  "img": "/root/museum-cache/met/255214.jpg",
+  "added": "2026-12-18"
  }
 ]

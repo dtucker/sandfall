@@ -736,5 +736,138 @@
   "detail": true,
   "trimmed": true,
   "from": "31-71"
+ },
+ {
+  "src": "cma",
+  "id": "150921",
+  "crop": [
+   208,
+   0,
+   625
+  ],
+  "title": "Human Head from a Large Curtain",
+  "artist": "Egypt, Byzantine period",
+  "date": "300s CE",
+  "credit": "Egypt, Byzantine period. Human Head from a Large Curtain, 300s CE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1982.301",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1982.301/1982.301_web.jpg",
+  "img": "/root/museum-cache/cma/150921.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "150915",
+  "crop": [
+   0,
+   215,
+   647
+  ],
+  "title": "Five Round Segmenta",
+  "artist": "Egypt, Umayyad period (661–750)",
+  "date": "650 – 750",
+  "credit": "Egypt, Umayyad period (661–750). Five Round Segmenta, 650 – 750. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1982.298.c",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1982.298.c/1982.298.c_web.jpg",
+  "img": "/root/museum-cache/cma/150915.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "108412",
+  "crop": [
+   124,
+   0,
+   373
+  ],
+  "title": "Fragment, Probably an Ornament from a Large Curtain",
+  "artist": "Egypt, Byzantine period",
+  "date": "late 400s",
+  "credit": "Egypt, Byzantine period. Fragment, Probably an Ornament from a Large Curtain, late 400s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1926.142",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1926.142/1926.142_web.jpg",
+  "img": "/root/museum-cache/cma/108412.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "99573",
+  "crop": [
+   208,
+   0,
+   625
+  ],
+  "title": "Fragment of a Large Hanging",
+  "artist": "Egypt, Byzantine period",
+  "date": "500s",
+  "credit": "Egypt, Byzantine period. Fragment of a Large Hanging, 500s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1919.19",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1919.19/1919.19_web.jpg",
+  "img": "/root/museum-cache/cma/99573.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "475267",
+  "crop": [
+   107,
+   107,
+   321
+  ],
+  "title": "Textile Fragment",
+  "artist": "Coptic",
+  "date": "5th century",
+  "credit": "Coptic. Textile Fragment, 5th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/475267",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/sftr-20-906-2002s1.jpg",
+  "img": "/root/museum-cache/met/475267.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "cma",
+  "id": "151265",
+  "crop": [
+   165,
+   0,
+   496
+  ],
+  "title": "Fragments from a Curtain",
+  "artist": "Egypt, Byzantine period",
+  "date": "300s–500s CE",
+  "credit": "Egypt, Byzantine period. Fragments from a Curtain, 300s–500s CE. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1983.141.c",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1983.141.c/1983.141.c_web.jpg",
+  "img": "/root/museum-cache/cma/151265.jpg",
+  "added": "2026-12-18"
+ },
+ {
+  "src": "met",
+  "id": "474230",
+  "crop": [
+   0,
+   154,
+   463
+  ],
+  "title": "Textile Fragment",
+  "artist": "Coptic",
+  "date": "6th–7th century",
+  "credit": "Coptic. Textile Fragment, 6th–7th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/474230",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/DP104091.jpg",
+  "img": "/root/museum-cache/met/474230.jpg",
+  "added": "2026-12-18"
  }
 ]
