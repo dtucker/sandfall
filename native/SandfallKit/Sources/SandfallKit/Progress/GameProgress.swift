@@ -186,6 +186,7 @@ public struct GameProgress: Sendable {
     /// road's main line and skipping side spots looked like pictures being skipped). The web's rule, main road
     /// before side spots, is `webNext(after:)`.
     public func next(after n: Int) -> Int {
+        guard (0..<Self.levels).contains(n) else { return -1 }
         let all = Array(Game.levels(inWorld: Game.place(of: n).world))
         let todo = { (g: Int) in isOpen(g) && !isDone(g) && g != n }
         if let k = all.first(where: { $0 > n && todo($0) }) { return k }
@@ -195,6 +196,7 @@ public struct GameProgress: Sendable {
     /// The web's `nextLevelAfter`: the next stop along the road if it's still to play, then the first unplayed open
     /// level after this one (main road before side spots), then anything unplayed earlier in the world.
     public func webNext(after n: Int) -> Int {
+        guard (0..<Self.levels).contains(n) else { return -1 }
         let all = Array(Game.levels(inWorld: Game.place(of: n).world))
         let todo = { (g: Int) in isOpen(g) && !isDone(g) && g != n }
         let mainFirst = { (a: Int, b: Int) -> Bool in

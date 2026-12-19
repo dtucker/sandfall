@@ -34,6 +34,8 @@ const S = v => JSON.stringify(v);
 const stars = ns => Object.fromEntries(ns.map(n => ['L' + n, 1 + (n % 3)]));
 const range = (a, b) => Array.from({ length: b - a }, (_, i) => a + i);
 const world = w => range(w * 71, w * 71 + 71);
+// levels in today's game (worlds of any size since 2026-12-14): "next" is only asked about real levels
+const LEVELS = JSON.parse(fs.readFileSync(path.join(root, 'native', 'Sandfall', 'Resources', 'Levels', 'engine.json'))).levelCount;
 
 // The samples. Old layouts: 1 = 15-level worlds, 2 = 30-level worlds, 3 = 71-level worlds (today).
 const samples = [
@@ -76,7 +78,7 @@ const samples = [
 
 const nextFor = save => {
   const lv = +(save['sandfall-level'] || 0);
-  return [...new Set([0, 1, 2, 5, 14, 70, 71, 9 * 71 + 70, 20 * 71 + 4, lv].filter(n => n >= 0 && n < 36 * 71))].sort((a, b) => a - b);
+  return [...new Set([0, 1, 2, 5, 14, 70, 71, 9 * 71 + 70, 20 * 71 + 4, lv].filter(n => n >= 0 && n < LEVELS))].sort((a, b) => a - b);
 };
 
 (async () => {
