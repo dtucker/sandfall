@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       from: { description: 'first level', default: '0' }
-      to: { description: 'last level + 1', default: '2556' }
+      to: { description: 'last level + 1', default: '1650' }
 jobs:
   play:
     runs-on: ubuntu-latest
