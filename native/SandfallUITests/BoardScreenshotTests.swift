@@ -4,7 +4,7 @@ import XCTest
 /// review against the web version (tools/export/board.js --shots, tools/compare/sheet.py). Keep SAMPLES in step
 /// with tools/export/board.js.
 final class BoardScreenshotTests: XCTestCase {
-    static let SAMPLES = [0, 1, 2, 105, 247, 389, 424, 566, 853, 854, 921, 1245, 1421, 1456, 1704, 1772, 2168, 2200, 2485, 2490, 2555]
+    static let SAMPLES = [0, 1, 2, 69, 159, 250, 275, 365, 551, 552, 595, 806, 916, 940, 1102, 1144, 1399, 1419, 1604, 1608, 1647]
 
     override func setUp() { continueAfterFailure = true }
 

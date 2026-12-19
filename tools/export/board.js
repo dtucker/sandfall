@@ -14,7 +14,7 @@ const root = path.resolve(__dirname, '..', '..');
 const shots = process.argv.includes('--shots');
 // The 21 sample levels (belt, slide, blocks; light and dark worlds; early, middle and late). Keep in step with
 // native/SandfallUITests/BoardScreenshotTests.swift.
-const SAMPLES = [0, 1, 2, 105, 247, 389, 424, 566, 853, 854, 921, 1245, 1421, 1456, 1704, 1772, 2168, 2200, 2485, 2490, 2555];
+const SAMPLES = [0, 1, 2, 69, 159, 250, 275, 365, 551, 552, 595, 806, 916, 940, 1102, 1144, 1399, 1419, 1604, 1608, 1647];
 // Device sizes in points: width, height, safe top, safe bottom. HEADER is the room N9's header will take.
 const HEADER = 62;
 const DEVICES = { iPhoneSE3rdgeneration: [375, 667, 20, 0], iPhone16: [393, 852, 59, 34], iPhone16ProMax: [440, 956, 62, 34], iPadPro13inchM4: [1032, 1376, 24, 20] };

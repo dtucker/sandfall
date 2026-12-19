@@ -3,7 +3,7 @@
 const fs = require('fs'), path = require('path');
 const { play } = require('./play');
 const { T, Q } = require('./harness');
-const [shard = 0, shards = 1, from = 0, to = 2556] = process.argv.slice(2).map(Number);
+const [shard = 0, shards = 1, from = 0, to = 1650] = process.argv.slice(2).map(Number);
 const out = path.join(__dirname, 'out'); fs.mkdirSync(out, { recursive: true });
 const file = path.join(out, `play.${shard}.jsonl`);
 const done = new Set(fs.existsSync(file) ? fs.readFileSync(file, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l).n) : []);

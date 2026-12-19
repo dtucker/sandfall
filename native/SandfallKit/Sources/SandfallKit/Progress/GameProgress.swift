@@ -63,7 +63,7 @@ public struct GameProgress: Sendable {
     /// Which set of levels the save's progress belongs to. Bump it when the levels themselves are replaced (the
     /// museum-art worlds, Dan 2026-12-14: "start it all over"); a save from another set keeps its settings and loses
     /// its progress. A save without the key is from set 1.
-    public static let contentVersion = 2
+    public static let contentVersion = 3   // 3: one level per artwork, sized worlds, Post-Impressionism first (2026-12-19)
     static let progressKeys = ["sandfall-stars", "sandfall-order", "sandfall-offer", "sandfall-gates", "sandfall-keptOpen",
                                "sandfall-level", "sandfall-gemsGot", "sandfall-layout", "sandfall-unlockAll"]
     public static func forCurrentContent(_ save: Save) -> Save {
@@ -232,12 +232,23 @@ public struct GameProgress: Sendable {
         let locked = lockedWorlds
         offer = offer.filter(locked.contains)
         if offer.count < min(locked.count, 2) {
-            var pool = locked
+            var pool = Self.easierHalf(locked)
             offer = []
             for _ in 0..<min(3, pool.count) { offer.append(pool.remove(at: random(pool.count))) }
             write("offer", offer)
         }
         return offer
+    }
+
+    /// Offers lean easy (Dan, 2026-12-18): the three are drawn from the easier half of the locked worlds (at least
+    /// three), by `Game.worldEase`, as the web's `easierHalf`.
+    static func easierHalf(_ locked: [Int]) -> [Int] {
+        let ease = Game.worldEase
+        let by = locked.sorted { a, b in
+            let ea = ease.indices.contains(a) ? ease[a] : 0, eb = ease.indices.contains(b) ? ease[b] : 0
+            return ea != eb ? ea > eb : a < b
+        }
+        return Array(by.prefix(max(3, (by.count + 1) / 2)))
     }
 
     /// The player picks the next world.

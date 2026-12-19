@@ -6,8 +6,7 @@ import XCTest
 /// launch with SHEET_ALL=1 in the environment to shoot every device.
 final class ThemeSheetTests: XCTestCase {
     /// A belt, slide or blocks level per world (picture 15 in every world).
-    static let levels = [14, 85, 156, 227, 298, 369, 440, 511, 582, 653, 724, 795, 866, 937, 1008, 1079, 1150, 1221,
-                         1292, 1363, 1434, 1505, 1576, 1647, 1718, 1789, 1860, 1931, 2002, 2073, 2144, 2215, 2286, 2357, 2428, 2499]
+    static let levels = (0..<WorldSizes.sizes.count).map { WorldSizes.start(of: $0) + 14 }
 
     override func setUp() { continueAfterFailure = true }
 

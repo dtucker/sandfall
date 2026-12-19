@@ -89,20 +89,24 @@ final class ProgressTests: XCTestCase {
     func testFinishingAWorldOffersTwoOrThreeLockedWorldsAndPickingOneOpensIt() {
         var p = GameProgress([:])
         for i in Game.levels(inWorld: 0) { p.recordWin(i, stars: 1) }
-        XCTAssertEqual(p.next(after: 70), -1, "nothing left in Bauhaus")
+        XCTAssertEqual(p.next(after: Game.levels(inWorld: 0).last!), -1, "nothing left in the first world")
         XCTAssertEqual(p.picksOwed, 1)
         var calls = 0
         let offer = p.currentOffer(random: { k in calls += 1; return k - 1 })
-        XCTAssertEqual(offer, [35, 34, 33])
+        // drawn from the easier half of the 35 locked worlds (18 of them); this random takes the last of what's left
+        let easier = (1..<Game.worldCount).sorted { (Game.worldEase[$0], -$0) > (Game.worldEase[$1], -$1) }.prefix(18)
+        XCTAssertEqual(offer, Array(easier.suffix(3).reversed()))
+        XCTAssertTrue(offer.allSatisfy { w in (1..<Game.worldCount).filter { Game.worldEase[$0] > Game.worldEase[w] }.count < 18 })
         XCTAssertEqual(p.currentOffer(random: { _ in XCTFail("the stored offer is reused"); return 0 }), offer)
         XCTAssertEqual(GameProgress(p.save).currentOfferStored, offer, "the offer survives a reload")
-        p.choose(world: 34)
-        XCTAssertEqual(p.order, [0, 34])
+        p.choose(world: offer[1])
+        XCTAssertEqual(p.order, [0, offer[1]])
         XCTAssertEqual(p.picksOwed, 0)
-        XCTAssertTrue(p.isOpen(34 * 71))
-        XCTAssertFalse(p.isOpen(34 * 71 + 1))
-        XCTAssertEqual(p.next(after: 70), -1)
-        XCTAssertEqual(p.totals.pictures, 71)
+        let first = Game.start(of: offer[1])
+        XCTAssertTrue(p.isOpen(first))
+        XCTAssertFalse(p.isOpen(first + 1))
+        XCTAssertEqual(p.next(after: Game.levels(inWorld: 0).last!), -1)
+        XCTAssertEqual(p.totals.pictures, Game.size(of: 0))
         XCTAssertEqual(p.totals.worlds, 1)
         XCTAssertEqual(calls, 3)
     }

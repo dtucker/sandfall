@@ -20,14 +20,26 @@ public enum Game {
         for n in sizes { starts.append(a); a += n }
         _starts = starts
     }
-    private static func bundledSizes() -> [Int]? {
-        struct E: Decodable { let sizes: [Int]? }
+    /// Each world's median picture ease, 0-100 (bold, clear colours are easier; Dan 2026-12-18), from engine.json
+    /// (`ease`). World offers lean toward the easier worlds. `configure(ease:)` sets it directly (tests).
+    nonisolated(unsafe) private static var _ease: [Int]?
+    public static var worldEase: [Int] {
+        if let e = _ease, e.count == worldCount { return e }
+        let e = bundledEngine()?.ease ?? []
+        _ease = e.count == worldCount ? e : Array(repeating: 50, count: worldCount)
+        return _ease!
+    }
+    public static func configure(ease: [Int]) { _ease = ease }
+    private static func bundledSizes() -> [Int]? { bundledEngine()?.sizes }
+    private struct EngineFacts: Decodable { let sizes: [Int]?; let ease: [Int]? }
+    private static func bundledEngine() -> EngineFacts? {
+        typealias E = EngineFacts
         // the app's bundle; else (the engine's tests on Linux) the exported file in the repo
         let repo = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
             .deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("Sandfall/Resources/Levels/engine.json")
         guard let url = Bundle.main.url(forResource: "engine", withExtension: "json", subdirectory: "Levels") ?? repo as URL?,
               let d = try? Data(contentsOf: url) else { return nil }
-        return (try? JSONDecoder().decode(E.self, from: d))?.sizes
+        return try? JSONDecoder().decode(E.self, from: d)
     }
     /// Number of worlds.
     public static var worldCount: Int { sizes.count }

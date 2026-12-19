@@ -16,7 +16,7 @@ final class SandfallAppTests: XCTestCase {
         let e = try LevelData.engine(at: levels)
         XCTAssertEqual(e.levelCount, Game.levelCount)
         XCTAssertEqual(try LevelData.world(35, at: levels).levels.count, Game.size(of: 35))
-        XCTAssertEqual(try PicturePack.world(0, at: app.appendingPathComponent("Pictures")).filter { $0.kind == .level }.count, 71)
+        XCTAssertEqual(try PicturePack.world(0, at: app.appendingPathComponent("Pictures")).filter { $0.kind == .level }.count, Game.size(of: 0))
         XCTAssertTrue(FileManager.default.fileExists(atPath: app.appendingPathComponent("Themes/themes.json").path))
         XCTAssertTrue(FileManager.default.fileExists(atPath: app.appendingPathComponent("Fonts/fraunces-latin-800-italic.ttf").path))
     }
@@ -169,7 +169,7 @@ final class LevelScreenLogicTests: XCTestCase {
 @MainActor
 final class ArtworkRevealTests: XCTestCase {
     func testEveryLevelHasItsArtwork() {
-        for n in [0, 14, 70, 71, 1000, 2555] {
+        for n in [0, 14, Game.size(of: 0) - 1, Game.size(of: 0), 1000, Game.levelCount - 1] {
             XCTAssertNotNil(ArtworkReveal.image(n), "artwork \(n) (\(ArtworkReveal.key(n)))")
             XCTAssertNotNil(ArtworkReveal.credit(n), "credit \(n)")
         }

@@ -141,7 +141,7 @@ function replay(n, log, ticks) {
   return { hashes, won: !!Q.finishing, end: t };
 }
 
-const [shard = 0, shards = 1, from = 0, to = 2556] = process.argv.slice(2).map(Number);
+const [shard = 0, shards = 1, from = 0, to = 1650] = process.argv.slice(2).map(Number);
 fs.mkdirSync(outDir, { recursive: true });
 const out = path.join(outDir, `golden.${shard}.jsonl`);
 fs.writeFileSync(out, '');
