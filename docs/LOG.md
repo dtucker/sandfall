@@ -1292,3 +1292,22 @@ levels earlier.
   textiles (34). Pointillism, the opener, is 27th of 36 (45).
 Waiting on Dan: ramp vs strict sort inside worlds; whether Pointillism stays first; whether he uploaded 1.0 (3).
 
+## 2026-12-19  N19  One level per artwork, top-ups, ease order  (In progress)
+Dan (2026-12-18): "World one sucks, the same painting every other level"; top up thin worlds with museum art and
+new-made pictures in the world's style ("both"); Post-Impressionism opens; easier first.
+Done:
+- art/museum/cut.py: one pick per artwork (widest crop), "Study/Sketch for X" dropped when X is in the world.
+  2,556 -> 1,506. Every pick carries "from" (its old level key) so its picture, artwork and credit move with it.
+- New-made samples: art/originals/iznik.py, six Islamic tile designs (cairo), sent to Dan for sign-off
+  (art/originals/out/samples.jpg). Five of six score above the world's median ease.
+- Museum top-ups (topup.py, topups.json; sheets candsheet.py SORT=ease, IN GAME by sameimage.py cand): 24 so far
+  (Pointillism 7, Nabis 6, Folk art 6, Posters II 3, Expressionism 1, Arts and Crafts 1). Most pools are monochrome
+  etchings (Pissarro, Munch, Lautrec proofs): skipped, they are the muddy kind Dan finds hard.
+- ease.py: + chroma (area-weighted Lab C*): colour = 0.45 separation + 0.3 chroma + 0.25 distinct.
+- assemble.py: keeps/builds each pick, orders each world as a ramp (3 easiest first, then by ease with mixing),
+  writes hi_all, Reveal webp + credits at new keys, picks "from" = new key, build/sizes.json. Dry run: 1,530 levels.
+Next: top-ups for the remaining thin worlds (pools scoring: impressionism, hudson-river, samplers, blue-white,
+persian, islamic-tile, fraktur); Dan's answer on the new-made samples; move post-imp first in MUSEUM (both
+museum_themes.js and sandfall.html), sizes into SIZES, content version bump (progress restarts), clear
+LEVEL_SALT/BLOCK_SALT; assemble; names; packart; finish.sh; full bot run + rerolls; all fixtures; export; CI.
+
