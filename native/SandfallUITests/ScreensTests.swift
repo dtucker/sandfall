@@ -49,7 +49,7 @@ final class ScreensTests: XCTestCase {
         any["play"].tap()
         let pick = any["pick-world"]
         // the gate is at the end of the wall; a lazy grid may not have made it yet
-        XCTAssertTrue(any["frame-1"].waitForExistence(timeout: 10) || any["frame-60"].waitForExistence(timeout: 2), "gallery")
+        XCTAssertTrue(any["frame-1"].waitForExistence(timeout: 10) || any["frame-50"].waitForExistence(timeout: 2), "gallery")
         for _ in 0..<8 where !pick.waitForExistence(timeout: 2) { app.swipeUp() }
         XCTAssertTrue(pick.waitForExistence(timeout: 10), "the gate offers the next world")
         // the gate is at the end of the wall
