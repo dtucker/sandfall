@@ -48,6 +48,14 @@ by the bots in `lab/bots/`, to be unified in session Q1):
   unchanged (`native/Sandfall/Resources/Themes/menu-bauhaus.json`, `posters/menu-bauhaus-*`).
 - Dec 16 (Dan): no artwork appears twice in the game. A duplicate gets new art from the same movement, or the level
   is removed.
+- Dec 18 (Dan): easier and more fun = big single-colour areas and clearly different colours (bright blue, red, white,
+  black; not muted greys and blues). Measured as the ease score (art/museum/ease.py). Easier worlds and levels come
+  earlier: Post-Impressionism opens the game (Pointillism, 27th of 36 for ease, joins the rotation); inside a world the
+  levels run in a gentle easy-to-harder ramp; the worlds offered next lean easier early on.
+- Dec 18 (Dan): "World one sucks, the same painting every other level." One level per artwork everywhere (no detail
+  crops of the same work, no studies of a painting that is already in the world). Thin worlds are topped up with more
+  museum works in the same style, and with some new-made pictures in the world's style ("both"), shown to Dan as
+  samples first.
 - Finishing a world offers 2-3 random locked worlds; you pick the next one. No stars or gems gate anything.
   (Stars still exist in the code as a record of finished levels; Dan doesn't care about them, so they stay quiet.)
 - Inside a world, the gallery shows 71 frames in order. Bonus levels open early beside the level they used to
