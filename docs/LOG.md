@@ -1330,3 +1330,19 @@ Done:
 Open: iPad UI screenshots not reached this run (macos-15 is slow; rerun on macos-26 when there is capacity).
 Next: Dan's answer on new-made originals (thinnest worlds: Blue-and-White 21, Tapestry 23); his notes from TestFlight.
 
+
+## 2026-12-20  N19  Scan borders off the pictures  (Done)
+Dan: the cross-stitch levels show a huge border from the scan.
+- Cause: when topping up thin worlds I took several whole-object photos; their crops kept the museum's grey or white
+  backdrop, a mount or the picture frame. Samplers: 8 levels (one was lace, not cross-stitch).
+- New art/museum/recrop.py: hand re-crops of single pictures in place (level number, world order, everything else
+  kept; rebuilds sand picture, Reveal webp, credit). Crops recorded in recrops.json and recrops-2.json.
+- Samplers 3, 9, 10, 16, 18, 24 re-cropped inside the stitching; 4 (lace) swapped for a banded 19th-century
+  sampler; 29 swapped for Kitty Dodsley's alphabet sampler. 24 other top-ups across 12 worlds (Navajo blankets,
+  tiles, Andean textiles, shawls, cushion covers, prints with paper margins) re-cropped inside the object
+  (object found against the backdrop, 5% inset), six adjusted by hand; Andean 35-10 swapped (its crops never solved).
+- Seven re-crops were slide levels the solver couldn't win: tighter crops found locally for five (all salt 0).
+  Reroll run 50600405044 for the 32; every changed level wins. Fixtures re-recorded (golden only-run 50606150662,
+  undo, drags; bonus and board unchanged). Engine CI green (50607406873).
+- Also fetched museum medium for the plaque idea: art/museum/build/medium.json (1,488 of 1,650).
+Open: plaque intro waits on Dan's OK of the mockup.
