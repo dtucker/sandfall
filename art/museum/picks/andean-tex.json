@@ -177,9 +177,9 @@
   "src": "met",
   "id": "308058",
   "crop": [
-   0,
-   0,
-   392
+   143,
+   31,
+   309
   ],
   "title": "Embroidered Border Fragment",
   "artist": "Paracas",
@@ -190,15 +190,16 @@
   "colours": 5,
   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP18549.jpg",
   "added": "2026-12-18",
-  "from": "35-10"
+  "from": "35-10",
+  "trimmed": true
  },
  {
   "src": "met",
   "id": "308059",
   "crop": [
-   0,
-   0,
-   567
+   72,
+   43,
+   458
   ],
   "title": "Embroidered Border Fragment",
   "artist": "Paracas",
@@ -209,7 +210,8 @@
   "colours": 4,
   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP18548.jpg",
   "added": "2026-12-18",
-  "from": "35-11"
+  "from": "35-11",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -270,9 +272,9 @@
   "src": "cma",
   "id": "124739",
   "crop": [
-   0,
-   0,
-   682
+   324,
+   34,
+   614
   ],
   "title": "Mantle",
   "artist": "Peru, South Coast, Paracas (Cavernas) style",
@@ -283,7 +285,8 @@
   "colours": 3,
   "url": "https://openaccess-cdn.clevelandart.org/1946.226/1946.226_web.jpg",
   "added": "2026-12-18",
-  "from": "35-15"
+  "from": "35-15",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -327,9 +330,9 @@
   "src": "met",
   "id": "316822",
   "crop": [
-   0,
-   0,
-   308
+   21,
+   111,
+   390
   ],
   "title": "Feathered Tunic",
   "artist": "Inca",
@@ -340,7 +343,8 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/lb1993_474.jpg",
   "added": "2026-12-18",
-  "from": "35-18"
+  "from": "35-18",
+  "trimmed": true
  },
  {
   "src": "met",

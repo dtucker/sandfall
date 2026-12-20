@@ -23,9 +23,9 @@
   "src": "met",
   "id": "11308",
   "crop": [
-   0,
-   0,
-   407
+   127,
+   27,
+   346
   ],
   "title": "A Foggy Sky",
   "artist": "John Frederick Kensett",
@@ -36,7 +36,8 @@
   "colours": 5,
   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/APS530.jpg",
   "added": "2026-12-18",
-  "from": "12-2"
+  "from": "12-2",
+  "trimmed": true
  },
  {
   "src": "met",

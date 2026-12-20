@@ -42,9 +42,9 @@
   "src": "aic",
   "id": "4511",
   "crop": [
-   0,
-   0,
-   580
+   270,
+   70,
+   440
   ],
   "title": "Darning Sampler",
   "artist": "",
@@ -55,26 +55,27 @@
   "colours": 6,
   "url": "https://www.artic.edu/iiif/2/c9172c67-a50b-4177-fbe9-09b584b95ae9/full/843,/0/default.jpg",
   "added": "2026-12-18",
-  "from": "16-3"
+  "from": "16-3",
+  "trimmed": true
  },
  {
-  "src": "met",
-  "id": "228603",
-  "crop": [
-   0,
-   0,
-   340
-  ],
+  "src": "aic",
+  "id": "53133",
   "title": "Sampler",
   "artist": "",
   "date": "19th century",
-  "credit": "Unknown. Sampler, 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/228603",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/es/web-large/AR1181.jpg",
-  "added": "2026-12-18",
-  "from": "16-4"
+  "credit": "Unknown. Sampler, 19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/53133",
+  "img": "/root/museum-cache/aic/53133.jpg",
+  "url": "https://www.artic.edu/iiif/2/f0aecba2-a473-b566-aefd-7717f9affe1d/full/843,/0/default.jpg",
+  "from": "16-4",
+  "added": true,
+  "crop": [
+   236,
+   165,
+   405
+  ],
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -158,9 +159,9 @@
   "src": "cma",
   "id": "122184",
   "crop": [
-   0,
-   505,
-   304
+   20,
+   520,
+   265
   ],
   "title": "Long Sampler",
   "artist": "Germany, late 18th century",
@@ -171,7 +172,8 @@
   "colours": 6,
   "url": "https://openaccess-cdn.clevelandart.org/1942.500/1942.500_web.jpg",
   "added": "2026-12-18",
-  "from": "16-9"
+  "from": "16-9",
+  "trimmed": true
  },
  {
   "src": "met",
@@ -182,7 +184,7 @@
   "credit": "Ann Sayres. Sampler, 1739. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/17780",
   "crop": [
-   807,
+   560,
    1372,
    754
   ],
@@ -292,9 +294,9 @@
   "src": "met",
   "id": "227937",
   "crop": [
-   0,
-   0,
-   450
+   100,
+   40,
+   370
   ],
   "title": "Embroidered sampler",
   "artist": "",
@@ -305,7 +307,8 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/es/web-large/SF57_122_4.jpg",
   "added": "2026-12-18",
-  "from": "16-16"
+  "from": "16-16",
+  "trimmed": true
  },
  {
   "src": "met",
@@ -330,9 +333,9 @@
   "src": "aic",
   "id": "53130",
   "crop": [
-   0,
-   0,
-   771
+   110,
+   80,
+   620
   ],
   "title": "Sampler",
   "artist": "",
@@ -343,7 +346,8 @@
   "colours": 5,
   "url": "https://www.artic.edu/iiif/2/a82e858f-ff70-8693-4136-9b8f73411468/full/843,/0/default.jpg",
   "added": "2026-12-18",
-  "from": "16-18"
+  "from": "16-18",
+  "trimmed": true
  },
  {
   "src": "met",
@@ -451,9 +455,9 @@
   "credit": "Emily Ann Kittredge. Sampler, 1826. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/14084",
   "crop": [
-   103,
-   1210,
-   1057
+   700,
+   1200,
+   1050
   ],
   "hires": true,
   "converter": "sandify_hi",
@@ -547,7 +551,7 @@
   "credit": "Jane Wilson. Sampler, 1791. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/20487",
   "crop": [
-   1125,
+   1050,
    675,
    675
   ],
@@ -555,7 +559,8 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "16-29"
+  "from": "16-29",
+  "trimmed": true
  },
  {
   "src": "aic",

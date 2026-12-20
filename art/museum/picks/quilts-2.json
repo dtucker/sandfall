@@ -171,9 +171,9 @@
   "src": "met",
   "id": "855674",
   "crop": [
-   0,
-   0,
-   379
+   42,
+   81,
+   463
   ],
   "title": "Crib quilt, appliqued",
   "artist": "American",
@@ -184,7 +184,8 @@
   "colours": 5,
   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-42427-001.jpg",
   "added": "2026-12-18",
-  "from": "15-10"
+  "from": "15-10",
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -285,9 +286,9 @@
   "src": "met",
   "id": "823661",
   "crop": [
-   0,
-   0,
-   366
+   83,
+   46,
+   432
   ],
   "title": "Chief's blanket",
   "artist": "Unidentified",
@@ -298,7 +299,8 @@
   "colours": 4,
   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-17954-001.jpg",
   "added": "2026-12-18",
-  "from": "15-16"
+  "from": "15-16",
+  "trimmed": true
  },
  {
   "src": "met",
@@ -324,9 +326,9 @@
   "src": "cma",
   "id": "103850",
   "crop": [
-   0,
-   0,
-   455
+   158,
+   32,
+   587
   ],
   "title": "Wearing Blanket",
   "artist": "Native North American, Southwest, Navajo (Diné), woman artist",
@@ -337,7 +339,8 @@
   "colours": 4,
   "url": "https://openaccess-cdn.clevelandart.org/1921.948/1921.948_web.jpg",
   "added": "2026-12-18",
-  "from": "15-18"
+  "from": "15-18",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -362,9 +365,9 @@
   "src": "cma",
   "id": "103609",
   "crop": [
-   0,
-   0,
-   627
+   116,
+   55,
+   529
   ],
   "title": "Rug (Woman's Wearing Blanket Style)",
   "artist": "Native North American, Southwest, Navajo (Diné)",
@@ -375,7 +378,8 @@
   "colours": 4,
   "url": "https://openaccess-cdn.clevelandart.org/1921.557/1921.557_web.jpg",
   "added": "2026-12-18",
-  "from": "15-20"
+  "from": "15-20",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -419,9 +423,9 @@
   "src": "aic",
   "id": "157115",
   "crop": [
-   0,
-   0,
-   715
+   100,
+   30,
+   620
   ],
   "title": "Chief Blanket (Third Phase)",
   "artist": "Navajo (Diné)",
@@ -432,7 +436,8 @@
   "colours": 3,
   "url": "https://www.artic.edu/iiif/2/eaf75c38-a467-4408-5276-2c2e21bc8ca9/full/843,/0/default.jpg",
   "added": "2026-12-18",
-  "from": "15-23"
+  "from": "15-23",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -457,9 +462,9 @@
   "src": "met",
   "id": "13891",
   "crop": [
-   0,
-   0,
-   578
+   60,
+   80,
+   460
   ],
   "title": "Quilt, Center Square and Bars pattern",
   "artist": "Amish maker",
@@ -470,7 +475,8 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT10663.jpg",
   "added": "2026-12-18",
-  "from": "15-25"
+  "from": "15-25",
+  "trimmed": true
  },
  {
   "src": "aic",

@@ -173,9 +173,9 @@
   "src": "met",
   "id": "339772",
   "crop": [
-   0,
-   0,
-   488
+   89,
+   33,
+   418
   ],
   "title": "Four Geese by the River",
   "artist": "Alfred Sisley",
@@ -186,7 +186,8 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP224970.jpg",
   "added": "2026-12-18",
-  "from": "4-10"
+  "from": "4-10",
+  "trimmed": true
  },
  {
   "src": "cma",

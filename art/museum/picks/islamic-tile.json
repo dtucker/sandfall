@@ -41,9 +41,9 @@
   "src": "aic",
   "id": "10586",
   "crop": [
-   0,
-   0,
-   585
+   97,
+   103,
+   480
   ],
   "title": "Polygonal Tile",
   "artist": "Islamic",
@@ -54,15 +54,16 @@
   "colours": 6,
   "url": "https://www.artic.edu/iiif/2/7e4a9c4d-2a8c-5788-1c93-572bb71bab23/full/843,/0/default.jpg",
   "added": "2026-12-18",
-  "from": "26-3"
+  "from": "26-3",
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "95127",
   "crop": [
-   0,
-   0,
-   858
+   260,
+   80,
+   640
   ],
   "title": "Wall Tile",
   "artist": "Iran, Ilkhanid period (1256–1353)",
@@ -73,7 +74,8 @@
   "colours": 5,
   "url": "https://openaccess-cdn.clevelandart.org/1915.649/1915.649_web.jpg",
   "added": "2026-12-18",
-  "from": "26-4"
+  "from": "26-4",
+  "trimmed": true
  },
  {
   "src": "cma",

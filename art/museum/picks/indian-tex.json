@@ -21,9 +21,9 @@
   "src": "cma",
   "id": "107833",
   "crop": [
-   0,
-   0,
-   857
+   120,
+   110,
+   680
   ],
   "title": "Corner of Fragment of a Shawl",
   "artist": "India, Kashmir, 20th century (?)",
@@ -34,7 +34,8 @@
   "colours": 4,
   "url": "https://openaccess-cdn.clevelandart.org/1925.469/1925.469_web.jpg",
   "added": "2026-12-18",
-  "from": "25-2"
+  "from": "25-2",
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -60,9 +61,9 @@
   "src": "cma",
   "id": "164834",
   "crop": [
-   0,
-   0,
-   567
+   400,
+   64,
+   452
   ],
   "title": "Long shawl with woven figures and animals",
   "artist": "India, Kashmir",
@@ -73,7 +74,8 @@
   "colours": 4,
   "url": "https://openaccess-cdn.clevelandart.org/2006.200/2006.200_web.jpg",
   "added": "2026-12-18",
-  "from": "25-4"
+  "from": "25-4",
+  "trimmed": true
  },
  {
   "src": "met",

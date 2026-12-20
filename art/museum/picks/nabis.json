@@ -115,9 +115,9 @@
   "src": "cma",
   "id": "162947",
   "crop": [
-   0,
-   0,
-   759
+   159,
+   44,
+   805
   ],
   "title": "The Prodigal Son: page 17",
   "artist": "Henri Rivière, E. Flammarion",
@@ -128,15 +128,16 @@
   "colours": 5,
   "url": "https://openaccess-cdn.clevelandart.org/2003.396.h/2003.396.h_web.jpg",
   "added": "2026-12-18",
-  "from": "5-7"
+  "from": "5-7",
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "169672",
   "crop": [
-   0,
-   0,
-   646
+   42,
+   160,
+   573
   ],
   "title": "You'll learn...",
   "artist": "Félix Vallotton",
@@ -147,15 +148,16 @@
   "colours": 3,
   "url": "https://openaccess-cdn.clevelandart.org/2011.479/2011.479_web.jpg",
   "added": "2026-12-18",
-  "from": "5-8"
+  "from": "5-8",
+  "trimmed": true
  },
  {
   "src": "cma",
   "id": "169678",
   "crop": [
-   0,
-   0,
-   646
+   48,
+   160,
+   555
   ],
   "title": "You give me your money...",
   "artist": "Félix Vallotton",
@@ -166,7 +168,8 @@
   "colours": 4,
   "url": "https://openaccess-cdn.clevelandart.org/2011.484/2011.484_web.jpg",
   "added": "2026-12-18",
-  "from": "5-9"
+  "from": "5-9",
+  "trimmed": true
  },
  {
   "src": "aic",

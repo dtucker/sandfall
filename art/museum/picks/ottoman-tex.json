@@ -114,9 +114,9 @@
   "src": "cma",
   "id": "95509",
   "crop": [
-   0,
-   0,
-   680
+   120,
+   160,
+   560
   ],
   "title": "Embroidered Square",
   "artist": "Turkey, 18th-19th century",
@@ -127,7 +127,8 @@
   "colours": 4,
   "url": "https://openaccess-cdn.clevelandart.org/1916.1243/1916.1243_web.jpg",
   "added": "2026-12-18",
-  "from": "27-7"
+  "from": "27-7",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -210,9 +211,9 @@
   "src": "aic",
   "id": "65473",
   "crop": [
-   0,
-   0,
-   590
+   104,
+   266,
+   631
   ],
   "title": "Cushion Cover",
   "artist": "",
@@ -223,7 +224,8 @@
   "colours": 4,
   "url": "https://www.artic.edu/iiif/2/d84506e1-1267-265e-fd45-9f5595f291b7/full/843,/0/default.jpg",
   "added": "2026-12-18",
-  "from": "27-12"
+  "from": "27-12",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -284,9 +286,9 @@
   "src": "cma",
   "id": "95514",
   "crop": [
-   0,
-   0,
-   499
+   50,
+   137,
+   615
   ],
   "title": "Coverlet",
   "artist": "Turkey",
@@ -297,7 +299,8 @@
   "colours": 5,
   "url": "https://openaccess-cdn.clevelandart.org/1916.1248/1916.1248_web.jpg",
   "added": "2026-12-18",
-  "from": "27-16"
+  "from": "27-16",
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -486,9 +489,9 @@
   "src": "aic",
   "id": "65471",
   "crop": [
-   0,
-   0,
-   843
+   103,
+   303,
+   629
   ],
   "title": "Cushion Cover",
   "artist": "",
@@ -499,7 +502,8 @@
   "colours": 4,
   "url": "https://www.artic.edu/iiif/2/25039355-11ee-ca39-7d66-a4611d14c4a0/full/843,/0/default.jpg",
   "added": "2026-12-18",
-  "from": "27-27"
+  "from": "27-27",
+  "trimmed": true
  },
  {
   "src": "aic",

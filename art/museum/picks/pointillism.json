@@ -206,9 +206,9 @@
   "src": "met",
   "id": "437310",
   "crop": [
-   0,
-   0,
-   484
+   99,
+   32,
+   417
   ],
   "title": "The Boulevard Montmartre on a Winter Morning",
   "artist": "Camille Pissarro",
@@ -219,7 +219,8 @@
   "colours": 4,
   "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-21959-001.jpg",
   "added": "2026-12-18",
-  "from": "2-12"
+  "from": "2-12",
+  "trimmed": true
  },
  {
   "src": "cma",
