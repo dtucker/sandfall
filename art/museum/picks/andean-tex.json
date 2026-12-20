@@ -175,22 +175,21 @@
  },
  {
   "src": "met",
-  "id": "308058",
-  "crop": [
-   143,
-   31,
-   309
-  ],
-  "title": "Embroidered Border Fragment",
-  "artist": "Paracas",
-  "date": "4th–3rd century BCE",
-  "credit": "Paracas. Embroidered Border Fragment, 4th–3rd century BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/308058",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP18549.jpg",
-  "added": "2026-12-18",
+  "id": "308083",
+  "title": "Tapestry Fragment",
+  "artist": "Inca (?)",
+  "date": "15th–16th century",
+  "credit": "Inca (?). Tapestry Fragment, 15th–16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/308083",
+  "img": "/root/museum-cache/met/308083.jpg",
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP101353.jpg",
   "from": "35-10",
+  "added": true,
+  "crop": [
+   116,
+   40,
+   369
+  ],
   "trimmed": true
  },
  {
@@ -330,9 +329,9 @@
   "src": "met",
   "id": "316822",
   "crop": [
-   21,
-   111,
-   390
+   60,
+   150,
+   312
   ],
   "title": "Feathered Tunic",
   "artist": "Inca",

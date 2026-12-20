@@ -160,8 +160,8 @@
   "id": "122184",
   "crop": [
    20,
-   520,
-   265
+   573,
+   212
   ],
   "title": "Long Sampler",
   "artist": "Germany, late 18th century",
@@ -543,23 +543,22 @@
   "from": "16-28"
  },
  {
-  "src": "met",
-  "id": "20487",
+  "src": "aic",
+  "id": "16641",
   "title": "Sampler",
-  "artist": "Jane Wilson",
-  "date": "1791",
-  "credit": "Jane Wilson. Sampler, 1791. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/20487",
-  "crop": [
-   1050,
-   675,
-   675
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
+  "artist": "Kitty Marriott Moffatt (born Dodsley)",
+  "date": "1833",
+  "credit": "Kitty Marriott Moffatt (born Dodsley). Sampler, 1833. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16641",
+  "img": "/root/museum-cache/aic/16641.jpg",
+  "url": "https://www.artic.edu/iiif/2/cfbe29e5-0797-e4e3-4c59-a9de7ba90c09/full/843,/0/default.jpg",
   "from": "16-29",
+  "added": true,
+  "crop": [
+   138,
+   113,
+   575
+  ],
   "trimmed": true
  },
  {
