@@ -52,29 +52,45 @@ struct SandView: UIViewRepresentable {
     }
 }
 
-/// The GPU objects every board shares, made once (`warmUp()` at launch), so opening a level doesn't compile the
-/// shader in the middle of the zoom into it.
+/// The GPU objects every board shares, made once. The shader is compiled off the main thread (`warmUp()` at launch):
+/// on a fresh install iOS compiles it from scratch, which froze the title and the first plaque for seconds
+/// (Dan, 2026-12-21; 26 s on the CI simulator). The sand isn't drawn until it's ready; the plaque covers it anyway.
 @MainActor
 final class SandGPU {
     static let shared = SandGPU()
     let device = MTLCreateSystemDefaultDevice()!
     lazy var queue = device.makeCommandQueue()!
-    lazy var pipeline: MTLRenderPipelineState = {
+    private(set) var pipeline: MTLRenderPipelineState?
+    private var started = false
+
+    func warmUp() {
+        guard !started else { return }
+        started = true
+        _ = queue
         let lib = device.makeDefaultLibrary()!
         let d = MTLRenderPipelineDescriptor()
         d.vertexFunction = lib.makeFunction(name: "sandVertex")
         d.fragmentFunction = lib.makeFunction(name: "sandFragment")
         d.colorAttachments[0].pixelFormat = .bgra8Unorm
-        return try! device.makeRenderPipelineState(descriptor: d)
-    }()
-    func warmUp() { _ = queue; _ = pipeline }
+        #if DEBUG
+        StallWatch.shared.mark("shader compile start")
+        #endif
+        device.makeRenderPipelineState(descriptor: d) { state, _ in
+            nonisolated(unsafe) let ready = state
+            DispatchQueue.main.async {
+                SandGPU.shared.pipeline = ready
+                #if DEBUG
+                StallWatch.shared.mark("shader ready")
+                #endif
+            }
+        }
+    }
 }
 
 @MainActor
 final class SandRenderer: NSObject, @preconcurrency MTKViewDelegate {
     let device = SandGPU.shared.device
     private var queue: MTLCommandQueue { SandGPU.shared.queue }
-    private var pipeline: MTLRenderPipelineState { SandGPU.shared.pipeline }
     private var texture: MTLTexture?, startTexture: MTLTexture?
     private weak var motion: SandSource?
     private var side = 1.0
@@ -125,6 +141,13 @@ final class SandRenderer: NSObject, @preconcurrency MTKViewDelegate {
             motion.repaint()
             upload(motion.pixels, to: texture, motion.gridSize.w, motion.gridSize.h)
             motion.sandDirty = false
+        }
+        // the shader is still compiling (first launch after install): keep the game going, draw once it's ready
+        SandGPU.shared.warmUp()
+        guard let pipeline = SandGPU.shared.pipeline else {
+            // a still board draws only when asked: ask again until the shader is ready
+            if view.isPaused { DispatchQueue.main.asyncAfter(deadline: .now() + 0.1) { [weak view] in view?.setNeedsDisplay() } }
+            return
         }
         guard let pass = view.currentRenderPassDescriptor, let drawable = view.currentDrawable,
               let cmd = queue.makeCommandBuffer(), let enc = cmd.makeRenderCommandEncoder(descriptor: pass) else { return }
