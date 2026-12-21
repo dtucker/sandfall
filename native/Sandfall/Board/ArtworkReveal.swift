@@ -224,7 +224,8 @@ final class Intro {
     private(set) var reveal: ArtworkReveal?
     private(set) var active = false
     /// 1 = the rest of the screen fully blurred (plaque) / greyed (plaque and artwork).
-    private(set) var blur = 0.0, grey = 0.0
+    private(set) var blur = 0.0
+    private(set) var grey = 0.0
 
     /// Called when a level's board appears.
     func start(level: Int, still: Bool) {
