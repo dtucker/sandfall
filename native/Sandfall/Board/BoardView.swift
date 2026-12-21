@@ -28,7 +28,8 @@ struct BoardView: View {
                         _ = tl.date
                         let t0 = CACurrentMediaTime()
                         chrome.over(&g)
-                        art?.draw(&g, rect: CGRect(x: L.picX, y: L.picY, width: L.P, height: L.P), theme: motion.scene.theme, now: tl.date)
+                        art?.draw(&g, rect: CGRect(x: L.picX, y: L.picY, width: L.P, height: L.P), theme: motion.scene.theme, now: tl.date,
+                                  board: CGRect(x: 0, y: 0, width: L.W, height: L.H))
                         motion.stats.addDraw(CACurrentMediaTime() - t0)
                     }
                 }
@@ -43,7 +44,7 @@ struct BoardView: View {
             .onAppear {
                 guard art == nil, ArtworkReveal.wanted(motion.board.level.n, still: still), let a = ArtworkReveal(level: motion.board.level.n) else { return }
                 a.begin(); art = a; artActive = true
-                DispatchQueue.main.asyncAfter(deadline: .now() + ArtworkReveal.total + 0.05) { artActive = false }
+                DispatchQueue.main.asyncAfter(deadline: .now() + a.total + 0.05) { artActive = false }
             }
             .onChange(of: motion.status.moved) { _, m in if m { ArtworkReveal.seen.insert(motion.board.level.n) } }
             // a trackpad or mouse pointer outlines what a click would move (N15)

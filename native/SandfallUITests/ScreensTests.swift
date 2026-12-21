@@ -23,7 +23,9 @@ final class ScreensTests: XCTestCase {
         any["frame-14"].tap()
         XCTAssertTrue(any["board"].waitForExistence(timeout: 15), "the level opens")
         Thread.sleep(forTimeInterval: 0.8)
-        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "gallery-level", in: self)   // the artwork (M8)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "gallery-level", in: self)   // the plaque (N20)
+        Thread.sleep(forTimeInterval: 3.4)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "reveal-art", in: self)       // the artwork (M8)
         // a tap on the picture skips to the sand
         any["board"].coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.3)).tap()
         Thread.sleep(forTimeInterval: 1.0)

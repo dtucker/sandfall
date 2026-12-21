@@ -428,7 +428,7 @@ struct BonusBoardView: View {
             .onAppear {
                 guard art == nil, ArtworkReveal.wanted(motion.n, still: still), let a = ArtworkReveal(level: motion.n) else { return }
                 a.begin(); art = a; artActive = true
-                DispatchQueue.main.asyncAfter(deadline: .now() + ArtworkReveal.total + 0.05) { artActive = false }
+                DispatchQueue.main.asyncAfter(deadline: .now() + a.total + 0.05) { artActive = false }
             }
             .onChange(of: motion.status.moved) { _, m in if m { ArtworkReveal.seen.insert(motion.n) } }
             .position(x: geo.size.width / 2, y: (geo.size.height - tools) / 2)

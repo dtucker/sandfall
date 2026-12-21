@@ -182,7 +182,7 @@ enum Fonts {
 
     /// The families named anywhere in these bits of theme data (plus the app's own UI faces, Jost).
     static func families(in texts: [String], of list: [ThemeFile.Font]) -> Set<String> {
-        var out: Set<String> = ["Jost"]
+        var out: Set<String> = ["Jost", "EB Garamond", "Archivo"]   // + the museum plaque's faces (N20)
         for f in Set(list.map(\.family)) where texts.contains(where: { $0.contains(f) }) { out.insert(f) }
         return out
     }

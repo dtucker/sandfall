@@ -110,3 +110,10 @@ Every fixture below depends on the pictures: re-record all of them, then push (e
 keepgolden.js first); `python3 lab/quality/mkq.py` then `node tools/export/undo.js`, `bonus.js`, `drags.js`;
 `python3 lab/mkhook.py` then `node tools/export/board.js`.
 
+
+## Museum plaque facts (N20)
+The plaque before every level shows artist, nationality and dates, title and year, medium and museum. Medium and the
+artist's line come from each museum's open API: `python3 art/museum/label.py` (cached in build/label.json), then
+`python3 art/museum/label.py --put` writes them into native Resources/Reveal/credits.json (only plain
+"Nationality, 1840–1926" lines are kept; a medium is its first clause, cut to about 64 characters). Run `--put`
+again after assemble.py (it rewrites credits.json); recrop.py keeps them.

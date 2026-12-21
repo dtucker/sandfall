@@ -186,6 +186,23 @@ final class ArtworkRevealTests: XCTestCase {
                             bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
         ctx.draw(cg, in: CGRect(x: -100, y: -100, width: cg.width, height: cg.height))
         let alpha = ctx.data!.load(fromByteOffset: 3, as: UInt8.self)
-        XCTAssertGreaterThan(alpha, 200, "the artwork covers the picture a second in")
+        XCTAssertGreaterThan(alpha, 200, "the plaque's wall covers the picture a second in")
+    }
+
+    /// N20: the museum plaque comes first, then the artwork, then the sand.
+    func testThePlaqueComesFirst() throws {
+        let p = try XCTUnwrap(ArtworkReveal.plaque(0), "level 1 has a plaque")
+        XCTAssertEqual(p.artist, "Paul Gauguin"); XCTAssertEqual(p.bio, "French, 1848–1903"); XCTAssertFalse(p.title.isEmpty); XCTAssertFalse(p.museum.isEmpty)
+        XCTAssertNotNil(p.medium, "level 1's medium")
+        let a = try XCTUnwrap(ArtworkReveal(level: 0)); a.begin()
+        let t0 = try XCTUnwrap(a.start)
+        XCTAssertEqual(a.artAmount(at: t0.addingTimeInterval(1)), 0, "plaque alone at 1 s")
+        XCTAssertEqual(a.artAmount(at: t0.addingTimeInterval(a.lead + 0.1)), 1, "artwork in once the plaque's time is up")
+        XCTAssertEqual(a.blendAmount(at: t0.addingTimeInterval(a.lead + 1)), 0, "artwork still whole")
+        XCTAssertEqual(a.blendAmount(at: t0.addingTimeInterval(a.total)), 1, "sand at the end")
+        a.skip()
+        XCTAssertEqual(a.artAmount(at: Date()), 1, "a tap goes past the plaque")
+        let wallet = ArtworkReveal.raw(0).map { ArtworkReveal.museum($0) } ?? ""
+        XCTAssertTrue(a.spoken.contains(wallet), "VoiceOver reads the museum")
     }
 }
