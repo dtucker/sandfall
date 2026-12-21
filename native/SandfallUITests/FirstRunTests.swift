@@ -29,17 +29,17 @@ final class FirstRunTests: XCTestCase {
         note("FIRSTRUN report 1: \(any["stallReport"].label)")
         app.terminate()
 
-        // the first win: the win card, then Next (menus leave the Bauhaus look, the keepsake video starts)
-        app.launchArguments = ["-board", "0", "-win", "-done", "0", "-stallLog"]
+        // the first real win (played by -autoplay): keepsake video, menus leave the Bauhaus look; then Next
+        app.launchArguments = ["-board", "0", "-autoplay", "-revealAuto", "-stallLog"]
         app.launch()
         let next = app.buttons["Next level"]
-        XCTAssertTrue(next.waitForExistence(timeout: 30), "win card")
-        Thread.sleep(forTimeInterval: 1.5)
+        XCTAssertTrue(next.waitForExistence(timeout: 150), "win card")
+        Thread.sleep(forTimeInterval: 1.0)
         next.tap()
         let t2 = Date()
         XCTAssertTrue(any["reveal"].waitForExistence(timeout: 60), "next plaque")
         note("FIRSTRUN next plaque \(Date().timeIntervalSince(t2))s after Next")
-        Thread.sleep(forTimeInterval: 3)
+        Thread.sleep(forTimeInterval: 4)
         note("FIRSTRUN report 2: \(any["stallReport"].label)")
         app.terminate()
     }

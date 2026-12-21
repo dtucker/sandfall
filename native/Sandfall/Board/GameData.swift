@@ -20,6 +20,10 @@ final class GameData {
     private let levelsDir: URL, picturesDir: URL
 
     private init() {
+        #if DEBUG
+        StallWatch.shared.mark("gamedata start")
+        defer { StallWatch.shared.mark("gamedata done") }
+        #endif
         let res = Bundle.main.resourceURL!
         levelsDir = res.appendingPathComponent("Levels"); picturesDir = res.appendingPathComponent("Pictures")
         engine = try! LevelData.engine(at: levelsDir)
@@ -39,7 +43,12 @@ final class GameData {
 
     func level(_ n: Int) -> Level {
         let w = Game.place(of: n).world
-        if worlds[w] == nil { worlds[w] = try! LevelData.world(w, at: levelsDir) }
+        if worlds[w] == nil {
+            worlds[w] = try! LevelData.world(w, at: levelsDir)
+            #if DEBUG
+            StallWatch.shared.mark("levels of world \(w) loaded")
+            #endif
+        }
         return worlds[w]!.levels.first { $0.n == n }!
     }
 
@@ -176,7 +185,13 @@ enum Fonts {
         let rest = list.filter { !first.contains($0.family) }.map { dir.appendingPathComponent($0.file) as NSURL }
         guard !rest.isEmpty else { return }
         DispatchQueue.global(qos: .userInitiated).async {
+            #if DEBUG
+            StallWatch.shared.mark("fonts bg start (\(rest.count))")
+            #endif
             CTFontManagerRegisterFontURLs(rest as CFArray, .process, true, nil)
+            #if DEBUG
+            StallWatch.shared.mark("fonts bg done")
+            #endif
         }
     }
 

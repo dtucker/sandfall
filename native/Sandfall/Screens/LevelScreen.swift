@@ -115,6 +115,9 @@ struct MainLevelScreen: View {
         .onChange(of: phase) { _, p in motion.paused = pause || p != .active }
         .onChange(of: motion.status.won) { _, w in
             guard w else { return }
+            #if DEBUG
+            StallWatch.shared.mark("win")
+            #endif
             app.won(level.n, stars: stars)
             WidgetPublisher.publish(motion.scene)
             makeKeepsake()
@@ -144,7 +147,15 @@ struct MainLevelScreen: View {
         let theme = motion.scene.theme
         guard let spec = motion.keepsake.spec(scene: motion.scene, title: motion.board.level.name,
                                               subtitle: "\(theme.name) · Jar Nouveau") else { return }
-        Task { video = try? await KeepsakeVideo.make(spec) }
+        #if DEBUG
+        StallWatch.shared.mark("keepsake start")
+        #endif
+        Task {
+            video = try? await KeepsakeVideo.make(spec)
+            #if DEBUG
+            StallWatch.shared.mark("keepsake done")
+            #endif
+        }
     }
 }
 
