@@ -70,19 +70,23 @@ struct MainLevelScreen: View {
     @State private var tip: String?
     /// The keepsake video of this win (N14), once it's made (about a second after the win card shows).
     @State private var video: URL?
+    /// The plaque, then the artwork, before play (N20).
+    @State private var intro = Intro()
     @Environment(\.scenePhase) private var phase
 
     var body: some View {
         let theme = motion.scene.theme, level = motion.board.level
         ZStack(alignment: .top) {
             theme.page.color.ignoresSafeArea()
-            BoardView(motion: motion, still: still)
+            BoardView(motion: motion, still: still, intro: intro)
                 .padding(.top, LevelHeader.height)
             VStack(spacing: 8) {
                 LevelHeader(level: level, theme: theme, canUndo: motion.status.canUndo, showUndo: true,
                             gallery: { app.toGallery() }, undo: { motion.undo() }, pause: { pause = true })
                 if let tip, !motion.status.moved, !motion.status.won, !LevelScreen.showWin { TipCard(text: tip) { self.tip = nil } }
             }
+            .introDimmed(intro, page: theme.page.color)
+            IntroTapCatcher(intro: intro)
             #if DEBUG
             if overlay { FrameOverlay(stats: motion.stats).padding(.top, LevelHeader.height) }
             #endif
@@ -152,13 +156,15 @@ struct BonusLevelScreen: View {
     let still: Bool, overlay: Bool
     @State private var pause = false
     @State private var tip: String?
+    /// The plaque, then the artwork, before play (N20).
+    @State private var intro = Intro()
     @Environment(\.scenePhase) private var phase
 
     var body: some View {
         let theme = motion.theme, level = GameData.shared.level(motion.n)
         ZStack(alignment: .top) {
             theme.page.color.ignoresSafeArea()
-            BonusBoardView(motion: motion, still: still)
+            BonusBoardView(motion: motion, still: still, intro: intro)
                 .padding(.top, LevelHeader.height + 24)   // under the header and the status line
             VStack(spacing: 8) {
                 LevelHeader(level: level, theme: theme, canUndo: false, showUndo: false,
@@ -169,7 +175,10 @@ struct BonusLevelScreen: View {
                 }
                 if let tip, !motion.status.moved, !motion.status.won { TipCard(text: tip) { self.tip = nil } }
             }
+            .introDimmed(intro, page: theme.page.color)
             VStack { Spacer(); BonusTools(motion: motion, theme: theme, restart: restart).padding(.bottom, 12) }
+                .introDimmed(intro, page: theme.page.color)
+            IntroTapCatcher(intro: intro)
             #if DEBUG
             if overlay { FrameOverlay(stats: motion.stats).padding(.top, LevelHeader.height) }
             #endif

@@ -127,3 +127,10 @@ The native app must read these (from the iCloud copy) on first launch, so wrappe
 - Tilt: add the bottom-left and bottom-right sand corners the other modes have; jars start in the middle, not the left.
 - Pictures: drop the dirt strips that appear at the bottom of some levels.
 - Easy levels are fine. Peaceful beats clever; don't re-roll a level just because the bots find it trivial.
+
+### Level intro (Dan, 2026-12-20/21)
+Every painting opens with a museum wall plaque (artist, nationality and dates, title and year, medium, museum; one
+museum-style card in every world). Everything else is greyed and blurred and nothing else takes a tap. The player
+taps: the artwork fades in, the rest comes into focus but stays grey. Tap again: the artwork softens into sand and
+the colour comes back. After 20 s on either step, a quiet "Tap to continue" shows. A level shows its intro each time
+it opens until a move is made in it (then a restart goes straight to the sand, this launch).

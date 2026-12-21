@@ -8,9 +8,8 @@ import SwiftUI
 struct BoardView: View {
     let motion: BoardMotion
     var still = false
-    /// The real artwork first (M8): drawn in the chrome canvas; the tap catcher is up while it shows.
-    @State private var art: ArtworkReveal?
-    @State private var artActive = false
+    /// The plaque and the artwork first (M8, N20): owned by the level screen, drawn here over the picture.
+    var intro: Intro? = nil
 
     var body: some View {
         GeometryReader { geo in
@@ -19,6 +18,7 @@ struct BoardView: View {
             let chrome = BoardChrome(scene: motion.scene, L: L, motion: motion)
             ZStack(alignment: .topLeading) {
                 Canvas { g, _ in chrome.under(&g) }
+                    .introDimmed(intro, page: motion.scene.theme.page.color)
                 SandView(motion: motion, side: L.P, still: still)
                     .frame(width: L.P, height: L.P)
                     .offset(x: L.picX, y: L.picY)
@@ -28,24 +28,23 @@ struct BoardView: View {
                         _ = tl.date
                         let t0 = CACurrentMediaTime()
                         chrome.over(&g)
-                        art?.draw(&g, rect: CGRect(x: L.picX, y: L.picY, width: L.P, height: L.P), theme: motion.scene.theme, now: tl.date,
-                                  board: CGRect(x: 0, y: 0, width: L.W, height: L.H))
                         motion.stats.addDraw(CACurrentMediaTime() - t0)
                     }
                 }
                 .allowsHitTesting(false)
-                if artActive, let art {
-                    RevealTapCatcher(reveal: art, side: L.P, active: $artActive).offset(x: L.picX, y: L.picY)
+                .introDimmed(intro, page: motion.scene.theme.page.color)
+                if let r = intro?.reveal, intro?.active == true {
+                    // the plaque and the artwork, sharp and in colour over the greyed board
+                    TimelineView(.animation(paused: still)) { tl in
+                        Canvas { g, _ in r.draw(&g, rect: CGRect(x: L.picX, y: L.picY, width: L.P, height: L.P), theme: motion.scene.theme, now: tl.date) }
+                    }
+                    .allowsHitTesting(false)
                 }
             }
             .frame(width: L.W, height: L.H, alignment: .topLeading)
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
-            .onAppear {
-                guard art == nil, ArtworkReveal.wanted(motion.board.level.n, still: still), let a = ArtworkReveal(level: motion.board.level.n) else { return }
-                a.begin(); art = a; artActive = true
-                DispatchQueue.main.asyncAfter(deadline: .now() + a.total + 0.05) { artActive = false }
-            }
+            .onAppear { intro?.start(level: motion.board.level.n, still: still) }
             .onChange(of: motion.status.moved) { _, m in if m { ArtworkReveal.seen.insert(motion.board.level.n) } }
             // a trackpad or mouse pointer outlines what a click would move (N15)
             .onContinuousHover(coordinateSpace: .local) { phase in

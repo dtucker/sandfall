@@ -44,7 +44,7 @@ final class FeedbackTests: XCTestCase {
     func testFeedbackRows() {
         let app = XCUIApplication()
         // without the address and App Store ID, Settings has no Feedback section
-        app.launchArguments = ["-fresh", "-done", "0-13"]
+        app.launchArguments = ["-fresh", "-done", "0-13", "-revealAuto"]
         app.launch()
         let any = app.descendants(matching: .any)
         XCTAssertTrue(any["title"].waitForExistence(timeout: 15))
@@ -55,7 +55,7 @@ final class FeedbackTests: XCTestCase {
         XCTAssertFalse(any["setting-feedback"].exists, "no feedback row without an address")
         app.terminate()
 
-        app.launchArguments = ["-fresh", "-done", "0-13", "-supportEmail", "hello@example.com", "-appStoreID", "1234567890"]
+        app.launchArguments = ["-fresh", "-done", "0-13", "-supportEmail", "hello@example.com", "-appStoreID", "1234567890", "-revealAuto"]
         app.launch()
         XCTAssertTrue(any["title"].waitForExistence(timeout: 15))
         any["play"].tap()

@@ -14,7 +14,7 @@ final class ThemeSheetTests: XCTestCase {
     func testEveryWorld() throws {
         let app = XCUIApplication()
         // the runner doesn't see CI's environment, so the device is told by the app's window (iPhone 16: 393 x 852)
-        app.launchArguments = ["-fresh"]
+        app.launchArguments = ["-fresh", "-revealAuto"]
         app.launch()
         let size = app.windows.firstMatch.frame.size
         app.terminate()
@@ -24,7 +24,7 @@ final class ThemeSheetTests: XCTestCase {
         for w in 0..<36 {
             let first = WorldSizes.start(of: w)
             let order = w == 0 ? "0" : "0,\(w)"
-            app.launchArguments = ["-fresh", "-order", order, "-done", "\(first)-\(first + 13)"]
+            app.launchArguments = ["-fresh", "-order", order, "-done", "\(first)-\(first + 13)", "-revealAuto"]
             app.launch()
             let any = app.descendants(matching: .any)
             XCTAssertTrue(any["title"].waitForExistence(timeout: 15), "world \(w) title")

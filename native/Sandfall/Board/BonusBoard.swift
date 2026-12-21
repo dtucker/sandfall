@@ -393,11 +393,10 @@ struct BonusChrome {
 /// A bonus level's board: the Metal sand (no frame, as the web lab draws it) with the chrome over it, centred in
 /// its room with space kept below for N9's tool bar.
 struct BonusBoardView: View {
-    /// The real artwork first (M8): drawn in the chrome canvas; the tap catcher is up while it shows.
-    @State private var art: ArtworkReveal?
-    @State private var artActive = false
     let motion: BonusMotion
     var still = false
+    /// The plaque and the artwork first (M8, N20): owned by the level screen, drawn here over the picture.
+    var intro: Intro? = nil
     /// Room under the board for N9's one row of buttons (Send back, Restart).
     static let toolsHeight = 76.0
 
@@ -415,21 +414,22 @@ struct BonusBoardView: View {
                         _ = tl.date
                         let t0 = CACurrentMediaTime()
                         chrome.draw(&g)
-                        art?.draw(&g, rect: CGRect(x: 0, y: 0, width: L.P, height: L.P), theme: motion.theme, now: tl.date)
                         motion.stats.addDraw(CACurrentMediaTime() - t0)
                     }
                 }
                 .allowsHitTesting(false)
-                if artActive, let art { RevealTapCatcher(reveal: art, side: L.P, active: $artActive) }
+                .introDimmed(intro, page: motion.theme.page.color)
+                if let r = intro?.reveal, intro?.active == true {
+                    TimelineView(.animation(paused: still)) { tl in
+                        Canvas { g, _ in r.draw(&g, rect: CGRect(x: 0, y: 0, width: L.P, height: L.P), theme: motion.theme, now: tl.date) }
+                    }
+                    .allowsHitTesting(false)
+                }
             }
             .frame(width: L.W, height: L.H, alignment: .topLeading)
             .contentShape(Rectangle())
             .gesture(BoardTouch.gesture(motion), including: still ? .none : .all)
-            .onAppear {
-                guard art == nil, ArtworkReveal.wanted(motion.n, still: still), let a = ArtworkReveal(level: motion.n) else { return }
-                a.begin(); art = a; artActive = true
-                DispatchQueue.main.asyncAfter(deadline: .now() + a.total + 0.05) { artActive = false }
-            }
+            .onAppear { intro?.start(level: motion.n, still: still) }
             .onChange(of: motion.status.moved) { _, m in if m { ArtworkReveal.seen.insert(motion.n) } }
             .position(x: geo.size.width / 2, y: (geo.size.height - tools) / 2)
             .onAppear { if !still { Motion.shared.start { [weak motion] deg in motion?.sensorLean = Motion.lean(degrees: deg) } } }

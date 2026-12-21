@@ -5,7 +5,10 @@ import UIKit
 /// M8 (Dan, Dec 2026): before a level, the real museum artwork shows where the picture will be, with its credit,
 /// then softens into the sand version and play begins. N20 (Dan, 2026-12-20): first a museum wall plaque (artist,
 /// nationality and dates, title and year, medium, museum) hangs on a plain wall in the picture's place while the jars
-/// wait faded; then the artwork fades in with a small label, then it softens into sand. Tap to skip. Shown each time a level opens until the first
+/// wait faded; then the artwork fades in with a small label, then it softens into sand.
+/// N20b (Dan, 2026-12-21): the player moves it on. Plaque: everything else greyed and blurred, waits for a tap
+/// ("Tap to continue" after 20 s). Tap: the artwork fades in, the rest comes into focus but stays grey; nothing else
+/// takes taps. Tap: the artwork softens into sand as the colour comes back. Owned by the level screen (`Intro`). Shown each time a level opens until the first
 /// move is made in it (after that, in this launch, a restart goes straight to the sand).
 /// Drawn in the board's own canvas, over the sand: a SwiftUI view placed over the Metal sand view isn't shown.
 /// Images: Resources/Reveal/<world>-<index>.webp (1-based, 384 px); credits: Resources/Reveal/credits.json.
@@ -13,67 +16,73 @@ import UIKit
 final class ArtworkReveal {
     let level: Int, image: UIImage, credit: (title: String, line: String)?, plaque: Plaque?
     private(set) var start: Date?
-    private(set) var skipped: Date?
+    /// When the player tapped past the plaque, and past the artwork.
+    private(set) var plaqueTap: Date?, artTap: Date?
 
     init?(level: Int) {
         guard let img = Self.image(level) else { return nil }
         self.level = level; image = img; credit = Self.credit(level); plaque = Self.plaque(level)
     }
 
-    static let fadeIn = 0.35, blend = 1.1, skipBlend = 0.35, toArt = 0.6
-    /// How long the artwork rests before it blends into sand (debug `-revealHold <seconds>` for UI tests).
-    static let hold = SandfallApp.arg("-revealHold").flatMap(Double.init) ?? 2.4
-    /// How long the plaque hangs alone before the artwork fades in over it (debug `-plaqueHold <seconds>`).
+    static let fadeIn = 0.35, blend = 1.1, toArt = 0.9
+    /// After this long waiting on the plaque or the artwork, a quiet "Tap to continue" shows.
+    static let nudge = 20.0
+    /// UI tests: `-revealAuto` (or `-revealHold <s>`, the artwork's rest) moves on by itself, as before N20b.
+    static let autoHold: Double? = SandfallApp.arg("-revealHold").flatMap(Double.init) ?? (SandfallApp.args.contains("-revealAuto") ? 2.4 : nil)
     static let plaqueHold = SandfallApp.arg("-plaqueHold").flatMap(Double.init) ?? 2.2
-    /// Seconds before the artwork itself starts: the plaque's time (none without a plaque).
-    var lead: Double { plaque == nil ? 0 : Self.plaqueHold + Self.toArt }
-    var total: Double { lead + Self.fadeIn + Self.hold + Self.blend }
 
     func begin() { if start == nil { start = Date() } }
-    func skip() { if skipped == nil { skipped = Date() } }
-    /// 0 = artwork fully shown, 1 = gone (sand).
-    func blendAmount(at now: Date) -> Double {
-        if let s = skipped { return min(1, max(0, now.timeIntervalSince(s) / Self.skipBlend)) }
-        guard let st = start else { return 0 }
-        return min(1, max(0, (now.timeIntervalSince(st) - lead - Self.fadeIn - Self.hold) / Self.blend))
+    enum Step { case art, sand, none }
+    /// The player's tap: past the plaque to the artwork, then from the artwork to the sand.
+    @discardableResult func tap(at now: Date = Date()) -> Step {
+        if plaque != nil, plaqueTap == nil { plaqueTap = now; return .art }
+        if artTap == nil { artTap = now; return .sand }
+        return .none
     }
+    var onPlaque: Bool { plaque != nil && plaqueTap == nil }
     /// 0 = plaque alone on the wall, 1 = the artwork has fully replaced it.
     func artAmount(at now: Date) -> Double {
-        guard let st = start else { return 0 }
-        if plaque == nil || skipped != nil { return 1 }
-        return min(1, max(0, (now.timeIntervalSince(st) - Self.plaqueHold) / Self.toArt))
+        guard plaque != nil else { return 1 }
+        guard let t = plaqueTap else { return 0 }
+        return Self.ease(min(1, max(0, now.timeIntervalSince(t) / Self.toArt)))
     }
+    /// 0 = artwork fully shown, 1 = gone (sand).
+    func blendAmount(at now: Date) -> Double {
+        guard let t = artTap else { return 0 }
+        return Self.ease(min(1, max(0, now.timeIntervalSince(t) / Self.blend)))
+    }
+    /// The "Tap to continue" line: 0 until the player has waited `nudge` seconds on this step, then fades in.
+    func nudgeAmount(at now: Date) -> Double {
+        guard let st = start, artTap == nil else { return 0 }
+        let since = onPlaque ? st : (plaqueTap.map { $0.addingTimeInterval(Self.toArt) } ?? st)
+        return min(1, max(0, (now.timeIntervalSince(since) - Self.nudge) / 0.8))
+    }
+    static func ease(_ x: Double) -> Double { x * x * (3 - 2 * x) }
 
-    /// Draws the artwork into `rect` (the picture's square) of the board canvas.
-    /// `board`, when given, is the whole board: everything but the picture waits faded while the plaque and the
-    /// artwork show (the jars come up as the artwork softens into sand).
-    func draw(_ g: inout GraphicsContext, rect: CGRect, theme: WorldTheme, now: Date, board: CGRect? = nil) {
+    /// Draws the plaque and the artwork into `rect` (the picture's square) of the board canvas. The rest of the
+    /// screen is greyed and blurred by the level screen (`Intro`).
+    func draw(_ g: inout GraphicsContext, rect: CGRect, theme: WorldTheme, now: Date) {
         guard let st = start else { return }
         let b = blendAmount(at: now), fade = min(1, now.timeIntervalSince(st) / Self.fadeIn)
-        let a = artAmount(at: now)
+        let a = artAmount(at: now), nudge = nudgeAmount(at: now)
         let alpha = fade * (1 - b)
         guard alpha > 0.001 else { return }
-        if let board {
-            var dim = g
-            dim.opacity = alpha * 0.55
-            var room = Path(board); room.addRect(rect)
-            dim.fill(room, with: .color(theme.page.color), style: FillStyle(eoFill: true))
-        }
         var ctx = g
         ctx.opacity = alpha
         ctx.clip(to: Path(rect))
         if let pl = plaque, a < 1 {
             // the wall, and the plaque on it; the artwork fades in over them
             ctx.fill(Path(rect), with: .color(Self.wall))
-            Self.drawPlaque(pl, in: &ctx, rect: rect)
+            Self.drawPlaque(pl, in: &ctx, rect: rect, nudge: onPlaque ? nudge : 0)
         }
         var pic = ctx
         pic.opacity = alpha * a
         if b > 0 { pic.addFilter(.blur(radius: b * rect.width / 40)) }
         if a > 0 { pic.draw(ctx.resolve(Image(uiImage: image).resizable()), in: rect) }
-        guard let c = credit, b < 0.5, a > 0 else { return }
+        guard b < 0.5, a > 0 else { return }
         ctx.opacity = alpha * a * (1 - b * 2)
-        Self.drawLabel(c, in: &ctx, rect: rect)
+        if let c = credit { Self.drawLabel(c, in: &ctx, rect: rect) }
+        if !onPlaque && nudge > 0 { Self.drawNudge(in: &ctx, rect: rect, alpha: alpha * a * nudge) }
     }
 
     // MARK: - the plaque (N20)
@@ -88,7 +97,7 @@ final class ArtworkReveal {
     static func caps(_ size: Double) -> Font { .custom("ArchivoSemiBold-SemiBold", fixedSize: size) }
 
     /// The card, centred on the wall; sized from the picture so it reads the same on every phone and iPad.
-    static func drawPlaque(_ p: Plaque, in g: inout GraphicsContext, rect: CGRect) {
+    static func drawPlaque(_ p: Plaque, in g: inout GraphicsContext, rect: CGRect, nudge: Double = 0) {
         let u = rect.width / 330          // 1 at a 330-pt picture
         let pad = 20 * u, w = min(rect.width * 0.84, 320 * u), tw = w - pad * 2
         var lines: [(GraphicsContext.ResolvedText, Double)] = []   // text and the gap above it
@@ -122,6 +131,25 @@ final class ArtworkReveal {
             g.draw(t, in: CGRect(x: box.minX + pad, y: y, width: tw, height: s.height))
             y += s.height
         }
+        if nudge > 0 {   // on the wall under the card, after 20 s
+            var n = g
+            n.opacity *= nudge
+            let t = n.resolve(Text("TAP TO CONTINUE").font(caps(10 * u)).tracking(2 * u).foregroundColor(soft))
+            let sz = t.measure(in: CGSize(width: rect.width, height: 40))
+            n.draw(t, in: CGRect(x: rect.midX - sz.width / 2, y: min(box.maxY + 16 * u, rect.maxY - sz.height - 6), width: sz.width, height: sz.height))
+        }
+    }
+
+    /// "Tap to continue" on the artwork, lower right, after 20 s.
+    static func drawNudge(in g: inout GraphicsContext, rect: CGRect, alpha: Double) {
+        let u = rect.width / 330
+        var n = g
+        n.opacity = alpha
+        let t = n.resolve(Text("Tap to continue").font(serif(13 * u, bold: true)).foregroundColor(ink))
+        let sz = t.measure(in: CGSize(width: rect.width, height: 40))
+        let box = CGRect(x: rect.maxX - 8 * u - sz.width - 20 * u, y: rect.minY + 8 * u, width: sz.width + 20 * u, height: sz.height + 10 * u)
+        n.fill(Path(roundedRect: box, cornerRadius: box.height / 2), with: .color(card.opacity(0.92)))
+        n.draw(t, in: CGRect(x: box.minX + 10 * u, y: box.minY + 5 * u, width: sz.width, height: sz.height))
     }
 
     /// The small label on the artwork while it shows: a cream card in the picture's lower left.
@@ -189,19 +217,65 @@ final class ArtworkReveal {
     }
 }
 
-/// The tap that skips the artwork; on top of the board until the artwork has gone, then removed.
-struct RevealTapCatcher: View {
-    let reveal: ArtworkReveal
-    let side: Double
-    @Binding var active: Bool
+/// N20b: the intro before a level, owned by the level screen. The screen greys (`grey`) and blurs (`blur`) everything
+/// but the picture, animating between the steps, and a full-screen catcher takes every tap while it's up.
+@MainActor @Observable
+final class Intro {
+    private(set) var reveal: ArtworkReveal?
+    private(set) var active = false
+    /// 1 = the rest of the screen fully blurred (plaque) / greyed (plaque and artwork).
+    private(set) var blur = 0.0, grey = 0.0
 
-    var body: some View {
-        Color.clear.frame(width: side, height: side).contentShape(Rectangle())
-            .onTapGesture { reveal.skip(); finish(after: ArtworkReveal.skipBlend) }
-            .accessibilityElement()
-            .accessibilityLabel(reveal.spoken)
-            .accessibilityHint("Tap to start")
-            .accessibilityIdentifier("reveal")
+    /// Called when a level's board appears.
+    func start(level: Int, still: Bool) {
+        guard reveal == nil, ArtworkReveal.wanted(level, still: still), let r = ArtworkReveal(level: level) else { return }
+        r.begin(); reveal = r; active = true
+        withAnimation(.easeOut(duration: 0.6)) { grey = 1; blur = r.plaque == nil ? 0 : 1 }
+        if let hold = ArtworkReveal.autoHold {   // UI tests
+            let first = r.plaque == nil ? 0 : ArtworkReveal.plaqueHold
+            if r.plaque != nil { DispatchQueue.main.asyncAfter(deadline: .now() + first) { [weak self] in self?.tap() } }
+            DispatchQueue.main.asyncAfter(deadline: .now() + first + (r.plaque == nil ? 0 : ArtworkReveal.toArt) + ArtworkReveal.fadeIn + hold) { [weak self] in self?.tap() }
+        }
     }
-    private func finish(after s: Double) { DispatchQueue.main.asyncAfter(deadline: .now() + s) { active = false } }
+
+    func tap() {
+        guard active, let r = reveal else { return }
+        switch r.tap() {
+        case .art:
+            // the rest comes into focus, still grey
+            withAnimation(.easeInOut(duration: ArtworkReveal.toArt * 1.4)) { blur = 0 }
+        case .sand:
+            // colour comes back as the artwork softens into sand
+            withAnimation(.easeInOut(duration: ArtworkReveal.blend)) { grey = 0; blur = 0 }
+            DispatchQueue.main.asyncAfter(deadline: .now() + ArtworkReveal.blend) { [weak self] in self?.active = false }
+        case .none: break
+        }
+    }
+}
+
+extension View {
+    /// The rest of the screen while the intro shows: blurred on the plaque, greyed (and dimmed toward the page)
+    /// on the plaque and the artwork.
+    func introDimmed(_ intro: Intro?, page: Color) -> some View {
+        let blur = intro?.blur ?? 0, grey = intro?.grey ?? 0
+        return self.blur(radius: 7 * blur)
+            .saturation(1 - 0.85 * grey)
+            .overlay(page.opacity(0.45 * grey).allowsHitTesting(false))
+    }
+}
+
+/// Takes every tap on the screen while the intro is up (nothing else can be touched); each tap moves it on.
+struct IntroTapCatcher: View {
+    let intro: Intro
+    var body: some View {
+        if intro.active, let r = intro.reveal {
+            Color.clear.contentShape(Rectangle()).ignoresSafeArea()
+                .onTapGesture { intro.tap() }
+                .accessibilityElement()
+                .accessibilityLabel(r.spoken)
+                .accessibilityHint("Tap to continue")
+                .accessibilityAddTraits(.isButton)
+                .accessibilityIdentifier("reveal")
+        }
+    }
 }

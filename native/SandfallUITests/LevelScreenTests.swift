@@ -8,7 +8,7 @@ final class LevelScreenTests: XCTestCase {
     @MainActor
     func testLevelScreen() {
         let app = XCUIApplication()
-        app.launchArguments = ["-board", "1", "-fresh"]
+        app.launchArguments = ["-board", "1", "-fresh", "-revealAuto"]
         app.launch()
         XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 15))
         Thread.sleep(forTimeInterval: 1.5)
@@ -22,7 +22,7 @@ final class LevelScreenTests: XCTestCase {
 
         // The win card, shown straight away (-win). Playing a level to its end is BoardMotionTests' job; waiting
         // for it here meant polling the UI while the sand ran, which timed out on the bigger simulators.
-        app.launchArguments = ["-board", "0", "-win", "-fresh", "-done", "0"]   // level 0 counted, so Next opens level 1
+        app.launchArguments = ["-board", "0", "-win", "-fresh", "-done", "0", "-revealAuto"]   // level 0 counted, so Next opens level 1
         app.launch()
         let next = app.buttons["Next level"]
         XCTAssertTrue(next.waitForExistence(timeout: 20), "win card")
@@ -32,7 +32,7 @@ final class LevelScreenTests: XCTestCase {
         XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] 'Level 2'")).firstMatch.waitForExistence(timeout: 15), "next level")
         app.terminate()
 
-        app.launchArguments = ["-board", "8", "-fresh"]
+        app.launchArguments = ["-board", "8", "-fresh", "-revealAuto"]
         app.launch()
         XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 15))
         Thread.sleep(forTimeInterval: 1.0)

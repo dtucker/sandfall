@@ -7,7 +7,7 @@ final class TouchScreenshotTests: XCTestCase {
     @MainActor
     func testTapAndDrag() {
         let app = XCUIApplication()
-        app.launchArguments = ["-board", "0"]
+        app.launchArguments = ["-board", "0", "-noreveal"]
         app.launch()
         let board = app.descendants(matching: .any)["board"]
         XCTAssertTrue(board.waitForExistence(timeout: 15))
@@ -16,7 +16,7 @@ final class TouchScreenshotTests: XCTestCase {
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "touch-belt", in: self)
         app.terminate()
 
-        app.launchArguments = ["-board", "1"]
+        app.launchArguments = ["-board", "1", "-noreveal"]
         app.launch()
         XCTAssertTrue(board.waitForExistence(timeout: 15))
         // level 1 starts with a space at the top of column 4 and a jar under it

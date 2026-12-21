@@ -9,7 +9,7 @@ final class AccessibilityTests: XCTestCase {
     @MainActor
     func testLargestText() {
         let app = XCUIApplication()
-        app.launchArguments = ["-fresh", "-done", "0-13"] + Self.biggest
+        app.launchArguments = ["-fresh", "-done", "0-13", "-revealAuto"] + Self.biggest
         app.launch()
         let any = app.descendants(matching: .any)
         XCTAssertTrue(any["title"].waitForExistence(timeout: 15))

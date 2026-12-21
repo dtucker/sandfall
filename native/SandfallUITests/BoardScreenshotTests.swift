@@ -39,7 +39,7 @@ final class BonusScreenshotTests: XCTestCase {
         }
         for n in [12] {
             let app = XCUIApplication()
-            app.launchArguments = ["-board", String(n), "-autoplay", "-overlay"]
+            app.launchArguments = ["-board", String(n), "-autoplay", "-overlay", "-revealAuto"]
             app.launch()
             XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 15), "level \(n)")
             for k in 1...2 {

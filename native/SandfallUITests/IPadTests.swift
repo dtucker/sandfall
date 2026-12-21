@@ -11,7 +11,7 @@ final class IPadTests: XCTestCase {
         try XCTSkipUnless(UIDevice.current.userInterfaceIdiom == .pad, "iPad only")
         XCUIDevice.shared.orientation = .landscapeLeft
         let app = XCUIApplication()
-        app.launchArguments = ["-fresh", "-done", "0-13"]
+        app.launchArguments = ["-fresh", "-done", "0-13", "-revealAuto"]
         app.launch()
         let any = app.descendants(matching: .any)
         XCTAssertTrue(any["title"].waitForExistence(timeout: 15))
@@ -48,7 +48,7 @@ final class IPadTests: XCTestCase {
         app.terminate()
 
         // the win card, centred, not stretched
-        app.launchArguments = ["-board", "0", "-win", "-fresh", "-done", "0"]
+        app.launchArguments = ["-board", "0", "-win", "-fresh", "-done", "0", "-revealAuto"]
         app.launch()
         XCTAssertTrue(app.buttons["Next level"].waitForExistence(timeout: 20), "win card")
         Thread.sleep(forTimeInterval: 0.8)
@@ -57,7 +57,7 @@ final class IPadTests: XCTestCase {
 
         // a tray level and a bonus level, on their side
         for (n, name) in [(2, "land-blocks"), (8, "land-bonus")] {
-            app.launchArguments = ["-board", "\(n)", "-fresh"]
+            app.launchArguments = ["-board", "\(n)", "-fresh", "-revealAuto"]
             app.launch()
             XCTAssertTrue(any["board"].waitForExistence(timeout: 15))
             Thread.sleep(forTimeInterval: 1.0)
