@@ -94,6 +94,9 @@ final class AppModel {
     /// "Next level": the next stop on the road (`GameProgress.next`). When the world has nothing left, back to the
     /// gallery, whose end now offers the next world.
     func next(after n: Int) {
+        #if DEBUG
+        StallWatch.shared.mark("next")
+        #endif
         let k = progress.next(after: n)
         if k >= 0 {
             lastPlayed = k

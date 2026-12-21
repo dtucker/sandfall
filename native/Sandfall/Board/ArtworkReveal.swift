@@ -231,6 +231,9 @@ final class Intro {
     func start(level: Int, still: Bool) {
         guard reveal == nil, ArtworkReveal.wanted(level, still: still), let r = ArtworkReveal(level: level) else { return }
         r.begin(); reveal = r; active = true
+        #if DEBUG
+        StallWatch.shared.mark("plaque \(level)")
+        #endif
         withAnimation(.easeOut(duration: 0.6)) { grey = 1; blur = r.plaque == nil ? 0 : 1 }
         if let hold = ArtworkReveal.autoHold {   // UI tests
             let first = r.plaque == nil ? 0 : ArtworkReveal.plaqueHold
@@ -241,6 +244,9 @@ final class Intro {
 
     func tap() {
         guard active, let r = reveal else { return }
+        #if DEBUG
+        StallWatch.shared.mark("intro tap")
+        #endif
         switch r.tap() {
         case .art:
             // the rest comes into focus, still grey

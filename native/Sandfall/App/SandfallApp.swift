@@ -29,6 +29,10 @@ struct SandfallApp: App {
                 // the board's shader is compiled just after the first frame, not before it (launch speed, N17);
                 // still well before anyone can open a level
                 .task { try? await Task.sleep(for: .milliseconds(150)); SandGPU.shared.warmUp() }
+                #if DEBUG
+                .overlay(alignment: .topLeading) { StallReport() }
+                .onAppear { StallWatch.shared.start() }
+                #endif
                 // the widget's tap: that picture's world
                 .onOpenURL { url in
                     guard let n = WidgetFeed.level(from: url), (0..<Game.levelCount).contains(n) else { return }
