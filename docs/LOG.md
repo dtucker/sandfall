@@ -1358,3 +1358,18 @@ Dan approved the plaque mockup (every painting gets one), then asked that the pl
 - Checks: ArtworkRevealTests (tap model), ScreensTests taps through plaque/art/sand, LevelScreenTests: pass on
   iPhone 16 (run 50783387669, macos-15); plaque also checked on SE (run 50757402241). Screens reviewed.
 Open: full app run on all four devices still to do (macos-26 capacity cancelled one run).
+
+## 2026-12-21  N20c  First-launch slowness  (Done; Dan to confirm on the next build)
+Dan: on the first run the first plaque took forever, and Next after level 1 seemed stuck 5-10 s; fine after.
+- Debug-only stall watch (`-stallLog`, App/StallWatch.swift): logs main-thread freezes > 0.2 s and marks (data,
+  fonts, shader, plaque, win, keepsake, next); FirstRunTests plays a fresh install (title -> Play -> level 1's plaque;
+  then level 1 won by -autoplay -> Next) and logs the report.
+- Found once: a 25.8 s main-thread freeze right after launch on a fresh install (CI simulator). Fonts ruled out
+  (93 files register in the background in 0.1 s). The only one-time main-thread work there: compiling the sand
+  shader (SandGPU.warmUp). Now compiled off the main thread (MTLDevice async); the sand waits for it (still boards
+  ask again). Later fresh runs: plaque 2.5 s after Play, next plaque 1.4 s after Next, no freeze over 1.2 s. The
+  26 s freeze didn't recur but couldn't be pinned for certain (the shader compiled in 0.2 s in later runs).
+- Win -> Next on the simulator: 0.3-0.8 s freezes around the win (keepsake start), not 5-10 s.
+- AllLevelsTests and BoardScreenshotTests pass with the async shader (run 50876958085); boards checked.
+Open: if Dan still sees a slow first plaque or Next on the next build, check keepsake (first VideoToolbox use) and
+Game Center's first report on device.
