@@ -15,6 +15,7 @@ final class ArtworkReveal {
     private(set) var start: Date?
     /// When the player tapped.
     private(set) var tapped: Date?
+    private var laid: (size: CGSize, card: CGRect, lines: [Line], u: Double)?
     /// The painting's average colour in a GRID x GRID mesh (for the falling grains) and each cell's crumble order.
     private let cellColor: [Color], cellAt: [Double]
     static let GRID = 28
@@ -115,7 +116,9 @@ final class ArtworkReveal {
     /// The plaque on its nail: still, then (after the tap) a swing round its nail and a fall out of sight.
     private func drawPlaqueMoving(_ p: Plaque, in g: inout GraphicsContext, area: CGRect, theme: WorldTheme, now: Date, fade: Double) {
         let t = since(now) ?? 0
-        let (card, lines, u) = Self.layout(p, in: &g, area: area)
+        // laid out once per size (measuring the wrapped lines every frame would be wasteful)
+        if laid?.size != area.size { let l = Self.layout(p, in: &g, area: area); laid = (area.size, l.0.offsetBy(dx: -area.minX, dy: -area.minY), l.1, l.2) }
+        let card = laid!.card.offsetBy(dx: area.minX, dy: area.minY), lines = laid!.lines, u = laid!.u
         let nail = CGPoint(x: card.midX, y: card.minY - 10 * u)
         var angle = 0.0, drop = 0.0, alpha = fade
         if tapped != nil {
@@ -185,18 +188,32 @@ final class ArtworkReveal {
         let w = min(area.width * 0.86, 330 * u), pad = 22 * u, tw = w - pad * 2
         var out: [Line] = []
         let r = g
-        func add(_ t: Text, gap: Double, rule: Bool = false) {
-            let rt = r.resolve(t.multilineTextAlignment(.center))
-            out.append((rt, rt.measure(in: CGSize(width: tw, height: 400 * u)), gap, rule))
+        /// One item of the plaque, wrapped by hand into centred lines (a canvas doesn't centre wrapped text): each
+        /// word keeps its own font and colour.
+        func add(_ parts: [(String, Font, Color, Double)], gap: Double, rule: Bool = false) {
+            var words: [(String, Font, Color, Double)] = []
+            for (s, f, c, k) in parts { for w in s.split(separator: " ") { words.append((String(w), f, c, k)) } }
+            func text(_ ws: ArraySlice<(String, Font, Color, Double)>) -> Text {
+                var t = Text("")
+                for (i, w) in ws.enumerated() { t = t + Text((i == 0 ? "" : " ") + w.0).font(w.1).foregroundColor(w.2).tracking(w.3) }
+                return t
+            }
+            var i = 0, first = true
+            while i < words.count {
+                var j = i + 1
+                while j < words.count, r.resolve(text(words[i...j])).measure(in: CGSize(width: 10_000, height: 400)).width <= tw { j += 1 }
+                let rt = r.resolve(text(words[i..<j]))
+                out.append((rt, rt.measure(in: CGSize(width: 10_000, height: 400 * u)), first ? gap : 0, first && rule))
+                first = false; i = j
+            }
         }
         // anonymous works (much folk art and textile) have no artist line: the title leads
-        if let a = p.artist { add(Text(a.uppercased()).font(caps(10.5 * u)).tracking(1.8 * u).foregroundColor(ink), gap: 0) }
-        if let b = p.bio { add(Text(b).font(serif(13 * u)).foregroundColor(soft), gap: 2 * u) }
-        let name: Text = Text(p.title).font(serif(19 * u, bold: true)).foregroundColor(ink)
-        let year: Text = Text(p.date.map { ", " + $0 } ?? "").font(serif(19 * u)).foregroundColor(ink)
-        add(name + year, gap: out.isEmpty ? 0 : 10 * u)
-        if let m = p.medium { add(Text(m).font(serif(14 * u)).foregroundColor(soft), gap: 4 * u) }
-        add(Text(p.museum).font(serif(12.5 * u)).foregroundColor(soft), gap: 22 * u, rule: true)
+        if let a = p.artist { add([(a.uppercased(), caps(10.5 * u), ink, 1.8 * u)], gap: 0) }
+        if let b = p.bio { add([(b, serif(13 * u), soft, 0)], gap: 2 * u) }
+        add([(p.title + (p.date == nil ? "" : ","), serif(19 * u, bold: true), ink, 0)] + (p.date.map { [($0, serif(19 * u), ink, 0)] } ?? []),
+            gap: out.isEmpty ? 0 : 10 * u)
+        if let m = p.medium { add([(m, serif(14 * u), soft, 0)], gap: 4 * u) }
+        add([(p.museum, serif(12.5 * u), soft, 0)], gap: 22 * u, rule: true)
         let h = pad * 2 + out.reduce(0.0) { $0 + $1.gap + Double($1.size.height) }
         let card = CGRect(x: area.midX - w / 2, y: area.midY - h / 2 + 6 * u, width: w, height: h)
         return (card, out)
