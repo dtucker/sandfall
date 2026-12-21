@@ -6,7 +6,7 @@ import SwiftUI
 /// first Next felt stuck). Read through the hidden "stallReport" element.
 final class StallWatch: @unchecked Sendable {
     static let shared = StallWatch()
-    static let on = SandfallApp.args.contains("-stallLog")
+    static let on = ProcessInfo.processInfo.arguments.contains("-stallLog")
     private let t0 = Date()
     private let lock = NSLock()
     private var lines: [String] = []
