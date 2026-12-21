@@ -5,6 +5,8 @@ import XCTest
 /// (the app's debug stall watch, `-stallLog`).
 final class FirstRunTests: XCTestCase {
     override func setUp() { continueAfterFailure = true }
+    /// Shown in the CI log (a test's print isn't): an expected, recorded issue carrying the measurement.
+    func note(_ s: String) { XCTExpectFailure("timing note") { XCTFail(s) } }
 
     @MainActor
     func testFirstPlaqueAndFirstNext() {
@@ -15,16 +17,16 @@ final class FirstRunTests: XCTestCase {
         let t0 = Date()
         app.launch()
         XCTAssertTrue(any["title"].waitForExistence(timeout: 30), "title")
-        print("FIRSTRUN title after \(Date().timeIntervalSince(t0))s")
+        note("FIRSTRUN title after \(Date().timeIntervalSince(t0))s")
         any["play"].tap()
-        XCTAssertTrue(any["frame-1"].waitForExistence(timeout: 30), "gallery")
-        any["frame-1"].tap()
+        XCTAssertTrue(any["frame-0"].waitForExistence(timeout: 30), "gallery")
+        any["frame-0"].tap()
         let t1 = Date()
         XCTAssertTrue(any["reveal"].waitForExistence(timeout: 60), "plaque")
-        print("FIRSTRUN plaque \(Date().timeIntervalSince(t1))s after Play")
+        note("FIRSTRUN plaque \(Date().timeIntervalSince(t1))s after Play")
         Thread.sleep(forTimeInterval: 2)
         any["reveal"].tap(); Thread.sleep(forTimeInterval: 2); any["reveal"].tap(); Thread.sleep(forTimeInterval: 3)
-        print("FIRSTRUN report 1: \(any["stallReport"].label)")
+        note("FIRSTRUN report 1: \(any["stallReport"].label)")
         app.terminate()
 
         // the first win: the win card, then Next (menus leave the Bauhaus look, the keepsake video starts)
@@ -36,9 +38,9 @@ final class FirstRunTests: XCTestCase {
         next.tap()
         let t2 = Date()
         XCTAssertTrue(any["reveal"].waitForExistence(timeout: 60), "next plaque")
-        print("FIRSTRUN next plaque \(Date().timeIntervalSince(t2))s after Next")
+        note("FIRSTRUN next plaque \(Date().timeIntervalSince(t2))s after Next")
         Thread.sleep(forTimeInterval: 3)
-        print("FIRSTRUN report 2: \(any["stallReport"].label)")
+        note("FIRSTRUN report 2: \(any["stallReport"].label)")
         app.terminate()
     }
 }
