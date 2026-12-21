@@ -1373,3 +1373,15 @@ Dan: on the first run the first plaque took forever, and Next after level 1 seem
 - AllLevelsTests and BoardScreenshotTests pass with the async shader (run 50876958085); boards checked.
 Open: if Dan still sees a slow first plaque or Next on the next build, check keepsake (first VideoToolbox use) and
 Game Center's first report on device.
+
+## 2026-12-21  N20d  Intro: painting above, plaque below, one whimsical tap  (Done)
+Dan: a streak down the middle (two grey/blur overlays stacking), centre and clean up the plaque, drop the small
+label, put the painting above and the plaque where the jars go, animate the plaque away and the jars in.
+- No more grey/blur layers (the streak's cause) or small label. Painting in the picture's square; the plaque hangs
+  on a brass nail, centred in the jar area, every line centred (wrapped by hand: a canvas doesn't centre wrapped
+  text), shrinks to fit short screens.
+- One tap: the plaque swings round its nail and drops away turning; the painting crumbles top-down into grains (28x28,
+  ragged edge, each grain falls a little in the painting's own colour) revealing the sand; the belt/trays rise in and
+  each jar hops up with a spring, one after another (about 2 s). "Tap to continue" after 20 s.
+- Tests pass (ArtworkRevealTests, ScreensTests) on iPhone 16, SE and iPad (runs 50900843862, 50904719568); shots
+  reviewed. Bonus (tilt) levels: the plaque hangs over the painting's lower half (no jars there).
