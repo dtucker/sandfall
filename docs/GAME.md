@@ -134,3 +134,8 @@ museum-style card in every world). Everything else is greyed and blurred and not
 taps: the artwork fades in, the rest comes into focus but stays grey. Tap again: the artwork softens into sand and
 the colour comes back. After 20 s on either step, a quiet "Tap to continue" shows. A level shows its intro each time
 it opens until a move is made in it (then a restart goes straight to the sand, this launch).
+
+Revised (Dan, 2026-12-21 afternoon): the painting shows in the picture's place and its plaque hangs on a little nail
+where the jars go (centred, centred text, no grey or blur, no small label on the painting). One tap: the plaque
+swings off its nail and drops away, the painting crumbles top-down into grains that fall into the sand, and the
+belt/trays rise in while each jar hops in, one after another (about 2 s). "Tap to continue" after 20 s.

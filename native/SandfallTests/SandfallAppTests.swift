@@ -179,14 +179,14 @@ final class ArtworkRevealTests: XCTestCase {
     func testTheArtworkIsDrawn() throws {
         let a = try XCTUnwrap(ArtworkReveal(level: 14)); a.begin()
         let theme = GameData.shared.theme(level: 14), now = Date().addingTimeInterval(1)
-        let r = ImageRenderer(content: Canvas { g, _ in a.draw(&g, rect: CGRect(x: 0, y: 0, width: 200, height: 200), theme: theme, now: now) }
+        let r = ImageRenderer(content: Canvas { g, _ in a.draw(&g, pic: CGRect(x: 0, y: 0, width: 200, height: 200), below: CGRect(x: 0, y: 200, width: 200, height: 0), theme: theme, now: now) }
             .frame(width: 200, height: 200))
         let cg = try XCTUnwrap(r.cgImage)
         let ctx = CGContext(data: nil, width: 1, height: 1, bitsPerComponent: 8, bytesPerRow: 4, space: CGColorSpaceCreateDeviceRGB(),
                             bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
         ctx.draw(cg, in: CGRect(x: -100, y: -100, width: cg.width, height: cg.height))
         let alpha = ctx.data!.load(fromByteOffset: 3, as: UInt8.self)
-        XCTAssertGreaterThan(alpha, 200, "the plaque's wall covers the picture a second in")
+        XCTAssertGreaterThan(alpha, 200, "the painting covers the picture a second in")
     }
 
     /// N20: the museum plaque comes first, then the artwork, then the sand.
@@ -196,18 +196,20 @@ final class ArtworkRevealTests: XCTestCase {
         XCTAssertNotNil(p.medium, "level 1's medium")
         let a = try XCTUnwrap(ArtworkReveal(level: 0)); a.begin()
         let t0 = try XCTUnwrap(a.start)
-        XCTAssertEqual(a.artAmount(at: t0.addingTimeInterval(30)), 0, "the plaque waits for a tap, however long")
+        XCTAssertEqual(a.crumbleAmount(at: t0.addingTimeInterval(60)), 0, "the painting waits for a tap, however long")
+        XCTAssertEqual(a.jarIn(at: t0.addingTimeInterval(60), order: 0), 0, "jars hidden until the tap")
         XCTAssertEqual(a.nudgeAmount(at: t0.addingTimeInterval(5)), 0, "no nudge at 5 s")
         XCTAssertEqual(a.nudgeAmount(at: t0.addingTimeInterval(30)), 1, "'Tap to continue' after 20 s")
         let t1 = t0.addingTimeInterval(30)
-        XCTAssertEqual(a.tap(at: t1), .art)
-        XCTAssertEqual(a.artAmount(at: t1.addingTimeInterval(ArtworkReveal.toArt + 0.01)), 1, accuracy: 0.0001, "artwork in after the crossfade")
-        XCTAssertEqual(a.blendAmount(at: t1.addingTimeInterval(60)), 0, "the artwork waits for a tap too")
-        XCTAssertEqual(a.nudgeAmount(at: t1.addingTimeInterval(5)), 0, "the nudge starts over for the artwork")
-        let t2 = t1.addingTimeInterval(60)
-        XCTAssertEqual(a.tap(at: t2), .sand)
-        XCTAssertEqual(a.blendAmount(at: t2.addingTimeInterval(ArtworkReveal.blend + 0.01)), 1, accuracy: 0.0001, "sand after the blend")
-        XCTAssertEqual(a.tap(at: t2.addingTimeInterval(2)), .none)
+        XCTAssertTrue(a.tap(at: t1))
+        XCTAssertFalse(a.tap(at: t1.addingTimeInterval(0.2)), "one tap moves it on")
+        XCTAssertEqual(a.nudgeAmount(at: t1.addingTimeInterval(1)), 0)
+        XCTAssertGreaterThan(a.crumbleAmount(at: t1.addingTimeInterval(0.7)), 0, "the painting crumbles")
+        XCTAssertEqual(a.crumbleAmount(at: t1.addingTimeInterval(ArtworkReveal.outro)), 1, "all sand by the end")
+        XCTAssertEqual(a.jarIn(at: t1.addingTimeInterval(ArtworkReveal.jarsFrom - 0.05), order: 0), 0, "jars come after the plaque goes")
+        XCTAssertLessThan(a.jarIn(at: t1.addingTimeInterval(1.0), order: 0), a.jarIn(at: t1.addingTimeInterval(1.2), order: 0))
+        XCTAssertGreaterThan(a.jarIn(at: t1.addingTimeInterval(1.0), order: 0), a.jarIn(at: t1.addingTimeInterval(1.0), order: 5), "one after another")
+        XCTAssertEqual(a.jarIn(at: t1.addingTimeInterval(ArtworkReveal.outro), order: 12), 1, "all in by the end")
         let wallet = ArtworkReveal.raw(0).map { ArtworkReveal.museum($0) } ?? ""
         XCTAssertTrue(a.spoken.contains(wallet), "VoiceOver reads the museum")
     }

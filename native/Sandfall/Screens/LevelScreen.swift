@@ -85,7 +85,6 @@ struct MainLevelScreen: View {
                             gallery: { app.toGallery() }, undo: { motion.undo() }, pause: { pause = true })
                 if let tip, !intro.active, !motion.status.moved, !motion.status.won, !LevelScreen.showWin { TipCard(text: tip) { self.tip = nil } }   // after the intro (N20b)
             }
-            .introDimmed(intro, page: theme.page.color)
             IntroTapCatcher(intro: intro)
             #if DEBUG
             if overlay { FrameOverlay(stats: motion.stats).padding(.top, LevelHeader.height) }
@@ -186,10 +185,8 @@ struct BonusLevelScreen: View {
                 }
                 if let tip, !intro.active, !motion.status.moved, !motion.status.won { TipCard(text: tip) { self.tip = nil } }
             }
-            .introDimmed(intro, page: theme.page.color)
             VStack { Spacer(); BonusTools(motion: motion, theme: theme, restart: restart).padding(.bottom, 12) }
-                .introDimmed(intro, page: theme.page.color)
-            IntroTapCatcher(intro: intro)
+                IntroTapCatcher(intro: intro)
             #if DEBUG
             if overlay { FrameOverlay(stats: motion.stats).padding(.top, LevelHeader.height) }
             #endif

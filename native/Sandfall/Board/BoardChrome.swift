@@ -22,7 +22,12 @@ struct BoardChrome {
         g.fill(Path(CGRect(x: L.picX - 5, y: L.picY - 5, width: L.P + 10, height: L.P + 10)), with: .color(cv("frame")))
     }
 
-    func over(_ g: inout GraphicsContext) {
+    /// The intro the jars are arriving from (N20d): before its tap they're hidden (the plaque hangs there); after it,
+    /// the belt or trays rise into place and each jar hops in, one after another.
+    var enter: ArtworkReveal? = nil
+    var now = Date()
+
+    func over(_ g: inout GraphicsContext, enter: ArtworkReveal? = nil, now: Date = Date()) {
         // drain grate under the picture; its slots close while a tray holds the sand
         g.fill(rect(L.picX - 5, L.drainY - 2, L.P + 10, 5), with: .color(cv("ink")))
         if !(b.sandHeld && b.level.mode != .belt) {
@@ -31,6 +36,21 @@ struct BoardChrome {
             while x < L.picX + L.P - 4 { slots.addRect(CGRect(x: x, y: L.drainY - 1, width: 4, height: 3)); x += 10 }
             g.fill(slots, with: .color(cv("yellow")))
         }
+        var c = self
+        c.enter = enter; c.now = now
+        guard let r = enter, !r.done else { c.lower(&g); return }
+        let t = r.since(now) ?? -1
+        let k = ArtworkReveal.ease(min(1, max(0, (t - ArtworkReveal.jarsFrom + 0.1) / 0.45)))
+        guard k > 0 else { return }
+        g.drawLayer { l in
+            l.opacity = k
+            l.translateBy(x: 0, y: (1 - k) * 18)
+            c.lower(&l)
+        }
+    }
+
+    /// Everything below the drain: the belt or trays, the jars, the effects.
+    private func lower(_ g: inout GraphicsContext) {
         if b.level.mode == .belt { drawBelt(&g) } else { drawTray(&g); if b.sandHeld && !LevelScreen.showWin { drawHeldPill(&g) } }   // no "move a pot" behind a (debug) win card
         drawCompleting(&g)
         drawParticles(&g)
@@ -333,7 +353,20 @@ struct BoardChrome {
     /// A jar at its drawn place (`paintJar`): a squash when it lands, a wobble while sand pours in. `scale` grows it
     /// about its middle, `sx`/`sy` squash it about its base (the hop away uses both).
     func paintJar(_ g: inout GraphicsContext, _ j: PlayJar, alpha: Double, dx: Double = 0, dy: Double = 0, scale: Double = 1, sx sx0: Double = 1, sy sy0: Double = 1) {
-        let lk = motion.look(j), box = L.jarBox(j.type, engine: e), x = lk.px + dx, y = lk.py - dy
+        let lk = motion.look(j), box = L.jarBox(j.type, engine: e)
+        var dy = dy, scale = scale, alpha = alpha
+        if let r = enter, !r.done {
+            // the intro's arrival (N20d): left to right and top row first, each hops up from below with a bounce
+            let order = Int(((lk.px - L.picX) / max(1, L.P) * 7).rounded()) + Int(max(0, (lk.py - L.drainY) / 46))
+            let k = r.jarIn(at: now, order: order)
+            if k <= 0 { return }
+            if k < 1 {
+                dy += -(1 - k) * 46 + sin(k * .pi) * 22
+                scale *= 0.35 + 0.65 * ArtworkReveal.spring(k)
+                alpha *= min(1, k * 4)
+            }
+        }
+        let x = lk.px + dx, y = lk.py - dy
         var sx = sx0, sy = sy0
         if lk.bump > 0 { let u = 1 - lk.bump / BoardMotion.BUMP, d = sin(u * .pi) * (1 - u) * 1.8; sx += 0.09 * d; sy -= 0.11 * d }
         if lk.pourA > 0.02 { let w = sin(motion.simT * 22 + Double(lk.id)) * 0.022 * lk.pourA; sx += w; sy -= w }

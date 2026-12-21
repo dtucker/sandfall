@@ -18,7 +18,6 @@ struct BoardView: View {
             let chrome = BoardChrome(scene: motion.scene, L: L, motion: motion)
             ZStack(alignment: .topLeading) {
                 Canvas { g, _ in chrome.under(&g) }
-                    .introDimmed(intro, page: motion.scene.theme.page.color)
                 SandView(motion: motion, side: L.P, still: still)
                     .frame(width: L.P, height: L.P)
                     .offset(x: L.picX, y: L.picY)
@@ -27,16 +26,19 @@ struct BoardView: View {
                     Canvas { g, _ in
                         _ = tl.date
                         let t0 = CACurrentMediaTime()
-                        chrome.over(&g)
+                        chrome.over(&g, enter: intro?.reveal, now: tl.date)
                         motion.stats.addDraw(CACurrentMediaTime() - t0)
                     }
                 }
                 .allowsHitTesting(false)
-                .introDimmed(intro, page: motion.scene.theme.page.color)
                 if let r = intro?.reveal, intro?.active == true {
-                    // the plaque and the artwork, sharp and in colour over the greyed board
+                    // the painting over the sand, and its plaque where the jars will be (N20d)
                     TimelineView(.animation(paused: still)) { tl in
-                        Canvas { g, _ in r.draw(&g, rect: CGRect(x: L.picX, y: L.picY, width: L.P, height: L.P), theme: motion.scene.theme, now: tl.date) }
+                        Canvas { g, _ in
+                            r.draw(&g, pic: CGRect(x: L.picX, y: L.picY, width: L.P, height: L.P),
+                                   below: CGRect(x: 0, y: L.drainY + 4, width: L.W, height: max(60, L.H - L.drainY - 4)),
+                                   theme: motion.scene.theme, now: tl.date)
+                        }
                     }
                     .allowsHitTesting(false)
                 }

@@ -2,169 +2,237 @@ import SandfallKit
 import SwiftUI
 import UIKit
 
-/// M8 (Dan, Dec 2026): before a level, the real museum artwork shows where the picture will be, with its credit,
-/// then softens into the sand version and play begins. N20 (Dan, 2026-12-20): first a museum wall plaque (artist,
-/// nationality and dates, title and year, medium, museum) hangs on a plain wall in the picture's place while the jars
-/// wait faded; then the artwork fades in with a small label, then it softens into sand.
-/// N20b (Dan, 2026-12-21): the player moves it on. Plaque: everything else greyed and blurred, waits for a tap
-/// ("Tap to continue" after 20 s). Tap: the artwork fades in, the rest comes into focus but stays grey; nothing else
-/// takes taps. Tap: the artwork softens into sand as the colour comes back. Owned by the level screen (`Intro`). Shown each time a level opens until the first
-/// move is made in it (after that, in this launch, a restart goes straight to the sand).
-/// Drawn in the board's own canvas, over the sand: a SwiftUI view placed over the Metal sand view isn't shown.
+/// The intro before a level (M8, N20; Dan, Dec 2026). N20d (Dan, 2026-12-21): the real museum artwork shows where the
+/// picture will be, and its museum plaque (artist, nationality and dates, title and year, medium, museum) hangs on a
+/// little nail where the jars will be. One tap: the plaque swings off its nail and drops away, the painting crumbles
+/// into grains that fall into the sand, and the jars hop in, one after another. Nothing else takes a tap while it's
+/// up; "Tap to continue" shows after 20 s. Owned by the level screen (`Intro`). Shown each time a level opens until
+/// the first move is made in it (after that, in this launch, a restart goes straight to the sand).
 /// Images: Resources/Reveal/<world>-<index>.webp (1-based, 384 px); credits: Resources/Reveal/credits.json.
 @MainActor
 final class ArtworkReveal {
     let level: Int, image: UIImage, credit: (title: String, line: String)?, plaque: Plaque?
     private(set) var start: Date?
-    /// When the player tapped past the plaque, and past the artwork.
-    private(set) var plaqueTap: Date?, artTap: Date?
+    /// When the player tapped.
+    private(set) var tapped: Date?
+    /// The painting's average colour in a GRID x GRID mesh (for the falling grains) and each cell's crumble order.
+    private let cellColor: [Color], cellAt: [Double]
+    static let GRID = 28
 
     init?(level: Int) {
         guard let img = Self.image(level) else { return nil }
         self.level = level; image = img; credit = Self.credit(level); plaque = Self.plaque(level)
+        cellColor = Self.cellColors(img, Self.GRID)
+        var rng = SplitMix(seed: UInt64(level &* 2654435761 &+ 7))
+        let n = Self.GRID
+        // top rows go first with a ragged edge, as if the picture were poured out from the top
+        cellAt = (0..<(n * n)).map { i in 0.62 * Double(i / n) / Double(n - 1) + 0.38 * rng.unit() }
     }
 
-    static let fadeIn = 0.35, blend = 1.1, toArt = 0.9
-    /// After this long waiting on the plaque or the artwork, a quiet "Tap to continue" shows.
+    static let fadeIn = 0.45
+    /// After a tap: the plaque's swing and fall, the painting's crumble, the jars' arrival; done at `outro`.
+    static let swing = 0.42, fall = 0.6, crumble = 1.25, crumbleFrom = 0.12, jarsFrom = 0.75, jarsStep = 0.055, jarsHop = 0.55
+    static let outro = 2.1
+    /// After this long waiting, a quiet "Tap to continue" shows.
     static let nudge = 20.0
-    /// UI tests: `-revealAuto` (or `-revealHold <s>`, the artwork's rest) moves on by itself, as before N20b.
-    static let autoHold: Double? = SandfallApp.arg("-revealHold").flatMap(Double.init) ?? (SandfallApp.args.contains("-revealAuto") ? 2.4 : nil)
-    static let plaqueHold = SandfallApp.arg("-plaqueHold").flatMap(Double.init) ?? 2.2
+    /// UI tests: `-revealAuto` (or `-revealHold <s>`) taps by itself after that many seconds.
+    static let autoHold: Double? = SandfallApp.arg("-revealHold").flatMap(Double.init) ?? (SandfallApp.args.contains("-revealAuto") ? 3.0 : nil)
 
     func begin() { if start == nil { start = Date() } }
-    enum Step { case art, sand, none }
-    /// The player's tap: past the plaque to the artwork, then from the artwork to the sand.
-    @discardableResult func tap(at now: Date = Date()) -> Step {
-        if plaque != nil, plaqueTap == nil { plaqueTap = now; return .art }
-        if artTap == nil { artTap = now; return .sand }
-        return .none
-    }
-    var onPlaque: Bool { plaque != nil && plaqueTap == nil }
-    /// 0 = plaque alone on the wall, 1 = the artwork has fully replaced it.
-    func artAmount(at now: Date) -> Double {
-        guard plaque != nil else { return 1 }
-        guard let t = plaqueTap else { return 0 }
-        return Self.ease(min(1, max(0, now.timeIntervalSince(t) / Self.toArt)))
-    }
-    /// 0 = artwork fully shown, 1 = gone (sand).
-    func blendAmount(at now: Date) -> Double {
-        guard let t = artTap else { return 0 }
-        return Self.ease(min(1, max(0, now.timeIntervalSince(t) / Self.blend)))
-    }
-    /// The "Tap to continue" line: 0 until the player has waited `nudge` seconds on this step, then fades in.
+    /// The player's tap; false once it has already been tapped.
+    @discardableResult func tap(at now: Date = Date()) -> Bool { guard tapped == nil else { return false }; tapped = now; return true }
+    func since(_ now: Date) -> Double? { tapped.map { now.timeIntervalSince($0) } }
+    /// "Tap to continue": after 20 s of waiting, fading in.
     func nudgeAmount(at now: Date) -> Double {
-        guard let st = start, artTap == nil else { return 0 }
-        let since = onPlaque ? st : (plaqueTap.map { $0.addingTimeInterval(Self.toArt) } ?? st)
-        return min(1, max(0, (now.timeIntervalSince(since) - Self.nudge) / 0.8))
+        guard let st = start, tapped == nil else { return 0 }
+        return min(1, max(0, (now.timeIntervalSince(st) - Self.nudge) / 0.8))
     }
+    /// 0 = the painting whole, 1 = all crumbled away.
+    func crumbleAmount(at now: Date) -> Double {
+        guard let t = since(now) else { return 0 }
+        return min(1, max(0, (t - Self.crumbleFrom) / Self.crumble))
+    }
+    /// How far the jars have come in, for a jar `order` places along (0 = not yet, 1 = settled); 1 once done.
+    func jarIn(at now: Date, order: Int) -> Double {
+        guard let t = since(now) else { return 0 }
+        return min(1, max(0, (t - Self.jarsFrom - Double(order) * Self.jarsStep) / Self.jarsHop))
+    }
+    var done: Bool { since(Date()).map { $0 >= Self.outro } ?? false }
     static func ease(_ x: Double) -> Double { x * x * (3 - 2 * x) }
+    /// A springy arrival: overshoots a little, then settles (0 -> 1).
+    static func spring(_ x: Double) -> Double { x >= 1 ? 1 : 1 - exp(-6 * x) * cos(9 * x) }
 
-    /// Draws the plaque and the artwork into `rect` (the picture's square) of the board canvas. The rest of the
-    /// screen is greyed and blurred by the level screen (`Intro`).
-    func draw(_ g: inout GraphicsContext, rect: CGRect, theme: WorldTheme, now: Date) {
+    // MARK: - drawing
+
+    /// Draws the painting into `pic` (the picture's square), with its crumble, and the plaque centred in `below`
+    /// (where the jars go; for a board without jars, the lower part of the picture), with its swing and fall.
+    func draw(_ g: inout GraphicsContext, pic: CGRect, below: CGRect, theme: WorldTheme, now: Date) {
         guard let st = start else { return }
-        let b = blendAmount(at: now), fade = min(1, now.timeIntervalSince(st) / Self.fadeIn)
-        let a = artAmount(at: now), nudge = nudgeAmount(at: now)
-        let alpha = fade * (1 - b)
-        guard alpha > 0.001 else { return }
-        var ctx = g
-        ctx.opacity = alpha
-        ctx.clip(to: Path(rect))
-        if let pl = plaque, a < 1 {
-            // the wall, and the plaque on it; the artwork fades in over them
-            ctx.fill(Path(rect), with: .color(Self.wall))
-            Self.drawPlaque(pl, in: &ctx, rect: rect, nudge: onPlaque ? nudge : 0)
+        let fade = Self.ease(min(1, now.timeIntervalSince(st) / Self.fadeIn))
+        let t = since(now)
+        // the backdrop that hides the jars' places until they hop in
+        let cover = 1 - Self.ease(min(1, max(0, ((t ?? 0) - 0.45) / 0.35)))
+        if cover > 0.001 {
+            var b = g
+            b.opacity = fade * cover
+            b.fill(Path(below), with: .color(theme.page.color))
         }
-        var pic = ctx
-        pic.opacity = alpha * a
-        if b > 0 { pic.addFilter(.blur(radius: b * rect.width / 40)) }
-        if a > 0 { pic.draw(ctx.resolve(Image(uiImage: image).resizable()), in: rect) }
-        guard b < 0.5, a > 0 else { return }
-        ctx.opacity = alpha * a * (1 - b * 2)
-        if let c = credit { Self.drawLabel(c, in: &ctx, rect: rect) }
-        if !onPlaque && nudge > 0 { Self.drawNudge(in: &ctx, rect: rect, alpha: alpha * a * nudge) }
+        drawPainting(&g, pic: pic, now: now, fade: fade)
+        if let p = plaque { drawPlaqueMoving(p, in: &g, area: below, theme: theme, now: now, fade: fade) }
     }
 
-    // MARK: - the plaque (N20)
+    private func drawPainting(_ g: inout GraphicsContext, pic: CGRect, now: Date, fade: Double) {
+        let c = crumbleAmount(at: now)
+        guard c < 1 else { return }
+        let n = Self.GRID, cw = pic.width / Double(n), ch = pic.height / Double(n)
+        g.drawLayer { l in
+            l.opacity = fade
+            l.clip(to: Path(pic))
+            l.draw(l.resolve(Image(uiImage: image).resizable()), in: pic)
+            guard c > 0 else { return }
+            // the cells already gone: punched out, so the sand shows through
+            var gone = Path()
+            for i in 0..<(n * n) where cellAt[i] < c * 1.0 {
+                gone.addRect(CGRect(x: pic.minX + Double(i % n) * cw - 0.3, y: pic.minY + Double(i / n) * ch - 0.3, width: cw + 0.6, height: ch + 0.6))
+            }
+            l.blendMode = .destinationOut
+            l.fill(gone, with: .color(.black))
+        }
+        guard c > 0 else { return }
+        // ...and each falls as a grain into the sand for a moment
+        let life = 0.32 / Self.crumble   // in crumble units
+        var gr = g
+        for i in 0..<(n * n) {
+            let a = c - cellAt[i]
+            guard a > 0, a < life else { continue }
+            let u = a / life, x = pic.minX + (Double(i % n) + 0.5) * cw, y0 = pic.minY + (Double(i / n) + 0.5) * ch
+            let y = y0 + u * u * pic.height * 0.22, s = cw * (0.85 - 0.45 * u)
+            gr.opacity = fade * (1 - u)
+            gr.fill(Path(CGRect(x: x - s / 2, y: y - s / 2, width: s, height: s)), with: .color(cellColor[i]))
+        }
+    }
+
+    /// The plaque on its nail: still, then (after the tap) a swing round its nail and a fall out of sight.
+    private func drawPlaqueMoving(_ p: Plaque, in g: inout GraphicsContext, area: CGRect, theme: WorldTheme, now: Date, fade: Double) {
+        let t = since(now) ?? 0
+        let (card, lines, u) = Self.layout(p, in: &g, area: area)
+        let nail = CGPoint(x: card.midX, y: card.minY - 10 * u)
+        var angle = 0.0, drop = 0.0, alpha = fade
+        if tapped != nil {
+            if t < Self.swing {
+                // unhooked on one side: it swings round its nail, a little wobble
+                let k = t / Self.swing
+                angle = 16 * sin(k * .pi * 0.5) + 4 * sin(k * .pi * 3) * (1 - k)
+            } else {
+                // the nail lets go: it drops, turning, and fades
+                let k = min(1, (t - Self.swing) / Self.fall)
+                angle = 16 + 22 * k
+                drop = k * k * (area.height + card.height)
+                alpha *= 1 - Self.ease(k)
+            }
+        }
+        guard alpha > 0.001 else { return }
+        var c = g
+        c.opacity = alpha
+        // the nail (stays put)
+        if tapped == nil || t < Self.swing {
+            c.fill(Path(ellipseIn: CGRect(x: nail.x - 3.5 * u, y: nail.y - 3.5 * u, width: 7 * u, height: 7 * u)), with: .color(Self.brass))
+        }
+        c.translateBy(x: nail.x, y: nail.y + drop)
+        c.rotate(by: .degrees(angle))
+        c.translateBy(x: -nail.x, y: -nail.y)
+        // its two strings to the nail
+        var str = Path()
+        str.move(to: CGPoint(x: card.minX + card.width * 0.22, y: card.minY)); str.addLine(to: nail)
+        str.addLine(to: CGPoint(x: card.maxX - card.width * 0.22, y: card.minY))
+        c.stroke(str, with: .color(Self.soft.opacity(0.55)), lineWidth: 1)
+        Self.drawCard(card, lines: lines, u: u, in: &c)
+        let nudge = nudgeAmount(at: now)
+        if nudge > 0 {
+            var n = g
+            n.opacity = fade * nudge
+            let tt = n.resolve(Text("TAP TO CONTINUE").font(Self.caps(10 * u)).tracking(2 * u).foregroundColor(Self.soft))
+            let sz = tt.measure(in: CGSize(width: area.width, height: 40))
+            n.draw(tt, in: CGRect(x: area.midX - sz.width / 2, y: min(card.maxY + 12 * u, area.maxY - sz.height - 4), width: sz.width, height: sz.height))
+        }
+    }
+
+    // MARK: - the plaque
 
     /// Museum facts for the plaque: one look in every world (a museum's own label, not the world's style).
     struct Plaque: Equatable { let artist: String?; let bio: String?; let title: String; let date: String?; let medium: String?; let museum: String }
-    static let wall = Color(red: 0.91, green: 0.875, blue: 0.776)
     static let card = Color(red: 0.984, green: 0.973, blue: 0.941)
     static let ink = Color(red: 0.133, green: 0.133, blue: 0.188), soft = Color(red: 0.41, green: 0.39, blue: 0.36)
-    static let rule = Color(red: 0.77, green: 0.59, blue: 0.16), edge = Color(red: 0.80, green: 0.76, blue: 0.67)
+    static let rule = Color(red: 0.77, green: 0.59, blue: 0.16), edge = Color(red: 0.82, green: 0.78, blue: 0.69)
+    static let brass = Color(red: 0.70, green: 0.53, blue: 0.20)
     static func serif(_ size: Double, bold: Bool = false) -> Font { .custom(bold ? "EBGaramond-SemiBold" : "EBGaramond-Regular", fixedSize: size) }
     static func caps(_ size: Double) -> Font { .custom("ArchivoSemiBold-SemiBold", fixedSize: size) }
 
-    /// The card, centred on the wall; sized from the picture so it reads the same on every phone and iPad.
-    static func drawPlaque(_ p: Plaque, in g: inout GraphicsContext, rect: CGRect, nudge: Double = 0) {
-        let u = rect.width / 330          // 1 at a 330-pt picture
-        let pad = 20 * u, w = min(rect.width * 0.84, 320 * u), tw = w - pad * 2
-        var lines: [(GraphicsContext.ResolvedText, Double)] = []   // text and the gap above it
+    typealias Line = (text: GraphicsContext.ResolvedText, size: CGSize, gap: Double, rule: Bool)
+    /// The card's size and lines, centred in `area`: sized from the area's width, shrunk to fit its height.
+    static func layout(_ p: Plaque, in g: inout GraphicsContext, area: CGRect) -> (CGRect, [Line], Double) {
+        var u = min(area.width / 330, 1.6)
+        for _ in 0..<4 {
+            let (card, lines) = build(p, in: &g, area: area, u: u)
+            if card.height <= area.height - 34 * u || u < 0.6 { return (card, lines, u) }
+            u *= max(0.7, (area.height - 34 * u) / card.height)
+        }
+        let (card, lines) = build(p, in: &g, area: area, u: u)
+        return (card, lines, u)
+    }
+
+    private static func build(_ p: Plaque, in g: inout GraphicsContext, area: CGRect, u: Double) -> (CGRect, [Line]) {
+        let w = min(area.width * 0.86, 330 * u), pad = 22 * u, tw = w - pad * 2
+        var out: [Line] = []
         let r = g
-        func add(_ t: Text, gap: Double) { lines.append((r.resolve(t), gap)) }
+        func add(_ t: Text, gap: Double, rule: Bool = false) {
+            let rt = r.resolve(t.multilineTextAlignment(.center))
+            out.append((rt, rt.measure(in: CGSize(width: tw, height: 400 * u)), gap, rule))
+        }
         // anonymous works (much folk art and textile) have no artist line: the title leads
-        if let a = p.artist { add(Text(a.uppercased()).font(caps(11 * u)).tracking(1.6 * u).foregroundColor(ink), gap: 0) }
-        if let b = p.bio { add(Text(b).font(serif(13 * u)).foregroundColor(soft), gap: 3 * u) }
+        if let a = p.artist { add(Text(a.uppercased()).font(caps(10.5 * u)).tracking(1.8 * u).foregroundColor(ink), gap: 0) }
+        if let b = p.bio { add(Text(b).font(serif(13 * u)).foregroundColor(soft), gap: 2 * u) }
         let name: Text = Text(p.title).font(serif(19 * u, bold: true)).foregroundColor(ink)
         let year: Text = Text(p.date.map { ", " + $0 } ?? "").font(serif(19 * u)).foregroundColor(ink)
-        add(name + year, gap: lines.isEmpty ? 0 : 14 * u)
-        if let m = p.medium { add(Text(m).font(serif(14 * u)).foregroundColor(ink), gap: 6 * u) }
-        let ruleGap = 12 * u
-        add(Text(p.museum).font(serif(13 * u)).foregroundColor(soft), gap: ruleGap + 2 + 8 * u)
-        let sizes = lines.map { $0.0.measure(in: CGSize(width: tw, height: 200 * u)) }
-        var body: Double = 0
-        for (l, sz) in zip(lines, sizes) { body += l.1 + Double(sz.height) }
-        let h = pad * 2 + body
-        let box = CGRect(x: rect.midX - w / 2, y: rect.midY - h / 2, width: w, height: h)
+        add(name + year, gap: out.isEmpty ? 0 : 10 * u)
+        if let m = p.medium { add(Text(m).font(serif(14 * u)).foregroundColor(soft), gap: 4 * u) }
+        add(Text(p.museum).font(serif(12.5 * u)).foregroundColor(soft), gap: 22 * u, rule: true)
+        let h = pad * 2 + out.reduce(0.0) { $0 + $1.gap + Double($1.size.height) }
+        let card = CGRect(x: area.midX - w / 2, y: area.midY - h / 2 + 6 * u, width: w, height: h)
+        return (card, out)
+    }
+
+    /// The card itself: a soft shadow, a hairline edge, the lines centred, a short gold rule above the museum.
+    static func drawCard(_ box: CGRect, lines: [Line], u: Double, in g: inout GraphicsContext) {
         var sh = g
-        sh.addFilter(.shadow(color: .black.opacity(0.22), radius: 9 * u, x: 0, y: 4 * u))
-        sh.fill(Path(box), with: .color(card))
-        g.stroke(Path(box), with: .color(edge), lineWidth: 0.75)
-        var y = box.minY + pad
-        for (i, ((t, gap), s)) in zip(lines, sizes).enumerated() {
-            y += gap
-            if i == lines.count - 1 {   // the gold rule above the museum's name
-                let ry = y - 8 * u - 1
-                g.fill(Path(CGRect(x: box.minX + pad, y: ry, width: 34 * u, height: 1.5)), with: .color(rule))
+        sh.addFilter(.shadow(color: .black.opacity(0.18), radius: 10 * u, x: 0, y: 5 * u))
+        sh.fill(Path(roundedRect: box, cornerRadius: 2 * u), with: .color(Self.card))
+        g.stroke(Path(roundedRect: box.insetBy(dx: 0.5, dy: 0.5), cornerRadius: 2 * u), with: .color(edge), lineWidth: 1)
+        g.stroke(Path(roundedRect: box.insetBy(dx: 5 * u, dy: 5 * u), cornerRadius: 1), with: .color(edge.opacity(0.6)), lineWidth: 0.6)
+        var y = box.minY + 22 * u
+        for l in lines {
+            y += l.gap
+            if l.rule {
+                g.fill(Path(CGRect(x: box.midX - 15 * u, y: y - l.gap / 2 - 0.75, width: 30 * u, height: 1.5)), with: .color(rule))
             }
-            g.draw(t, in: CGRect(x: box.minX + pad, y: y, width: tw, height: s.height))
-            y += s.height
-        }
-        if nudge > 0 {   // on the wall under the card, after 20 s
-            var n = g
-            n.opacity *= nudge
-            let t = n.resolve(Text("TAP TO CONTINUE").font(caps(10 * u)).tracking(2 * u).foregroundColor(soft))
-            let sz = t.measure(in: CGSize(width: rect.width, height: 40))
-            n.draw(t, in: CGRect(x: rect.midX - sz.width / 2, y: min(box.maxY + 16 * u, rect.maxY - sz.height - 6), width: sz.width, height: sz.height))
+            g.draw(l.text, in: CGRect(x: box.midX - Double(l.size.width) / 2, y: y, width: Double(l.size.width), height: Double(l.size.height)))
+            y += Double(l.size.height)
         }
     }
 
-    /// "Tap to continue" on the artwork, lower right, after 20 s.
-    static func drawNudge(in g: inout GraphicsContext, rect: CGRect, alpha: Double) {
-        let u = rect.width / 330
-        var n = g
-        n.opacity = alpha
-        let t = n.resolve(Text("Tap to continue").font(serif(13 * u, bold: true)).foregroundColor(ink))
-        let sz = t.measure(in: CGSize(width: rect.width, height: 40))
-        let box = CGRect(x: rect.maxX - 8 * u - sz.width - 20 * u, y: rect.minY + 8 * u, width: sz.width + 20 * u, height: sz.height + 10 * u)
-        n.fill(Path(roundedRect: box, cornerRadius: box.height / 2), with: .color(card.opacity(0.92)))
-        n.draw(t, in: CGRect(x: box.minX + 10 * u, y: box.minY + 5 * u, width: sz.width, height: sz.height))
-    }
-
-    /// The small label on the artwork while it shows: a cream card in the picture's lower left.
-    static func drawLabel(_ c: (title: String, line: String), in g: inout GraphicsContext, rect: CGRect) {
-        let u = rect.width / 330, pad = 9 * u, maxW = rect.width - 16 * u - pad * 2
-        let t1 = g.resolve(Text(clip(c.title, 46)).font(serif(14 * u, bold: true)).foregroundColor(ink))
-        let t2 = g.resolve(Text(clip(c.line, 58)).font(serif(12 * u)).foregroundColor(soft))
-        let s1 = t1.measure(in: CGSize(width: maxW, height: 40 * u)), s2 = t2.measure(in: CGSize(width: maxW, height: 40 * u))
-        let w = max(s1.width, s2.width) + pad * 2, h = s1.height + s2.height + 1 + pad * 1.4
-        let box = CGRect(x: rect.minX + 8 * u, y: rect.maxY - 8 * u - h, width: w, height: h)
-        var sh = g
-        sh.addFilter(.shadow(color: .black.opacity(0.25), radius: 5 * u, x: 0, y: 2 * u))
-        sh.fill(Path(box), with: .color(card.opacity(0.94)))
-        g.draw(t1, in: CGRect(x: box.minX + pad, y: box.minY + pad * 0.7, width: maxW, height: s1.height))
-        g.draw(t2, in: CGRect(x: box.minX + pad, y: box.minY + pad * 0.7 + s1.height + 1, width: maxW, height: s2.height))
+    /// The painting's average colours in an n x n mesh.
+    nonisolated static func cellColors(_ img: UIImage, _ n: Int) -> [Color] {
+        guard let cg = img.cgImage else { return Array(repeating: .gray, count: n * n) }
+        var px = [UInt8](repeating: 0, count: n * n * 4)
+        let ok = px.withUnsafeMutableBytes { buf -> Bool in
+            guard let ctx = CGContext(data: buf.baseAddress, width: n, height: n, bitsPerComponent: 8, bytesPerRow: n * 4,
+                                      space: CGColorSpace(name: CGColorSpace.sRGB)!, bitmapInfo: CGImageAlphaInfo.noneSkipLast.rawValue) else { return false }
+            ctx.interpolationQuality = .medium
+            ctx.draw(cg, in: CGRect(x: 0, y: 0, width: n, height: n))
+            return true
+        }
+        guard ok else { return Array(repeating: .gray, count: n * n) }
+        return (0..<(n * n)).map { i in Color(red: Double(px[i * 4]) / 255, green: Double(px[i * 4 + 1]) / 255, blue: Double(px[i * 4 + 2]) / 255) }
     }
 
     private static func clip(_ s: String, _ n: Int) -> String { s.count <= n ? s : String(s.prefix(n - 1)).trimmingCharacters(in: .whitespaces) + "…" }
@@ -217,15 +285,11 @@ final class ArtworkReveal {
     }
 }
 
-/// N20b: the intro before a level, owned by the level screen. The screen greys (`grey`) and blurs (`blur`) everything
-/// but the picture, animating between the steps, and a full-screen catcher takes every tap while it's up.
+/// The intro before a level, owned by the level screen: a full-screen catcher takes every tap while it's up.
 @MainActor @Observable
 final class Intro {
     private(set) var reveal: ArtworkReveal?
     private(set) var active = false
-    /// 1 = the rest of the screen fully blurred (plaque) / greyed (plaque and artwork).
-    private(set) var blur = 0.0
-    private(set) var grey = 0.0
 
     /// Called when a level's board appears.
     func start(level: Int, still: Bool) {
@@ -234,41 +298,26 @@ final class Intro {
         #if DEBUG
         StallWatch.shared.mark("plaque \(level)")
         #endif
-        withAnimation(.easeOut(duration: 0.6)) { grey = 1; blur = r.plaque == nil ? 0 : 1 }
         if let hold = ArtworkReveal.autoHold {   // UI tests
-            let first = r.plaque == nil ? 0 : ArtworkReveal.plaqueHold
-            if r.plaque != nil { DispatchQueue.main.asyncAfter(deadline: .now() + first) { [weak self] in self?.tap() } }
-            DispatchQueue.main.asyncAfter(deadline: .now() + first + (r.plaque == nil ? 0 : ArtworkReveal.toArt) + ArtworkReveal.fadeIn + hold) { [weak self] in self?.tap() }
+            DispatchQueue.main.asyncAfter(deadline: .now() + hold) { [weak self] in self?.tap() }
         }
     }
 
     func tap() {
-        guard active, let r = reveal else { return }
+        guard active, let r = reveal, r.tap() else { return }
         #if DEBUG
         StallWatch.shared.mark("intro tap")
         #endif
-        switch r.tap() {
-        case .art:
-            // the rest comes into focus, still grey
-            withAnimation(.easeInOut(duration: ArtworkReveal.toArt * 1.4)) { blur = 0 }
-        case .sand:
-            // colour comes back as the artwork softens into sand
-            withAnimation(.easeInOut(duration: ArtworkReveal.blend)) { grey = 0; blur = 0 }
-            DispatchQueue.main.asyncAfter(deadline: .now() + ArtworkReveal.blend) { [weak self] in self?.active = false }
-        case .none: break
-        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + ArtworkReveal.outro) { [weak self] in self?.active = false }
     }
 }
 
-extension View {
-    /// The rest of the screen while the intro shows: blurred on the plaque, greyed (and dimmed toward the page)
-    /// on the plaque and the artwork.
-    func introDimmed(_ intro: Intro?, page: Color) -> some View {
-        let blur = intro?.blur ?? 0, grey = intro?.grey ?? 0
-        return self.blur(radius: 7 * blur)
-            .saturation(1 - 0.85 * grey)
-            .overlay(page.opacity(0.45 * grey).allowsHitTesting(false))
-    }
+/// A small seeded random source (the crumble's order is the same each time a level opens).
+struct SplitMix {
+    var s: UInt64
+    init(seed: UInt64) { s = seed }
+    mutating func next() -> UInt64 { s &+= 0x9E3779B97F4A7C15; var z = s; z = (z ^ (z >> 30)) &* 0xBF58476D1CE4E5B9; z = (z ^ (z >> 27)) &* 0x94D049BB133111EB; return z ^ (z >> 31) }
+    mutating func unit() -> Double { Double(next() >> 11) / Double(1 << 53) }
 }
 
 /// Takes every tap on the screen while the intro is up (nothing else can be touched); each tap moves it on.

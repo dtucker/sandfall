@@ -418,10 +418,11 @@ struct BonusBoardView: View {
                     }
                 }
                 .allowsHitTesting(false)
-                .introDimmed(intro, page: motion.theme.page.color)
                 if let r = intro?.reveal, intro?.active == true {
                     TimelineView(.animation(paused: still)) { tl in
-                        Canvas { g, _ in r.draw(&g, rect: CGRect(x: 0, y: 0, width: L.P, height: L.P), theme: motion.theme, now: tl.date) }
+                        // no jars here: the plaque hangs over the painting's lower part
+                        Canvas { g, _ in r.draw(&g, pic: CGRect(x: 0, y: 0, width: L.P, height: L.P),
+                                                below: CGRect(x: 0, y: L.P * 0.5, width: L.P, height: L.P * 0.5), theme: motion.theme, now: tl.date) }
                     }
                     .allowsHitTesting(false)
                 }
