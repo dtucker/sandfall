@@ -1346,3 +1346,15 @@ Dan: the cross-stitch levels show a huge border from the scan.
   undo, drags; bonus and board unchanged). Engine CI green (50607406873).
 - Also fetched museum medium for the plaque idea: art/museum/build/medium.json (1,488 of 1,650).
 Open: plaque intro waits on Dan's OK of the mockup.
+
+## 2026-12-21  N20  Museum plaque intro, tap-driven  (Done)
+Dan approved the plaque mockup (every painting gets one), then asked that the player move it on with taps.
+- Facts: art/museum/label.py fetches medium and artist nationality/dates from the museums (cached build/label.json),
+  `--put` writes them into Reveal/credits.json: 1,488 mediums, 845 artist lines; anonymous works show no artist line.
+- App: ArtworkReveal draws the plaque (EB Garamond + Archivo, one museum look everywhere) and the artwork with a cream
+  label. `Intro` (level screens own it): plaque with everything else greyed + blurred and waits for a tap; tap ->
+  artwork fades in, rest sharp but grey, nothing else takes taps; tap -> sand as colour returns. "Tap to continue"
+  after 20 s on either step. First-time tips wait until the intro is done. UI tests use `-revealAuto` (old timing).
+- Checks: ArtworkRevealTests (tap model), ScreensTests taps through plaque/art/sand, LevelScreenTests: pass on
+  iPhone 16 (run 50783387669, macos-15); plaque also checked on SE (run 50757402241). Screens reviewed.
+Open: full app run on all four devices still to do (macos-26 capacity cancelled one run).
