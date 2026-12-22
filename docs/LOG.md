@@ -1385,3 +1385,13 @@ label, put the painting above and the plaque where the jars go, animate the plaq
   each jar hops up with a spring, one after another (about 2 s). "Tap to continue" after 20 s.
 - Tests pass (ArtworkRevealTests, ScreensTests) on iPhone 16, SE and iPad (runs 50900843862, 50904719568); shots
   reviewed. Bonus (tilt) levels: the plaque hangs over the painting's lower half (no jars there).
+
+## 2026-12-22  N21  Pick-a-world, with whimsy  (Done)
+Dan: the picker "sucks", no "?" marks (show an image), make it fun; it felt like a placeholder.
+- ChooseScreen "Where to next?": the offered worlds are gallery postcards (one of the world's paintings on a white mat,
+  a dashed postage stamp with its years, name in its own display type, movement, size, a round arrow in its colour).
+  Dealt in from above one after another with a spring and a tick, each leaning its own way and swaying gently; a
+  pick lifts with a bounce while the others fly off, then the world opens.
+- Your worlds: each card shows a painting from the world with its number on a tag; the next-world card is a little
+  fan of blurred peeks at worlds still to find, with sparkles (no "?" anywhere).
+- ScreensTests pass on iPhone 16 and SE (run 51159061761, macos-26); shots reviewed.
