@@ -258,9 +258,10 @@ struct WorldCard: View {
 }
 
 struct NextWorldCard: View {
-    let theme: WorldTheme, ready: Bool, title: String, sub: String
+    let theme: WorldTheme, ready: Bool
     /// Worlds still to find, peeked at blurred (up to three).
     var peeks: [Int] = []
+    let title: String, sub: String
     var body: some View {
         HStack(spacing: 14) {
             // a little fan of face-down postcards: blurred peeks at worlds still to find (N21: no "?")
