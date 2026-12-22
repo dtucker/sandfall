@@ -62,7 +62,7 @@ final class ScreensTests: XCTestCase {
         let offer = any.matching(NSPredicate(format: "identifier BEGINSWITH 'offer-'"))
         XCTAssertTrue(offer.firstMatch.waitForExistence(timeout: 10), "the picker")
         XCTAssertGreaterThanOrEqual(offer.count, 2)
-        Thread.sleep(forTimeInterval: 0.8)
+        Thread.sleep(forTimeInterval: 1.6)   // the postcards are dealt in (N21)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "choose", in: self)
         let id = offer.firstMatch.identifier
         let w = Int(id.dropFirst("offer-".count)) ?? -1
