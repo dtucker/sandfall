@@ -1395,3 +1395,33 @@ Dan: the picker "sucks", no "?" marks (show an image), make it fun; it felt like
 - Your worlds: each card shows a painting from the world with its number on a tag; the next-world card is a little
   fan of blurred peeks at worlds still to find, with sparkles (no "?" anywhere).
 - ScreensTests pass on iPhone 16 and SE (run 51159061761, macos-26); shots reviewed.
+
+## 2026-12-22  N20e  Tilt levels: same intro, and no play before it  (Done; screenshots pending a macOS runner)
+Done:
+- Tilt levels drew the plaque over the painting's lower half. Now, as on the other levels, the painting sits over the
+  sand and the plaque hangs where the rail and waiting pots go; the Send back / Restart bar fades in after the tap.
+- The sand was live under the intro (tilting moved it). The bonus screen now pauses the sand while the intro is up
+  (`motion.paused` also follows `intro.active`).
+- LevelScreenTests takes `bonus-plaque` (1 s) as well as `bonus-level`.
+Open / next:
+- GitHub's macOS runners didn't pick up the app CI runs on 2026-12-22 ("not acquired ... capacity"); look at the
+  `bonus-plaque` shots once one runs.
+
+## 2026-12-22  N22  Six poster worlds, posters first  (In progress, branch n22-posters)
+Done:
+- Dan: "I love these posters ... make all the poster levels you're describing ... lean posters early".
+- Pools from the Library of Congress: the whole WPA poster collection (944), the Performing Arts poster collection
+  (2,100) and a circus search (Barnum & Bailey, Ringling, Forepaugh & Sells ...), dropped anything already in the game,
+  war, political, minstrel and sideshow posters. Picked by eye from candidate sheets (`art/museum/newposters.json`,
+  `newposters.py`; squares re-cut inside the poster, then the margin/trim pass on 73 of them).
+- Worlds 37-42 (added at the end so saves keep their numbers): See America (WPA travel, 26), Visit the Zoo (WPA
+  nature, 23), Music in the Park (WPA music & dance, 32), Safety First (WPA health & play, 50) in the WPA look;
+  Under the Big Top (circus, 57) and The Wonder Show (magic, 49) in the Belle Époque look. 1,887 levels.
+- A look can now be reused by any number of worlds (`'wpa*'` → wpa2, wpa3 ...).
+- Posters early: the first three picks after world 1 are offered from the poster worlds still locked (their easier
+  half), web `offerPool` and Swift `GameProgress.offerPool`; `engine.json` has `posters`.
+- Existing 36 worlds are byte-identical (assemble re-ramped some; restored from HEAD).
+- Plaque medium from LoC records where it has one (Color lithograph, Chromolithograph, Color screen print ...).
+Open / next:
+- Quality bots on 1650-1887, rerolls, then golden/undo/bonus/drag/board/save fixtures and autoplay; engine + app CI
+  with screenshots; merge to main.
