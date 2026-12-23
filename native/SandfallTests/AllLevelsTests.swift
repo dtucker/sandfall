@@ -39,7 +39,7 @@ final class AllLevelsTests: XCTestCase {
                 } }
             }
         }
-        XCTAssertEqual(drawn, 548 + 593 + 387, "main levels drawn")
+        XCTAssertEqual(drawn, 618 + 675 + 437, "main levels drawn")   // N22
     }
 
     func testEveryBonusLevelBuildsAndDraws() {
