@@ -51,10 +51,10 @@ fragment float4 sandFragment(VOut in [[stage_in]],
         float e = 1.5 / 255.0;
         bool hit = g.a > 0.5 && (all(abs(g.rgb - u.focus0.rgb) < e) || all(abs(g.rgb - u.focus1.rgb) < e) ||
                                  all(abs(g.rgb - u.focus2.rgb) < e) || all(abs(g.rgb - u.focus3.rgb) < e));
-        if (hit) c.rgb = mix(c.rgb, min(c.rgb * 1.12 + 0.07, float3(1)), u.focusAmt * u.glow);
+        if (hit) c.rgb = mix(c.rgb, min(c.rgb * 1.07 + 0.05, float3(1)), u.focusAmt * u.glow);
         else {
             float l = dot(c.rgb, float3(0.3, 0.59, 0.11));
-            c.rgb = mix(c.rgb, mix(float3(l), u.well.rgb, 0.55), 0.74 * u.focusAmt);
+            c.rgb = mix(c.rgb, mix(float3(l) * 0.8, u.well.rgb, 0.3), 0.84 * u.focusAmt);
         }
     }
     if (u.reveal > 0) {
