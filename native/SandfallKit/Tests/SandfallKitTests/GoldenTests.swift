@@ -28,6 +28,6 @@ final class GoldenTests: XCTestCase {
             }
             XCTAssertEqual(g.levels.count, lv.levels.filter { $0.mode != .tilt }.count, "world \(w + 1)")
         }
-        XCTAssertEqual(count, 548 + 593 + 387)
+        XCTAssertEqual(count, 618 + 675 + 437)   // N22: 1,867 levels
     }
 }
