@@ -39,7 +39,7 @@ final class UndoTests: XCTestCase {
                 }
             }
         }
-        XCTAssertEqual(fx.levels.count, 118)
+        XCTAssertEqual(fx.levels.count, 134)   // N23: 1,867 levels
         XCTAssertTrue(misses.isEmpty, "\(misses.count) differ; first: \(misses.prefix(5).joined(separator: "\n"))")
     }
 
