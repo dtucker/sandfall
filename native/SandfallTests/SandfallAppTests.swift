@@ -129,6 +129,25 @@ final class TouchTests: XCTestCase {
         XCTAssertFalse(b.sandHeld, "the sand flows after the first move")
     }
 
+    /// N23: hold a jar and its colour lights up in the sand; the jar stays in its line when the finger lifts.
+    func testHoldAJarToFindItsColour() {
+        let m = BoardMotion(scene: BoardScene(level: 0))
+        let L = m.scene.layout(width: 393, height: 697); m.use(L)
+        let front = m.board.queues[0][0]
+        m.touching = true
+        m.touchDown(CGPoint(x: L.qX(0), y: L.qTop + L.jh / 2))
+        for _ in 0..<12 { m.frame(dt: 1.0 / 60) }
+        XCTAssertNil(m.focus, "not yet: a tap is still a tap")
+        for _ in 0..<30 { m.frame(dt: 1.0 / 60) }
+        XCTAssertEqual(m.focus?.shades, m.scene.shades[front.c], "its colour is lit")
+        XCTAssertGreaterThan(m.focus?.amount ?? 0, 0.5)
+        m.touching = false; m.touchUp()
+        XCTAssertTrue(m.board.queues[0].first === front, "a hold doesn't send the jar")
+        XCTAssertEqual(m.board.pending.count + m.board.belt.count, 0)
+        for _ in 0..<60 { m.frame(dt: 1.0 / 60) }
+        XCTAssertNil(m.focus, "faded back")
+    }
+
     func testTiltTouch() {
         let tilt = BonusMotion(level: 12, autoplay: false); tilt.side = 361
         tilt.touchDown(CGPoint(x: 20, y: 100))   // well left of centre: lean left

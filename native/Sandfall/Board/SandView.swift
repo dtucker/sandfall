@@ -20,6 +20,8 @@ protocol SandSource: AnyObject {
     /// Seconds since the finished picture started coming back, if it has.
     var reveal: Double? { get }
     var stats: FrameStats { get }
+    /// Hold to find (N23): the held jar's grain shades and how far the rest has dimmed (0...1); nil when none.
+    var focus: (shades: [RGBA], amount: Double)? { get }
     func frame(dt: Double)
 }
 
@@ -100,6 +102,9 @@ final class SandRenderer: NSObject, @preconcurrency MTKViewDelegate {
     struct Uniforms {
         var well: SIMD4<Float>; var wellLine: SIMD4<Float>
         var side: Float; var scale: Float; var reveal: Float; var revealDY: Float; var sheenX: Float
+        var focus0 = SIMD4<Float>(repeating: -1), focus1 = SIMD4<Float>(repeating: -1)
+        var focus2 = SIMD4<Float>(repeating: -1), focus3 = SIMD4<Float>(repeating: -1)
+        var focusAmt: Float = 0, glow: Float = 0
     }
 
     /// The colour-patterns setting the uploaded sand was painted with.
@@ -162,6 +167,12 @@ final class SandRenderer: NSObject, @preconcurrency MTKViewDelegate {
         }
         var u = Uniforms(well: f(motion.well), wellLine: f(motion.wellLine), side: Float(side),
                          scale: Float(view.contentScaleFactor), reveal: rv, revealDY: dy, sheenX: sheen)
+        if let fo = motion.focus, fo.amount > 0, fo.shades.count >= 4 {
+            // the shades as stored in the texture (8-bit), so the shader's match is exact
+            let q = { (c: RGBA) in SIMD4<Float>(Float((c.r * 255).rounded()) / 255, Float((c.g * 255).rounded()) / 255, Float((c.b * 255).rounded()) / 255, 1) }
+            u.focus0 = q(fo.shades[0]); u.focus1 = q(fo.shades[1]); u.focus2 = q(fo.shades[2]); u.focus3 = q(fo.shades[3])
+            u.focusAmt = Float(fo.amount); u.glow = Float(0.55 + 0.45 * sin(now * 4.2))
+        }
         enc.setRenderPipelineState(pipeline)
         enc.setFragmentTexture(texture, index: 0)
         enc.setFragmentTexture(startTexture, index: 1)

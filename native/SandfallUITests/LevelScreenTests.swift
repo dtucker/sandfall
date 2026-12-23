@@ -43,4 +43,25 @@ final class LevelScreenTests: XCTestCase {
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "bonus-level", in: self)
         app.terminate()
     }
+
+    /// N23: hold to find, on a belt (level 9, two close shades), a slide tray and a tilt level.
+    @MainActor
+    func testHoldToFind() {
+        let app = XCUIApplication()
+        for (n, name) in [(8, "hold-belt"), (1, "hold-slide"), (12, "hold-tilt")] {
+            app.launchArguments = ["-board", "\(n)", "-fresh", "-noreveal", "-notips", "-holdShot"]
+            app.launch()
+            XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 30))
+            Thread.sleep(forTimeInterval: 1.5)
+            ScreenshotTests.save(XCUIScreen.main.screenshot(), name: name, in: self)
+            app.terminate()
+        }
+        // the tip that teaches it, on level 9
+        app.launchArguments = ["-board", "8", "-fresh", "-noreveal", "-holdTip"]
+        app.launch()
+        XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 30))
+        Thread.sleep(forTimeInterval: 1.5)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "hold-tip", in: self)
+        app.terminate()
+    }
 }
