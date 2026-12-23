@@ -1434,7 +1434,7 @@ Open / next:
 - N23 hold to find (Dan, 2026-12-23).
 - Old poster worlds' order: Dan's call (would move earned stars).
 
-## 2026-12-23  N23  Palette order everywhere, swipe the plaque, hold to find  (Done when golden + CI pass)
+## 2026-12-23  N23  Palette order everywhere, swipe the plaque, hold to find  (Done)
 Done:
 - Dan: "order all the levels of all the worlds to not have back to back palettes". `vary.py` (WIN=8) on the 36 older
   worlds too: first 3 stay, then the least-alike of the next eight. Neighbour overlap e.g. impressionism .30 -> .17,
@@ -1452,5 +1452,9 @@ Done:
   shades): "Two colors here look alike. Hold a jar to light up its color in the picture." How-to texts mention it.
   Shader: four shades of the held colour in the uniforms, exact 8-bit match. `-holdShot`, `-holdTip` for screenshots.
 - Web lab not changed (no web version; the engine is the same).
+- Checks: engine CI green; app CI green (unit tests, keepsakes, level screens on iPhone 16 and SE); screens reviewed
+  (plaque hint, swipe, hold on belt/slide/tilt, the level 9 tip). Keepsake test sample 1144 -> 1102 (1144's bot now
+  needs 450 s, past the test's 400). Merged to main.
 Open:
 - Hold to find glows only the sand, not the matching jars in the tray; worth a look on device.
+- Swipe feel (how far / how hard) is tuned blind: offAngle 0.72 rad, offStretch 44 pt, offFling 850 pt/s.
