@@ -103,6 +103,7 @@ final class BoardMotion: SandSource, TouchTarget {
         stats.add(raw)
         if paused { return }
         let dt = min(0.1, raw)
+        stepFocus(dt)
         if hitstop > 0 { hitstop -= dt } else { acc += dt }
         while acc >= e.STEP {
             autoplay?.act(on: board)
@@ -318,6 +319,41 @@ final class BoardMotion: SandSource, TouchTarget {
         else { let s = L.trayJarSpot(r: at.r, c: at.c, type: j.type, engine: e); l.px = s.x; l.py = s.y }
     }
 
+    // MARK: hold to find (N23, Dan 2026-12-23)
+
+    /// Press and hold a jar (belt) or a pot/piece (slide, blocks) this long, still, and the rest of the picture dims
+    /// while that colour glows where it is in the sand; let go and it fades back. A tap still does what it did.
+    static let HOLD = 0.38
+    private var holdT = 0.0, holdLine: Int?, focusC: Int?, focusOn = false, focusAmt = 0.0
+    /// What's lit, for the sand view.
+    var focus: (shades: [RGBA], amount: Double)? {
+        guard let c = focusC, focusAmt > 0, scene.shades.indices.contains(c) else { return nil }
+        return (scene.shades[c], focusAmt)
+    }
+    /// The colour index a finger is holding, if any.
+    private var heldColour: Int? {
+        if let q = holdLine, board.queues.indices.contains(q), let j = board.queues[q].first { return j.c }
+        if let d = drag, !d.moved { return d.piece.jar?.c }
+        return nil
+    }
+    /// Screenshots: `-holdShot` lights the first jar's (or pot's) colour as if held.
+    static let holdShot = SandfallApp.args.contains("-holdShot")
+    private func stepFocus(_ dt: Double) {
+        if Self.holdShot && focusC == nil {
+            focusC = board.queues.first?.first?.c ?? board.pieces.compactMap(\.jar).first?.c; focusOn = focusC != nil
+        }
+        if touching && !focusOn {
+            holdT += dt
+            if holdT >= Self.HOLD, let c = heldColour {
+                focusC = c; focusOn = true; Haptics.shared.play(.tick)
+                if !SaveStore.shared.progress.hasSeen("held") { SaveStore.shared.update { $0.markSeen("held") } }
+            }
+        }
+        let target = focusOn ? 1.0 : 0.0
+        focusAmt += (target - focusAmt) * min(1, dt * (focusOn ? 9 : 6))
+        if !focusOn && focusAmt < 0.01 { focusAmt = 0; focusC = nil }
+    }
+
     // MARK: touch (the web's pointer handlers)
 
     var touching = false
@@ -326,11 +362,10 @@ final class BoardMotion: SandSource, TouchTarget {
     func touchDown(_ p: CGPoint) {
         guard let L, !board.finishing else { return }
         hover = nil
+        holdT = 0; focusOn = false; holdLine = nil
         if board.level.mode == .belt {
-            if let q = lineAt(p, L) {
-                if board.place(q) { Sound.shared.clink(); Haptics.shared.play(.light); noteAction() }
-                else { railFlash = 0.45; Sound.shared.blocked(); Haptics.shared.play(.warn) }
-            }
+            // the jar goes onto the belt when the finger lifts (a hold shows its colour instead, N23)
+            holdLine = lineAt(p, L)
             return
         }
         if p.y < L.picY + L.P + 4 { return }
@@ -354,6 +389,15 @@ final class BoardMotion: SandSource, TouchTarget {
     }
 
     func touchUp() {
+        let held = focusOn
+        focusOn = false
+        if let q = holdLine {
+            holdLine = nil
+            guard !held, !board.finishing else { return }
+            if board.place(q) { Sound.shared.clink(); Haptics.shared.play(.light); noteAction() }
+            else { railFlash = 0.45; Sound.shared.blocked(); Haptics.shared.play(.warn) }
+            return
+        }
         guard let d = drag else { return }
         if d.moved && board.pieces.contains(where: { $0 === d.piece }) { landing = d.piece }
         d.end()

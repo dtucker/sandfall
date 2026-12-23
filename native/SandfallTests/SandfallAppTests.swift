@@ -129,6 +129,25 @@ final class TouchTests: XCTestCase {
         XCTAssertFalse(b.sandHeld, "the sand flows after the first move")
     }
 
+    /// N23: hold a jar and its colour lights up in the sand; the jar stays in its line when the finger lifts.
+    func testHoldAJarToFindItsColour() {
+        let m = BoardMotion(scene: BoardScene(level: 0))
+        let L = m.scene.layout(width: 393, height: 697); m.use(L)
+        let front = m.board.queues[0][0]
+        m.touching = true
+        m.touchDown(CGPoint(x: L.qX(0), y: L.qTop + L.jh / 2))
+        for _ in 0..<12 { m.frame(dt: 1.0 / 60) }
+        XCTAssertNil(m.focus, "not yet: a tap is still a tap")
+        for _ in 0..<30 { m.frame(dt: 1.0 / 60) }
+        XCTAssertEqual(m.focus?.shades, m.scene.shades[front.c], "its colour is lit")
+        XCTAssertGreaterThan(m.focus?.amount ?? 0, 0.5)
+        m.touching = false; m.touchUp()
+        XCTAssertTrue(m.board.queues[0].first === front, "a hold doesn't send the jar")
+        XCTAssertEqual(m.board.pending.count + m.board.belt.count, 0)
+        for _ in 0..<60 { m.frame(dt: 1.0 / 60) }
+        XCTAssertNil(m.focus, "faded back")
+    }
+
     func testTiltTouch() {
         let tilt = BonusMotion(level: 12, autoplay: false); tilt.side = 361
         tilt.touchDown(CGPoint(x: 20, y: 100))   // well left of centre: lean left
@@ -199,10 +218,10 @@ final class ArtworkRevealTests: XCTestCase {
         XCTAssertEqual(a.crumbleAmount(at: t0.addingTimeInterval(60)), 0, "the painting waits for a tap, however long")
         XCTAssertEqual(a.jarIn(at: t0.addingTimeInterval(60), order: 0), 0, "jars hidden until the tap")
         XCTAssertEqual(a.nudgeAmount(at: t0.addingTimeInterval(5)), 0, "no nudge at 5 s")
-        XCTAssertEqual(a.nudgeAmount(at: t0.addingTimeInterval(30)), 1, "'Tap to continue' after 20 s")
+        XCTAssertEqual(a.nudgeAmount(at: t0.addingTimeInterval(30)), 1, "'Swipe the sign away' after 20 s")
         let t1 = t0.addingTimeInterval(30)
-        XCTAssertTrue(a.tap(at: t1))
-        XCTAssertFalse(a.tap(at: t1.addingTimeInterval(0.2)), "one tap moves it on")
+        XCTAssertTrue(a.letGo(at: t1))
+        XCTAssertFalse(a.letGo(at: t1.addingTimeInterval(0.2)), "it comes off once")
         XCTAssertEqual(a.nudgeAmount(at: t1.addingTimeInterval(1)), 0)
         XCTAssertGreaterThan(a.crumbleAmount(at: t1.addingTimeInterval(0.7)), 0, "the painting crumbles")
         XCTAssertEqual(a.crumbleAmount(at: t1.addingTimeInterval(ArtworkReveal.outro)), 1, "all sand by the end")

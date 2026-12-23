@@ -55,35 +55,36 @@
   "from": "34-3"
  },
  {
-  "src": "met",
-  "id": "468106",
+  "src": "aic",
+  "id": "96746",
   "crop": [
-   120,
-   120,
-   361
+   0,
+   588,
+   590
   ],
-  "title": "Tapestry with the Annunciation",
-  "artist": "South Netherlandish",
-  "date": "ca. 1410–20",
-  "credit": "South Netherlandish. Tapestry with the Annunciation, ca. 1410–20. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/468106",
+  "title": "Moses",
+  "artist": "",
+  "date": "1460-1470",
+  "credit": "Unknown. Moses, 1460-1470. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/96746",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/md/web-large/DP-41344-001.jpg",
+  "url": "https://www.artic.edu/iiif/2/9186bb94-4af5-f575-85cf-a279aea8a9e5/full/843,/0/default.jpg",
+  "added": "2026-12-18",
   "from": "34-4"
  },
  {
   "src": "cma",
-  "id": "136290",
-  "title": "Youth (from Chateau de Chaumont set)",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512–15",
-  "credit": "France, Lyon(?), early 16th century. Youth (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176.2",
+  "id": "118039",
+  "title": "Virgin and Child with Four Saints",
+  "artist": "Germany or Switzerland, Upper Rhine",
+  "date": "c. 1500",
+  "credit": "Germany or Switzerland, Upper Rhine. Virgin and Child with Four Saints, c. 1500. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1939.162",
   "crop": [
-   287,
-   574,
-   861
+   664,
+   664,
+   500
   ],
   "hires": true,
   "converter": "sandify_hi",
@@ -93,16 +94,16 @@
  },
  {
   "src": "cma",
-  "id": "127459",
-  "title": "Altar Frontal with the Lamentation",
-  "artist": "Cosimo Tura, Rubinetto de Francia",
-  "date": "c. 1474",
-  "credit": "Cosimo Tura, Rubinetto de Francia. Altar Frontal with the Lamentation, c. 1474. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1950.145",
+  "id": "119787",
+  "title": "Fragment of Two-Sectioned Tapestry Border",
+  "artist": "England ?, 16th century",
+  "date": "1500s",
+  "credit": "England ?, 16th century. Fragment of Two-Sectioned Tapestry Border, 1500s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1940.611",
   "crop": [
-   1040,
-   624,
-   626
+   1540,
+   220,
+   660
   ],
   "hires": true,
   "converter": "sandify_hi",
@@ -130,25 +131,6 @@
   "from": "34-7"
  },
  {
-  "src": "aic",
-  "id": "96746",
-  "crop": [
-   0,
-   588,
-   590
-  ],
-  "title": "Moses",
-  "artist": "",
-  "date": "1460-1470",
-  "credit": "Unknown. Moses, 1460-1470. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/96746",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/9186bb94-4af5-f575-85cf-a279aea8a9e5/full/843,/0/default.jpg",
-  "added": "2026-12-18",
-  "from": "34-8"
- },
- {
   "src": "cma",
   "id": "130167",
   "crop": [
@@ -164,102 +146,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://openaccess-cdn.clevelandart.org/1952.544.2/1952.544.2_web.jpg",
+  "from": "34-8"
+ },
+ {
+  "src": "cma",
+  "id": "127459",
+  "title": "Altar Frontal with the Lamentation",
+  "artist": "Cosimo Tura, Rubinetto de Francia",
+  "date": "c. 1474",
+  "credit": "Cosimo Tura, Rubinetto de Francia. Altar Frontal with the Lamentation, c. 1474. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1950.145",
+  "crop": [
+   1040,
+   624,
+   626
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
   "from": "34-9"
- },
- {
-  "src": "cma",
-  "id": "136291",
-  "title": "Time (from Chateau de Chaumont set)",
-  "artist": "France, Lyon(?), early 16th century",
-  "date": "1512–15",
-  "credit": "France, Lyon(?), early 16th century. Time (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1960.176.3",
-  "crop": [
-   0,
-   675,
-   676
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "34-10"
- },
- {
-  "src": "cma",
-  "id": "118039",
-  "title": "Virgin and Child with Four Saints",
-  "artist": "Germany or Switzerland, Upper Rhine",
-  "date": "c. 1500",
-  "credit": "Germany or Switzerland, Upper Rhine. Virgin and Child with Four Saints, c. 1500. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1939.162",
-  "crop": [
-   664,
-   664,
-   500
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "34-11"
- },
- {
-  "src": "aic",
-  "id": "88699",
-  "title": "Bear Hunt and Falconry from a Hunts series",
-  "artist": "",
-  "date": "c. 1525",
-  "credit": "Unknown. Bear Hunt and Falconry from a Hunts series, c. 1525. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/88699",
-  "crop": [
-   884,
-   442,
-   664
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "34-12"
- },
- {
-  "src": "cma",
-  "id": "119787",
-  "title": "Fragment of Two-Sectioned Tapestry Border",
-  "artist": "England ?, 16th century",
-  "date": "1500s",
-  "credit": "England ?, 16th century. Fragment of Two-Sectioned Tapestry Border, 1500s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1940.611",
-  "crop": [
-   1540,
-   220,
-   660
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "34-13"
- },
- {
-  "src": "aic",
-  "id": "6789",
-  "title": "The Lovers",
-  "artist": "",
-  "date": "1490/1500",
-  "credit": "Unknown. The Lovers, 1490/1500. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/6789",
-  "crop": [
-   442,
-   442,
-   665
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "34-14"
  },
  {
   "src": "cma",
@@ -278,45 +184,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "34-15"
- },
- {
-  "src": "aic",
-  "id": "94608",
-  "title": "Table Carpet (Depicting Scenes from the Life of Christ)",
-  "artist": "",
-  "date": "1600/50",
-  "credit": "Unknown. Table Carpet (Depicting Scenes from the Life of Christ), 1600/50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/94608",
-  "crop": [
-   2002,
-   546,
-   546
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "34-16"
- },
- {
-  "src": "aic",
-  "id": "54748",
-  "crop": [
-   133,
-   133,
-   401
-  ],
-  "title": "The Resurrection from The Allegory of the Redemption of Man",
-  "artist": "",
-  "date": "c. 1500-1510",
-  "credit": "Unknown. The Resurrection from The Allegory of the Redemption of Man, c. 1500-1510. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/54748",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/fd23fe5d-4e8d-8b88-63fc-3b2ae77aa98c/full/843,/0/default.jpg",
-  "added": "2026-12-18",
-  "from": "34-17"
+  "from": "34-10"
  },
  {
   "src": "cma",
@@ -335,7 +203,7 @@
   "colours": 6,
   "url": "https://openaccess-cdn.clevelandart.org/1916.1334/1916.1334_web.jpg",
   "added": "2026-12-18",
-  "from": "34-18"
+  "from": "34-11"
  },
  {
   "src": "cma",
@@ -353,7 +221,64 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://openaccess-cdn.clevelandart.org/1952.544.4/1952.544.4_web.jpg",
-  "from": "34-19"
+  "from": "34-12"
+ },
+ {
+  "src": "aic",
+  "id": "6789",
+  "title": "The Lovers",
+  "artist": "",
+  "date": "1490/1500",
+  "credit": "Unknown. The Lovers, 1490/1500. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/6789",
+  "crop": [
+   442,
+   442,
+   665
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "34-13"
+ },
+ {
+  "src": "aic",
+  "id": "54748",
+  "crop": [
+   133,
+   133,
+   401
+  ],
+  "title": "The Resurrection from The Allegory of the Redemption of Man",
+  "artist": "",
+  "date": "c. 1500-1510",
+  "credit": "Unknown. The Resurrection from The Allegory of the Redemption of Man, c. 1500-1510. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/54748",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/fd23fe5d-4e8d-8b88-63fc-3b2ae77aa98c/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "34-14"
+ },
+ {
+  "src": "aic",
+  "id": "88699",
+  "title": "Bear Hunt and Falconry from a Hunts series",
+  "artist": "",
+  "date": "c. 1525",
+  "credit": "Unknown. Bear Hunt and Falconry from a Hunts series, c. 1525. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/88699",
+  "crop": [
+   884,
+   442,
+   664
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "34-15"
  },
  {
   "src": "met",
@@ -372,44 +297,26 @@
   "converter": "sandify_hi",
   "colours": 4,
   "detail": true,
-  "from": "34-20"
- },
- {
-  "src": "cma",
-  "id": "152498",
-  "crop": [
-   154,
-   154,
-   462
-  ],
-  "title": "Rank Badge (buzi)",
-  "artist": "China, Ming dynasty (1368–1644)",
-  "date": "c. 1500–1550",
-  "credit": "China, Ming dynasty (1368–1644). Rank Badge (buzi), c. 1500–1550. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1985.32",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1985.32/1985.32_web.jpg",
-  "added": "2026-12-18",
-  "from": "34-21"
+  "from": "34-16"
  },
  {
   "src": "aic",
-  "id": "6792",
-  "crop": [
-   310,
-   155,
-   467
-  ],
-  "title": "A Falconer with Two Ladies and a Foot Soldier",
+  "id": "94608",
+  "title": "Table Carpet (Depicting Scenes from the Life of Christ)",
   "artist": "",
-  "date": "c. 1500",
-  "credit": "Unknown. A Falconer with Two Ladies and a Foot Soldier, c. 1500. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/6792",
+  "date": "1600/50",
+  "credit": "Unknown. Table Carpet (Depicting Scenes from the Life of Christ), 1600/50. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/94608",
+  "crop": [
+   2002,
+   546,
+   546
+  ],
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/cd0f60d9-2f55-d570-ba9b-fc74f31b0ef3/full/843,/0/default.jpg",
-  "from": "34-22"
+  "detail": true,
+  "from": "34-17"
  },
  {
   "src": "cma",
@@ -428,6 +335,99 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
+  "from": "34-18"
+ },
+ {
+  "src": "cma",
+  "id": "152498",
+  "crop": [
+   154,
+   154,
+   462
+  ],
+  "title": "Rank Badge (buzi)",
+  "artist": "China, Ming dynasty (1368–1644)",
+  "date": "c. 1500–1550",
+  "credit": "China, Ming dynasty (1368–1644). Rank Badge (buzi), c. 1500–1550. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1985.32",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1985.32/1985.32_web.jpg",
+  "added": "2026-12-18",
+  "from": "34-19"
+ },
+ {
+  "src": "met",
+  "id": "468106",
+  "crop": [
+   120,
+   120,
+   361
+  ],
+  "title": "Tapestry with the Annunciation",
+  "artist": "South Netherlandish",
+  "date": "ca. 1410–20",
+  "credit": "South Netherlandish. Tapestry with the Annunciation, ca. 1410–20. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/468106",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/DP-41344-001.jpg",
+  "from": "34-20"
+ },
+ {
+  "src": "cma",
+  "id": "136290",
+  "title": "Youth (from Chateau de Chaumont set)",
+  "artist": "France, Lyon(?), early 16th century",
+  "date": "1512–15",
+  "credit": "France, Lyon(?), early 16th century. Youth (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1960.176.2",
+  "crop": [
+   287,
+   574,
+   861
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "34-21"
+ },
+ {
+  "src": "cma",
+  "id": "136291",
+  "title": "Time (from Chateau de Chaumont set)",
+  "artist": "France, Lyon(?), early 16th century",
+  "date": "1512–15",
+  "credit": "France, Lyon(?), early 16th century. Time (from Chateau de Chaumont set), 1512–15. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1960.176.3",
+  "crop": [
+   0,
+   675,
+   676
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "34-22"
+ },
+ {
+  "src": "aic",
+  "id": "6792",
+  "crop": [
+   310,
+   155,
+   467
+  ],
+  "title": "A Falconer with Two Ladies and a Foot Soldier",
+  "artist": "",
+  "date": "c. 1500",
+  "credit": "Unknown. A Falconer with Two Ladies and a Foot Soldier, c. 1500. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/6792",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/cd0f60d9-2f55-d570-ba9b-fc74f31b0ef3/full/843,/0/default.jpg",
   "from": "34-23"
  }
 ]

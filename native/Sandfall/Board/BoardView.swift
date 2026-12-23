@@ -40,6 +40,8 @@ struct BoardView: View {
                                    theme: motion.scene.theme, now: tl.date)
                         }
                     }
+                    // where the canvas is on screen: the full-screen catcher's swipe is mapped onto the plaque (N23)
+                    .onGeometryChange(for: CGPoint.self) { $0.frame(in: .global).origin } action: { r.origin = $0 }
                     .allowsHitTesting(false)
                 }
             }

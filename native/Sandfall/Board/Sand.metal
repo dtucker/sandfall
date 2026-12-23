@@ -13,6 +13,10 @@ struct WellUniforms {
     float reveal;    // the finished picture fading back in: 0...1 (0 = not yet)
     float revealDY;  // ...dropping into place from this far down, in points
     float sheenX;    // centre of the sheen sweeping across it, in points (far outside = none)
+    // hold to find (N23): the held jar's four grain shades; the rest of the picture dims by focusAmt
+    float4 focus0; float4 focus1; float4 focus2; float4 focus3;
+    float focusAmt;  // 0 = none, 1 = full
+    float glow;      // 0...1, a slow breath on the matching grains
 };
 
 struct VOut { float4 pos [[position]]; float2 uv; };
@@ -42,6 +46,16 @@ fragment float4 sandFragment(VOut in [[stage_in]],
         float aa = 0.5 / max(u.scale, 1.0);
         float on = 1.0 - smoothstep(1.0 - aa, 1.0 + aa, d);
         c = mix(u.well, u.wellLine, on);
+    }
+    if (u.focusAmt > 0) {
+        float e = 1.5 / 255.0;
+        bool hit = g.a > 0.5 && (all(abs(g.rgb - u.focus0.rgb) < e) || all(abs(g.rgb - u.focus1.rgb) < e) ||
+                                 all(abs(g.rgb - u.focus2.rgb) < e) || all(abs(g.rgb - u.focus3.rgb) < e));
+        if (hit) c.rgb = mix(c.rgb, min(c.rgb * 1.07 + 0.05, float3(1)), u.focusAmt * u.glow);
+        else {
+            float l = dot(c.rgb, float3(0.3, 0.59, 0.11));
+            c.rgb = mix(c.rgb, mix(float3(l) * 0.8, u.well.rgb, 0.3), 0.84 * u.focusAmt);
+        }
     }
     if (u.reveal > 0) {
         // the finished picture comes back whole (the sand as it started), with a sheen sweeping across it

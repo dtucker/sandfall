@@ -44,7 +44,7 @@ for wk in args:
     sim = lambda a, b: float(np.minimum(S[a][0], S[b][0]).sum())   # histogram overlap, 0-1
     order = idx[:3]; rest = idx[3:]
     while rest:
-        win = rest[:5]
+        win = rest[:int(os.environ.get("WIN", 5))]
         best = min(win, key=lambda i: (sim(i, order[-1]) + 0.5 * (sim(i, order[-2]) if len(order) > 1 else 0), rest.index(i)))
         order.append(best); rest.remove(best)
     before = np.mean([sim(idx[j], idx[j + 1]) for j in range(len(idx) - 1)])

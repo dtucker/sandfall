@@ -47,7 +47,7 @@ final class BonusTests: XCTestCase {
                 }
             }
         }
-        XCTAssertEqual(tilts, 41)
+        XCTAssertEqual(tilts, 46)   // every third tilt level (N23: 137 tilt levels)
         XCTAssertTrue(misses.isEmpty, "\(misses.count) differ; first: \(misses.prefix(5).joined(separator: "\n"))")
     }
 }

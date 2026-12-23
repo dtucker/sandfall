@@ -78,6 +78,62 @@
   "trimmed": true
  },
  {
+  "src": "met",
+  "id": "444949",
+  "title": "Tile Panel",
+  "artist": "",
+  "date": "first quarter 17th century",
+  "credit": "Unknown. Tile Panel, first quarter 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/444949",
+  "crop": [
+   717,
+   956,
+   719
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-5"
+ },
+ {
+  "src": "aic",
+  "id": "69081",
+  "crop": [
+   196,
+   410,
+   553
+  ],
+  "title": "Tile with Calligraphic and Vegetal Design",
+  "artist": "Islamic",
+  "date": "Safavid dynasty (1501–1722), Early 17th century",
+  "credit": "Islamic. Tile with Calligraphic and Vegetal Design, Safavid dynasty (1501–1722), Early 17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/69081",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "26-6"
+ },
+ {
+  "src": "aic",
+  "id": "1890",
+  "title": "Fragment",
+  "artist": "",
+  "date": "16th century",
+  "credit": "Unknown. Fragment, 16th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/1890",
+  "crop": [
+   1470,
+   735,
+   735
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true,
+  "from": "26-7"
+ },
+ {
   "src": "cma",
   "id": "95128",
   "crop": [
@@ -94,63 +150,6 @@
   "colours": 6,
   "url": "https://openaccess-cdn.clevelandart.org/1915.650/1915.650_web.jpg",
   "added": "2026-12-18",
-  "from": "26-5"
- },
- {
-  "src": "met",
-  "id": "447246",
-  "crop": [
-   117,
-   117,
-   352
-  ],
-  "title": "Tile",
-  "artist": "",
-  "date": "second half 17th century",
-  "credit": "Unknown. Tile, second half 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447246",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/DP328571.jpg",
-  "added": "2026-12-18",
-  "from": "26-6"
- },
- {
-  "src": "met",
-  "id": "447809",
-  "crop": [
-   0,
-   137,
-   413
-  ],
-  "title": "Tile with Niche Design",
-  "artist": "",
-  "date": "dated 712 AH/1312–13 CE",
-  "credit": "Unknown. Tile with Niche Design, dated 712 AH/1312–13 CE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447809",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/LC-25_93.jpg",
-  "added": "2026-12-18",
-  "from": "26-7"
- },
- {
-  "src": "aic",
-  "id": "137226",
-  "title": "Four Tiles with a Figural Scene",
-  "artist": "Islamic",
-  "date": "Safavid dynasty (1501–1722), 17th century",
-  "credit": "Islamic. Four Tiles with a Figural Scene, Safavid dynasty (1501–1722), 17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/137226",
-  "crop": [
-   1470,
-   588,
-   882
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
   "from": "26-8"
  },
  {
@@ -174,40 +173,22 @@
  },
  {
   "src": "aic",
-  "id": "69081",
-  "crop": [
-   196,
-   410,
-   553
-  ],
-  "title": "Tile with Calligraphic and Vegetal Design",
+  "id": "10592",
+  "title": "Tile with Floral Motifs",
   "artist": "Islamic",
-  "date": "Safavid dynasty (1501–1722), Early 17th century",
-  "credit": "Islamic. Tile with Calligraphic and Vegetal Design, Safavid dynasty (1501–1722), Early 17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/69081",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "26-10"
- },
- {
-  "src": "met",
-  "id": "444949",
-  "title": "Tile Panel",
-  "artist": "",
-  "date": "first quarter 17th century",
-  "credit": "Unknown. Tile Panel, first quarter 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/444949",
+  "date": "Safavid dynasty (1521-1722), Late 16th/17th century",
+  "credit": "Islamic. Tile with Floral Motifs, Safavid dynasty (1521-1722), Late 16th/17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/10592",
   "crop": [
-   717,
-   956,
-   719
+   1335,
+   534,
+   803
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-11"
+  "from": "26-10"
  },
  {
   "src": "aic",
@@ -226,102 +207,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-12"
+  "from": "26-11"
  },
  {
   "src": "met",
-  "id": "452854",
-  "title": "Tile with 'Saz' Leaf Design",
-  "artist": "",
-  "date": "ca. 1545–55",
-  "credit": "Unknown. Tile with 'Saz' Leaf Design, ca. 1545–55. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/452854",
-  "crop": [
-   220,
-   1100,
-   661
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "26-13"
- },
- {
-  "src": "aic",
-  "id": "1890",
-  "title": "Fragment",
-  "artist": "",
-  "date": "16th century",
-  "credit": "Unknown. Fragment, 16th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/1890",
-  "crop": [
-   1470,
-   735,
-   735
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 3,
-  "detail": true,
-  "from": "26-14"
- },
- {
-  "src": "aic",
-  "id": "10592",
-  "title": "Tile with Floral Motifs",
-  "artist": "Islamic",
-  "date": "Safavid dynasty (1521-1722), Late 16th/17th century",
-  "credit": "Islamic. Tile with Floral Motifs, Safavid dynasty (1521-1722), Late 16th/17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/10592",
-  "crop": [
-   1335,
-   534,
-   803
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "26-15"
- },
- {
-  "src": "met",
-  "id": "447247",
+  "id": "447809",
   "crop": [
    0,
-   0,
-   420
+   137,
+   413
   ],
-  "title": "Tile",
+  "title": "Tile with Niche Design",
   "artist": "",
-  "date": "second half 17th century",
-  "credit": "Unknown. Tile, second half 17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/447247",
+  "date": "dated 712 AH/1312–13 CE",
+  "credit": "Unknown. Tile with Niche Design, dated 712 AH/1312–13 CE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447809",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/sf20-120-173.jpg",
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/LC-25_93.jpg",
   "added": "2026-12-18",
-  "from": "26-16"
- },
- {
-  "src": "met",
-  "id": "444876",
-  "title": "Blue-ground Ewer with Floral, Tiger-stripe and 'Cintamani' Designs",
-  "artist": "",
-  "date": "ca. 1580–85",
-  "credit": "Unknown. Blue-ground Ewer with Floral, Tiger-stripe and 'Cintamani' Designs, ca. 1580–85. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/444876",
-  "crop": [
-   276,
-   276,
-   414
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "26-17"
+  "from": "26-12"
  },
  {
   "src": "met",
@@ -340,43 +245,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-18"
+  "from": "26-13"
  },
  {
   "src": "met",
-  "id": "451739",
-  "title": "Tile with Saz Leave, Tulips, and Hyacinth Flowers",
+  "id": "447246",
+  "crop": [
+   117,
+   117,
+   352
+  ],
+  "title": "Tile",
   "artist": "",
-  "date": "third quarter 16th century",
-  "credit": "Unknown. Tile with Saz Leave, Tulips, and Hyacinth Flowers, third quarter 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/451739",
-  "crop": [
-   227,
-   681,
-   682
-  ],
-  "hires": true,
+  "date": "second half 17th century",
+  "credit": "Unknown. Tile, second half 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447246",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "from": "26-19"
- },
- {
-  "src": "aic",
-  "id": "16160",
-  "crop": [
-   196,
-   196,
-   590
-  ],
-  "title": "Tile with Floral Design",
-  "artist": "Islamic",
-  "date": "Ottoman dynasty (1299–1923), 16th/17th century",
-  "credit": "Islamic. Tile with Floral Design, Ottoman dynasty (1299–1923), 16th/17th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/16160",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "26-20"
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/DP328571.jpg",
+  "added": "2026-12-18",
+  "from": "26-14"
  },
  {
   "src": "met",
@@ -395,7 +283,64 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-21"
+  "from": "26-15"
+ },
+ {
+  "src": "met",
+  "id": "452854",
+  "title": "Tile with 'Saz' Leaf Design",
+  "artist": "",
+  "date": "ca. 1545–55",
+  "credit": "Unknown. Tile with 'Saz' Leaf Design, ca. 1545–55. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/452854",
+  "crop": [
+   220,
+   1100,
+   661
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-16"
+ },
+ {
+  "src": "met",
+  "id": "452946",
+  "title": "Dish with Bird, Rabbit, and Quadruped Design",
+  "artist": "",
+  "date": "last quarter 16th century",
+  "credit": "Unknown. Dish with Bird, Rabbit, and Quadruped Design, last quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/452946",
+  "crop": [
+   328,
+   820,
+   493
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-17"
+ },
+ {
+  "src": "met",
+  "id": "451739",
+  "title": "Tile with Saz Leave, Tulips, and Hyacinth Flowers",
+  "artist": "",
+  "date": "third quarter 16th century",
+  "credit": "Unknown. Tile with Saz Leave, Tulips, and Hyacinth Flowers, third quarter 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/451739",
+  "crop": [
+   227,
+   681,
+   682
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-18"
  },
  {
   "src": "aic",
@@ -414,7 +359,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-22"
+  "from": "26-19"
  },
  {
   "src": "aic",
@@ -434,46 +379,7 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "26-23"
- },
- {
-  "src": "met",
-  "id": "452946",
-  "title": "Dish with Bird, Rabbit, and Quadruped Design",
-  "artist": "",
-  "date": "last quarter 16th century",
-  "credit": "Unknown. Dish with Bird, Rabbit, and Quadruped Design, last quarter 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/452946",
-  "crop": [
-   328,
-   820,
-   493
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "26-24"
- },
- {
-  "src": "met",
-  "id": "451437",
-  "title": "Dish with Floral Designs on an Olive Background",
-  "artist": "",
-  "date": "16th–17th century",
-  "credit": "Unknown. Dish with Floral Designs on an Olive Background, 16th–17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/451437",
-  "crop": [
-   1090,
-   51,
-   590
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "trimmed": true,
-  "from": "26-25"
+  "from": "26-20"
  },
  {
   "src": "met",
@@ -493,27 +399,7 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "26-26"
- },
- {
-  "src": "aic",
-  "id": "72850",
-  "title": "Pair of Tiles with Floral Design",
-  "artist": "Islamic",
-  "date": "Ottoman dynasty (1299–1923), c. 1560",
-  "credit": "Islamic. Pair of Tiles with Floral Design, Ottoman dynasty (1299–1923), c. 1560. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/72850",
-  "crop": [
-   812,
-   231,
-   566
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true,
-  "from": "26-27"
+  "from": "26-21"
  },
  {
   "src": "met",
@@ -532,7 +418,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-28"
+  "from": "26-22"
  },
  {
   "src": "aic",
@@ -551,7 +437,102 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "26-29"
+  "from": "26-23"
+ },
+ {
+  "src": "met",
+  "id": "447247",
+  "crop": [
+   0,
+   0,
+   420
+  ],
+  "title": "Tile",
+  "artist": "",
+  "date": "second half 17th century",
+  "credit": "Unknown. Tile, second half 17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/447247",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/sf20-120-173.jpg",
+  "added": "2026-12-18",
+  "from": "26-24"
+ },
+ {
+  "src": "aic",
+  "id": "14002",
+  "crop": [
+   230,
+   99,
+   443
+  ],
+  "title": "Dish with Floral Motifs",
+  "artist": "Islamic",
+  "date": "Safavid dynasty (1501–1722), 16th century",
+  "credit": "Islamic. Dish with Floral Motifs, Safavid dynasty (1501–1722), 16th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/14002",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "26-25"
+ },
+ {
+  "src": "aic",
+  "id": "69095",
+  "title": "Large shallow dish",
+  "artist": "",
+  "date": "18th/19th century",
+  "credit": "Unknown. Large shallow dish, 18th/19th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/69095",
+  "crop": [
+   772,
+   579,
+   581
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-26"
+ },
+ {
+  "src": "met",
+  "id": "451437",
+  "title": "Dish with Floral Designs on an Olive Background",
+  "artist": "",
+  "date": "16th–17th century",
+  "credit": "Unknown. Dish with Floral Designs on an Olive Background, 16th–17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/451437",
+  "crop": [
+   1090,
+   51,
+   590
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "trimmed": true,
+  "from": "26-27"
+ },
+ {
+  "src": "aic",
+  "id": "6762",
+  "title": "Serving Dish (Tabaq) with Vegetal and Fish-Scale Patterns",
+  "artist": "Islamic",
+  "date": "Ottoman dynasty (1299–1923), 16th century",
+  "credit": "Islamic. Serving Dish (Tabaq) with Vegetal and Fish-Scale Patterns, Ottoman dynasty (1299–1923), 16th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/6762",
+  "crop": [
+   702,
+   702,
+   703
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-28"
  },
  {
   "src": "met",
@@ -571,44 +552,27 @@
   "colours": 4,
   "detail": true,
   "trimmed": true,
-  "from": "26-30"
+  "from": "26-29"
  },
  {
   "src": "aic",
-  "id": "14002",
-  "crop": [
-   230,
-   99,
-   443
-  ],
-  "title": "Dish with Floral Motifs",
+  "id": "72850",
+  "title": "Pair of Tiles with Floral Design",
   "artist": "Islamic",
-  "date": "Safavid dynasty (1501–1722), 16th century",
-  "credit": "Islamic. Dish with Floral Motifs, Safavid dynasty (1501–1722), 16th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/14002",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "26-31"
- },
- {
-  "src": "aic",
-  "id": "69095",
-  "title": "Large shallow dish",
-  "artist": "",
-  "date": "18th/19th century",
-  "credit": "Unknown. Large shallow dish, 18th/19th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/69095",
+  "date": "Ottoman dynasty (1299–1923), c. 1560",
+  "credit": "Islamic. Pair of Tiles with Floral Design, Ottoman dynasty (1299–1923), c. 1560. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/72850",
   "crop": [
-   772,
-   579,
-   581
+   812,
+   231,
+   566
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "26-32"
+  "trimmed": true,
+  "from": "26-30"
  },
  {
   "src": "aic",
@@ -627,20 +591,56 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
+  "from": "26-31"
+ },
+ {
+  "src": "met",
+  "id": "444876",
+  "title": "Blue-ground Ewer with Floral, Tiger-stripe and 'Cintamani' Designs",
+  "artist": "",
+  "date": "ca. 1580–85",
+  "credit": "Unknown. Blue-ground Ewer with Floral, Tiger-stripe and 'Cintamani' Designs, ca. 1580–85. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/444876",
+  "crop": [
+   276,
+   276,
+   414
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "26-32"
+ },
+ {
+  "src": "aic",
+  "id": "16160",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Tile with Floral Design",
+  "artist": "Islamic",
+  "date": "Ottoman dynasty (1299–1923), 16th/17th century",
+  "credit": "Islamic. Tile with Floral Design, Ottoman dynasty (1299–1923), 16th/17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16160",
+  "converter": "sandify_hi",
+  "colours": 6,
   "from": "26-33"
  },
  {
   "src": "aic",
-  "id": "6762",
-  "title": "Serving Dish (Tabaq) with Vegetal and Fish-Scale Patterns",
+  "id": "137226",
+  "title": "Four Tiles with a Figural Scene",
   "artist": "Islamic",
-  "date": "Ottoman dynasty (1299–1923), 16th century",
-  "credit": "Islamic. Serving Dish (Tabaq) with Vegetal and Fish-Scale Patterns, Ottoman dynasty (1299–1923), 16th century. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/6762",
+  "date": "Safavid dynasty (1501–1722), 17th century",
+  "credit": "Islamic. Four Tiles with a Figural Scene, Safavid dynasty (1501–1722), 17th century. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/137226",
   "crop": [
-   702,
-   702,
-   703
+   1470,
+   588,
+   882
   ],
   "hires": true,
   "converter": "sandify_hi",

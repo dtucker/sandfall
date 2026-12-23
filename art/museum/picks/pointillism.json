@@ -73,21 +73,21 @@
   "from": "2-4"
  },
  {
-  "src": "cma",
-  "id": "145218",
+  "src": "met",
+  "id": "437312",
   "crop": [
-   136,
    0,
-   410
+   111,
+   333
   ],
-  "title": "The Queen of the Fishes: Plate 1",
-  "artist": "Lucien Pissarro",
-  "date": "1894",
-  "credit": "Lucien Pissarro. The Queen of the Fishes: Plate 1, 1894. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1970.50.a",
+  "title": "The Garden of the Tuileries on a Winter Afternoon",
+  "artist": "Camille Pissarro",
+  "date": "1899",
+  "credit": "Camille Pissarro. The Garden of the Tuileries on a Winter Afternoon, 1899. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437312",
   "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1970.50.a/1970.50.a_web.jpg",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-037.jpg",
   "added": "2026-12-18",
   "from": "2-5"
  },
@@ -111,59 +111,22 @@
   "from": "2-6"
  },
  {
-  "src": "cma",
-  "id": "141923",
+  "src": "met",
+  "id": "459095",
   "crop": [
-   468,
-   702,
-   704
+   1300,
+   1040,
+   781
   ],
-  "title": "St. Tropez (The Port of St. Tropez)",
-  "artist": "L'Estampe Originale, Paul Signac",
-  "date": "1894",
-  "credit": "L'Estampe Originale, Paul Signac. St. Tropez (The Port of St. Tropez), 1894. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1965.463",
+  "title": "Pines Along the Shore",
+  "artist": "Henri-Edmond Cross (Henri-Edmond Delacroix)",
+  "date": "1896",
+  "credit": "Henri-Edmond Cross (Henri-Edmond Delacroix). Pines Along the Shore, 1896. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459095",
   "converter": "sandify_hi",
   "colours": 6,
   "hires": true,
   "from": "2-7"
- },
- {
-  "src": "aic",
-  "id": "100476",
-  "crop": [
-   607,
-   0,
-   1821
-  ],
-  "title": "Beach at Cabasson (Baigne-Cul)",
-  "artist": "Henri Edmond Cross",
-  "date": "1891–92",
-  "credit": "Henri Edmond Cross. Beach at Cabasson (Baigne-Cul), 1891–92. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/100476",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true,
-  "from": "2-8"
- },
- {
-  "src": "met",
-  "id": "437312",
-  "crop": [
-   0,
-   111,
-   333
-  ],
-  "title": "The Garden of the Tuileries on a Winter Afternoon",
-  "artist": "Camille Pissarro",
-  "date": "1899",
-  "credit": "Camille Pissarro. The Garden of the Tuileries on a Winter Afternoon, 1899. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437312",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-14936-037.jpg",
-  "added": "2026-12-18",
-  "from": "2-9"
  },
  {
   "src": "aic",
@@ -182,64 +145,25 @@
   "colours": 6,
   "url": "https://www.artic.edu/iiif/2/90aa47d8-78c7-eff6-6ddf-9356291444be/full/843,/0/default.jpg",
   "added": "2026-12-18",
-  "from": "2-10"
+  "from": "2-8"
  },
  {
-  "src": "met",
-  "id": "459095",
+  "src": "aic",
+  "id": "100476",
   "crop": [
-   1300,
-   1040,
-   781
+   607,
+   0,
+   1821
   ],
-  "title": "Pines Along the Shore",
-  "artist": "Henri-Edmond Cross (Henri-Edmond Delacroix)",
-  "date": "1896",
-  "credit": "Henri-Edmond Cross (Henri-Edmond Delacroix). Pines Along the Shore, 1896. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/459095",
+  "title": "Beach at Cabasson (Baigne-Cul)",
+  "artist": "Henri Edmond Cross",
+  "date": "1891–92",
+  "credit": "Henri Edmond Cross. Beach at Cabasson (Baigne-Cul), 1891–92. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/100476",
   "converter": "sandify_hi",
   "colours": 6,
   "hires": true,
-  "from": "2-11"
- },
- {
-  "src": "met",
-  "id": "437310",
-  "crop": [
-   99,
-   32,
-   417
-  ],
-  "title": "The Boulevard Montmartre on a Winter Morning",
-  "artist": "Camille Pissarro",
-  "date": "1897",
-  "credit": "Camille Pissarro. The Boulevard Montmartre on a Winter Morning, 1897. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437310",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-21959-001.jpg",
-  "added": "2026-12-18",
-  "from": "2-12",
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "151391",
-  "crop": [
-   416,
-   208,
-   625
-  ],
-  "title": "Evening, The Jetty at Vlissingen",
-  "artist": "Paul Signac",
-  "date": "1898",
-  "credit": "Paul Signac. Evening, The Jetty at Vlissingen, 1898. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1983.229",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://openaccess-cdn.clevelandart.org/1983.229/1983.229_web.jpg",
-  "added": "2026-12-18",
-  "from": "2-13"
+  "from": "2-9"
  },
  {
   "src": "aic",
@@ -258,7 +182,7 @@
   "colours": 6,
   "url": "https://www.artic.edu/iiif/2/5ccaee46-a1a0-5035-821c-0547aa35c070/full/843,/0/default.jpg",
   "added": "2026-12-18",
-  "from": "2-14"
+  "from": "2-10"
  },
  {
   "src": "met",
@@ -276,79 +200,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/rl/web-large/DT3110.jpg",
-  "from": "2-15"
+  "from": "2-11"
  },
  {
-  "src": "met",
-  "id": "438015",
+  "src": "cma",
+  "id": "151391",
   "crop": [
-   0,
-   0,
-   2136
+   416,
+   208,
+   625
   ],
-  "title": "Gray Weather, Grande Jatte",
-  "artist": "Georges Seurat",
-  "date": "ca. 1886–88",
-  "credit": "Georges Seurat. Gray Weather, Grande Jatte, ca. 1886–88. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/438015",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true,
-  "from": "2-16"
- },
- {
-  "src": "met",
-  "id": "437654",
-  "crop": [
-   579,
-   0,
-   1738
-  ],
-  "title": "Circus Sideshow (Parade de cirque)",
-  "artist": "Georges Seurat",
-  "date": "1887–88",
-  "credit": "Georges Seurat. Circus Sideshow (Parade de cirque), 1887–88. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437654",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "hires": true,
-  "from": "2-17"
- },
- {
-  "src": "aic",
-  "id": "122130",
-  "crop": [
-   396,
-   396,
-   1188
-  ],
-  "title": "Les Andelys, Côte d'Aval",
+  "title": "Evening, The Jetty at Vlissingen",
   "artist": "Paul Signac",
-  "date": "1886",
-  "credit": "Paul Signac. Les Andelys, Côte d'Aval, 1886. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/122130",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "hires": true,
-  "from": "2-18"
- },
- {
-  "src": "met",
-  "id": "437307",
-  "crop": [
-   103,
-   309,
-   311
-  ],
-  "title": "Poplars, Eragny",
-  "artist": "Camille Pissarro",
-  "date": "1895",
-  "credit": "Camille Pissarro. Poplars, Eragny, 1895. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437307",
+  "date": "1898",
+  "credit": "Paul Signac. Evening, The Jetty at Vlissingen, 1898. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1983.229",
   "converter": "sandify_hi",
   "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1866.jpg",
-  "from": "2-19"
+  "url": "https://openaccess-cdn.clevelandart.org/1983.229/1983.229_web.jpg",
+  "added": "2026-12-18",
+  "from": "2-12"
  },
  {
   "src": "aic",
@@ -366,7 +237,25 @@
   "converter": "sandify_hi",
   "colours": 6,
   "hires": true,
-  "from": "2-20"
+  "from": "2-13"
+ },
+ {
+  "src": "met",
+  "id": "437654",
+  "crop": [
+   579,
+   0,
+   1738
+  ],
+  "title": "Circus Sideshow (Parade de cirque)",
+  "artist": "Georges Seurat",
+  "date": "1887–88",
+  "credit": "Georges Seurat. Circus Sideshow (Parade de cirque), 1887–88. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437654",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "hires": true,
+  "from": "2-14"
  },
  {
   "src": "cma",
@@ -384,43 +273,45 @@
   "converter": "sandify_hi",
   "colours": 6,
   "hires": true,
-  "from": "2-21"
+  "from": "2-15"
  },
  {
   "src": "met",
-  "id": "437304",
+  "id": "437307",
   "crop": [
-   108,
-   108,
-   324
+   103,
+   309,
+   311
   ],
-  "title": "Two Young Peasant Women",
+  "title": "Poplars, Eragny",
   "artist": "Camille Pissarro",
-  "date": "1891–92",
-  "credit": "Camille Pissarro. Two Young Peasant Women, 1891–92. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437304",
+  "date": "1895",
+  "credit": "Camille Pissarro. Poplars, Eragny, 1895. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437307",
   "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1860.jpg",
-  "from": "2-22"
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1866.jpg",
+  "from": "2-16"
  },
  {
-  "src": "aic",
-  "id": "12888",
+  "src": "met",
+  "id": "437310",
   "crop": [
-   196,
-   196,
-   590
+   99,
+   32,
+   417
   ],
-  "title": "Portrait of the Artist's Sister",
-  "artist": "Georges Lemmen",
-  "date": "1891",
-  "credit": "Georges Lemmen. Portrait of the Artist's Sister, 1891. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/12888",
+  "title": "The Boulevard Montmartre on a Winter Morning",
+  "artist": "Camille Pissarro",
+  "date": "1897",
+  "credit": "Camille Pissarro. The Boulevard Montmartre on a Winter Morning, 1897. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437310",
   "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/f652ab04-9d66-c3c3-6b5e-c2891fc3a891/full/843,/0/default.jpg",
-  "from": "2-23"
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-21959-001.jpg",
+  "added": "2026-12-18",
+  "from": "2-17",
+  "trimmed": true
  },
  {
   "src": "cma",
@@ -438,6 +329,114 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://openaccess-cdn.clevelandart.org/1952.210/1952.210_web.jpg",
+  "from": "2-18"
+ },
+ {
+  "src": "met",
+  "id": "437304",
+  "crop": [
+   108,
+   108,
+   324
+  ],
+  "title": "Two Young Peasant Women",
+  "artist": "Camille Pissarro",
+  "date": "1891–92",
+  "credit": "Camille Pissarro. Two Young Peasant Women, 1891–92. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437304",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1860.jpg",
+  "from": "2-19"
+ },
+ {
+  "src": "cma",
+  "id": "129371",
+  "crop": [
+   618,
+   206,
+   618
+  ],
+  "title": "The Promenade (Landscape with Cypresses)",
+  "artist": "Henri-Edmond Cross",
+  "date": "1897",
+  "credit": "Henri-Edmond Cross. The Promenade (Landscape with Cypresses), 1897. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1952.209",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1952.209/1952.209_web.jpg",
+  "from": "2-20"
+ },
+ {
+  "src": "cma",
+  "id": "141923",
+  "crop": [
+   468,
+   702,
+   704
+  ],
+  "title": "St. Tropez (The Port of St. Tropez)",
+  "artist": "L'Estampe Originale, Paul Signac",
+  "date": "1894",
+  "credit": "L'Estampe Originale, Paul Signac. St. Tropez (The Port of St. Tropez), 1894. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1965.463",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "hires": true,
+  "from": "2-21"
+ },
+ {
+  "src": "aic",
+  "id": "11312",
+  "crop": [
+   196,
+   0,
+   590
+  ],
+  "title": "Woman Mending",
+  "artist": "Camille Pissarro",
+  "date": "1895",
+  "credit": "Camille Pissarro. Woman Mending, 1895. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/11312",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/132b782d-54e6-70e1-18f9-211468c09099/full/843,/0/default.jpg",
+  "from": "2-22"
+ },
+ {
+  "src": "aic",
+  "id": "122130",
+  "crop": [
+   396,
+   396,
+   1188
+  ],
+  "title": "Les Andelys, Côte d'Aval",
+  "artist": "Paul Signac",
+  "date": "1886",
+  "credit": "Paul Signac. Les Andelys, Côte d'Aval, 1886. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/122130",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "hires": true,
+  "from": "2-23"
+ },
+ {
+  "src": "met",
+  "id": "438015",
+  "crop": [
+   0,
+   0,
+   2136
+  ],
+  "title": "Gray Weather, Grande Jatte",
+  "artist": "Georges Seurat",
+  "date": "ca. 1886–88",
+  "credit": "Georges Seurat. Gray Weather, Grande Jatte, ca. 1886–88. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/438015",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "hires": true,
   "from": "2-24"
  },
  {
@@ -460,39 +459,22 @@
  },
  {
   "src": "cma",
-  "id": "107057",
+  "id": "145218",
   "crop": [
-   316,
-   158,
-   476
+   136,
+   0,
+   410
   ],
-  "title": "Harmonious Times",
-  "artist": "Paul Signac",
-  "date": "1895–1896",
-  "credit": "Paul Signac. Harmonious Times, 1895–1896. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1925.1053",
+  "title": "The Queen of the Fishes: Plate 1",
+  "artist": "Lucien Pissarro",
+  "date": "1894",
+  "credit": "Lucien Pissarro. The Queen of the Fishes: Plate 1, 1894. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1970.50.a",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1925.1053/1925.1053_web.jpg",
+  "url": "https://openaccess-cdn.clevelandart.org/1970.50.a/1970.50.a_web.jpg",
+  "added": "2026-12-18",
   "from": "2-26"
- },
- {
-  "src": "cma",
-  "id": "129371",
-  "crop": [
-   618,
-   206,
-   618
-  ],
-  "title": "The Promenade (Landscape with Cypresses)",
-  "artist": "Henri-Edmond Cross",
-  "date": "1897",
-  "credit": "Henri-Edmond Cross. The Promenade (Landscape with Cypresses), 1897. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1952.209",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1952.209/1952.209_web.jpg",
-  "from": "2-27"
  },
  {
   "src": "cma",
@@ -511,24 +493,42 @@
   "colours": 6,
   "hires": true,
   "trimmed": true,
-  "from": "2-28"
+  "from": "2-27"
  },
  {
   "src": "aic",
-  "id": "11312",
+  "id": "12888",
   "crop": [
    196,
-   0,
+   196,
    590
   ],
-  "title": "Woman Mending",
-  "artist": "Camille Pissarro",
-  "date": "1895",
-  "credit": "Camille Pissarro. Woman Mending, 1895. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/11312",
+  "title": "Portrait of the Artist's Sister",
+  "artist": "Georges Lemmen",
+  "date": "1891",
+  "credit": "Georges Lemmen. Portrait of the Artist's Sister, 1891. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/12888",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/132b782d-54e6-70e1-18f9-211468c09099/full/843,/0/default.jpg",
+  "url": "https://www.artic.edu/iiif/2/f652ab04-9d66-c3c3-6b5e-c2891fc3a891/full/843,/0/default.jpg",
+  "from": "2-28"
+ },
+ {
+  "src": "cma",
+  "id": "107057",
+  "crop": [
+   316,
+   158,
+   476
+  ],
+  "title": "Harmonious Times",
+  "artist": "Paul Signac",
+  "date": "1895–1896",
+  "credit": "Paul Signac. Harmonious Times, 1895–1896. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1925.1053",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1925.1053/1925.1053_web.jpg",
   "from": "2-29"
  }
 ]

@@ -113,6 +113,7 @@ final class BonusMotion: SandSource, TouchTarget {
         let t0 = CACurrentMediaTime()
         defer { stats.addGame(CACurrentMediaTime() - t0) }
         stats.add(raw)
+        stepFocus(min(0.1, raw))
         if paused { return }
         let dt = min(0.1, raw)
         simT += dt
@@ -196,12 +197,33 @@ final class BonusMotion: SandSource, TouchTarget {
 
     func sendBack() { board.sendBack(); Sound.shared.blocked() }
 
+    // MARK: hold to find (N23): hold a waiting pot to see where its colour is
+
+    private var holdT = 0.0, holdSlot: Int?, focusC: Int?, focusOn = false, focusAmt = 0.0
+    var focus: (shades: [RGBA], amount: Double)? {
+        guard let c = focusC, focusAmt > 0, shades.indices.contains(c) else { return nil }
+        return (shades[c], focusAmt)
+    }
+    private func stepFocus(_ dt: Double) {
+        if BoardMotion.holdShot && focusC == nil, let p = board.queue.first { focusC = p.c; focusOn = true }
+        if let k = holdSlot, !focusOn {
+            holdT += dt
+            if holdT >= BoardMotion.HOLD, board.queue.indices.contains(k) {
+                focusC = board.queue[k].c; focusOn = true; Haptics.shared.play(.tick)
+                SaveStore.shared.update { $0.markSeen("held") }
+            }
+        }
+        focusAmt += ((focusOn ? 1.0 : 0.0) - focusAmt) * min(1, dt * (focusOn ? 9 : 6))
+        if !focusOn && focusAmt < 0.01 { focusAmt = 0; focusC = nil }
+    }
+
     func touchDown(_ p: CGPoint) {
         let P = side, b = board
-        // the waiting line along the bottom: tap a pot to swap it onto the rail
+        holdT = 0; focusOn = false; holdSlot = nil
+        // the waiting line along the bottom: tap a pot to swap it onto the rail (on the lift; a hold shows its colour)
         let shown = b.queue.count > BonusLayout.perRow ? BonusLayout.perRow - 1 : BonusLayout.perRow
         if let k = BonusLayout.slotIndex(at: p, P: P), k >= 0, k < min(shown, b.queue.count) {
-            b.swapIn(k); picking = true; Sound.shared.clink(); Haptics.shared.play(.light); return
+            holdSlot = k; picking = true; return
         }
         picking = false
         pointerLean = max(-1, min(1, (p.x - P / 2) / (P * 0.35)))
@@ -212,6 +234,12 @@ final class BonusMotion: SandSource, TouchTarget {
     }
     func touchUp() {
         pointerLean = 0; picking = false
+        let held = focusOn
+        focusOn = false
+        if let k = holdSlot {
+            holdSlot = nil
+            if !held, k < board.queue.count { board.swapIn(k); Sound.shared.clink(); Haptics.shared.play(.light) }
+        }
     }
     func quiet() { Haptics.shared.flow(0); Sound.shared.pour(0) }
 
@@ -426,6 +454,8 @@ struct BonusBoardView: View {
                                                 below: CGRect(x: 0, y: L.P + 4, width: L.W, height: max(60, L.H - L.P - 4)),
                                                 theme: motion.theme, now: tl.date) }
                     }
+                    // where the canvas is on screen: the full-screen catcher's swipe is mapped onto the plaque (N23)
+                    .onGeometryChange(for: CGPoint.self) { $0.frame(in: .global).origin } action: { r.origin = $0 }
                     .allowsHitTesting(false)
                 }
             }

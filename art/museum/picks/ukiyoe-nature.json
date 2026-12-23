@@ -56,6 +56,60 @@
  },
  {
   "src": "met",
+  "id": "54158",
+  "title": "Red Carp Ascending a Waterfall",
+  "artist": "Yashima Gakutei",
+  "date": "late 1820s",
+  "credit": "Yashima Gakutei. Red Carp Ascending a Waterfall, late 1820s. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/54158",
+  "crop": [
+   1076,
+   0,
+   807
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "19-4"
+ },
+ {
+  "src": "met",
+  "id": "56138",
+  "crop": [
+   230,
+   0,
+   345
+  ],
+  "title": "Cherry Blossoms at Yoshino (Yoshino), from the series Snow, Moon, and Flowers (Setsugekka)",
+  "artist": "Katsushika Hokusai",
+  "date": "ca. 1833",
+  "credit": "Katsushika Hokusai. Cherry Blossoms at Yoshino (Yoshino), from the series Snow, Moon, and Flowers (Setsugekka), ca. 1833. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/56138",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP141242.jpg",
+  "from": "19-5"
+ },
+ {
+  "src": "aic",
+  "id": "22820",
+  "crop": [
+   155,
+   0,
+   466
+  ],
+  "title": "A Cuckoo Against the Moon",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1843/46",
+  "credit": "Utagawa Hiroshige. A Cuckoo Against the Moon, c. 1843/46. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/22820",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "19-6"
+ },
+ {
+  "src": "met",
   "id": "55909",
   "title": "Medetai Fush and Sasaki Bamboo, from the series Uozukushi (Every Variety of Fish)",
   "artist": "Utagawa Hiroshige",
@@ -71,7 +125,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "19-4"
+  "from": "19-7"
  },
  {
   "src": "met",
@@ -88,24 +142,77 @@
   "page": "https://www.metmuseum.org/art/collection/search/45028",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "19-5"
+  "from": "19-8"
  },
  {
   "src": "met",
-  "id": "55902",
+  "id": "55908",
+  "crop": [
+   139,
+   0,
+   417
+  ],
+  "title": "Fugu and Inada Fish, from the series Uozukushi (Every Variety of Fish)",
+  "artist": "Utagawa Hiroshige",
+  "date": "1840s",
+  "credit": "Utagawa Hiroshige. Fugu and Inada Fish, from the series Uozukushi (Every Variety of Fish), 1840s. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/55908",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "19-9"
+ },
+ {
+  "src": "aic",
+  "id": "19018",
   "crop": [
    0,
    0,
-   418
+   590
   ],
-  "title": "Kurodai and Kodai Fish with Bamboo Shoots and Berries, from the series Uozukushi (Every Variety of Fish)",
+  "title": "Japanese white-eye on flowering branch",
   "artist": "Utagawa Hiroshige",
-  "date": "1830s",
-  "credit": "Utagawa Hiroshige. Kurodai and Kodai Fish with Bamboo Shoots and Berries, from the series Uozukushi (Every Variety of Fish), 1830s. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/55902",
+  "date": "1830s–1840s",
+  "credit": "Utagawa Hiroshige. Japanese white-eye on flowering branch, 1830s–1840s. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/19018",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "19-6"
+  "from": "19-10"
+ },
+ {
+  "src": "cma",
+  "id": "152492",
+  "title": "Mandarin Ducks and Flowering Plants",
+  "artist": "Utagawa Hiroshige",
+  "date": "early or mid-1830s",
+  "credit": "Utagawa Hiroshige. Mandarin Ducks and Flowering Plants, early or mid-1830s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1985.314",
+  "crop": [
+   274,
+   1918,
+   412
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "19-11"
+ },
+ {
+  "src": "met",
+  "id": "55898",
+  "crop": [
+   0,
+   0,
+   411
+  ],
+  "title": "Bora Fish with Camellia, from the series Uozukushi (Every Variety of Fish)",
+  "artist": "Utagawa Hiroshige",
+  "date": "1830s",
+  "credit": "Utagawa Hiroshige. Bora Fish with Camellia, from the series Uozukushi (Every Variety of Fish), 1830s. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/55898",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "19-12"
  },
  {
   "src": "aic",
@@ -125,61 +232,58 @@
   "colours": 5,
   "detail": true,
   "trimmed": true,
-  "from": "19-7"
+  "from": "19-13"
  },
  {
-  "src": "met",
-  "id": "56138",
+  "src": "aic",
+  "id": "3645",
   "crop": [
-   230,
-   0,
-   345
+   196,
+   392,
+   590
   ],
-  "title": "Cherry Blossoms at Yoshino (Yoshino), from the series Snow, Moon, and Flowers (Setsugekka)",
-  "artist": "Katsushika Hokusai",
-  "date": "ca. 1833",
-  "credit": "Katsushika Hokusai. Cherry Blossoms at Yoshino (Yoshino), from the series Snow, Moon, and Flowers (Setsugekka), ca. 1833. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/56138",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP141242.jpg",
-  "from": "19-8"
- },
- {
-  "src": "met",
-  "id": "55911",
-  "crop": [
-   236,
-   0,
-   355
-  ],
-  "title": "Suzuki and Kinmedai Fish from the series Uozukushi (Every Variety of Fish)",
+  "title": "Cuckoo, Pine Brach, and Full Moon",
   "artist": "Utagawa Hiroshige",
-  "date": "1840s",
-  "credit": "Utagawa Hiroshige. Suzuki and Kinmedai Fish from the series Uozukushi (Every Variety of Fish), 1840s. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/55911",
+  "date": "c. 1843/47",
+  "credit": "Utagawa Hiroshige. Cuckoo, Pine Brach, and Full Moon, c. 1843/47. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/3645",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "19-9"
+  "from": "19-14"
  },
  {
   "src": "met",
-  "id": "54158",
-  "title": "Red Carp Ascending a Waterfall",
-  "artist": "Yashima Gakutei",
-  "date": "late 1820s",
-  "credit": "Yashima Gakutei. Red Carp Ascending a Waterfall, late 1820s. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/54158",
+  "id": "36720",
   "crop": [
-   1076,
    0,
-   807
+   216,
+   326
   ],
-  "hires": true,
+  "title": "Egrets amid Irises and Grasses",
+  "artist": "Utagawa Hiroshige",
+  "date": "ca. 1830s–1842",
+  "credit": "Utagawa Hiroshige. Egrets amid Irises and Grasses, ca. 1830s–1842. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/36720",
   "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "19-10"
+  "colours": 5,
+  "from": "19-15"
+ },
+ {
+  "src": "aic",
+  "id": "21195",
+  "crop": [
+   0,
+   238,
+   716
+  ],
+  "title": "Mandarin Ducks Swimming under Plum Branch",
+  "artist": "Isoda Koryusai",
+  "date": "c. 1764/75",
+  "credit": "Isoda Koryusai. Mandarin Ducks Swimming under Plum Branch, c. 1764/75. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/21195",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "19-16"
  },
  {
   "src": "aic",
@@ -198,230 +302,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "19-11"
- },
- {
-  "src": "aic",
-  "id": "22820",
-  "crop": [
-   155,
-   0,
-   466
-  ],
-  "title": "A Cuckoo Against the Moon",
-  "artist": "Utagawa Hiroshige",
-  "date": "c. 1843/46",
-  "credit": "Utagawa Hiroshige. A Cuckoo Against the Moon, c. 1843/46. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/22820",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "19-12"
- },
- {
-  "src": "met",
-  "id": "53687",
-  "crop": [
-   220,
-   0,
-   331
-  ],
-  "title": "Chrysanthemums in Fan-shaped Design",
-  "artist": "Utagawa Hiroshige",
-  "date": "1840s",
-  "credit": "Utagawa Hiroshige. Chrysanthemums in Fan-shaped Design, 1840s. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/53687",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "19-13"
- },
- {
-  "src": "met",
-  "id": "55908",
-  "crop": [
-   139,
-   0,
-   417
-  ],
-  "title": "Fugu and Inada Fish, from the series Uozukushi (Every Variety of Fish)",
-  "artist": "Utagawa Hiroshige",
-  "date": "1840s",
-  "credit": "Utagawa Hiroshige. Fugu and Inada Fish, from the series Uozukushi (Every Variety of Fish), 1840s. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/55908",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "19-14"
- },
- {
-  "src": "met",
-  "id": "55898",
-  "crop": [
-   0,
-   0,
-   411
-  ],
-  "title": "Bora Fish with Camellia, from the series Uozukushi (Every Variety of Fish)",
-  "artist": "Utagawa Hiroshige",
-  "date": "1830s",
-  "credit": "Utagawa Hiroshige. Bora Fish with Camellia, from the series Uozukushi (Every Variety of Fish), 1830s. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/55898",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "19-15"
- },
- {
-  "src": "aic",
-  "id": "21177",
-  "crop": [
-   0,
-   281,
-   843
-  ],
-  "title": "Cat Pawing at Goldfish",
-  "artist": "Isoda Koryusai",
-  "date": "c. early 1770s",
-  "credit": "Isoda Koryusai. Cat Pawing at Goldfish, c. early 1770s. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/21177",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "19-16"
- },
- {
-  "src": "aic",
-  "id": "19018",
-  "crop": [
-   0,
-   0,
-   590
-  ],
-  "title": "Japanese white-eye on flowering branch",
-  "artist": "Utagawa Hiroshige",
-  "date": "1830s–1840s",
-  "credit": "Utagawa Hiroshige. Japanese white-eye on flowering branch, 1830s–1840s. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/19018",
-  "converter": "sandify_hi",
-  "colours": 6,
   "from": "19-17"
- },
- {
-  "src": "cma",
-  "id": "152492",
-  "title": "Mandarin Ducks and Flowering Plants",
-  "artist": "Utagawa Hiroshige",
-  "date": "early or mid-1830s",
-  "credit": "Utagawa Hiroshige. Mandarin Ducks and Flowering Plants, early or mid-1830s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1985.314",
-  "crop": [
-   274,
-   1918,
-   412
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "19-18"
- },
- {
-  "src": "aic",
-  "id": "3645",
-  "crop": [
-   196,
-   392,
-   590
-  ],
-  "title": "Cuckoo, Pine Brach, and Full Moon",
-  "artist": "Utagawa Hiroshige",
-  "date": "c. 1843/47",
-  "credit": "Utagawa Hiroshige. Cuckoo, Pine Brach, and Full Moon, c. 1843/47. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/3645",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "19-19"
- },
- {
-  "src": "aic",
-  "id": "21217",
-  "crop": [
-   0,
-   196,
-   590
-  ],
-  "title": "Cocks Fighting near Bamboo Grove",
-  "artist": "Isoda Koryusai",
-  "date": "c. 1770s",
-  "credit": "Isoda Koryusai. Cocks Fighting near Bamboo Grove, c. 1770s. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/21217",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "19-20"
- },
- {
-  "src": "met",
-  "id": "36720",
-  "crop": [
-   0,
-   216,
-   326
-  ],
-  "title": "Egrets amid Irises and Grasses",
-  "artist": "Utagawa Hiroshige",
-  "date": "ca. 1830s–1842",
-  "credit": "Utagawa Hiroshige. Egrets amid Irises and Grasses, ca. 1830s–1842. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/36720",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "19-21"
- },
- {
-  "src": "aic",
-  "id": "21195",
-  "crop": [
-   0,
-   238,
-   716
-  ],
-  "title": "Mandarin Ducks Swimming under Plum Branch",
-  "artist": "Isoda Koryusai",
-  "date": "c. 1764/75",
-  "credit": "Isoda Koryusai. Mandarin Ducks Swimming under Plum Branch, c. 1764/75. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/21195",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "19-22"
- },
- {
-  "src": "met",
-  "id": "54303",
-  "crop": [
-   220,
-   0,
-   332
-  ],
-  "title": "Basket of Flowers with Bamboo Blind",
-  "artist": "Katsushika Hokusai",
-  "date": "ca. 1799–1810",
-  "credit": "Katsushika Hokusai. Basket of Flowers with Bamboo Blind, ca. 1799–1810. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/54303",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "19-23"
- },
- {
-  "src": "aic",
-  "id": "88830",
-  "crop": [
-   0,
-   784,
-   590
-  ],
-  "title": "A Mandarin Duck on a Snowy Bank",
-  "artist": "Utagawa Hiroshige",
-  "date": "1830s",
-  "credit": "Utagawa Hiroshige. A Mandarin Duck on a Snowy Bank, 1830s. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/88830",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "19-24"
  },
  {
   "src": "cma",
@@ -440,7 +321,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "19-25"
+  "from": "19-18"
  },
  {
   "src": "met",
@@ -459,21 +340,143 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "19-26"
+  "from": "19-19"
  },
  {
   "src": "met",
-  "id": "55904",
+  "id": "54303",
   "crop": [
-   117,
+   220,
    0,
-   353
+   332
   ],
-  "title": "Kanagashira and Karei Fish, from the series Uozukushi (Every Variety of Fish)",
+  "title": "Basket of Flowers with Bamboo Blind",
+  "artist": "Katsushika Hokusai",
+  "date": "ca. 1799–1810",
+  "credit": "Katsushika Hokusai. Basket of Flowers with Bamboo Blind, ca. 1799–1810. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/54303",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "19-20"
+ },
+ {
+  "src": "aic",
+  "id": "88830",
+  "crop": [
+   0,
+   784,
+   590
+  ],
+  "title": "A Mandarin Duck on a Snowy Bank",
   "artist": "Utagawa Hiroshige",
   "date": "1830s",
-  "credit": "Utagawa Hiroshige. Kanagashira and Karei Fish, from the series Uozukushi (Every Variety of Fish), 1830s. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/55904",
+  "credit": "Utagawa Hiroshige. A Mandarin Duck on a Snowy Bank, 1830s. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/88830",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "19-21"
+ },
+ {
+  "src": "aic",
+  "id": "77360",
+  "crop": [
+   0,
+   392,
+   590
+  ],
+  "title": "Crane, Bamboo and Iris",
+  "artist": "Isoda Koryusai",
+  "date": "c. 1775",
+  "credit": "Isoda Koryusai. Crane, Bamboo and Iris, c. 1775. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77360",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "19-22"
+ },
+ {
+  "src": "aic",
+  "id": "77322",
+  "crop": [
+   196,
+   1176,
+   590
+  ],
+  "title": "A Wild Duck Swimming by a Snow-covered Bank beneath Snow-laden Reeds",
+  "artist": "Utagawa Hiroshige",
+  "date": "1830s",
+  "credit": "Utagawa Hiroshige. A Wild Duck Swimming by a Snow-covered Bank beneath Snow-laden Reeds, 1830s. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/77322",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "19-23"
+ },
+ {
+  "src": "aic",
+  "id": "25105",
+  "title": "Cotton Roses and Sparrow, from an untitled series of Large Flowers",
+  "artist": "Katsushika Hokusai",
+  "date": "c. 1833/34",
+  "credit": "Katsushika Hokusai. Cotton Roses and Sparrow, from an untitled series of Large Flowers, c. 1833/34. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/25105",
+  "crop": [
+   1400,
+   1000,
+   601
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "19-24"
+ },
+ {
+  "src": "met",
+  "id": "53687",
+  "crop": [
+   220,
+   0,
+   331
+  ],
+  "title": "Chrysanthemums in Fan-shaped Design",
+  "artist": "Utagawa Hiroshige",
+  "date": "1840s",
+  "credit": "Utagawa Hiroshige. Chrysanthemums in Fan-shaped Design, 1840s. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/53687",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "19-25"
+ },
+ {
+  "src": "met",
+  "id": "44981",
+  "crop": [
+   0,
+   0,
+   409
+  ],
+  "title": "Snow on the Sumida River (Sumida), from the series, Snow, Moon, and Flowers (Setsugekka)",
+  "artist": "Katsushika Hokusai",
+  "date": "ca. 1833",
+  "credit": "Katsushika Hokusai. Snow on the Sumida River (Sumida), from the series, Snow, Moon, and Flowers (Setsugekka), ca. 1833. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/44981",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP141240.jpg",
+  "from": "19-26"
+ },
+ {
+  "src": "aic",
+  "id": "19208",
+  "crop": [
+   196,
+   980,
+   590
+  ],
+  "title": "Falcon Perched on a Tree",
+  "artist": "Isoda Koryusai",
+  "date": "c. 1785",
+  "credit": "Isoda Koryusai. Falcon Perched on a Tree, c. 1785. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/19208",
   "converter": "sandify_hi",
   "colours": 6,
   "from": "19-27"
@@ -497,57 +500,23 @@
   "from": "19-28"
  },
  {
-  "src": "aic",
-  "id": "77360",
-  "crop": [
-   0,
-   392,
-   590
-  ],
-  "title": "Crane, Bamboo and Iris",
-  "artist": "Isoda Koryusai",
-  "date": "c. 1775",
-  "credit": "Isoda Koryusai. Crane, Bamboo and Iris, c. 1775. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/77360",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "19-29"
- },
- {
-  "src": "aic",
-  "id": "77322",
-  "crop": [
-   196,
-   1176,
-   590
-  ],
-  "title": "A Wild Duck Swimming by a Snow-covered Bank beneath Snow-laden Reeds",
-  "artist": "Utagawa Hiroshige",
-  "date": "1830s",
-  "credit": "Utagawa Hiroshige. A Wild Duck Swimming by a Snow-covered Bank beneath Snow-laden Reeds, 1830s. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/77322",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "19-30"
- },
- {
-  "src": "aic",
-  "id": "25105",
-  "title": "Cotton Roses and Sparrow, from an untitled series of Large Flowers",
+  "src": "met",
+  "id": "54305",
+  "title": "Rooster, Hen and Chicken with Spiderwort",
   "artist": "Katsushika Hokusai",
-  "date": "c. 1833/34",
-  "credit": "Katsushika Hokusai. Cotton Roses and Sparrow, from an untitled series of Large Flowers, c. 1833/34. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/25105",
+  "date": "ca. 1832",
+  "credit": "Katsushika Hokusai. Rooster, Hen and Chicken with Spiderwort, ca. 1832. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/54305",
   "crop": [
-   1400,
-   1000,
-   601
+   309,
+   618,
+   928
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "19-31"
+  "from": "19-29"
  },
  {
   "src": "met",
@@ -565,98 +534,24 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP121466.jpg",
-  "from": "19-32"
- },
- {
-  "src": "met",
-  "id": "44981",
-  "crop": [
-   0,
-   0,
-   409
-  ],
-  "title": "Snow on the Sumida River (Sumida), from the series, Snow, Moon, and Flowers (Setsugekka)",
-  "artist": "Katsushika Hokusai",
-  "date": "ca. 1833",
-  "credit": "Katsushika Hokusai. Snow on the Sumida River (Sumida), from the series, Snow, Moon, and Flowers (Setsugekka), ca. 1833. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/44981",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/as/web-large/DP141240.jpg",
-  "from": "19-33"
+  "from": "19-30"
  },
  {
   "src": "aic",
-  "id": "19208",
+  "id": "21217",
   "crop": [
+   0,
    196,
-   980,
    590
   ],
-  "title": "Falcon Perched on a Tree",
+  "title": "Cocks Fighting near Bamboo Grove",
   "artist": "Isoda Koryusai",
-  "date": "c. 1785",
-  "credit": "Isoda Koryusai. Falcon Perched on a Tree, c. 1785. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/19208",
+  "date": "c. 1770s",
+  "credit": "Isoda Koryusai. Cocks Fighting near Bamboo Grove, c. 1770s. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/21217",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "19-34"
- },
- {
-  "src": "met",
-  "id": "55235",
-  "title": "Hibiscus Mutabilis and Jay",
-  "artist": "Utagawa Hiroshige",
-  "date": "ca. 1840",
-  "credit": "Utagawa Hiroshige. Hibiscus Mutabilis and Jay, ca. 1840. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/55235",
-  "crop": [
-   816,
-   408,
-   612
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "19-35"
- },
- {
-  "src": "met",
-  "id": "54305",
-  "title": "Rooster, Hen and Chicken with Spiderwort",
-  "artist": "Katsushika Hokusai",
-  "date": "ca. 1832",
-  "credit": "Katsushika Hokusai. Rooster, Hen and Chicken with Spiderwort, ca. 1832. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/54305",
-  "crop": [
-   309,
-   618,
-   928
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "19-36"
- },
- {
-  "src": "aic",
-  "id": "21202",
-  "crop": [
-   246,
-   295,
-   491
-  ],
-  "title": "Cranes in an Iris Pond at Sunrise",
-  "artist": "Isoda Koryusai",
-  "date": "c. 1774",
-  "credit": "Isoda Koryusai. Cranes in an Iris Pond at Sunrise, c. 1774. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/21202",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "19-37"
+  "from": "19-31"
  },
  {
   "src": "met",
@@ -675,24 +570,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "19-38"
- },
- {
-  "src": "met",
-  "id": "55906",
-  "crop": [
-   0,
-   0,
-   414
-  ],
-  "title": "Tobiuo and Ishimochi Fish, from the series Uozukushi (Every Variety of Fish)",
-  "artist": "Utagawa Hiroshige",
-  "date": "1840s",
-  "credit": "Utagawa Hiroshige. Tobiuo and Ishimochi Fish, from the series Uozukushi (Every Variety of Fish), 1840s. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/55906",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "19-39"
+  "from": "19-32"
  },
  {
   "src": "aic",
@@ -709,7 +587,7 @@
   "page": "https://www.artic.edu/artworks/59200",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "19-40"
+  "from": "19-33"
  },
  {
   "src": "aic",
@@ -728,7 +606,24 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "19-41"
+  "from": "19-34"
+ },
+ {
+  "src": "met",
+  "id": "55906",
+  "crop": [
+   0,
+   0,
+   414
+  ],
+  "title": "Tobiuo and Ishimochi Fish, from the series Uozukushi (Every Variety of Fish)",
+  "artist": "Utagawa Hiroshige",
+  "date": "1840s",
+  "credit": "Utagawa Hiroshige. Tobiuo and Ishimochi Fish, from the series Uozukushi (Every Variety of Fish), 1840s. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/55906",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "19-35"
  },
  {
   "src": "met",
@@ -747,24 +642,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "19-42"
- },
- {
-  "src": "aic",
-  "id": "11039",
-  "crop": [
-   0,
-   476,
-   716
-  ],
-  "title": "Sparrows and Camellia in Snow",
-  "artist": "Utagawa Hiroshige",
-  "date": "c. 1831-33",
-  "credit": "Utagawa Hiroshige. Sparrows and Camellia in Snow, c. 1831-33. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/11039",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "19-43"
+  "from": "19-36"
  },
  {
   "src": "met",
@@ -781,26 +659,24 @@
   "page": "https://www.metmuseum.org/art/collection/search/54961",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "19-44"
+  "from": "19-37"
  },
  {
   "src": "met",
-  "id": "55901",
-  "title": "Aji Fish and Kuruma-ebi, from the series Uozukushi (Every Variety of Fish)",
+  "id": "55904",
+  "crop": [
+   117,
+   0,
+   353
+  ],
+  "title": "Kanagashira and Karei Fish, from the series Uozukushi (Every Variety of Fish)",
   "artist": "Utagawa Hiroshige",
   "date": "1830s",
-  "credit": "Utagawa Hiroshige. Aji Fish and Kuruma-ebi, from the series Uozukushi (Every Variety of Fish), 1830s. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/55901",
-  "crop": [
-   824,
-   1030,
-   619
-  ],
-  "hires": true,
+  "credit": "Utagawa Hiroshige. Kanagashira and Karei Fish, from the series Uozukushi (Every Variety of Fish), 1830s. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/55904",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "from": "19-45"
+  "from": "19-38"
  },
  {
   "src": "aic",
@@ -819,7 +695,24 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "19-46"
+  "from": "19-39"
+ },
+ {
+  "src": "aic",
+  "id": "11039",
+  "crop": [
+   0,
+   476,
+   716
+  ],
+  "title": "Sparrows and Camellia in Snow",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1831-33",
+  "credit": "Utagawa Hiroshige. Sparrows and Camellia in Snow, c. 1831-33. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/11039",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "19-40"
  },
  {
   "src": "met",
@@ -836,6 +729,115 @@
   "page": "https://www.metmuseum.org/art/collection/search/54925",
   "converter": "sandify_hi",
   "colours": 6,
+  "from": "19-41"
+ },
+ {
+  "src": "met",
+  "id": "55902",
+  "crop": [
+   0,
+   0,
+   418
+  ],
+  "title": "Kurodai and Kodai Fish with Bamboo Shoots and Berries, from the series Uozukushi (Every Variety of Fish)",
+  "artist": "Utagawa Hiroshige",
+  "date": "1830s",
+  "credit": "Utagawa Hiroshige. Kurodai and Kodai Fish with Bamboo Shoots and Berries, from the series Uozukushi (Every Variety of Fish), 1830s. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/55902",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "19-42"
+ },
+ {
+  "src": "met",
+  "id": "54433",
+  "crop": [
+   37,
+   264,
+   332
+  ],
+  "title": "Mystical Bird (Karyōbinga)",
+  "artist": "Katsushika Hokusai",
+  "date": "1820–33",
+  "credit": "Katsushika Hokusai. Mystical Bird (Karyōbinga), 1820–33. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/54433",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "19-43"
+ },
+ {
+  "src": "met",
+  "id": "55911",
+  "crop": [
+   236,
+   0,
+   355
+  ],
+  "title": "Suzuki and Kinmedai Fish from the series Uozukushi (Every Variety of Fish)",
+  "artist": "Utagawa Hiroshige",
+  "date": "1840s",
+  "credit": "Utagawa Hiroshige. Suzuki and Kinmedai Fish from the series Uozukushi (Every Variety of Fish), 1840s. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/55911",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "19-44"
+ },
+ {
+  "src": "met",
+  "id": "55235",
+  "title": "Hibiscus Mutabilis and Jay",
+  "artist": "Utagawa Hiroshige",
+  "date": "ca. 1840",
+  "credit": "Utagawa Hiroshige. Hibiscus Mutabilis and Jay, ca. 1840. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/55235",
+  "crop": [
+   816,
+   408,
+   612
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "19-45"
+ },
+ {
+  "src": "met",
+  "id": "55901",
+  "title": "Aji Fish and Kuruma-ebi, from the series Uozukushi (Every Variety of Fish)",
+  "artist": "Utagawa Hiroshige",
+  "date": "1830s",
+  "credit": "Utagawa Hiroshige. Aji Fish and Kuruma-ebi, from the series Uozukushi (Every Variety of Fish), 1830s. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/55901",
+  "crop": [
+   824,
+   1030,
+   619
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "19-46"
+ },
+ {
+  "src": "aic",
+  "id": "25110",
+  "title": "Chrysanthemum and Horsefly, from an untitled series of Large Flowers",
+  "artist": "Katsushika Hokusai",
+  "date": "c. 1831–33",
+  "credit": "Katsushika Hokusai. Chrysanthemum and Horsefly, from an untitled series of Large Flowers, c. 1831–33. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/25110",
+  "crop": [
+   1010,
+   202,
+   607
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
   "from": "19-47"
  },
  {
@@ -857,6 +859,41 @@
  },
  {
   "src": "aic",
+  "id": "21177",
+  "crop": [
+   0,
+   281,
+   843
+  ],
+  "title": "Cat Pawing at Goldfish",
+  "artist": "Isoda Koryusai",
+  "date": "c. early 1770s",
+  "credit": "Isoda Koryusai. Cat Pawing at Goldfish, c. early 1770s. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/21177",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "19-49"
+ },
+ {
+  "src": "aic",
+  "id": "21202",
+  "crop": [
+   246,
+   295,
+   491
+  ],
+  "title": "Cranes in an Iris Pond at Sunrise",
+  "artist": "Isoda Koryusai",
+  "date": "c. 1774",
+  "credit": "Isoda Koryusai. Cranes in an Iris Pond at Sunrise, c. 1774. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/21202",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "19-50"
+ },
+ {
+  "src": "aic",
   "id": "26219",
   "crop": [
    0,
@@ -870,43 +907,6 @@
   "page": "https://www.artic.edu/artworks/26219",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "19-49"
- },
- {
-  "src": "met",
-  "id": "54433",
-  "crop": [
-   37,
-   264,
-   332
-  ],
-  "title": "Mystical Bird (Karyōbinga)",
-  "artist": "Katsushika Hokusai",
-  "date": "1820–33",
-  "credit": "Katsushika Hokusai. Mystical Bird (Karyōbinga), 1820–33. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/54433",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "19-50"
- },
- {
-  "src": "aic",
-  "id": "25110",
-  "title": "Chrysanthemum and Horsefly, from an untitled series of Large Flowers",
-  "artist": "Katsushika Hokusai",
-  "date": "c. 1831–33",
-  "credit": "Katsushika Hokusai. Chrysanthemum and Horsefly, from an untitled series of Large Flowers, c. 1831–33. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/25110",
-  "crop": [
-   1010,
-   202,
-   607
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
   "from": "19-51"
  }
 ]

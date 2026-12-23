@@ -59,22 +59,19 @@
  },
  {
   "src": "met",
-  "id": "544572",
-  "title": "Man Before a False Door, Tomb of Nebamun",
-  "artist": "Charles K. Wilkinson",
-  "date": "ca. 1473–1458 BCE",
-  "credit": "Charles K. Wilkinson. Man Before a False Door, Tomb of Nebamun, ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/544572",
+  "id": "544624",
   "crop": [
-   1242,
-   1039,
-   578
+   0,
+   218,
+   329
   ],
-  "hires": true,
+  "title": "Preparing and Cooking Cakes, Tomb of Rekhmire",
+  "artist": "Nina de Garis Davies",
+  "date": "ca. 1479–1396 BCE",
+  "credit": "Nina de Garis Davies. Preparing and Cooking Cakes, Tomb of Rekhmire, ca. 1479–1396 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/544624",
   "converter": "sandify_hi",
   "colours": 5,
-  "detail": true,
-  "trimmed": true,
   "from": "29-4"
  },
  {
@@ -98,42 +95,6 @@
  },
  {
   "src": "met",
-  "id": "548573",
-  "title": "Winemaking, Tomb of Ipuy",
-  "artist": "Charles K. Wilkinson",
-  "date": "ca. 1290–1224 BCE",
-  "credit": "Charles K. Wilkinson. Winemaking, Tomb of Ipuy, ca. 1290–1224 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/548573",
-  "crop": [
-   1242,
-   828,
-   621
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "29-6"
- },
- {
-  "src": "met",
-  "id": "544624",
-  "crop": [
-   0,
-   218,
-   329
-  ],
-  "title": "Preparing and Cooking Cakes, Tomb of Rekhmire",
-  "artist": "Nina de Garis Davies",
-  "date": "ca. 1479–1396 BCE",
-  "credit": "Nina de Garis Davies. Preparing and Cooking Cakes, Tomb of Rekhmire, ca. 1479–1396 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/544624",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "29-7"
- },
- {
-  "src": "met",
   "id": "557816",
   "title": "Garden Scene, Tomb of Ipuy",
   "artist": "Norman de Garis Davies",
@@ -149,7 +110,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "29-8"
+  "from": "29-6"
+ },
+ {
+  "src": "met",
+  "id": "548573",
+  "title": "Winemaking, Tomb of Ipuy",
+  "artist": "Charles K. Wilkinson",
+  "date": "ca. 1290–1224 BCE",
+  "credit": "Charles K. Wilkinson. Winemaking, Tomb of Ipuy, ca. 1290–1224 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/548573",
+  "crop": [
+   1242,
+   828,
+   621
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "29-7"
  },
  {
   "src": "met",
@@ -168,23 +148,43 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
+  "from": "29-8"
+ },
+ {
+  "src": "met",
+  "id": "557833",
+  "title": "Djehutyemhab and his Wife Worshipping Amun-Re-Harakhty, Tomb of Djehutyemhab",
+  "artist": "Norman de Garis Davies",
+  "date": "1908; original ca. 1290–1224 BCE",
+  "credit": "Norman de Garis Davies. Djehutyemhab and his Wife Worshipping Amun-Re-Harakhty, Tomb of Djehutyemhab, 1908; original ca. 1290–1224 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/557833",
+  "crop": [
+   520,
+   520,
+   781
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
   "from": "29-9"
  },
  {
   "src": "met",
-  "id": "544632",
+  "id": "544626",
   "crop": [
-   100,
-   0,
-   301
+   22,
+   11,
+   302
   ],
-  "title": "Man Making Leather Rope, Tomb of Rekhmire",
+  "title": "Gathering Honey, Tomb of Rekhmire",
   "artist": "Nina de Garis Davies",
-  "date": "ca. 1479–1396 BCE",
-  "credit": "Nina de Garis Davies. Man Making Leather Rope, Tomb of Rekhmire, ca. 1479–1396 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/544632",
+  "date": "ca. 1479–1425 BCE",
+  "credit": "Nina de Garis Davies. Gathering Honey, Tomb of Rekhmire, ca. 1479–1425 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/544626",
   "converter": "sandify_hi",
-  "colours": 6,
+  "colours": 5,
+  "trimmed": true,
   "from": "29-10"
  },
  {
@@ -208,6 +208,25 @@
  },
  {
   "src": "met",
+  "id": "557795",
+  "title": "The King and Horus, Tomb of Haremhab",
+  "artist": "Lancelot Crane",
+  "date": "1910–1911; original ca. 1314–1300 BCE",
+  "credit": "Lancelot Crane. The King and Horus, Tomb of Haremhab, 1910–1911; original ca. 1314–1300 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/557795",
+  "crop": [
+   0,
+   1160,
+   696
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "29-12"
+ },
+ {
+  "src": "met",
   "id": "544555",
   "crop": [
    0,
@@ -221,37 +240,20 @@
   "page": "https://www.metmuseum.org/art/collection/search/544555",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "29-12"
- },
- {
-  "src": "met",
-  "id": "544631",
-  "crop": [
-   132,
-   132,
-   397
-  ],
-  "title": "Drilling a Stone Vase, Tomb of Rekhmire",
-  "artist": "Nina de Garis Davies",
-  "date": "ca. 1479–1396 BCE",
-  "credit": "Nina de Garis Davies. Drilling a Stone Vase, Tomb of Rekhmire, ca. 1479–1396 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/544631",
-  "converter": "sandify_hi",
-  "colours": 5,
   "from": "29-13"
  },
  {
   "src": "met",
-  "id": "557833",
-  "title": "Djehutyemhab and his Wife Worshipping Amun-Re-Harakhty, Tomb of Djehutyemhab",
-  "artist": "Norman de Garis Davies",
-  "date": "1908; original ca. 1290–1224 BCE",
-  "credit": "Norman de Garis Davies. Djehutyemhab and his Wife Worshipping Amun-Re-Harakhty, Tomb of Djehutyemhab, 1908; original ca. 1290–1224 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/557833",
+  "id": "548580",
+  "title": "Eight Ceiling Patterns, Tomb of Nebamun and Ipuky",
+  "artist": "Nina de Garis Davies",
+  "date": "ca. 1386–1330 BCE",
+  "credit": "Nina de Garis Davies. Eight Ceiling Patterns, Tomb of Nebamun and Ipuky, ca. 1386–1330 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/548580",
   "crop": [
-   520,
-   520,
-   781
+   1512,
+   216,
+   648
   ],
   "hires": true,
   "converter": "sandify_hi",
@@ -261,20 +263,19 @@
  },
  {
   "src": "met",
-  "id": "544626",
+  "id": "544559",
   "crop": [
-   22,
-   11,
-   302
+   120,
+   0,
+   362
   ],
-  "title": "Gathering Honey, Tomb of Rekhmire",
-  "artist": "Nina de Garis Davies",
-  "date": "ca. 1479–1425 BCE",
-  "credit": "Nina de Garis Davies. Gathering Honey, Tomb of Rekhmire, ca. 1479–1425 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/544626",
+  "title": "The Goddess Nekhbet, Temple of Hatshepsut",
+  "artist": "Charles K. Wilkinson",
+  "date": "ca. 1473–1458 BCE",
+  "credit": "Charles K. Wilkinson. The Goddess Nekhbet, Temple of Hatshepsut, ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/544559",
   "converter": "sandify_hi",
   "colours": 5,
-  "trimmed": true,
   "from": "29-15"
  },
  {
@@ -298,42 +299,6 @@
  },
  {
   "src": "met",
-  "id": "557822",
-  "crop": [
-   0,
-   106,
-   319
-  ],
-  "title": "Man Making a Net, Tomb of Ipuy",
-  "artist": "Norman de Garis Davies",
-  "date": "ca. 1290–1224 BCE",
-  "credit": "Norman de Garis Davies. Man Making a Net, Tomb of Ipuy, ca. 1290–1224 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/557822",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "29-17"
- },
- {
-  "src": "met",
-  "id": "557795",
-  "title": "The King and Horus, Tomb of Haremhab",
-  "artist": "Lancelot Crane",
-  "date": "1910–1911; original ca. 1314–1300 BCE",
-  "credit": "Lancelot Crane. The King and Horus, Tomb of Haremhab, 1910–1911; original ca. 1314–1300 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/557795",
-  "crop": [
-   0,
-   1160,
-   696
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "29-18"
- },
- {
-  "src": "met",
   "id": "571592",
   "crop": [
    224,
@@ -347,98 +312,41 @@
   "page": "https://www.metmuseum.org/art/collection/search/571592",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "29-19"
+  "from": "29-17"
  },
  {
   "src": "met",
-  "id": "544647",
+  "id": "544631",
   "crop": [
-   113,
-   113,
-   341
+   132,
+   132,
+   397
   ],
-  "title": "Metal Working, Tomb of Rekhmire",
+  "title": "Drilling a Stone Vase, Tomb of Rekhmire",
   "artist": "Nina de Garis Davies",
   "date": "ca. 1479–1396 BCE",
-  "credit": "Nina de Garis Davies. Metal Working, Tomb of Rekhmire, ca. 1479–1396 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/544647",
+  "credit": "Nina de Garis Davies. Drilling a Stone Vase, Tomb of Rekhmire, ca. 1479–1396 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/544631",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "29-20"
+  "from": "29-18"
  },
  {
   "src": "met",
-  "id": "548580",
-  "title": "Eight Ceiling Patterns, Tomb of Nebamun and Ipuky",
-  "artist": "Nina de Garis Davies",
-  "date": "ca. 1386–1330 BCE",
-  "credit": "Nina de Garis Davies. Eight Ceiling Patterns, Tomb of Nebamun and Ipuky, ca. 1386–1330 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/548580",
+  "id": "566408",
   "crop": [
-   1512,
-   216,
-   648
+   115,
+   115,
+   347
   ],
-  "hires": true,
+  "title": "Facsimile, Siptah (KV 47)",
+  "artist": "E. Harold Jones",
+  "date": "1909–1910; original ca. 1188 BCE",
+  "credit": "E. Harold Jones. Facsimile, Siptah (KV 47), 1909–1910; original ca. 1188 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/566408",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "from": "29-21"
- },
- {
-  "src": "met",
-  "id": "544559",
-  "crop": [
-   120,
-   0,
-   362
-  ],
-  "title": "The Goddess Nekhbet, Temple of Hatshepsut",
-  "artist": "Charles K. Wilkinson",
-  "date": "ca. 1473–1458 BCE",
-  "credit": "Charles K. Wilkinson. The Goddess Nekhbet, Temple of Hatshepsut, ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/544559",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "29-22"
- },
- {
-  "src": "met",
-  "id": "566618",
-  "title": "Ceiling Decoration, Palace of Amenhotep III",
-  "artist": "William J. Palmer-Jones",
-  "date": "ca. 1386–1347 BCE",
-  "credit": "William J. Palmer-Jones. Ceiling Decoration, Palace of Amenhotep III, ca. 1386–1347 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/566618",
-  "crop": [
-   190,
-   570,
-   570
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "29-23"
- },
- {
-  "src": "met",
-  "id": "548355",
-  "title": "Queen Nefertari Playing Senet",
-  "artist": "Nina de Garis Davies",
-  "date": "original ca. 1290–1224 BCE",
-  "credit": "Nina de Garis Davies. Queen Nefertari Playing Senet, original ca. 1290–1224 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/548355",
-  "crop": [
-   796,
-   597,
-   598
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "29-24"
+  "from": "29-19"
  },
  {
   "src": "met",
@@ -457,24 +365,43 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "29-25"
+  "from": "29-20"
  },
  {
   "src": "met",
-  "id": "566408",
+  "id": "566618",
+  "title": "Ceiling Decoration, Palace of Amenhotep III",
+  "artist": "William J. Palmer-Jones",
+  "date": "ca. 1386–1347 BCE",
+  "credit": "William J. Palmer-Jones. Ceiling Decoration, Palace of Amenhotep III, ca. 1386–1347 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/566618",
   "crop": [
-   115,
-   115,
-   347
+   190,
+   570,
+   570
   ],
-  "title": "Facsimile, Siptah (KV 47)",
-  "artist": "E. Harold Jones",
-  "date": "1909–1910; original ca. 1188 BCE",
-  "credit": "E. Harold Jones. Facsimile, Siptah (KV 47), 1909–1910; original ca. 1188 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/566408",
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "29-26"
+  "detail": true,
+  "from": "29-21"
+ },
+ {
+  "src": "met",
+  "id": "557822",
+  "crop": [
+   0,
+   106,
+   319
+  ],
+  "title": "Man Making a Net, Tomb of Ipuy",
+  "artist": "Norman de Garis Davies",
+  "date": "ca. 1290–1224 BCE",
+  "credit": "Norman de Garis Davies. Man Making a Net, Tomb of Ipuy, ca. 1290–1224 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/557822",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "29-22"
  },
  {
   "src": "met",
@@ -492,43 +419,114 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
+  "from": "29-23"
+ },
+ {
+  "src": "met",
+  "id": "548520",
+  "title": "Nebamun Receiving Wine",
+  "artist": "Nina de Garis Davies",
+  "date": "1916; original ca. 1386–1330 BCE",
+  "credit": "Nina de Garis Davies. Nebamun Receiving Wine, 1916; original ca. 1386–1330 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/548520",
+  "crop": [
+   624,
+   1040,
+   624
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "29-24"
+ },
+ {
+  "src": "met",
+  "id": "548355",
+  "title": "Queen Nefertari Playing Senet",
+  "artist": "Nina de Garis Davies",
+  "date": "original ca. 1290–1224 BCE",
+  "credit": "Nina de Garis Davies. Queen Nefertari Playing Senet, original ca. 1290–1224 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/548355",
+  "crop": [
+   796,
+   597,
+   598
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "29-25"
+ },
+ {
+  "src": "met",
+  "id": "550796",
+  "crop": [
+   130,
+   130,
+   391
+  ],
+  "title": "Face from Outer Coffin of Pakherenkhonsu",
+  "artist": "",
+  "date": "ca. 721–664 BCE",
+  "credit": "Unknown. Face from Outer Coffin of Pakherenkhonsu, ca. 721–664 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/550796",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "29-26"
+ },
+ {
+  "src": "met",
+  "id": "557801",
+  "crop": [
+   232,
+   0,
+   350
+  ],
+  "title": "Funerary Equipment, Tomb of Userhat",
+  "artist": "Norman de Garis Davies",
+  "date": "1911; original ca. 1299–1290 BCE",
+  "credit": "Norman de Garis Davies. Funerary Equipment, Tomb of Userhat, 1911; original ca. 1299–1290 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/557801",
+  "converter": "sandify_hi",
+  "colours": 6,
   "from": "29-27"
  },
  {
   "src": "met",
-  "id": "544646",
+  "id": "571708",
   "crop": [
-   133,
-   0,
-   400
+   134,
+   134,
+   404
   ],
-  "title": "Casting Metal, Tomb of Rekhmire",
-  "artist": "Nina de Garis Davies",
-  "date": "ca. 1479–1396 BCE",
-  "credit": "Nina de Garis Davies. Casting Metal, Tomb of Rekhmire, ca. 1479–1396 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/544646",
+  "title": "Kheker Friese, Tomb of Tjay",
+  "artist": "Charles K. Wilkinson",
+  "date": "ca. 1550–1458 BCE",
+  "credit": "Charles K. Wilkinson. Kheker Friese, Tomb of Tjay, ca. 1550–1458 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/571708",
   "converter": "sandify_hi",
-  "colours": 5,
+  "colours": 6,
   "from": "29-28"
  },
  {
   "src": "met",
-  "id": "544590",
-  "title": "Men Preparing Fish",
-  "artist": "Hugh R. Hopgood",
-  "date": "1914–1915; original ca. 1473–1458 BCE",
-  "credit": "Hugh R. Hopgood. Men Preparing Fish, 1914–1915; original ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/544590",
+  "id": "544571",
+  "title": "Offerings, Tomb of Nebamun",
+  "artist": "Charles K. Wilkinson",
+  "date": "ca. 1473–1458 BCE",
+  "credit": "Charles K. Wilkinson. Offerings, Tomb of Nebamun, ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/544571",
   "crop": [
-   39,
-   632,
-   420
+   1332,
+   296,
+   444
   ],
   "hires": true,
   "converter": "sandify_hi",
-  "colours": 5,
+  "colours": 6,
   "detail": true,
-  "trimmed": true,
   "from": "29-29"
  },
  {
@@ -550,109 +548,56 @@
  },
  {
   "src": "met",
-  "id": "548520",
-  "title": "Nebamun Receiving Wine",
-  "artist": "Nina de Garis Davies",
-  "date": "1916; original ca. 1386–1330 BCE",
-  "credit": "Nina de Garis Davies. Nebamun Receiving Wine, 1916; original ca. 1386–1330 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/548520",
+  "id": "557715",
   "crop": [
-   624,
-   1040,
-   624
+   0,
+   0,
+   404
   ],
-  "hires": true,
+  "title": "Attendants for a Hunting Expedition",
+  "artist": "Hugh R. Hopgood",
+  "date": "1914–1916; original ca. 1427–1396 BCE",
+  "credit": "Hugh R. Hopgood. Attendants for a Hunting Expedition, 1914–1916; original ca. 1427–1396 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/557715",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
   "from": "29-31"
  },
  {
   "src": "met",
-  "id": "544571",
-  "title": "Offerings, Tomb of Nebamun",
-  "artist": "Charles K. Wilkinson",
-  "date": "ca. 1473–1458 BCE",
-  "credit": "Charles K. Wilkinson. Offerings, Tomb of Nebamun, ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/544571",
+  "id": "557811",
   "crop": [
-   1332,
-   296,
-   444
+   10,
+   19,
+   335
   ],
-  "hires": true,
+  "title": "Queen Nefertari being led by Isis",
+  "artist": "Charles K. Wilkinson",
+  "date": "ca. 1290–1224 BCE",
+  "credit": "Charles K. Wilkinson. Queen Nefertari being led by Isis, ca. 1290–1224 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/557811",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
+  "trimmed": true,
   "from": "29-32"
  },
  {
   "src": "met",
-  "id": "550796",
+  "id": "544584",
   "crop": [
-   130,
-   130,
-   391
+   154,
+   36,
+   286
   ],
-  "title": "Face from Outer Coffin of Pakherenkhonsu",
-  "artist": "",
-  "date": "ca. 721–664 BCE",
-  "credit": "Unknown. Face from Outer Coffin of Pakherenkhonsu, ca. 721–664 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/550796",
+  "title": "Nesting Birds",
+  "artist": "Hugh R. Hopgood",
+  "date": "1914–1916; original ca. 1473–1458 BCE",
+  "credit": "Hugh R. Hopgood. Nesting Birds, 1914–1916; original ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/544584",
   "converter": "sandify_hi",
   "colours": 6,
+  "trimmed": true,
   "from": "29-33"
- },
- {
-  "src": "met",
-  "id": "557801",
-  "crop": [
-   232,
-   0,
-   350
-  ],
-  "title": "Funerary Equipment, Tomb of Userhat",
-  "artist": "Norman de Garis Davies",
-  "date": "1911; original ca. 1299–1290 BCE",
-  "credit": "Norman de Garis Davies. Funerary Equipment, Tomb of Userhat, 1911; original ca. 1299–1290 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/557801",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "29-34"
- },
- {
-  "src": "met",
-  "id": "571708",
-  "crop": [
-   134,
-   134,
-   404
-  ],
-  "title": "Kheker Friese, Tomb of Tjay",
-  "artist": "Charles K. Wilkinson",
-  "date": "ca. 1550–1458 BCE",
-  "credit": "Charles K. Wilkinson. Kheker Friese, Tomb of Tjay, ca. 1550–1458 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/571708",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "29-35"
- },
- {
-  "src": "met",
-  "id": "566620",
-  "crop": [
-   226,
-   0,
-   339
-  ],
-  "title": "Calf in a Papyrus Marsh, Palace of Amenhotep III",
-  "artist": "Norman de Garis Davies",
-  "date": "ca. 1386–1347 BCE",
-  "credit": "Norman de Garis Davies. Calf in a Papyrus Marsh, Palace of Amenhotep III, ca. 1386–1347 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/566620",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "29-36"
  },
  {
   "src": "met",
@@ -671,60 +616,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "29-37"
- },
- {
-  "src": "met",
-  "id": "557715",
-  "crop": [
-   0,
-   0,
-   404
-  ],
-  "title": "Attendants for a Hunting Expedition",
-  "artist": "Hugh R. Hopgood",
-  "date": "1914–1916; original ca. 1427–1396 BCE",
-  "credit": "Hugh R. Hopgood. Attendants for a Hunting Expedition, 1914–1916; original ca. 1427–1396 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/557715",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "29-38"
- },
- {
-  "src": "met",
-  "id": "557811",
-  "crop": [
-   10,
-   19,
-   335
-  ],
-  "title": "Queen Nefertari being led by Isis",
-  "artist": "Charles K. Wilkinson",
-  "date": "ca. 1290–1224 BCE",
-  "credit": "Charles K. Wilkinson. Queen Nefertari being led by Isis, ca. 1290–1224 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/557811",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "29-39"
- },
- {
-  "src": "met",
-  "id": "544584",
-  "crop": [
-   154,
-   36,
-   286
-  ],
-  "title": "Nesting Birds",
-  "artist": "Hugh R. Hopgood",
-  "date": "1914–1916; original ca. 1473–1458 BCE",
-  "credit": "Hugh R. Hopgood. Nesting Birds, 1914–1916; original ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/544584",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "29-40"
+  "from": "29-34"
  },
  {
   "src": "met",
@@ -742,7 +634,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "29-41"
+  "from": "29-35"
  },
  {
   "src": "met",
@@ -759,7 +651,7 @@
   "page": "https://www.metmuseum.org/art/collection/search/557831",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "29-42"
+  "from": "29-36"
  },
  {
   "src": "met",
@@ -777,6 +669,115 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
+  "from": "29-37"
+ },
+ {
+  "src": "met",
+  "id": "544597",
+  "crop": [
+   0,
+   0,
+   311
+  ],
+  "title": "Decorated Doorway to North Chapel, Tomb of Puyemre",
+  "artist": "Norman de Garis Davies",
+  "date": "1917; original ca. 1473–1458 BCE",
+  "credit": "Norman de Garis Davies. Decorated Doorway to North Chapel, Tomb of Puyemre, 1917; original ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/544597",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "29-38"
+ },
+ {
+  "src": "met",
+  "id": "557847",
+  "crop": [
+   29,
+   154,
+   390
+  ],
+  "title": "Seth Slaying a Serpent, Temple of Amun at Hibis",
+  "artist": "Charles K. Wilkinson",
+  "date": "521–486 BCE",
+  "credit": "Charles K. Wilkinson. Seth Slaying a Serpent, Temple of Amun at Hibis, 521–486 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/557847",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "29-39"
+ },
+ {
+  "src": "met",
+  "id": "544590",
+  "title": "Men Preparing Fish",
+  "artist": "Hugh R. Hopgood",
+  "date": "1914–1915; original ca. 1473–1458 BCE",
+  "credit": "Hugh R. Hopgood. Men Preparing Fish, 1914–1915; original ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/544590",
+  "crop": [
+   39,
+   632,
+   420
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "trimmed": true,
+  "from": "29-40"
+ },
+ {
+  "src": "met",
+  "id": "548357",
+  "crop": [
+   0,
+   0,
+   336
+  ],
+  "title": "Ramesses III and Prince Amenherkhepeshef before Hathor",
+  "artist": "Nina de Garis Davies",
+  "date": "original ca. 1197–1166 BCE",
+  "credit": "Nina de Garis Davies. Ramesses III and Prince Amenherkhepeshef before Hathor, original ca. 1197–1166 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/548357",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "29-41"
+ },
+ {
+  "src": "met",
+  "id": "544572",
+  "title": "Man Before a False Door, Tomb of Nebamun",
+  "artist": "Charles K. Wilkinson",
+  "date": "ca. 1473–1458 BCE",
+  "credit": "Charles K. Wilkinson. Man Before a False Door, Tomb of Nebamun, ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/544572",
+  "crop": [
+   1242,
+   1039,
+   578
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "trimmed": true,
+  "from": "29-42"
+ },
+ {
+  "src": "met",
+  "id": "557841",
+  "crop": [
+   0,
+   139,
+   419
+  ],
+  "title": "Funeral Boat, Tomb of Haremhab",
+  "artist": "Norman de Garis Davies",
+  "date": "1912; original ca. 1300–1080 BCE",
+  "credit": "Norman de Garis Davies. Funeral Boat, Tomb of Haremhab, 1912; original ca. 1300–1080 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/557841",
+  "converter": "sandify_hi",
+  "colours": 6,
   "from": "29-43"
  },
  {
@@ -798,37 +799,36 @@
  },
  {
   "src": "met",
-  "id": "544597",
+  "id": "544646",
   "crop": [
+   133,
    0,
-   0,
-   311
+   400
   ],
-  "title": "Decorated Doorway to North Chapel, Tomb of Puyemre",
-  "artist": "Norman de Garis Davies",
-  "date": "1917; original ca. 1473–1458 BCE",
-  "credit": "Norman de Garis Davies. Decorated Doorway to North Chapel, Tomb of Puyemre, 1917; original ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/544597",
+  "title": "Casting Metal, Tomb of Rekhmire",
+  "artist": "Nina de Garis Davies",
+  "date": "ca. 1479–1396 BCE",
+  "credit": "Nina de Garis Davies. Casting Metal, Tomb of Rekhmire, ca. 1479–1396 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/544646",
   "converter": "sandify_hi",
-  "colours": 6,
+  "colours": 5,
   "from": "29-45"
  },
  {
   "src": "met",
-  "id": "557847",
+  "id": "544591",
   "crop": [
-   29,
-   154,
-   390
+   102,
+   0,
+   308
   ],
-  "title": "Seth Slaying a Serpent, Temple of Amun at Hibis",
-  "artist": "Charles K. Wilkinson",
-  "date": "521–486 BCE",
-  "credit": "Charles K. Wilkinson. Seth Slaying a Serpent, Temple of Amun at Hibis, 521–486 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/557847",
+  "title": "Men Gathering Papyrus",
+  "artist": "Hugh R. Hopgood",
+  "date": "1914–1916; original ca. 1473–1458 BCE",
+  "credit": "Hugh R. Hopgood. Men Gathering Papyrus, 1914–1916; original ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/544591",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true,
   "from": "29-46"
  },
  {
@@ -850,51 +850,51 @@
  },
  {
   "src": "met",
-  "id": "548357",
+  "id": "566620",
   "crop": [
+   226,
    0,
-   0,
-   336
+   339
   ],
-  "title": "Ramesses III and Prince Amenherkhepeshef before Hathor",
-  "artist": "Nina de Garis Davies",
-  "date": "original ca. 1197–1166 BCE",
-  "credit": "Nina de Garis Davies. Ramesses III and Prince Amenherkhepeshef before Hathor, original ca. 1197–1166 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/548357",
+  "title": "Calf in a Papyrus Marsh, Palace of Amenhotep III",
+  "artist": "Norman de Garis Davies",
+  "date": "ca. 1386–1347 BCE",
+  "credit": "Norman de Garis Davies. Calf in a Papyrus Marsh, Palace of Amenhotep III, ca. 1386–1347 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/566620",
   "converter": "sandify_hi",
   "colours": 6,
   "from": "29-48"
  },
  {
   "src": "met",
-  "id": "544591",
+  "id": "544647",
   "crop": [
-   102,
-   0,
-   308
+   113,
+   113,
+   341
   ],
-  "title": "Men Gathering Papyrus",
-  "artist": "Hugh R. Hopgood",
-  "date": "1914–1916; original ca. 1473–1458 BCE",
-  "credit": "Hugh R. Hopgood. Men Gathering Papyrus, 1914–1916; original ca. 1473–1458 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/544591",
+  "title": "Metal Working, Tomb of Rekhmire",
+  "artist": "Nina de Garis Davies",
+  "date": "ca. 1479–1396 BCE",
+  "credit": "Nina de Garis Davies. Metal Working, Tomb of Rekhmire, ca. 1479–1396 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/544647",
   "converter": "sandify_hi",
-  "colours": 6,
+  "colours": 5,
   "from": "29-49"
  },
  {
   "src": "met",
-  "id": "557841",
+  "id": "544632",
   "crop": [
+   100,
    0,
-   139,
-   419
+   301
   ],
-  "title": "Funeral Boat, Tomb of Haremhab",
-  "artist": "Norman de Garis Davies",
-  "date": "1912; original ca. 1300–1080 BCE",
-  "credit": "Norman de Garis Davies. Funeral Boat, Tomb of Haremhab, 1912; original ca. 1300–1080 BCE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/557841",
+  "title": "Man Making Leather Rope, Tomb of Rekhmire",
+  "artist": "Nina de Garis Davies",
+  "date": "ca. 1479–1396 BCE",
+  "credit": "Nina de Garis Davies. Man Making Leather Rope, Tomb of Rekhmire, ca. 1479–1396 BCE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/544632",
   "converter": "sandify_hi",
   "colours": 6,
   "from": "29-50"

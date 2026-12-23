@@ -45,6 +45,11 @@ struct LevelScreen: View {
         case .tilt: ("tilt", "Tilt your phone to roll the pot under its colour. Go easy near the ends.")
         }
     }
+    /// Hold to find (N23, Dan 2026-12-23): taught on world 1's level 9 (n 8), a belt level whose picture has two close
+    /// shades on purpose (after the N23 palette order; check it if world 1's order changes).
+    static let holdTipLevel = 8
+    static let holdTip = "Two colors here look alike. Hold a jar to light up its color in the picture."
+    static let args = SandfallApp.args
     /// Marks a tip seen; true if it hadn't been.
     static func firstTime(_ key: String) -> Bool {
         if SaveStore.shared.progress.hasSeen(key) { return false }
@@ -53,10 +58,10 @@ struct LevelScreen: View {
     }
 
     static let howTo: [Mode: (title: String, text: String)] = [
-        .belt: ("Conveyor belt", "Tap the front jar in a line to put it on the belt. Jars ride left to right and drink sand of their color from the picture right above them, looping around until they're full. A jar that makes a whole trip without finding much of its color goes back to the end of its line. The dots show how much room is left on the belt."),
-        .slide: ("Slide puzzle", "Drag a jar along a row or column; it pushes any jars in its way and settles into the nearest space when you let go. A jar pressed against the top edge drinks the sand right above its glass, even while you slide it along. The lit strip under the picture shows exactly where each one is drinking. An opening can also pull its own color from a little way up through other colors; the higher it is, the slower it comes."),
-        .blocks: ("Shaped pots", "Every shape is a pot of one color. Drag it anywhere; it slides along whatever it bumps and settles into the nearest space when you let go. Push a pot up against the top edge and it fills through every cell that touches the picture. A full pot lifts away and frees its space."),
-        .tilt: ("Tilt the pot", "Tilt your phone to roll the pot along the rail; it drinks its own colour from the picture above. Hit an end too fast and it breaks. No tilt? Hold the left or right side of the screen."),
+        .belt: ("Conveyor belt", "Tap the front jar in a line to put it on the belt. Jars ride left to right and drink sand of their color from the picture right above them, looping around until they're full. A jar that makes a whole trip without finding much of its color goes back to the end of its line. The dots show how much room is left on the belt. Hold a jar for a moment to light up where its color is."),
+        .slide: ("Slide puzzle", "Drag a jar along a row or column; it pushes any jars in its way and settles into the nearest space when you let go. A jar pressed against the top edge drinks the sand right above its glass, even while you slide it along. The lit strip under the picture shows exactly where each one is drinking. An opening can also pull its own color from a little way up through other colors; the higher it is, the slower it comes. Hold a jar for a moment to light up where its color is."),
+        .blocks: ("Shaped pots", "Every shape is a pot of one color. Drag it anywhere; it slides along whatever it bumps and settles into the nearest space when you let go. Push a pot up against the top edge and it fills through every cell that touches the picture. A full pot lifts away and frees its space. Hold a pot for a moment to light up where its color is."),
+        .tilt: ("Tilt the pot", "Tilt your phone to roll the pot along the rail; it drinks its own colour from the picture above. Hit an end too fast and it breaks. No tilt? Hold the left or right side of the screen. Hold a waiting pot to light up where its colour is."),
     ]
 }
 
@@ -128,6 +133,12 @@ struct MainLevelScreen: View {
                 motion.hintOn = true
             }
             if level.n == 0 && !still && !LevelScreen.noTips { motion.hintOn = true }
+            // hold to find (N23): taught once, on an early level with two close shades
+            if tip == nil, !still, !LevelScreen.noTips, level.n == LevelScreen.holdTipLevel,
+               !SaveStore.shared.progress.hasSeen("held"), LevelScreen.firstTime("holdTip") {
+                tip = LevelScreen.holdTip
+            }
+            if LevelScreen.args.contains("-holdTip") { tip = LevelScreen.holdTip }   // screenshots
         }
     }
 

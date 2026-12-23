@@ -58,6 +58,24 @@
   "from": "25-3"
  },
  {
+  "src": "aic",
+  "id": "95587",
+  "crop": [
+   0,
+   281,
+   843
+  ],
+  "title": "Long Shawl",
+  "artist": "",
+  "date": "1825/35",
+  "credit": "Unknown. Long Shawl, 1825/35. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/95587",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/b3f45520-8427-996b-a18f-a323ca3c6d3a/full/843,/0/default.jpg",
+  "from": "25-4"
+ },
+ {
   "src": "cma",
   "id": "164834",
   "crop": [
@@ -74,64 +92,45 @@
   "colours": 4,
   "url": "https://openaccess-cdn.clevelandart.org/2006.200/2006.200_web.jpg",
   "added": "2026-12-18",
-  "from": "25-4",
+  "from": "25-5",
   "trimmed": true
  },
  {
-  "src": "met",
-  "id": "455064",
-  "title": "Panel of a Tent Lining",
-  "artist": "",
-  "date": "1700–1740",
-  "credit": "Unknown. Panel of a Tent Lining, 1700–1740. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/455064",
+  "src": "cma",
+  "id": "97697",
+  "title": "Shawl",
+  "artist": "India, Punjab, 19th century",
+  "date": "1800s",
+  "credit": "India, Punjab, 19th century. Shawl, 1800s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1917.34",
   "crop": [
-   784,
-   1764,
-   589
+   34,
+   897,
+   496
   ],
   "hires": true,
   "converter": "sandify_hi",
-  "colours": 4,
+  "colours": 6,
   "detail": true,
-  "from": "25-5"
- },
- {
-  "src": "met",
-  "id": "448525",
-  "title": "Textile Fragment",
-  "artist": "",
-  "date": "16th–17th century",
-  "credit": "Unknown. Textile Fragment, 16th–17th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/448525",
-  "crop": [
-   274,
-   274,
-   411
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
+  "trimmed": true,
   "from": "25-6"
  },
  {
-  "src": "met",
-  "id": "448189",
+  "src": "aic",
+  "id": "5529",
   "crop": [
-   100,
-   0,
-   301
+   70,
+   352,
+   702
   ],
-  "title": "Hanging (Palampore)",
+  "title": "Cushion Cover",
   "artist": "",
-  "date": "ca. 1750",
-  "credit": "Unknown. Hanging (Palampore), ca. 1750. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/448189",
+  "date": "1575‒1625",
+  "credit": "Unknown. Cushion Cover, 1575‒1625. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/5529",
   "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-28.78.2b.JPG",
-  "added": "2026-12-18",
+  "colours": 4,
+  "trimmed": true,
   "from": "25-7"
  },
  {
@@ -153,60 +152,23 @@
   "from": "25-8"
  },
  {
-  "src": "aic",
-  "id": "95587",
-  "crop": [
-   0,
-   281,
-   843
-  ],
-  "title": "Long Shawl",
+  "src": "met",
+  "id": "455064",
+  "title": "Panel of a Tent Lining",
   "artist": "",
-  "date": "1825/35",
-  "credit": "Unknown. Long Shawl, 1825/35. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/95587",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/b3f45520-8427-996b-a18f-a323ca3c6d3a/full/843,/0/default.jpg",
-  "from": "25-9"
- },
- {
-  "src": "cma",
-  "id": "97697",
-  "title": "Shawl",
-  "artist": "India, Punjab, 19th century",
-  "date": "1800s",
-  "credit": "India, Punjab, 19th century. Shawl, 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1917.34",
+  "date": "1700–1740",
+  "credit": "Unknown. Panel of a Tent Lining, 1700–1740. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/455064",
   "crop": [
-   34,
-   897,
-   496
+   784,
+   1764,
+   589
   ],
   "hires": true,
   "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true,
-  "from": "25-10"
- },
- {
-  "src": "aic",
-  "id": "5529",
-  "crop": [
-   70,
-   352,
-   702
-  ],
-  "title": "Cushion Cover",
-  "artist": "",
-  "date": "1575‒1625",
-  "credit": "Unknown. Cushion Cover, 1575‒1625. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/5529",
-  "converter": "sandify_hi",
   "colours": 4,
-  "trimmed": true,
-  "from": "25-11"
+  "detail": true,
+  "from": "25-9"
  },
  {
   "src": "aic",
@@ -225,7 +187,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "25-12"
+  "from": "25-10"
+ },
+ {
+  "src": "met",
+  "id": "448148",
+  "crop": [
+   104,
+   104,
+   312
+  ],
+  "title": "Textile Fragment",
+  "artist": "",
+  "date": "18th century",
+  "credit": "Unknown. Textile Fragment, 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/448148",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-27.215.2.JPG",
+  "added": "2026-12-18",
+  "from": "25-11"
  },
  {
   "src": "aic",
@@ -243,6 +224,25 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
+  "detail": true,
+  "from": "25-12"
+ },
+ {
+  "src": "met",
+  "id": "651331",
+  "title": "Maa cloth",
+  "artist": "Indonesia (Toraja, Sulawesi); European for the Indonesian market",
+  "date": "late 19th or early 20th century",
+  "credit": "Indonesia (Toraja, Sulawesi); European for the Indonesian market. Maa cloth, late 19th or early 20th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/651331",
+  "crop": [
+   158,
+   316,
+   476
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
   "detail": true,
   "from": "25-13"
  },
@@ -266,16 +266,16 @@
  },
  {
   "src": "met",
-  "id": "448212",
-  "title": "Kalamkari Rumal (Cover)",
-  "artist": "",
-  "date": "1640–50",
-  "credit": "Unknown. Kalamkari Rumal (Cover), 1640–50. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/448212",
+  "id": "74424",
+  "title": "Sarasa with Small Rosettes",
+  "artist": "India (Coromandel Coast), for the Japanese market",
+  "date": "18th century",
+  "credit": "India (Coromandel Coast), for the Japanese market. Sarasa with Small Rosettes, 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/74424",
   "crop": [
-   424,
-   424,
-   636
+   170,
+   0,
+   510
   ],
   "hires": true,
   "converter": "sandify_hi",
@@ -285,41 +285,40 @@
  },
  {
   "src": "met",
-  "id": "78206",
-  "title": "Floral Decorated Textile",
-  "artist": "India (Coromandel Coast)",
-  "date": "early 18th century",
-  "credit": "India (Coromandel Coast). Floral Decorated Textile, early 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/78206",
+  "id": "446893",
+  "title": "Bed Cover (Palampore)",
+  "artist": "",
+  "date": "18th century",
+  "credit": "Unknown. Bed Cover (Palampore), 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/446893",
   "crop": [
-   87,
-   793,
-   484
+   744,
+   1674,
+   558
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true,
   "from": "25-16"
  },
  {
   "src": "met",
-  "id": "448148",
-  "crop": [
-   104,
-   104,
-   312
-  ],
-  "title": "Textile Fragment",
+  "id": "237872",
+  "title": "Fragment of Indian chintz",
   "artist": "",
   "date": "18th century",
-  "credit": "Unknown. Textile Fragment, 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/448148",
+  "credit": "Unknown. Fragment of Indian chintz, 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/237872",
+  "crop": [
+   1728,
+   384,
+   578
+  ],
+  "hires": true,
   "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-27.215.2.JPG",
-  "added": "2026-12-18",
+  "colours": 6,
+  "detail": true,
   "from": "25-17"
  },
  {
@@ -344,40 +343,41 @@
  },
  {
   "src": "met",
-  "id": "446893",
-  "title": "Bed Cover (Palampore)",
+  "id": "448525",
+  "title": "Textile Fragment",
   "artist": "",
-  "date": "18th century",
-  "credit": "Unknown. Bed Cover (Palampore), 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/446893",
+  "date": "16th–17th century",
+  "credit": "Unknown. Textile Fragment, 16th–17th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/448525",
   "crop": [
-   744,
-   1674,
-   558
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "25-19"
- },
- {
-  "src": "met",
-  "id": "651331",
-  "title": "Maa cloth",
-  "artist": "Indonesia (Toraja, Sulawesi); European for the Indonesian market",
-  "date": "late 19th or early 20th century",
-  "credit": "Indonesia (Toraja, Sulawesi); European for the Indonesian market. Maa cloth, late 19th or early 20th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/651331",
-  "crop": [
-   158,
-   316,
-   476
+   274,
+   274,
+   411
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
+  "from": "25-19"
+ },
+ {
+  "src": "cma",
+  "id": "107844",
+  "title": "Head Shawl (Phulkari)",
+  "artist": "India, Punjab, 19th century",
+  "date": "1800s",
+  "credit": "India, Punjab, 19th century. Head Shawl (Phulkari), 1800s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1925.475",
+  "crop": [
+   2106,
+   506,
+   449
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "trimmed": true,
   "from": "25-20"
  },
  {
@@ -401,116 +401,39 @@
  },
  {
   "src": "met",
-  "id": "74424",
-  "title": "Sarasa with Small Rosettes",
-  "artist": "India (Coromandel Coast), for the Japanese market",
-  "date": "18th century",
-  "credit": "India (Coromandel Coast), for the Japanese market. Sarasa with Small Rosettes, 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/74424",
+  "id": "448189",
   "crop": [
-   170,
+   100,
    0,
-   510
+   301
   ],
-  "hires": true,
+  "title": "Hanging (Palampore)",
+  "artist": "",
+  "date": "ca. 1750",
+  "credit": "Unknown. Hanging (Palampore), ca. 1750. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/448189",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
+  "url": "https://images.metmuseum.org/CRDImages/is/web-large/wb-28.78.2b.JPG",
+  "added": "2026-12-18",
   "from": "25-22"
  },
  {
-  "src": "met",
-  "id": "237872",
-  "title": "Fragment of Indian chintz",
-  "artist": "",
-  "date": "18th century",
-  "credit": "Unknown. Fragment of Indian chintz, 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/237872",
-  "crop": [
-   1728,
-   384,
-   578
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "25-23"
- },
- {
-  "src": "met",
-  "id": "13725",
-  "crop": [
-   51,
-   102,
-   314
-  ],
-  "title": "Embroidered Picture",
-  "artist": "Elizabeth Jefferis",
-  "date": "1777",
-  "credit": "Elizabeth Jefferis. Embroidered Picture, 1777. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/13725",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "25-24"
- },
- {
-  "src": "cma",
-  "id": "107844",
-  "title": "Head Shawl (Phulkari)",
-  "artist": "India, Punjab, 19th century",
-  "date": "1800s",
-  "credit": "India, Punjab, 19th century. Head Shawl (Phulkari), 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1925.475",
-  "crop": [
-   2106,
-   506,
-   449
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "trimmed": true,
-  "from": "25-25"
- },
- {
   "src": "aic",
-  "id": "16569",
+  "id": "70410",
   "crop": [
-   46,
-   42,
-   436
+   393,
+   0,
+   393
   ],
-  "title": "The Flowering Cornucopia (La Corne Fleurie)",
-  "artist": "J. P. Meillier et Cie.",
-  "date": "After 1789",
-  "credit": "J. P. Meillier et Cie.. The Flowering Cornucopia (La Corne Fleurie), After 1789. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/16569",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "25-26"
- },
- {
-  "src": "cma",
-  "id": "134089",
-  "crop": [
-   346,
-   25,
-   309
-  ],
-  "title": "Shawl",
-  "artist": "India, Punjab, 19th century",
-  "date": "1800s",
-  "credit": "India, Punjab, 19th century. Shawl, 1800s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1956.594",
+  "title": "Fragment",
+  "artist": "",
+  "date": "1701/50",
+  "credit": "Unknown. Fragment, 1701/50. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/70410",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1956.594/1956.594_web.jpg",
-  "trimmed": true,
-  "from": "25-27"
+  "from": "25-23"
  },
  {
   "src": "met",
@@ -529,63 +452,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "25-28"
- },
- {
-  "src": "met",
-  "id": "930371",
-  "title": "Quilted palampore for the Dutch market",
-  "artist": "India, Coromandel Coast",
-  "date": "ca. 1720",
-  "credit": "India, Coromandel Coast. Quilted palampore for the Dutch market, ca. 1720. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/930371",
-  "crop": [
-   1124,
-   562,
-   845
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "25-29"
- },
- {
-  "src": "aic",
-  "id": "70410",
-  "crop": [
-   393,
-   0,
-   393
-  ],
-  "title": "Fragment",
-  "artist": "",
-  "date": "1701/50",
-  "credit": "Unknown. Fragment, 1701/50. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/70410",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "25-30"
- },
- {
-  "src": "met",
-  "id": "445245",
-  "title": "Kalamkari",
-  "artist": "",
-  "date": "19th century",
-  "credit": "Unknown. Kalamkari, 19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/445245",
-  "crop": [
-   42,
-   1161,
-   529
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true,
-  "from": "25-31"
+  "from": "25-24"
  },
  {
   "src": "met",
@@ -604,7 +471,42 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "25-32"
+  "from": "25-25"
+ },
+ {
+  "src": "met",
+  "id": "13725",
+  "crop": [
+   51,
+   102,
+   314
+  ],
+  "title": "Embroidered Picture",
+  "artist": "Elizabeth Jefferis",
+  "date": "1777",
+  "credit": "Elizabeth Jefferis. Embroidered Picture, 1777. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/13725",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "25-26"
+ },
+ {
+  "src": "aic",
+  "id": "75298",
+  "crop": [
+   0,
+   0,
+   716
+  ],
+  "title": "Long Shawl",
+  "artist": "",
+  "date": "1825/1875",
+  "credit": "Unknown. Long Shawl, 1825/1875. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/75298",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "25-27"
  },
  {
   "src": "cma",
@@ -623,24 +525,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "25-33"
+  "from": "25-28"
  },
  {
-  "src": "aic",
-  "id": "75298",
-  "crop": [
-   0,
-   0,
-   716
-  ],
-  "title": "Long Shawl",
+  "src": "met",
+  "id": "448212",
+  "title": "Kalamkari Rumal (Cover)",
   "artist": "",
-  "date": "1825/1875",
-  "credit": "Unknown. Long Shawl, 1825/1875. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/75298",
+  "date": "1640–50",
+  "credit": "Unknown. Kalamkari Rumal (Cover), 1640–50. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/448212",
+  "crop": [
+   424,
+   424,
+   636
+  ],
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "25-34"
+  "detail": true,
+  "from": "25-29"
  },
  {
   "src": "cma",
@@ -660,42 +564,7 @@
   "colours": 4,
   "detail": true,
   "trimmed": true,
-  "from": "25-35"
- },
- {
-  "src": "met",
-  "id": "453195",
-  "crop": [
-   0,
-   0,
-   566
-  ],
-  "title": "Textile Fragment with a Repeating Pattern of Interlocked Tulips and Poppies",
-  "artist": "",
-  "date": "ca. 1628–58",
-  "credit": "Unknown. Textile Fragment with a Repeating Pattern of Interlocked Tulips and Poppies, ca. 1628–58. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/453195",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "25-36"
- },
- {
-  "src": "met",
-  "id": "74421",
-  "crop": [
-   18,
-   37,
-   430
-  ],
-  "title": "Sarasa with Gilded Floral Pattern",
-  "artist": "India for the Japanese market",
-  "date": "first half of the 18th century",
-  "credit": "India for the Japanese market. Sarasa with Gilded Floral Pattern, first half of the 18th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/74421",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "trimmed": true,
-  "from": "25-37"
+  "from": "25-30"
  },
  {
   "src": "met",
@@ -714,7 +583,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "25-38"
+  "from": "25-31"
  },
  {
   "src": "aic",
@@ -728,6 +597,137 @@
    1785,
    819,
    657
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "trimmed": true,
+  "from": "25-32"
+ },
+ {
+  "src": "met",
+  "id": "445245",
+  "title": "Kalamkari",
+  "artist": "",
+  "date": "19th century",
+  "credit": "Unknown. Kalamkari, 19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/445245",
+  "crop": [
+   42,
+   1161,
+   529
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "trimmed": true,
+  "from": "25-33"
+ },
+ {
+  "src": "met",
+  "id": "74421",
+  "crop": [
+   18,
+   37,
+   430
+  ],
+  "title": "Sarasa with Gilded Floral Pattern",
+  "artist": "India for the Japanese market",
+  "date": "first half of the 18th century",
+  "credit": "India for the Japanese market. Sarasa with Gilded Floral Pattern, first half of the 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/74421",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "trimmed": true,
+  "from": "25-34"
+ },
+ {
+  "src": "cma",
+  "id": "134089",
+  "crop": [
+   346,
+   25,
+   309
+  ],
+  "title": "Shawl",
+  "artist": "India, Punjab, 19th century",
+  "date": "1800s",
+  "credit": "India, Punjab, 19th century. Shawl, 1800s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1956.594",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1956.594/1956.594_web.jpg",
+  "trimmed": true,
+  "from": "25-35"
+ },
+ {
+  "src": "aic",
+  "id": "16569",
+  "crop": [
+   46,
+   42,
+   436
+  ],
+  "title": "The Flowering Cornucopia (La Corne Fleurie)",
+  "artist": "J. P. Meillier et Cie.",
+  "date": "After 1789",
+  "credit": "J. P. Meillier et Cie.. The Flowering Cornucopia (La Corne Fleurie), After 1789. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16569",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "25-36"
+ },
+ {
+  "src": "met",
+  "id": "930371",
+  "title": "Quilted palampore for the Dutch market",
+  "artist": "India, Coromandel Coast",
+  "date": "ca. 1720",
+  "credit": "India, Coromandel Coast. Quilted palampore for the Dutch market, ca. 1720. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/930371",
+  "crop": [
+   1124,
+   562,
+   845
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "25-37"
+ },
+ {
+  "src": "met",
+  "id": "453195",
+  "crop": [
+   0,
+   0,
+   566
+  ],
+  "title": "Textile Fragment with a Repeating Pattern of Interlocked Tulips and Poppies",
+  "artist": "",
+  "date": "ca. 1628–58",
+  "credit": "Unknown. Textile Fragment with a Repeating Pattern of Interlocked Tulips and Poppies, ca. 1628–58. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/453195",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "25-38"
+ },
+ {
+  "src": "met",
+  "id": "78206",
+  "title": "Floral Decorated Textile",
+  "artist": "India (Coromandel Coast)",
+  "date": "early 18th century",
+  "credit": "India (Coromandel Coast). Floral Decorated Textile, early 18th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/78206",
+  "crop": [
+   87,
+   793,
+   484
   ],
   "hires": true,
   "converter": "sandify_hi",
