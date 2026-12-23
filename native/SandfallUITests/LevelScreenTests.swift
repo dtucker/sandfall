@@ -32,7 +32,7 @@ final class LevelScreenTests: XCTestCase {
         XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] 'Level 2'")).firstMatch.waitForExistence(timeout: 15), "next level")
         app.terminate()
 
-        app.launchArguments = ["-board", "8", "-fresh", "-revealAuto"]
+        app.launchArguments = ["-board", "12", "-fresh", "-revealAuto"]   // a tilt level (12 since the museum worlds)
         app.launch()
         XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 15))
         Thread.sleep(forTimeInterval: 1.0)
