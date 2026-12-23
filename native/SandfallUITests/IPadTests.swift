@@ -56,7 +56,7 @@ final class IPadTests: XCTestCase {
         app.terminate()
 
         // a tray level and a bonus level, on their side
-        for (n, name) in [(2, "land-blocks"), (8, "land-bonus")] {
+        for (n, name) in [(2, "land-blocks"), (12, "land-bonus")] {
             app.launchArguments = ["-board", "\(n)", "-fresh", "-revealAuto"]
             app.launch()
             XCTAssertTrue(any["board"].waitForExistence(timeout: 15))
