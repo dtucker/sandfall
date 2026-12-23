@@ -1422,6 +1422,12 @@ Done:
   half), web `offerPool` and Swift `GameProgress.offerPool`; `engine.json` has `posters`.
 - Existing 36 worlds are byte-identical (assemble re-ramped some; restored from HEAD).
 - Plaque medium from LoC records where it has one (Color lithograph, Chromolithograph, Color screen print ...).
+- Palette variety (Dan, 2026-12-22: too many yellow/red/orange/black/brown in a row): `vary.py` keeps the 3 easiest
+  first, then walks the ease ramp picking, from the next five, the picture least like the last two (colour histogram
+  overlap). Circus and magic also lost their 20% most all-warm posters. 1,867 levels (circus 46, magic 40).
+  Neighbour overlap: circus .53 -> .42, magic .51 -> .39, WPA worlds about .34 -> .27.
+- Quality bots on 1650-1867; 4 blocks/belt levels rerolled; golden replays merged; save and drag fixtures; counts.
+- The tilt screenshot test used level 8, which stopped being a tilt level when the museum worlds came; now 12.
 Open / next:
-- Quality bots on 1650-1887, rerolls, then golden/undo/bonus/drag/board/save fixtures and autoplay; engine + app CI
-  with screenshots; merge to main.
+- Engine + app CI on the branch, then merge to main for TestFlight.
+- Old poster worlds' order: Dan's call (would move earned stars).
