@@ -1396,7 +1396,7 @@ Dan: the picker "sucks", no "?" marks (show an image), make it fun; it felt like
   fan of blurred peeks at worlds still to find, with sparkles (no "?" anywhere).
 - ScreensTests pass on iPhone 16 and SE (run 51159061761, macos-26); shots reviewed.
 
-## 2026-12-22  N20e  Tilt levels: same intro, and no play before it  (Done; screenshots pending a macOS runner)
+## 2026-12-22  N20e  Tilt levels: same intro, and no play before it  (Done)
 Done:
 - Tilt levels drew the plaque over the painting's lower half. Now, as on the other levels, the painting sits over the
   sand and the plaque hangs where the rail and waiting pots go; the Send back / Restart bar fades in after the tap.
@@ -1407,7 +1407,7 @@ Open / next:
 - GitHub's macOS runners didn't pick up the app CI runs on 2026-12-22 ("not acquired ... capacity"); look at the
   `bonus-plaque` shots once one runs.
 
-## 2026-12-22  N22  Six poster worlds, posters first  (In progress, branch n22-posters)
+## 2026-12-22  N22  Six poster worlds, posters first  (Done)
 Done:
 - Dan: "I love these posters ... make all the poster levels you're describing ... lean posters early".
 - Pools from the Library of Congress: the whole WPA poster collection (944), the Performing Arts poster collection
@@ -1428,6 +1428,8 @@ Done:
   Neighbour overlap: circus .53 -> .42, magic .51 -> .39, WPA worlds about .34 -> .27.
 - Quality bots on 1650-1867; 4 blocks/belt levels rerolled; golden replays merged; save and drag fixtures; counts.
 - The tilt screenshot test used level 8, which stopped being a tilt level when the museum worlds came; now 12.
+- Engine CI green; app CI (iPhone 16) green with screens reviewed: Where to next? offers poster worlds, tilt plaque
+  hangs where the pots go, pot stays still until the tap. Merged to main 2026-12-23.
 Open / next:
-- Engine + app CI on the branch, then merge to main for TestFlight.
+- N23 hold to find (Dan, 2026-12-23).
 - Old poster worlds' order: Dan's call (would move earned stars).
