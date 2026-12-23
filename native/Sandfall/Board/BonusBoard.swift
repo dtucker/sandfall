@@ -426,6 +426,8 @@ struct BonusBoardView: View {
                                                 below: CGRect(x: 0, y: L.P + 4, width: L.W, height: max(60, L.H - L.P - 4)),
                                                 theme: motion.theme, now: tl.date) }
                     }
+                    // where the canvas is on screen: the full-screen catcher's swipe is mapped onto the plaque (N23)
+                    .onGeometryChange(for: CGPoint.self) { $0.frame(in: .global).origin } action: { r.origin = $0 }
                     .allowsHitTesting(false)
                 }
             }

@@ -30,3 +30,13 @@ final class ScreenshotTests: XCTestCase {
         try? shot.pngRepresentation.write(to: URL(fileURLWithPath: dir).appendingPathComponent("\(device)-\(name).png"))
     }
 }
+
+extension XCUIApplication {
+    /// Swipes the intro's plaque off its nail the way a player would (N23): from its middle, quickly to the right.
+    func swipePlaqueOff() {
+        let plaque = descendants(matching: .any)["plaque"]
+        guard plaque.waitForExistence(timeout: 10) else { XCTFail("no plaque to swipe"); return }
+        let from = plaque.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+        from.press(forDuration: 0.05, thenDragTo: from.withOffset(CGVector(dx: 280, dy: 30)), withVelocity: .fast, thenHoldForDuration: 0)
+    }
+}

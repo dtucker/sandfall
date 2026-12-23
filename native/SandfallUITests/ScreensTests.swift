@@ -24,8 +24,13 @@ final class ScreensTests: XCTestCase {
         XCTAssertTrue(any["board"].waitForExistence(timeout: 15), "the level opens")
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "gallery-level", in: self)   // the plaque (N20)
-        // the painting and its plaque wait for a tap; one tap: the plaque swings off, the painting crumbles, jars hop in
+        // the painting and its plaque wait; a tap only sets the plaque swinging (N23)...
         any["reveal"].tap()
+        Thread.sleep(forTimeInterval: 1.6)
+        XCTAssertTrue(any["reveal"].exists, "a tap doesn't knock the plaque off")
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "plaque-hint", in: self)    // "Swipe the sign away"
+        // ...a swipe does: it flies off, the painting crumbles, jars hop in
+        app.swipePlaqueOff()
         Thread.sleep(forTimeInterval: 0.9)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "reveal-art", in: self)       // mid-way (N20d)
         Thread.sleep(forTimeInterval: 2.0)

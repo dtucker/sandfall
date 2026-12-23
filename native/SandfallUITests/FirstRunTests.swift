@@ -25,7 +25,7 @@ final class FirstRunTests: XCTestCase {
         XCTAssertTrue(any["reveal"].waitForExistence(timeout: 60), "plaque")
         note("FIRSTRUN plaque \(Date().timeIntervalSince(t1))s after Play")
         Thread.sleep(forTimeInterval: 2)
-        any["reveal"].tap(); Thread.sleep(forTimeInterval: 2); any["reveal"].tap(); Thread.sleep(forTimeInterval: 3)
+        app.swipePlaqueOff(); Thread.sleep(forTimeInterval: 3)
         note("FIRSTRUN report 1: \(any["stallReport"].label)")
         app.terminate()
 

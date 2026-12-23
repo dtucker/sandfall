@@ -4,18 +4,41 @@ import UIKit
 
 /// The intro before a level (M8, N20; Dan, Dec 2026). N20d (Dan, 2026-12-21): the real museum artwork shows where the
 /// picture will be, and its museum plaque (artist, nationality and dates, title and year, medium, museum) hangs on a
-/// little nail where the jars will be. One tap: the plaque swings off its nail and drops away, the painting crumbles
-/// into grains that fall into the sand, and the jars hop in, one after another. Nothing else takes a tap while it's
-/// up; "Tap to continue" shows after 20 s. Owned by the level screen (`Intro`). Shown each time a level opens until
+/// little nail where the jars will be. N23 (Dan, 2026-12-23): the player swipes the plaque, which swings with the finger
+/// round its nail; swung or pulled far enough, or flung, it comes off and flies away with the swipe, the painting
+/// crumbles into grains that fall into the sand, and the jars hop in, one after another. A tap or small swipe only sets
+/// it swinging. Nothing else takes a touch while it's up; "Swipe the sign away" shows after 20 s (or just after a try
+/// that didn't knock it off). Owned by the level screen (`Intro`). Shown each time a level opens until
 /// the first move is made in it (after that, in this launch, a restart goes straight to the sand).
 /// Images: Resources/Reveal/<world>-<index>.webp (1-based, 384 px); credits: Resources/Reveal/credits.json.
 @MainActor
 final class ArtworkReveal {
     let level: Int, image: UIImage, credit: (title: String, line: String)?, plaque: Plaque?
     private(set) var start: Date?
-    /// When the player tapped.
+    /// When the plaque came off its nail (the painting crumbles and the jars come in from then).
     private(set) var tapped: Date?
+    /// Where the board's canvas sits on screen (global points), so a swipe on the full-screen catcher lands on the plaque.
+    var origin: CGPoint = .zero
+    /// The plaque's own motion (N23, Dan 2026-12-23: "how I swipe on it controls how it moves and I have to move it
+    /// enough to knock it off"): it hangs from its nail as a pendulum; held, it follows the finger round the nail and
+    /// stretches its strings a little; swung or pulled far enough, or flung, it comes off and flies with the swipe.
+    private(set) var swing = Swing()
+    struct Swing {
+        var angle = 0.0, spin = 0.0          // radians round the nail, and how fast
+        var stretch = 0.0                    // points the strings give when pulled
+        var grab: (from: CGPoint, angle: Double)?   // where the finger took hold (canvas points) and the angle then
+        var finger: [(p: CGPoint, t: Date)] = []    // the last few finger points (for the fling)
+        var free: (centre: CGPoint, v: CGVector, angle: Double, spin: Double)?  // off the nail
+        var last: Date?
+        var pokedAt: Date?                   // a swipe or tap that didn't knock it off (the hint comes sooner)
+    }
+    /// How far it must swing (radians) or the strings stretch (points, at u = 1) before it comes off; a fling this fast
+    /// (points a second) with some swing knocks it off too.
+    static let offAngle = 0.72, offStretch = 44.0, offFling = 850.0
     private var laid: (size: CGSize, card: CGRect, lines: [Line], u: Double)?
+    /// The plaque's card where it hangs, in canvas points (set as it's drawn).
+    private var hung: CGRect?
+    var onHung: ((CGRect) -> Void)?
     /// The painting's average colour in a GRID x GRID mesh (for the falling grains) and each cell's crumble order.
     private let cellColor: [Color], cellAt: [Double]
     static let GRID = 28
@@ -31,22 +54,114 @@ final class ArtworkReveal {
     }
 
     static let fadeIn = 0.45
-    /// After a tap: the plaque's swing and fall, the painting's crumble, the jars' arrival; done at `outro`.
-    static let swing = 0.42, fall = 0.6, crumble = 1.25, crumbleFrom = 0.12, jarsFrom = 0.75, jarsStep = 0.055, jarsHop = 0.55
+    /// After the plaque comes off: the painting's crumble, the jars' arrival; done at `outro`.
+    static let crumble = 1.25, crumbleFrom = 0.12, jarsFrom = 0.75, jarsStep = 0.055, jarsHop = 0.55
     static let outro = 2.1
-    /// After this long waiting, a quiet "Tap to continue" shows.
-    static let nudge = 20.0
+    /// After this long waiting, a quiet "Swipe the sign away" shows; sooner once a swipe or tap didn't knock it off.
+    static let nudge = 20.0, nudgeAfterPoke = 1.2
     /// UI tests: `-revealAuto` (or `-revealHold <s>`) taps by itself after that many seconds.
     static let autoHold: Double? = SandfallApp.arg("-revealHold").flatMap(Double.init) ?? (SandfallApp.args.contains("-revealAuto") ? 3.0 : nil)
 
     func begin() { if start == nil { start = Date() } }
-    /// The player's tap; false once it has already been tapped.
-    @discardableResult func tap(at now: Date = Date()) -> Bool { guard tapped == nil else { return false }; tapped = now; return true }
+    /// Off the nail: the crumble and the jars start. With no swipe behind it (VoiceOver, UI tests) it's flung to the
+    /// right. False once it has already come off.
+    @discardableResult func letGo(at now: Date = Date(), velocity: CGVector = CGVector(dx: 520, dy: -260)) -> Bool {
+        guard tapped == nil else { return false }
+        tapped = now
+        if let card = hung {
+            let nail = CGPoint(x: card.midX, y: card.minY - 10 * u)
+            let centre = CGPoint(x: card.midX, y: card.midY + swing.stretch)
+            let r = centre.y - nail.y, a = swing.angle
+            let c = CGPoint(x: nail.x - r * sin(a), y: nail.y + r * cos(a))
+            swing.free = (c, velocity, a, swing.spin + Double(velocity.dx) / 260)
+        }
+        swing.grab = nil
+        return true
+    }
     func since(_ now: Date) -> Double? { tapped.map { now.timeIntervalSince($0) } }
-    /// "Tap to continue": after 20 s of waiting, fading in.
+    /// "Swipe the sign away": after 20 s of waiting (or just after a try that didn't knock it off), fading in.
     func nudgeAmount(at now: Date) -> Double {
         guard let st = start, tapped == nil else { return 0 }
-        return min(1, max(0, (now.timeIntervalSince(st) - Self.nudge) / 0.8))
+        let wait = swing.pokedAt.map { now.timeIntervalSince($0) - Self.nudgeAfterPoke } ?? -1e9
+        return min(1, max(0, max(now.timeIntervalSince(st) - Self.nudge, wait) / 0.8))
+    }
+
+    // MARK: - the swipe
+
+    private var u: Double { laid?.u ?? 1 }
+    private var nail: CGPoint? { hung.map { CGPoint(x: $0.midX, y: $0.minY - 10 * u) } }
+    /// A finger down (global points): it takes hold if it lands on the plaque (or near it).
+    func touchDown(_ global: CGPoint, at now: Date) {
+        guard tapped == nil, let card = hung else { return }
+        let p = CGPoint(x: global.x - origin.x, y: global.y - origin.y)
+        swing.finger = [(p, now)]
+        // the card as it hangs now (rotated round the nail); a generous margin round it
+        if let n = nail, Self.rotated(p, about: n, by: -swing.angle).map({ card.insetBy(dx: -24 * u, dy: -24 * u).contains($0) }) ?? false {
+            swing.grab = (p, swing.angle)
+        }
+    }
+    func touchMoved(_ global: CGPoint, at now: Date) {
+        guard tapped == nil, let g = swing.grab, let n = nail else { return }
+        let p = CGPoint(x: global.x - origin.x, y: global.y - origin.y)
+        swing.finger.append((p, now)); if swing.finger.count > 6 { swing.finger.removeFirst() }
+        // round the nail: the grabbed point keeps its bearing from the nail
+        let a0 = atan2(Double(g.from.x - n.x), Double(g.from.y - n.y)), a1 = atan2(Double(p.x - n.x), Double(p.y - n.y))
+        var d = a0 - a1; while d > .pi { d -= 2 * .pi }; while d < -.pi { d += 2 * .pi }
+        let target = g.angle + d
+        let dt = max(1.0 / 240, now.timeIntervalSince(swing.last ?? now))
+        swing.spin = (target - swing.angle) / dt * 0.5 + swing.spin * 0.5
+        swing.angle = target
+        // pulled away from the nail: the strings give, stiffer the more they give
+        let r0 = hypot(Double(g.from.x - n.x), Double(g.from.y - n.y)), r1 = hypot(Double(p.x - n.x), Double(p.y - n.y))
+        let pull = max(0, r1 - r0)
+        swing.stretch = Self.offStretch * u * 1.25 * (1 - exp(-pull / (Self.offStretch * u * 1.4)))
+        swing.last = now
+        if abs(swing.angle) > Self.offAngle || swing.stretch > Self.offStretch * u {
+            letGo(at: now, velocity: fingerVelocity())
+        }
+    }
+    /// The finger up: flung hard enough (with some swing), it comes off; otherwise it swings back. A tap that took no
+    /// hold pokes it a little, towards the side it was tapped.
+    func touchUp(_ global: CGPoint, at now: Date) {
+        guard tapped == nil else { return }
+        let p = CGPoint(x: global.x - origin.x, y: global.y - origin.y)
+        let v = fingerVelocity()
+        if swing.grab != nil, hypot(Double(v.dx), Double(v.dy)) > Self.offFling, abs(swing.angle) > 0.18 || swing.stretch > 10 * u {
+            letGo(at: now, velocity: v); return
+        }
+        if swing.grab == nil, let n = nail { swing.spin += (p.x < n.x ? -1 : 1) * 2.2 }
+        swing.grab = nil
+        swing.pokedAt = now
+    }
+    private func fingerVelocity() -> CGVector {
+        guard let a = swing.finger.first, let b = swing.finger.last, b.t > a.t else { return .zero }
+        let dt = b.t.timeIntervalSince(a.t)
+        return CGVector(dx: (b.p.x - a.p.x) / dt, dy: (b.p.y - a.p.y) / dt)
+    }
+    static func rotated(_ p: CGPoint, about c: CGPoint, by a: Double) -> CGPoint? {
+        let x = Double(p.x - c.x), y = Double(p.y - c.y)
+        return CGPoint(x: c.x + x * cos(a) - y * sin(a), y: c.y + x * sin(a) + y * cos(a))
+    }
+    /// Moves the plaque on to `now`: a damped pendulum on its nail (strings springing back), or a body in flight.
+    private func step(to now: Date, area: CGRect) {
+        let from = swing.last ?? now
+        var t = min(0.1, now.timeIntervalSince(from))
+        swing.last = now
+        guard swing.grab == nil || swing.free != nil else { return }
+        let h = 1.0 / 240
+        while t > 0 {
+            let dt = min(h, t); t -= dt
+            if var f = swing.free {
+                f.v.dy += 2600 * u * dt
+                f.centre.x += f.v.dx * dt; f.centre.y += f.v.dy * dt
+                f.angle += f.spin * dt
+                swing.free = f
+            } else {
+                swing.spin += (-34 * sin(swing.angle) - 2.4 * swing.spin) * dt
+                swing.angle += swing.spin * dt
+                swing.stretch += (-swing.stretch) * min(1, 18 * dt)
+            }
+        }
     }
     /// 0 = the painting whole, 1 = all crumbled away.
     func crumbleAmount(at now: Date) -> Double {
@@ -113,48 +228,49 @@ final class ArtworkReveal {
         }
     }
 
-    /// The plaque on its nail: still, then (after the tap) a swing round its nail and a fall out of sight.
+    /// The plaque on its nail, swinging as it's pushed; off the nail, flying with the swipe and fading.
     private func drawPlaqueMoving(_ p: Plaque, in g: inout GraphicsContext, area: CGRect, theme: WorldTheme, now: Date, fade: Double) {
         let t = since(now) ?? 0
         // laid out once per size (measuring the wrapped lines every frame would be wasteful)
         if laid?.size != area.size { let l = Self.layout(p, in: &g, area: area); laid = (area.size, l.0.offsetBy(dx: -area.minX, dy: -area.minY), l.1, l.2) }
         let card = laid!.card.offsetBy(dx: area.minX, dy: area.minY), lines = laid!.lines, u = laid!.u
+        if hung != card {   // canvas coordinates, for the swipe; and its place on screen for VoiceOver and UI tests
+            hung = card
+            let global = card.offsetBy(dx: origin.x, dy: origin.y)
+            DispatchQueue.main.async { [weak self] in self?.onHung?(global) }
+        }
+        step(to: now, area: area)
         let nail = CGPoint(x: card.midX, y: card.minY - 10 * u)
-        var angle = 0.0, drop = 0.0, alpha = fade
-        if tapped != nil {
-            if t < Self.swing {
-                // unhooked on one side: it swings round its nail, a little wobble
-                let k = t / Self.swing
-                angle = 16 * sin(k * .pi * 0.5) + 4 * sin(k * .pi * 3) * (1 - k)
-            } else {
-                // the nail lets go: it drops, turning, and fades
-                let k = min(1, (t - Self.swing) / Self.fall)
-                angle = 16 + 22 * k
-                drop = k * k * (area.height + card.height)
-                alpha *= 1 - Self.ease(k)
-            }
-        }
-        guard alpha > 0.001 else { return }
+        let alpha = fade * (tapped == nil ? 1 : 1 - Self.ease(min(1, max(0, (t - 0.35) / 0.6))))
+        // the nail stays put (fading once the plaque has gone)
         var c = g
+        c.opacity = fade * (tapped == nil ? 1 : 1 - Self.ease(min(1, t / 0.5)))
+        c.fill(Path(ellipseIn: CGRect(x: nail.x - 3.5 * u, y: nail.y - 3.5 * u, width: 7 * u, height: 7 * u)), with: .color(Self.brass))
+        guard alpha > 0.001 else { return }
+        c = g
         c.opacity = alpha
-        // the nail (stays put)
-        if tapped == nil || t < Self.swing {
-            c.fill(Path(ellipseIn: CGRect(x: nail.x - 3.5 * u, y: nail.y - 3.5 * u, width: 7 * u, height: 7 * u)), with: .color(Self.brass))
+        if let f = swing.free {
+            c.translateBy(x: f.centre.x, y: f.centre.y)
+            c.rotate(by: .radians(f.angle))
+            c.translateBy(x: -card.midX, y: -card.midY)
+        } else {
+            c.translateBy(x: nail.x, y: nail.y)
+            c.rotate(by: .radians(swing.angle))
+            c.translateBy(x: -nail.x, y: -nail.y)
+            c.translateBy(x: 0, y: swing.stretch)
+            // its two strings to the nail (longer as they give)
+            var str = Path()
+            let top = CGPoint(x: nail.x, y: nail.y - swing.stretch)
+            str.move(to: CGPoint(x: card.minX + card.width * 0.22, y: card.minY)); str.addLine(to: top)
+            str.addLine(to: CGPoint(x: card.maxX - card.width * 0.22, y: card.minY))
+            c.stroke(str, with: .color(Self.soft.opacity(0.55)), lineWidth: 1)
         }
-        c.translateBy(x: nail.x, y: nail.y + drop)
-        c.rotate(by: .degrees(angle))
-        c.translateBy(x: -nail.x, y: -nail.y)
-        // its two strings to the nail
-        var str = Path()
-        str.move(to: CGPoint(x: card.minX + card.width * 0.22, y: card.minY)); str.addLine(to: nail)
-        str.addLine(to: CGPoint(x: card.maxX - card.width * 0.22, y: card.minY))
-        c.stroke(str, with: .color(Self.soft.opacity(0.55)), lineWidth: 1)
         Self.drawCard(card, lines: lines, u: u, in: &c)
         let nudge = nudgeAmount(at: now)
         if nudge > 0 {
             var n = g
             n.opacity = fade * nudge
-            let tt = n.resolve(Text("TAP TO CONTINUE").font(Self.caps(10 * u)).tracking(2 * u).foregroundColor(Self.soft))
+            let tt = n.resolve(Text("SWIPE THE SIGN AWAY").font(Self.caps(10 * u)).tracking(2 * u).foregroundColor(Self.soft))
             let sz = tt.measure(in: CGSize(width: area.width, height: 40))
             n.draw(tt, in: CGRect(x: area.midX - sz.width / 2, y: min(card.maxY + 12 * u, area.maxY - sz.height - 4), width: sz.width, height: sz.height))
         }
@@ -307,11 +423,14 @@ final class ArtworkReveal {
 final class Intro {
     private(set) var reveal: ArtworkReveal?
     private(set) var active = false
+    /// Where the plaque hangs on screen (global points), once drawn.
+    private(set) var plaqueFrame: CGRect?
 
     /// Called when a level's board appears.
     func start(level: Int, still: Bool) {
         guard reveal == nil, ArtworkReveal.wanted(level, still: still), let r = ArtworkReveal(level: level) else { return }
         r.begin(); reveal = r; active = true
+        r.onHung = { [weak self] f in self?.plaqueFrame = f }
         #if DEBUG
         StallWatch.shared.mark("plaque \(level)")
         #endif
@@ -320,11 +439,25 @@ final class Intro {
         }
     }
 
-    func tap() {
-        guard active, let r = reveal, r.tap() else { return }
+    /// VoiceOver's activate and the UI tests: off it comes.
+    func tap() { if let r = reveal, r.letGo() { cameOff() } }
+    func touchDown(_ p: CGPoint) { reveal?.touchDown(p, at: Date()) }
+    func touchMoved(_ p: CGPoint) {
+        guard let r = reveal, r.tapped == nil else { return }
+        r.touchMoved(p, at: Date())
+        if r.tapped != nil { cameOff() }
+    }
+    func touchUp(_ p: CGPoint) {
+        guard let r = reveal, r.tapped == nil else { return }
+        r.touchUp(p, at: Date())
+        if r.tapped != nil { cameOff() }
+    }
+    private func cameOff() {
+        guard active else { return }
         #if DEBUG
-        StallWatch.shared.mark("intro tap")
+        StallWatch.shared.mark("intro off")
         #endif
+        Haptics.shared.play(.light)
         DispatchQueue.main.asyncAfter(deadline: .now() + ArtworkReveal.outro) { [weak self] in self?.active = false }
     }
 }
@@ -337,18 +470,34 @@ struct SplitMix {
     mutating func unit() -> Double { Double(next() >> 11) / Double(1 << 53) }
 }
 
-/// Takes every tap on the screen while the intro is up (nothing else can be touched); each tap moves it on.
+/// Takes every touch on the screen while the intro is up (nothing else can be touched); a swipe on the plaque moves
+/// it, and knocks it off its nail when it goes far enough.
 struct IntroTapCatcher: View {
     let intro: Intro
+    @State private var down = false
     var body: some View {
         if intro.active, let r = intro.reveal {
             Color.clear.contentShape(Rectangle()).ignoresSafeArea()
-                .onTapGesture { intro.tap() }
+                .gesture(DragGesture(minimumDistance: 0, coordinateSpace: .global)
+                    .onChanged { v in
+                        if !down { down = true; intro.touchDown(v.startLocation) }
+                        if v.translation != .zero { intro.touchMoved(v.location) }
+                    }
+                    .onEnded { v in down = false; intro.touchUp(v.location) })
                 .accessibilityElement()
                 .accessibilityLabel(r.spoken)
-                .accessibilityHint("Tap to continue")
+                .accessibilityHint("Swipe the sign away, or double-tap")
+                .accessibilityAction { intro.tap() }
                 .accessibilityAddTraits(.isButton)
                 .accessibilityIdentifier("reveal")
+                .overlay(alignment: .topLeading) {
+                    // the plaque's place, for UI tests to swipe it (hidden from VoiceOver: the catcher speaks for it)
+                    if let f = intro.plaqueFrame {
+                        Color.clear.frame(width: f.width, height: f.height)
+                            .offset(x: f.minX, y: f.minY).allowsHitTesting(false)
+                            .accessibilityElement().accessibilityIdentifier("plaque")
+                    }
+                }
         }
     }
 }
