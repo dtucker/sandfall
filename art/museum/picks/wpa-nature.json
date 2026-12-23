@@ -59,25 +59,6 @@
  },
  {
   "src": "loc",
-  "id": "3b48884",
-  "crop": [
-   15,
-   152,
-   342
-  ],
-  "title": "Brookfield Zoo--By the \"L\"",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Brookfield Zoo--By the \"L\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513301/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "38-4"
- },
- {
-  "src": "loc",
   "id": "3f05415",
   "crop": [
    31,
@@ -93,7 +74,7 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "38-5"
+  "from": "38-4"
  },
  {
   "src": "loc",
@@ -112,45 +93,7 @@
   "colours": 3,
   "url": null,
   "added": "2026-12-22",
-  "from": "38-6"
- },
- {
-  "src": "loc",
-  "id": "3b48759",
-  "crop": [
-   14,
-   238,
-   324
-  ],
-  "title": "Fire wrecks a forest",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Fire wrecks a forest, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98508191/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "38-7"
- },
- {
-  "src": "loc",
-  "id": "3g03395",
-  "crop": [
-   175,
-   18,
-   330
-  ],
-  "title": "Visit Brookside Zoo free",
-  "artist": "",
-  "date": "1937-01-01",
-  "credit": "Unknown. Visit Brookside Zoo free, 1937-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/95514298/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "38-8"
+  "from": "38-5"
  },
  {
   "src": "loc",
@@ -169,27 +112,27 @@
   "colours": 3,
   "url": null,
   "added": "2026-12-22",
-  "from": "38-9",
+  "from": "38-6",
   "trimmed": true
  },
  {
   "src": "loc",
-  "id": "3g03396",
+  "id": "3b48884",
   "crop": [
-   22,
-   273,
-   315
+   15,
+   152,
+   342
   ],
-  "title": "Visit the Brookfield Zoo by the \"L\"",
+  "title": "Brookfield Zoo--By the \"L\"",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. Visit the Brookfield Zoo by the \"L\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/95514304/",
+  "credit": "Unknown. Brookfield Zoo--By the \"L\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513301/",
   "converter": "sandify_hi",
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "38-10"
+  "from": "38-7"
  },
  {
   "src": "loc",
@@ -208,7 +151,7 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "38-11",
+  "from": "38-8",
   "trimmed": true
  },
  {
@@ -228,8 +171,46 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "38-12",
+  "from": "38-9",
   "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3g03395",
+  "crop": [
+   175,
+   18,
+   330
+  ],
+  "title": "Visit Brookside Zoo free",
+  "artist": "",
+  "date": "1937-01-01",
+  "credit": "Unknown. Visit Brookside Zoo free, 1937-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/95514298/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "38-10"
+ },
+ {
+  "src": "loc",
+  "id": "3b48715",
+  "crop": [
+   23,
+   138,
+   329
+  ],
+  "title": "Plains farms need trees Trees prevent wind erosion, save moisture ... protect crops, contribute to human comfort and happiness /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Plains farms need trees Trees prevent wind erosion, save moisture ... protect crops, contribute to human comfort and happiness /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517930/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "38-11"
  },
  {
   "src": "loc",
@@ -248,8 +229,27 @@
   "colours": 3,
   "url": null,
   "added": "2026-12-22",
-  "from": "38-13",
+  "from": "38-12",
   "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3b48809",
+  "crop": [
+   20,
+   235,
+   314
+  ],
+  "title": "Let them grow",
+  "artist": "",
+  "date": "1938",
+  "credit": "Unknown. Let them grow, 1938. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517179/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "38-13"
  },
  {
   "src": "loc",
@@ -273,83 +273,6 @@
  },
  {
   "src": "loc",
-  "id": "3b48715",
-  "crop": [
-   23,
-   138,
-   329
-  ],
-  "title": "Plains farms need trees Trees prevent wind erosion, save moisture ... protect crops, contribute to human comfort and happiness /",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Plains farms need trees Trees prevent wind erosion, save moisture ... protect crops, contribute to human comfort and happiness /, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517930/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "38-15"
- },
- {
-  "src": "loc",
-  "id": "3b48809",
-  "crop": [
-   20,
-   235,
-   314
-  ],
-  "title": "Let them grow",
-  "artist": "",
-  "date": "1938",
-  "credit": "Unknown. Let them grow, 1938. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517179/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "38-16"
- },
- {
-  "src": "loc",
-  "id": "3b48915",
-  "crop": [
-   42,
-   236,
-   304
-  ],
-  "title": "Wild life The national parks preserve all life",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Wild life The national parks preserve all life., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/92522682/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "38-17"
- },
- {
-  "src": "loc",
-  "id": "3f05606",
-  "crop": [
-   53,
-   228,
-   332
-  ],
-  "title": "Visit the zoo",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Visit the zoo, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518441/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "38-18",
-  "trimmed": true
- },
- {
-  "src": "loc",
   "id": "08071",
   "crop": [
    19,
@@ -365,7 +288,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "38-19"
+  "from": "38-15"
  },
  {
   "src": "loc",
@@ -384,45 +307,45 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "38-20"
+  "from": "38-16"
  },
  {
   "src": "loc",
-  "id": "3g04164",
+  "id": "3g03396",
   "crop": [
-   128,
-   133,
-   330
+   22,
+   273,
+   315
   ],
-  "title": "Visit the Brookfield Zoo free Thursday, Saturday, Sunday",
+  "title": "Visit the Brookfield Zoo by the \"L\"",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. Visit the Brookfield Zoo free Thursday, Saturday, Sunday, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/96501212/",
+  "credit": "Unknown. Visit the Brookfield Zoo by the \"L\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/95514304/",
   "converter": "sandify_hi",
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "38-21"
+  "from": "38-17"
  },
  {
   "src": "loc",
-  "id": "3g05043",
+  "id": "3b48915",
   "crop": [
-   176,
-   25,
-   320
+   42,
+   236,
+   304
   ],
-  "title": "Brookfield Zoo",
+  "title": "Wild life The national parks preserve all life",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. Brookfield Zoo, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/96524657/",
+  "credit": "Unknown. Wild life The national parks preserve all life., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/92522682/",
   "converter": "sandify_hi",
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "38-22"
+  "from": "38-18"
  },
  {
   "src": "loc",
@@ -441,7 +364,84 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "38-23",
+  "from": "38-19",
   "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3g04164",
+  "crop": [
+   128,
+   133,
+   330
+  ],
+  "title": "Visit the Brookfield Zoo free Thursday, Saturday, Sunday",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Visit the Brookfield Zoo free Thursday, Saturday, Sunday, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/96501212/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "38-20"
+ },
+ {
+  "src": "loc",
+  "id": "3b48759",
+  "crop": [
+   14,
+   238,
+   324
+  ],
+  "title": "Fire wrecks a forest",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Fire wrecks a forest, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508191/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "38-21"
+ },
+ {
+  "src": "loc",
+  "id": "3f05606",
+  "crop": [
+   53,
+   228,
+   332
+  ],
+  "title": "Visit the zoo",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Visit the zoo, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518441/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "38-22",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3g05043",
+  "crop": [
+   176,
+   25,
+   320
+  ],
+  "title": "Brookfield Zoo",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Brookfield Zoo, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/96524657/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "38-23"
  }
 ]

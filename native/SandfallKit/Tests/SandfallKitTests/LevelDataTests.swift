@@ -54,7 +54,7 @@ final class LevelDataTests: XCTestCase {
             }
         }
         XCTAssertEqual(checked, Game.levelCount)
-        XCTAssertEqual(modes, [.belt: 625, .slide: 681, .blocks: 442, .tilt: 139])   // N22: 1,887 levels
+        XCTAssertEqual(modes, [.belt: 618, .slide: 675, .blocks: 437, .tilt: 137])   // N22: 1,867 levels
     }
 
     func testPicturePackRejectsGarbage() {

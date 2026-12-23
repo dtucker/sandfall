@@ -58,6 +58,25 @@
  },
  {
   "src": "loc",
+  "id": "3b48841",
+  "crop": [
+   20,
+   133,
+   311
+  ],
+  "title": "Be wise Don't play with firecrackers : Department of Health, New York City",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Be wise Don't play with firecrackers : Department of Health, New York City., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513469/",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-4"
+ },
+ {
+  "src": "loc",
   "id": "38346",
   "crop": [
    34,
@@ -73,7 +92,27 @@
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-4",
+  "from": "40-5",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3f05210",
+  "crop": [
+   64,
+   158,
+   275
+  ],
+  "title": "Doll and buggy parade--WPA recreation project, Dist. No. 2",
+  "artist": "",
+  "date": "1939-01-01",
+  "credit": "Unknown. Doll and buggy parade--WPA recreation project, Dist. No. 2, 1939-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508975/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-6",
   "trimmed": true
  },
  {
@@ -93,84 +132,7 @@
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-5"
- },
- {
-  "src": "loc",
-  "id": "3b48841",
-  "crop": [
-   20,
-   133,
-   311
-  ],
-  "title": "Be wise Don't play with firecrackers : Department of Health, New York City",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Be wise Don't play with firecrackers : Department of Health, New York City., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513469/",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-6"
- },
- {
-  "src": "loc",
-  "id": "16751",
-  "crop": [
-   129,
-   22,
-   333
-  ],
-  "title": "Protect your hands! You work with them",
-  "artist": "",
-  "date": "1936",
-  "credit": "Unknown. Protect your hands! You work with them., 1936. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518513/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": null,
-  "added": "2026-12-22",
   "from": "40-7"
- },
- {
-  "src": "loc",
-  "id": "3f05556",
-  "crop": [
-   33,
-   243,
-   306
-  ],
-  "title": "Safety for you, for all",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Safety for you, for all, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517824/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-8"
- },
- {
-  "src": "loc",
-  "id": "3f05210",
-  "crop": [
-   64,
-   158,
-   275
-  ],
-  "title": "Doll and buggy parade--WPA recreation project, Dist. No. 2",
-  "artist": "",
-  "date": "1939-01-01",
-  "credit": "Unknown. Doll and buggy parade--WPA recreation project, Dist. No. 2, 1939-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98508975/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-9",
-  "trimmed": true
  },
  {
   "src": "loc",
@@ -189,8 +151,46 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-10",
+  "from": "40-8",
   "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "38336",
+  "crop": [
+   24,
+   30,
+   311
+  ],
+  "title": "Nurse the baby Your protection against trouble : Inform yourself through the Health Bureau publications and consult your doctor /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Nurse the baby Your protection against trouble : Inform yourself through the Health Bureau publications and consult your doctor /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516179/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-9"
+ },
+ {
+  "src": "loc",
+  "id": "3b49039",
+  "crop": [
+   124,
+   22,
+   322
+  ],
+  "title": "Safety comes first",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Safety comes first, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518422/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-10"
  },
  {
   "src": "loc",
@@ -213,55 +213,56 @@
  },
  {
   "src": "loc",
-  "id": "3b49039",
+  "id": "16751",
   "crop": [
-   124,
+   129,
    22,
-   322
+   333
   ],
-  "title": "Safety comes first",
+  "title": "Protect your hands! You work with them",
   "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Safety comes first, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518422/",
+  "date": "1936",
+  "credit": "Unknown. Protect your hands! You work with them., 1936. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518513/",
   "converter": "sandify_hi",
-  "colours": 4,
+  "colours": 5,
   "url": null,
   "added": "2026-12-22",
   "from": "40-12"
  },
  {
   "src": "loc",
-  "id": "38336",
+  "id": "3b48994",
   "crop": [
-   24,
-   30,
-   311
+   66,
+   162,
+   294
   ],
-  "title": "Nurse the baby Your protection against trouble : Inform yourself through the Health Bureau publications and consult your doctor /",
+  "title": "Milk - for summer thirst",
   "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Nurse the baby Your protection against trouble : Inform yourself through the Health Bureau publications and consult your doctor /, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98516179/",
+  "date": "1940-01-01",
+  "credit": "Unknown. Milk - for summer thirst, 1940-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518819/",
   "converter": "sandify_hi",
-  "colours": 4,
+  "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-13"
+  "from": "40-13",
+  "trimmed": true
  },
  {
   "src": "loc",
-  "id": "3f05332",
+  "id": "38343",
   "crop": [
-   36,
-   241,
-   300
+   21,
+   29,
+   311
   ],
-  "title": "John is not really dull - he may only need his eyes examined",
+  "title": "Keep your teeth clean",
   "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. John is not really dull - he may only need his eyes examined, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513999/",
+  "date": "1936",
+  "credit": "Unknown. Keep your teeth clean, 1936. Library of Congress.",
+  "page": "https://www.loc.gov/item/92517367/",
   "converter": "sandify_hi",
   "colours": 5,
   "url": null,
@@ -270,22 +271,23 @@
  },
  {
   "src": "loc",
-  "id": "38337",
+  "id": "3f05653",
   "crop": [
-   23,
-   237,
-   311
+   95,
+   134,
+   258
   ],
-  "title": "Expecting? Get the right advice from the right sources, your doctor or health bureau",
+  "title": "Milk - for warmth Energy food",
   "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Expecting? Get the right advice from the right sources, your doctor or health bureau, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513524/",
+  "date": "1941-01-01",
+  "credit": "Unknown. Milk - for warmth Energy food., 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518820/",
   "converter": "sandify_hi",
-  "colours": 3,
+  "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-15"
+  "from": "40-15",
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -308,65 +310,6 @@
  },
  {
   "src": "loc",
-  "id": "3b48994",
-  "crop": [
-   66,
-   162,
-   294
-  ],
-  "title": "Milk - for summer thirst",
-  "artist": "",
-  "date": "1940-01-01",
-  "credit": "Unknown. Milk - for summer thirst, 1940-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518819/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-17",
-  "trimmed": true
- },
- {
-  "src": "loc",
-  "id": "38343",
-  "crop": [
-   21,
-   29,
-   311
-  ],
-  "title": "Keep your teeth clean",
-  "artist": "",
-  "date": "1936",
-  "credit": "Unknown. Keep your teeth clean, 1936. Library of Congress.",
-  "page": "https://www.loc.gov/item/92517367/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-18"
- },
- {
-  "src": "loc",
-  "id": "3f05653",
-  "crop": [
-   95,
-   134,
-   258
-  ],
-  "title": "Milk - for warmth Energy food",
-  "artist": "",
-  "date": "1941-01-01",
-  "credit": "Unknown. Milk - for warmth Energy food., 1941-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518820/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-19",
-  "trimmed": true
- },
- {
-  "src": "loc",
   "id": "3f05212",
   "crop": [
    63,
@@ -382,27 +325,8 @@
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-20",
+  "from": "40-17",
   "trimmed": true
- },
- {
-  "src": "loc",
-  "id": "3f05237",
-  "crop": [
-   29,
-   241,
-   314
-  ],
-  "title": "A lifelong job--the constant protection of their health--The Cook County Public Health Unit",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. A lifelong job--the constant protection of their health--The Cook County Public Health Unit, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513455/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-21"
  },
  {
   "src": "loc",
@@ -421,27 +345,84 @@
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-22",
+  "from": "40-18",
   "trimmed": true
  },
  {
   "src": "loc",
-  "id": "3f05301",
+  "id": "38337",
   "crop": [
-   55,
-   56,
-   285
+   23,
+   237,
+   311
   ],
-  "title": "Eat fruit - be healthy",
+  "title": "Expecting? Get the right advice from the right sources, your doctor or health bureau",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. Eat fruit - be healthy, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513528/",
+  "credit": "Unknown. Expecting? Get the right advice from the right sources, your doctor or health bureau, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513524/",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-19"
+ },
+ {
+  "src": "loc",
+  "id": "3f05237",
+  "crop": [
+   29,
+   241,
+   314
+  ],
+  "title": "A lifelong job--the constant protection of their health--The Cook County Public Health Unit",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. A lifelong job--the constant protection of their health--The Cook County Public Health Unit, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513455/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-20"
+ },
+ {
+  "src": "loc",
+  "id": "3f05437",
+  "crop": [
+   35,
+   103,
+   305
+  ],
+  "title": "The fly is as deadly as a bomber!!",
+  "artist": "",
+  "date": "1941-01-01",
+  "credit": "Unknown. The fly is as deadly as a bomber!!, 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517381/",
   "converter": "sandify_hi",
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-23",
+  "from": "40-21"
+ },
+ {
+  "src": "loc",
+  "id": "3b48997",
+  "crop": [
+   74,
+   52,
+   281
+  ],
+  "title": "Report dog bites",
+  "artist": "",
+  "date": "1941-01-01",
+  "credit": "Unknown. Report dog bites, 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/93511152/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-22",
   "trimmed": true
  },
  {
@@ -461,46 +442,7 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-24"
- },
- {
-  "src": "loc",
-  "id": "3f05437",
-  "crop": [
-   35,
-   103,
-   305
-  ],
-  "title": "The fly is as deadly as a bomber!!",
-  "artist": "",
-  "date": "1941-01-01",
-  "credit": "Unknown. The fly is as deadly as a bomber!!, 1941-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517381/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-25"
- },
- {
-  "src": "loc",
-  "id": "3b48997",
-  "crop": [
-   74,
-   52,
-   281
-  ],
-  "title": "Report dog bites",
-  "artist": "",
-  "date": "1941-01-01",
-  "credit": "Unknown. Report dog bites, 1941-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/93511152/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-26",
-  "trimmed": true
+  "from": "40-23"
  },
  {
   "src": "loc",
@@ -519,7 +461,7 @@
   "colours": 3,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-27",
+  "from": "40-24",
   "trimmed": true
  },
  {
@@ -539,27 +481,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-28"
- },
- {
-  "src": "loc",
-  "id": "3b48704",
-  "crop": [
-   53,
-   42,
-   300
-  ],
-  "title": "To-day is another day Make it safe!",
-  "artist": "",
-  "date": "1937-01-01",
-  "credit": "Unknown. To-day is another day Make it safe!, 1937-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/93509790/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-29",
-  "trimmed": true
+  "from": "40-25"
  },
  {
   "src": "loc",
@@ -578,7 +500,27 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-30"
+  "from": "40-26"
+ },
+ {
+  "src": "loc",
+  "id": "3b48704",
+  "crop": [
+   53,
+   42,
+   300
+  ],
+  "title": "To-day is another day Make it safe!",
+  "artist": "",
+  "date": "1937-01-01",
+  "credit": "Unknown. To-day is another day Make it safe!, 1937-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/93509790/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-27",
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -597,7 +539,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-31",
+  "from": "40-28",
   "trimmed": true
  },
  {
@@ -617,7 +559,7 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-32"
+  "from": "40-29"
  },
  {
   "src": "loc",
@@ -636,7 +578,66 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-33"
+  "from": "40-30"
+ },
+ {
+  "src": "loc",
+  "id": "41975",
+  "crop": [
+   14,
+   236,
+   323
+  ],
+  "title": "Learn to swim campaign Classes for all ages forming in all pools /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Learn to swim campaign Classes for all ages forming in all pools /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516763/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-31"
+ },
+ {
+  "src": "loc",
+  "id": "3f05301",
+  "crop": [
+   55,
+   56,
+   285
+  ],
+  "title": "Eat fruit - be healthy",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Eat fruit - be healthy, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513528/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-32",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3b48706",
+  "crop": [
+   39,
+   259,
+   315
+  ],
+  "title": "\"Just a scratch\" But! Infection is avoided by immediate first aid on-the-job!",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. \"Just a scratch\" But! Infection is avoided by immediate first aid on-the-job!, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517931/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-33",
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -659,83 +660,6 @@
  },
  {
   "src": "loc",
-  "id": "41975",
-  "crop": [
-   14,
-   236,
-   323
-  ],
-  "title": "Learn to swim campaign Classes for all ages forming in all pools /",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Learn to swim campaign Classes for all ages forming in all pools /, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98516763/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-35"
- },
- {
-  "src": "loc",
-  "id": "3f05299",
-  "crop": [
-   35,
-   35,
-   301
-  ],
-  "title": "Help your neighborhood by keeping your premises clean Tenement House Dept. of the City of New York : F.H. La Guardia, Mayor : Langdon W. Post, Commissioner",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Help your neighborhood by keeping your premises clean Tenement House Dept. of the City of New York : F.H. La Guardia, Mayor : Langdon W. Post, Commissioner., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513680/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-36"
- },
- {
-  "src": "loc",
-  "id": "3b48706",
-  "crop": [
-   39,
-   259,
-   315
-  ],
-  "title": "\"Just a scratch\" But! Infection is avoided by immediate first aid on-the-job!",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. \"Just a scratch\" But! Infection is avoided by immediate first aid on-the-job!, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517931/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-37",
-  "trimmed": true
- },
- {
-  "src": "loc",
-  "id": "3b49494",
-  "crop": [
-   18,
-   22,
-   375
-  ],
-  "title": "Your home is not complete without a sanitary unit, recommended by the State Department of Public Health",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Your home is not complete without a sanitary unit, recommended by the State Department of Public Health, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98508956/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-38"
- },
- {
-  "src": "loc",
   "id": "3f05331",
   "crop": [
    35,
@@ -751,7 +675,7 @@
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-39"
+  "from": "40-35"
  },
  {
   "src": "loc",
@@ -770,26 +694,26 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-40"
+  "from": "40-36"
  },
  {
   "src": "loc",
-  "id": "38335",
+  "id": "3f05556",
   "crop": [
-   24,
-   236,
-   310
+   33,
+   243,
+   306
   ],
-  "title": "Be clean in everything that concerns your baby",
+  "title": "Safety for you, for all",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. Be clean in everything that concerns your baby, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513381/",
+  "credit": "Unknown. Safety for you, for all, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517824/",
   "converter": "sandify_hi",
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-41"
+  "from": "40-37"
  },
  {
   "src": "loc",
@@ -808,7 +732,45 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-42"
+  "from": "40-38"
+ },
+ {
+  "src": "loc",
+  "id": "3b49494",
+  "crop": [
+   18,
+   22,
+   375
+  ],
+  "title": "Your home is not complete without a sanitary unit, recommended by the State Department of Public Health",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Your home is not complete without a sanitary unit, recommended by the State Department of Public Health, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508956/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-39"
+ },
+ {
+  "src": "loc",
+  "id": "3f05299",
+  "crop": [
+   35,
+   35,
+   301
+  ],
+  "title": "Help your neighborhood by keeping your premises clean Tenement House Dept. of the City of New York : F.H. La Guardia, Mayor : Langdon W. Post, Commissioner",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Help your neighborhood by keeping your premises clean Tenement House Dept. of the City of New York : F.H. La Guardia, Mayor : Langdon W. Post, Commissioner., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513680/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-40"
  },
  {
   "src": "loc",
@@ -827,26 +789,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "40-43"
- },
- {
-  "src": "loc",
-  "id": "38342",
-  "crop": [
-   21,
-   133,
-   312
-  ],
-  "title": "Fight tuberculosis - obey the rules of health",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Fight tuberculosis - obey the rules of health, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513584/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-44"
+  "from": "40-41"
  },
  {
   "src": "loc",
@@ -861,6 +804,63 @@
   "date": "1936-01-01",
   "credit": "Unknown. Diphtheria strikes unprotected children Protect your child with toxoid--Toxoid prevents diptheria : Chicago Department of Health., 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98508392/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-42"
+ },
+ {
+  "src": "loc",
+  "id": "38335",
+  "crop": [
+   24,
+   236,
+   310
+  ],
+  "title": "Be clean in everything that concerns your baby",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Be clean in everything that concerns your baby, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513381/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-43"
+ },
+ {
+  "src": "loc",
+  "id": "38341",
+  "crop": [
+   24,
+   29,
+   365
+  ],
+  "title": "Protect her from tuberculosis Consultation of your doctor or clinic means prevention",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Protect her from tuberculosis Consultation of your doctor or clinic means prevention., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516181/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-44"
+ },
+ {
+  "src": "loc",
+  "id": "3f05234",
+  "crop": [
+   30,
+   30,
+   315
+  ],
+  "title": "Make your health points--get your test now",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Make your health points--get your test now, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98510127/",
   "converter": "sandify_hi",
   "colours": 6,
   "url": null,
@@ -908,44 +908,6 @@
  },
  {
   "src": "loc",
-  "id": "38341",
-  "crop": [
-   24,
-   29,
-   365
-  ],
-  "title": "Protect her from tuberculosis Consultation of your doctor or clinic means prevention",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Protect her from tuberculosis Consultation of your doctor or clinic means prevention., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98516181/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-48"
- },
- {
-  "src": "loc",
-  "id": "3f05234",
-  "crop": [
-   30,
-   30,
-   315
-  ],
-  "title": "Make your health points--get your test now",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Make your health points--get your test now, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98510127/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "40-49"
- },
- {
-  "src": "loc",
   "id": "3b48999",
   "crop": [
    122,
@@ -959,6 +921,44 @@
   "page": "https://www.loc.gov/item/98518717/",
   "converter": "sandify_hi",
   "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-48"
+ },
+ {
+  "src": "loc",
+  "id": "38342",
+  "crop": [
+   21,
+   133,
+   312
+  ],
+  "title": "Fight tuberculosis - obey the rules of health",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Fight tuberculosis - obey the rules of health, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513584/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-49"
+ },
+ {
+  "src": "loc",
+  "id": "3f05332",
+  "crop": [
+   36,
+   241,
+   300
+  ],
+  "title": "John is not really dull - he may only need his eyes examined",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. John is not really dull - he may only need his eyes examined, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513999/",
+  "converter": "sandify_hi",
+  "colours": 5,
   "url": null,
   "added": "2026-12-22",
   "from": "40-50"

@@ -21,25 +21,6 @@
  },
  {
   "src": "loc",
-  "id": "1607",
-  "crop": [
-   15,
-   155,
-   399
-  ],
-  "title": "Alexander the man who knows",
-  "artist": "",
-  "date": "1900-01-01",
-  "credit": "Unknown. Alexander the man who knows, 1900-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636877/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-2"
- },
- {
-  "src": "loc",
   "id": "2024",
   "crop": [
    22,
@@ -55,7 +36,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-3",
+  "from": "42-2",
   "trimmed": true
  },
  {
@@ -75,46 +56,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-4"
- },
- {
-  "src": "loc",
-  "id": "0277",
-  "crop": [
-   72,
-   58,
-   462
-  ],
-  "title": "Thurston the great magician the wonder show of the universe",
-  "artist": "",
-  "date": "1925-01-01",
-  "credit": "Unknown. Thurston the great magician the wonder show of the universe., 1925-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014635625/",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-5",
-  "trimmed": true
- },
- {
-  "src": "loc",
-  "id": "1673",
-  "crop": [
-   125,
-   238,
-   326
-  ],
-  "title": "Thurston, world's famous magician the wonder show of the earth",
-  "artist": "",
-  "date": "1920-01-01",
-  "credit": "Unknown. Thurston, world's famous magician the wonder show of the earth., 1920-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636955/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-6"
+  "from": "42-3"
  },
  {
   "src": "loc",
@@ -133,84 +75,7 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-7"
- },
- {
-  "src": "loc",
-  "id": "3g13485",
-  "crop": [
-   129,
-   58,
-   287
-  ],
-  "title": "Kellar",
-  "artist": "",
-  "date": "1899-01-01",
-  "credit": "Unknown. Kellar, 1899-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636918/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-8",
-  "trimmed": true
- },
- {
-  "src": "loc",
-  "id": "3g13434",
-  "crop": [
-   127,
-   132,
-   331
-  ],
-  "title": "Thurston the great magician the wonder show of the universe",
-  "artist": "",
-  "date": "1925-01-01",
-  "credit": "Unknown. Thurston the great magician the wonder show of the universe., 1925-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014635626/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-9"
- },
- {
-  "src": "loc",
-  "id": "1619",
-  "crop": [
-   118,
-   22,
-   306
-  ],
-  "title": "Forrest & Company man of many mysteries",
-  "artist": "",
-  "date": "1900-01-01",
-  "credit": "Unknown. Forrest & Company man of many mysteries., 1900-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636889/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-10"
- },
- {
-  "src": "loc",
-  "id": "3g08000",
-  "crop": [
-   26,
-   76,
-   320
-  ],
-  "title": "Kellar",
-  "artist": "",
-  "date": "1894-01-01",
-  "credit": "Unknown. Kellar, 1894-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014635608/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-11"
+  "from": "42-4"
  },
  {
   "src": "loc",
@@ -229,26 +94,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-12"
- },
- {
-  "src": "loc",
-  "id": "3g13484",
-  "crop": [
-   128,
-   133,
-   334
-  ],
-  "title": "Newmann's wonderful spirit mysteries",
-  "artist": "",
-  "date": "1911",
-  "credit": "Unknown. Newmann's wonderful spirit mysteries, 1911. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636926/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-13"
+  "from": "42-5"
  },
  {
   "src": "loc",
@@ -267,26 +113,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-14"
- },
- {
-  "src": "loc",
-  "id": "3g12753",
-  "crop": [
-   18,
-   244,
-   334
-  ],
-  "title": "Alexander, crystal seer sees our life from the cradle to the grave",
-  "artist": "",
-  "date": "1910",
-  "credit": "Unknown. Alexander, crystal seer sees our life from the cradle to the grave., 1910. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636876/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-15"
+  "from": "42-6"
  },
  {
   "src": "loc",
@@ -305,7 +132,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-16"
+  "from": "42-7"
  },
  {
   "src": "loc",
@@ -324,26 +151,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-17"
- },
- {
-  "src": "loc",
-  "id": "3g13482",
-  "crop": [
-   17,
-   133,
-   333
-  ],
-  "title": "That brilliant psychic star, Newmann the Great",
-  "artist": "",
-  "date": "1928-01-01",
-  "credit": "Unknown. That brilliant psychic star, Newmann the Great, 1928-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636940/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-18"
+  "from": "42-8"
  },
  {
   "src": "loc",
@@ -362,46 +170,83 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-19"
+  "from": "42-9"
  },
  {
   "src": "loc",
-  "id": "1679",
+  "id": "3g13484",
   "crop": [
-   37,
-   41,
-   339
+   128,
+   133,
+   334
   ],
-  "title": "[Zan Zig performing in four magic vignettes]",
+  "title": "Newmann's wonderful spirit mysteries",
   "artist": "",
-  "date": "1899",
-  "credit": "Unknown. [Zan Zig performing in four magic vignettes], 1899. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636961/",
+  "date": "1911",
+  "credit": "Unknown. Newmann's wonderful spirit mysteries, 1911. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014636926/",
   "converter": "sandify_hi",
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-20",
-  "trimmed": true
+  "from": "42-10"
  },
  {
   "src": "loc",
-  "id": "1958",
+  "id": "1673",
   "crop": [
-   24,
-   322,
-   264
+   125,
+   238,
+   326
   ],
-  "title": "Kellar's wonders",
+  "title": "Thurston, world's famous magician the wonder show of the earth",
   "artist": "",
-  "date": "1900",
-  "credit": "Unknown. Kellar's wonders, 1900. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014637424/",
+  "date": "1920-01-01",
+  "credit": "Unknown. Thurston, world's famous magician the wonder show of the earth., 1920-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014636955/",
   "converter": "sandify_hi",
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-21",
+  "from": "42-11"
+ },
+ {
+  "src": "loc",
+  "id": "3g13959",
+  "crop": [
+   28,
+   67,
+   310
+  ],
+  "title": "Herrmann the Great Co",
+  "artist": "",
+  "date": "1898-01-01",
+  "credit": "Unknown. Herrmann the Great Co., 1898-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014636900/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "42-12"
+ },
+ {
+  "src": "loc",
+  "id": "3g13474",
+  "crop": [
+   25,
+   52,
+   303
+  ],
+  "title": "Thurston, the famous magician East Indian rope-trick : world's most famous illusion : first time-out-of-India",
+  "artist": "",
+  "date": "1927-01-01",
+  "credit": "Unknown. Thurston, the famous magician East Indian rope-trick : world's most famous illusion : first time-out-of-India., 1927-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014636951/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "42-13",
   "trimmed": true
  },
  {
@@ -421,66 +266,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-22"
- },
- {
-  "src": "loc",
-  "id": "3g13959",
-  "crop": [
-   28,
-   67,
-   310
-  ],
-  "title": "Herrmann the Great Co",
-  "artist": "",
-  "date": "1898-01-01",
-  "credit": "Unknown. Herrmann the Great Co., 1898-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636900/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-23"
- },
- {
-  "src": "loc",
-  "id": "3g13480",
-  "crop": [
-   144,
-   128,
-   310
-  ],
-  "title": "Kar-mi performing the most startling mystery of all India",
-  "artist": "",
-  "date": "1914",
-  "credit": "Unknown. Kar-mi performing the most startling mystery of all India, 1914. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014635965/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-24",
-  "trimmed": true
- },
- {
-  "src": "loc",
-  "id": "3g13474",
-  "crop": [
-   25,
-   52,
-   303
-  ],
-  "title": "Thurston, the famous magician East Indian rope-trick : world's most famous illusion : first time-out-of-India",
-  "artist": "",
-  "date": "1927-01-01",
-  "credit": "Unknown. Thurston, the famous magician East Indian rope-trick : world's most famous illusion : first time-out-of-India., 1927-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636951/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-25",
-  "trimmed": true
+  "from": "42-14"
  },
  {
   "src": "loc",
@@ -499,26 +285,27 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-26"
+  "from": "42-15"
  },
  {
   "src": "loc",
-  "id": "3g13472",
+  "id": "1958",
   "crop": [
-   127,
-   132,
-   330
+   24,
+   322,
+   264
   ],
-  "title": "Thurston's greatest mystery the vanishing whippet Willys-Overland car : the wonder show of the universe",
+  "title": "Kellar's wonders",
   "artist": "",
-  "date": "1925-01-01",
-  "credit": "Unknown. Thurston's greatest mystery the vanishing whippet Willys-Overland car : the wonder show of the universe., 1925-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636953/",
+  "date": "1900",
+  "credit": "Unknown. Kellar's wonders, 1900. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014637424/",
   "converter": "sandify_hi",
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-27"
+  "from": "42-16",
+  "trimmed": true
  },
  {
   "src": "loc",
@@ -537,27 +324,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-28",
-  "trimmed": true
- },
- {
-  "src": "loc",
-  "id": "14976",
-  "crop": [
-   45,
-   162,
-   376
-  ],
-  "title": "Thurston the great magician the wonder show of the universe",
-  "artist": "",
-  "date": "1914-01-01",
-  "credit": "Unknown. Thurston the great magician the wonder show of the universe., 1914-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636959/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-29",
+  "from": "42-17",
   "trimmed": true
  },
  {
@@ -577,7 +344,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-30"
+  "from": "42-18"
  },
  {
   "src": "loc",
@@ -596,7 +363,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-31"
+  "from": "42-19"
  },
  {
   "src": "loc",
@@ -615,45 +382,66 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-32"
+  "from": "42-20"
  },
  {
   "src": "loc",
-  "id": "3g12752",
+  "id": "3g13485",
   "crop": [
-   18,
-   157,
-   407
+   129,
+   58,
+   287
+  ],
+  "title": "Kellar",
+  "artist": "",
+  "date": "1899-01-01",
+  "credit": "Unknown. Kellar, 1899-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014636918/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "42-21",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "14976",
+  "crop": [
+   45,
+   162,
+   376
   ],
   "title": "Thurston the great magician the wonder show of the universe",
   "artist": "",
-  "date": "1915",
-  "credit": "Unknown. Thurston the great magician the wonder show of the universe., 1915. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636948/",
+  "date": "1914-01-01",
+  "credit": "Unknown. Thurston the great magician the wonder show of the universe., 1914-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014636959/",
   "converter": "sandify_hi",
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-33"
+  "from": "42-22",
+  "trimmed": true
  },
  {
   "src": "loc",
-  "id": "1668",
+  "id": "1612",
   "crop": [
-   31,
-   30,
-   321
+   136,
+   36,
+   294
   ],
-  "title": "Thurston the great magician",
+  "title": "Frederick Bancroft, prince of magicians",
   "artist": "",
-  "date": "1910-01-01",
-  "credit": "Unknown. Thurston the great magician, 1910-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636950/",
+  "date": "1895",
+  "credit": "Unknown. Frederick Bancroft, prince of magicians, 1895. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014636882/",
   "converter": "sandify_hi",
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-34",
+  "from": "42-23",
   "trimmed": true
  },
  {
@@ -673,47 +461,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-35"
- },
- {
-  "src": "loc",
-  "id": "1612",
-  "crop": [
-   136,
-   36,
-   294
-  ],
-  "title": "Frederick Bancroft, prince of magicians",
-  "artist": "",
-  "date": "1895",
-  "credit": "Unknown. Frederick Bancroft, prince of magicians, 1895. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636882/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-36",
-  "trimmed": true
- },
- {
-  "src": "loc",
-  "id": "3g12755",
-  "crop": [
-   156,
-   147,
-   305
-  ],
-  "title": "Alexander, crystal seer knows, sees, tells all",
-  "artist": "",
-  "date": "1910-01-01",
-  "credit": "Unknown. Alexander, crystal seer knows, sees, tells all., 1910-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636880/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-37",
-  "trimmed": true
+  "from": "42-24"
  },
  {
   "src": "loc",
@@ -732,7 +480,26 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-38"
+  "from": "42-25"
+ },
+ {
+  "src": "loc",
+  "id": "3g12752",
+  "crop": [
+   18,
+   157,
+   407
+  ],
+  "title": "Thurston the great magician the wonder show of the universe",
+  "artist": "",
+  "date": "1915",
+  "credit": "Unknown. Thurston the great magician the wonder show of the universe., 1915. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014636948/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "42-26"
  },
  {
   "src": "loc",
@@ -751,26 +518,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-39"
- },
- {
-  "src": "loc",
-  "id": "06767",
-  "crop": [
-   10,
-   212,
-   285
-  ],
-  "title": "Herrmann the Great Co. 3rd annual tour of the Herrmann the Great Co. : the premier magical entertainment of the world : headed by Leon and Adelaide Herrmann in new startling sensations and illusions, eclipsing anything ever attempted in the world of magic",
-  "artist": "",
-  "date": "1898",
-  "credit": "Unknown. Herrmann the Great Co. 3rd annual tour of the Herrmann the Great Co. : the premier magical entertainment of the world : headed by Leon and Adelaide Herrmann in new startling sensations and illusions, eclipsing anything ever attempted in the world of magic., 1898. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014637423/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-40"
+  "from": "42-27"
  },
  {
   "src": "loc",
@@ -789,7 +537,26 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-41"
+  "from": "42-28"
+ },
+ {
+  "src": "loc",
+  "id": "3g08000",
+  "crop": [
+   26,
+   76,
+   320
+  ],
+  "title": "Kellar",
+  "artist": "",
+  "date": "1894-01-01",
+  "credit": "Unknown. Kellar, 1894-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014635608/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "42-29"
  },
  {
   "src": "loc",
@@ -808,26 +575,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-42"
- },
- {
-  "src": "loc",
-  "id": "3g13428",
-  "crop": [
-   133,
-   17,
-   333
-  ],
-  "title": "Newmann the Great",
-  "artist": "",
-  "date": "1898-01-01",
-  "credit": "Unknown. Newmann the Great, 1898-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014636935/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-43"
+  "from": "42-30"
  },
  {
   "src": "loc",
@@ -846,7 +594,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-44",
+  "from": "42-31",
   "trimmed": true
  },
  {
@@ -866,7 +614,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-45"
+  "from": "42-32"
  },
  {
   "src": "loc",
@@ -885,8 +633,27 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-46",
+  "from": "42-33",
   "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3g13428",
+  "crop": [
+   133,
+   17,
+   333
+  ],
+  "title": "Newmann the Great",
+  "artist": "",
+  "date": "1898-01-01",
+  "credit": "Unknown. Newmann the Great, 1898-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014636935/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "42-34"
  },
  {
   "src": "loc",
@@ -905,26 +672,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-47"
- },
- {
-  "src": "loc",
-  "id": "1968",
-  "crop": [
-   11,
-   22,
-   314
-  ],
-  "title": "Miss Baldwin, a modern witch of Endor",
-  "artist": "",
-  "date": "1870",
-  "credit": "Unknown. Miss Baldwin, a modern witch of Endor, 1870. Library of Congress.",
-  "page": "https://www.loc.gov/item/2014637436/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "42-48"
+  "from": "42-35"
  },
  {
   "src": "loc",
@@ -943,7 +691,84 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "42-49",
+  "from": "42-36",
   "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "06767",
+  "crop": [
+   10,
+   212,
+   285
+  ],
+  "title": "Herrmann the Great Co. 3rd annual tour of the Herrmann the Great Co. : the premier magical entertainment of the world : headed by Leon and Adelaide Herrmann in new startling sensations and illusions, eclipsing anything ever attempted in the world of magic",
+  "artist": "",
+  "date": "1898",
+  "credit": "Unknown. Herrmann the Great Co. 3rd annual tour of the Herrmann the Great Co. : the premier magical entertainment of the world : headed by Leon and Adelaide Herrmann in new startling sensations and illusions, eclipsing anything ever attempted in the world of magic., 1898. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014637423/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "42-37"
+ },
+ {
+  "src": "loc",
+  "id": "3g12755",
+  "crop": [
+   156,
+   147,
+   305
+  ],
+  "title": "Alexander, crystal seer knows, sees, tells all",
+  "artist": "",
+  "date": "1910-01-01",
+  "credit": "Unknown. Alexander, crystal seer knows, sees, tells all., 1910-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014636880/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "42-38",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "1968",
+  "crop": [
+   11,
+   22,
+   314
+  ],
+  "title": "Miss Baldwin, a modern witch of Endor",
+  "artist": "",
+  "date": "1870",
+  "credit": "Unknown. Miss Baldwin, a modern witch of Endor, 1870. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014637436/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "42-39"
+ },
+ {
+  "src": "loc",
+  "id": "3g13472",
+  "crop": [
+   127,
+   132,
+   330
+  ],
+  "title": "Thurston's greatest mystery the vanishing whippet Willys-Overland car : the wonder show of the universe",
+  "artist": "",
+  "date": "1925-01-01",
+  "credit": "Unknown. Thurston's greatest mystery the vanishing whippet Willys-Overland car : the wonder show of the universe., 1925-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/2014636953/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "42-40"
  }
 ]

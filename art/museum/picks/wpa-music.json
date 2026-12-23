@@ -60,83 +60,6 @@
  },
  {
   "src": "loc",
-  "id": "3f05547",
-  "crop": [
-   46,
-   41,
-   335
-  ],
-  "title": "The tuneful musical hit! \"Vodvil frolic\" of 1937 - direct from Hollywood",
-  "artist": "",
-  "date": "1937-01-01",
-  "credit": "Unknown. The tuneful musical hit! \"Vodvil frolic\" of 1937 - direct from Hollywood, 1937-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517794/",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "39-4"
- },
- {
-  "src": "loc",
-  "id": "51995",
-  "crop": [
-   58,
-   171,
-   337
-  ],
-  "title": "Works Progress Administration Federal Music Project of New York City Theatre of Music Presenting chamber operas, symphony concerts, grand operas, [and] chamber music at popular prices",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Works Progress Administration Federal Music Project of New York City Theatre of Music Presenting chamber operas, symphony concerts, grand operas, [and] chamber music at popular prices., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98514961/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "39-5",
-  "trimmed": true
- },
- {
-  "src": "loc",
-  "id": "3b48907",
-  "crop": [
-   135,
-   243,
-   322
-  ],
-  "title": "Dept of Parks water carnival Music, dancing, singing",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Dept of Parks water carnival Music, dancing, singing., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518392/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "39-6"
- },
- {
-  "src": "loc",
-  "id": "3f05315",
-  "crop": [
-   30,
-   40,
-   306
-  ],
-  "title": "Class of '40 presents \"Junior prom\" Oceanside High School gymnasium : Rhythm Kings Orchestra",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Class of '40 presents \"Junior prom\" Oceanside High School gymnasium : Rhythm Kings Orchestra., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513436/",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "39-7"
- },
- {
-  "src": "loc",
   "id": "3b49030",
   "crop": [
    21,
@@ -152,7 +75,7 @@
   "colours": 3,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-8"
+  "from": "39-4"
  },
  {
   "src": "loc",
@@ -171,7 +94,7 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-9",
+  "from": "39-5",
   "trimmed": true
  },
  {
@@ -191,7 +114,7 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-10"
+  "from": "39-6"
  },
  {
   "src": "loc",
@@ -210,7 +133,47 @@
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-11",
+  "from": "39-7",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "51995",
+  "crop": [
+   58,
+   171,
+   337
+  ],
+  "title": "Works Progress Administration Federal Music Project of New York City Theatre of Music Presenting chamber operas, symphony concerts, grand operas, [and] chamber music at popular prices",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Works Progress Administration Federal Music Project of New York City Theatre of Music Presenting chamber operas, symphony concerts, grand operas, [and] chamber music at popular prices., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98514961/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "39-8",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3f05158",
+  "crop": [
+   47,
+   187,
+   295
+  ],
+  "title": "\"The sun rises in the west\" written and produced by Southwest Theatre Unit",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. \"The sun rises in the west\" written and produced by Southwest Theatre Unit, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98507608/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "39-9",
   "trimmed": true
  },
  {
@@ -230,27 +193,7 @@
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-12"
- },
- {
-  "src": "loc",
-  "id": "3f05158",
-  "crop": [
-   47,
-   187,
-   295
-  ],
-  "title": "\"The sun rises in the west\" written and produced by Southwest Theatre Unit",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. \"The sun rises in the west\" written and produced by Southwest Theatre Unit, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98507608/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "39-13",
-  "trimmed": true
+  "from": "39-10"
  },
  {
   "src": "loc",
@@ -269,27 +212,8 @@
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-14",
+  "from": "39-11",
   "trimmed": true
- },
- {
-  "src": "loc",
-  "id": "3f05160",
-  "crop": [
-   40,
-   56,
-   323
-  ],
-  "title": "\"Swing parade\" 1937 musical smash hit positively last week!",
-  "artist": "",
-  "date": "1937-01-01",
-  "credit": "Unknown. \"Swing parade\" 1937 musical smash hit positively last week!, 1937-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98507614/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": null,
-  "added": "2026-12-22",
-  "from": "39-15"
  },
  {
   "src": "loc",
@@ -308,47 +232,46 @@
   "colours": 3,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-16",
+  "from": "39-12",
   "trimmed": true
  },
  {
   "src": "loc",
-  "id": "3f05534",
+  "id": "3b48907",
   "crop": [
-   42,
-   158,
-   340
+   135,
+   243,
+   322
   ],
-  "title": "\"The Mikado\"",
+  "title": "Dept of Parks water carnival Music, dancing, singing",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. \"The Mikado\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517738/",
+  "credit": "Unknown. Dept of Parks water carnival Music, dancing, singing., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518392/",
   "converter": "sandify_hi",
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-17"
+  "from": "39-13"
  },
  {
   "src": "loc",
-  "id": "3f05282",
+  "id": "3f05160",
   "crop": [
-   69,
-   176,
-   303
+   40,
+   56,
+   323
   ],
-  "title": "Bridgeport Symphony Orchestra - Frank Foti, conductor",
+  "title": "\"Swing parade\" 1937 musical smash hit positively last week!",
   "artist": "",
-  "date": "1938-01-01",
-  "credit": "Unknown. Bridgeport Symphony Orchestra - Frank Foti, conductor, 1938-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98507598/",
+  "date": "1937-01-01",
+  "credit": "Unknown. \"Swing parade\" 1937 musical smash hit positively last week!, 1937-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98507614/",
   "converter": "sandify_hi",
-  "colours": 5,
+  "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-18",
-  "trimmed": true
+  "from": "39-14"
  },
  {
   "src": "loc",
@@ -367,26 +290,26 @@
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-19"
+  "from": "39-15"
  },
  {
   "src": "loc",
-  "id": "3b48850",
+  "id": "3f05282",
   "crop": [
-   55,
+   69,
    176,
-   323
+   303
   ],
-  "title": "WPA Federal Music Project presents songs and piano music everybody should know Free to the public /",
+  "title": "Bridgeport Symphony Orchestra - Frank Foti, conductor",
   "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. WPA Federal Music Project presents songs and piano music everybody should know Free to the public /, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98516606/",
+  "date": "1938-01-01",
+  "credit": "Unknown. Bridgeport Symphony Orchestra - Frank Foti, conductor, 1938-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98507598/",
   "converter": "sandify_hi",
-  "colours": 4,
+  "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-20",
+  "from": "39-16",
   "trimmed": true
  },
  {
@@ -406,46 +329,47 @@
   "colours": 3,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-21",
+  "from": "39-17",
   "trimmed": true
  },
  {
   "src": "loc",
-  "id": "3f05502",
+  "id": "3b48850",
   "crop": [
-   49,
-   92,
-   334
+   55,
+   176,
+   323
   ],
-  "title": "\"Carmen\"",
+  "title": "WPA Federal Music Project presents songs and piano music everybody should know Free to the public /",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. \"Carmen\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517001/",
+  "credit": "Unknown. WPA Federal Music Project presents songs and piano music everybody should know Free to the public /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516606/",
   "converter": "sandify_hi",
-  "colours": 5,
+  "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-22"
+  "from": "39-18",
+  "trimmed": true
  },
  {
   "src": "loc",
-  "id": "41974",
+  "id": "3f05315",
   "crop": [
-   14,
-   22,
-   393
+   30,
+   40,
+   306
   ],
-  "title": "W.P.A. Federal Music Project of New York City [presents] two chamber operas, \"The romance of robot\" [and] \"La serva padrona\"",
+  "title": "Class of '40 presents \"Junior prom\" Oceanside High School gymnasium : Rhythm Kings Orchestra",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. W.P.A. Federal Music Project of New York City [presents] two chamber operas, \"The romance of robot\" [and] \"La serva padrona\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98514982/",
+  "credit": "Unknown. Class of '40 presents \"Junior prom\" Oceanside High School gymnasium : Rhythm Kings Orchestra., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513436/",
   "converter": "sandify_hi",
-  "colours": 5,
+  "colours": 3,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-23"
+  "from": "39-19"
  },
  {
   "src": "loc",
@@ -464,7 +388,7 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-24",
+  "from": "39-20",
   "trimmed": true
  },
  {
@@ -484,26 +408,26 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-25"
+  "from": "39-21"
  },
  {
   "src": "loc",
-  "id": "3f05525",
+  "id": "41974",
   "crop": [
-   162,
-   44,
-   333
+   14,
+   22,
+   393
   ],
-  "title": "A sparkling musical revue \"Gaieties of 1936\"",
+  "title": "W.P.A. Federal Music Project of New York City [presents] two chamber operas, \"The romance of robot\" [and] \"La serva padrona\"",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. A sparkling musical revue \"Gaieties of 1936\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517712/",
+  "credit": "Unknown. W.P.A. Federal Music Project of New York City [presents] two chamber operas, \"The romance of robot\" [and] \"La serva padrona\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98514982/",
   "converter": "sandify_hi",
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-26"
+  "from": "39-22"
  },
  {
   "src": "loc",
@@ -522,7 +446,7 @@
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-27"
+  "from": "39-23"
  },
  {
   "src": "loc",
@@ -541,7 +465,7 @@
   "colours": 4,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-28"
+  "from": "39-24"
  },
  {
   "src": "loc",
@@ -560,7 +484,7 @@
   "colours": 5,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-29",
+  "from": "39-25",
   "trimmed": true
  },
  {
@@ -580,7 +504,7 @@
   "colours": 3,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-30",
+  "from": "39-26",
   "trimmed": true
  },
  {
@@ -600,7 +524,7 @@
   "colours": 6,
   "url": null,
   "added": "2026-12-22",
-  "from": "39-31"
+  "from": "39-27"
  },
  {
   "src": "loc",
@@ -617,6 +541,82 @@
   "page": "https://www.loc.gov/item/98513551/",
   "converter": "sandify_hi",
   "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "39-28"
+ },
+ {
+  "src": "loc",
+  "id": "3f05547",
+  "crop": [
+   46,
+   41,
+   335
+  ],
+  "title": "The tuneful musical hit! \"Vodvil frolic\" of 1937 - direct from Hollywood",
+  "artist": "",
+  "date": "1937-01-01",
+  "credit": "Unknown. The tuneful musical hit! \"Vodvil frolic\" of 1937 - direct from Hollywood, 1937-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517794/",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "39-29"
+ },
+ {
+  "src": "loc",
+  "id": "3f05525",
+  "crop": [
+   162,
+   44,
+   333
+  ],
+  "title": "A sparkling musical revue \"Gaieties of 1936\"",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. A sparkling musical revue \"Gaieties of 1936\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517712/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "39-30"
+ },
+ {
+  "src": "loc",
+  "id": "3f05502",
+  "crop": [
+   49,
+   92,
+   334
+  ],
+  "title": "\"Carmen\"",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. \"Carmen\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517001/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "39-31"
+ },
+ {
+  "src": "loc",
+  "id": "3f05534",
+  "crop": [
+   42,
+   158,
+   340
+  ],
+  "title": "\"The Mikado\"",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. \"The Mikado\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517738/",
+  "converter": "sandify_hi",
+  "colours": 5,
   "url": null,
   "added": "2026-12-22",
   "from": "39-32"
