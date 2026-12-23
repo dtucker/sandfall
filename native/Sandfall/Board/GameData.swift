@@ -4,7 +4,7 @@ import SandfallKit
 import SwiftUI
 
 /// The exported game data in the app bundle (docs/DATA.md): engine constants, levels and pictures per world, and
-/// the 36 world themes. Loaded lazily and kept.
+/// the world themes (42 since N22). Loaded lazily and kept.
 @MainActor
 final class GameData {
     static let shared = GameData()
@@ -14,7 +14,8 @@ final class GameData {
     /// The menus' Bauhaus look before the player has finished a picture (Dan, 2026-12-16). Its `world` is
     /// `GameData.menuWorld`, past the last real world, so it never indexes level data.
     let menu: WorldTheme
-    static let menuWorld = 36
+    /// One past the last world (the menu theme file's `world` must match: 42 since N22's poster worlds).
+    static var menuWorld: Int { Game.worldCount }
     private var worlds: [Int: WorldLevels] = [:]
     private var pictures: [Int: [Picture]] = [:]
     private let levelsDir: URL, picturesDir: URL

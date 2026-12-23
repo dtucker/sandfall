@@ -1,0 +1,966 @@
+[
+ {
+  "src": "loc",
+  "id": "3f05226",
+  "crop": [
+   31,
+   34,
+   306
+  ],
+  "title": "[Du]Page County centennial--Police, firemen...exhibition",
+  "artist": "",
+  "date": "1939-01-01",
+  "credit": "Unknown. [Du]Page County centennial--Police, firemen...exhibition, 1939-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98509778/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-1"
+ },
+ {
+  "src": "loc",
+  "id": "3f05418",
+  "crop": [
+   35,
+   45,
+   341
+  ],
+  "title": "Safeguard your home - always disconnect cord when leaving iron even for a minute",
+  "artist": "",
+  "date": "1940-01-01",
+  "credit": "Unknown. Safeguard your home - always disconnect cord when leaving iron even for a minute, 1940-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517138/",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-2"
+ },
+ {
+  "src": "loc",
+  "id": "3f05231",
+  "crop": [
+   36,
+   152,
+   357
+  ],
+  "title": "Sand modeling W.P.A recreation project - Dist. no. 2 /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Sand modeling W.P.A recreation project - Dist. no. 2 /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513532/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-3"
+ },
+ {
+  "src": "loc",
+  "id": "38346",
+  "crop": [
+   34,
+   52,
+   354
+  ],
+  "title": "Keep clean",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Keep clean, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516190/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-4",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3f05631",
+  "crop": [
+   103,
+   150,
+   229
+  ],
+  "title": "Reduced fire hazard thru planned housing",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Reduced fire hazard thru planned housing, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518565/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-5"
+ },
+ {
+  "src": "loc",
+  "id": "3b48841",
+  "crop": [
+   20,
+   133,
+   311
+  ],
+  "title": "Be wise Don't play with firecrackers : Department of Health, New York City",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Be wise Don't play with firecrackers : Department of Health, New York City., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513469/",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-6"
+ },
+ {
+  "src": "loc",
+  "id": "16751",
+  "crop": [
+   129,
+   22,
+   333
+  ],
+  "title": "Protect your hands! You work with them",
+  "artist": "",
+  "date": "1936",
+  "credit": "Unknown. Protect your hands! You work with them., 1936. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518513/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-7"
+ },
+ {
+  "src": "loc",
+  "id": "3f05556",
+  "crop": [
+   33,
+   243,
+   306
+  ],
+  "title": "Safety for you, for all",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Safety for you, for all, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517824/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-8"
+ },
+ {
+  "src": "loc",
+  "id": "3f05210",
+  "crop": [
+   64,
+   158,
+   275
+  ],
+  "title": "Doll and buggy parade--WPA recreation project, Dist. No. 2",
+  "artist": "",
+  "date": "1939-01-01",
+  "credit": "Unknown. Doll and buggy parade--WPA recreation project, Dist. No. 2, 1939-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508975/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-9",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "08072",
+  "crop": [
+   39,
+   141,
+   297
+  ],
+  "title": "Field day--WPA recreation project, Dist. No. 2",
+  "artist": "",
+  "date": "1939-01-01",
+  "credit": "Unknown. Field day--WPA recreation project, Dist. No. 2, 1939-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508979/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-10",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "38345",
+  "crop": [
+   23,
+   30,
+   310
+  ],
+  "title": "Unfair to babies A helpless infant can't go on strike : It depends on your care",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Unfair to babies A helpless infant can't go on strike : It depends on your care., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/93511162/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-11"
+ },
+ {
+  "src": "loc",
+  "id": "3b49039",
+  "crop": [
+   124,
+   22,
+   322
+  ],
+  "title": "Safety comes first",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Safety comes first, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518422/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-12"
+ },
+ {
+  "src": "loc",
+  "id": "38336",
+  "crop": [
+   24,
+   30,
+   311
+  ],
+  "title": "Nurse the baby Your protection against trouble : Inform yourself through the Health Bureau publications and consult your doctor /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Nurse the baby Your protection against trouble : Inform yourself through the Health Bureau publications and consult your doctor /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516179/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-13"
+ },
+ {
+  "src": "loc",
+  "id": "3f05332",
+  "crop": [
+   36,
+   241,
+   300
+  ],
+  "title": "John is not really dull - he may only need his eyes examined",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. John is not really dull - he may only need his eyes examined, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513999/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-14"
+ },
+ {
+  "src": "loc",
+  "id": "38337",
+  "crop": [
+   23,
+   237,
+   311
+  ],
+  "title": "Expecting? Get the right advice from the right sources, your doctor or health bureau",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Expecting? Get the right advice from the right sources, your doctor or health bureau, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513524/",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-15"
+ },
+ {
+  "src": "loc",
+  "id": "3b48985",
+  "crop": [
+   23,
+   34,
+   328
+  ],
+  "title": "Your children like these low rent homes Cedar-Central Apts., 2202 East 30th. Street",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Your children like these low rent homes Cedar-Central Apts., 2202 East 30th. Street., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518825/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-16"
+ },
+ {
+  "src": "loc",
+  "id": "3b48994",
+  "crop": [
+   66,
+   162,
+   294
+  ],
+  "title": "Milk - for summer thirst",
+  "artist": "",
+  "date": "1940-01-01",
+  "credit": "Unknown. Milk - for summer thirst, 1940-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518819/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-17",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "38343",
+  "crop": [
+   21,
+   29,
+   311
+  ],
+  "title": "Keep your teeth clean",
+  "artist": "",
+  "date": "1936",
+  "credit": "Unknown. Keep your teeth clean, 1936. Library of Congress.",
+  "page": "https://www.loc.gov/item/92517367/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-18"
+ },
+ {
+  "src": "loc",
+  "id": "3f05653",
+  "crop": [
+   95,
+   134,
+   258
+  ],
+  "title": "Milk - for warmth Energy food",
+  "artist": "",
+  "date": "1941-01-01",
+  "credit": "Unknown. Milk - for warmth Energy food., 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518820/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-19",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3f05212",
+  "crop": [
+   63,
+   155,
+   273
+  ],
+  "title": "Du Page County soap box derby ... Glen Ellyn, Ill",
+  "artist": "",
+  "date": "1939-01-01",
+  "credit": "Unknown. Du Page County soap box derby ... Glen Ellyn, Ill., 1939-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508990/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-20",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3f05237",
+  "crop": [
+   29,
+   241,
+   314
+  ],
+  "title": "A lifelong job--the constant protection of their health--The Cook County Public Health Unit",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. A lifelong job--the constant protection of their health--The Cook County Public Health Unit, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513455/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-21"
+ },
+ {
+  "src": "loc",
+  "id": "3f05230",
+  "crop": [
+   50,
+   165,
+   347
+  ],
+  "title": "Story hour W.P.A recreation project - Dist. no. 2 /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Story hour W.P.A recreation project - Dist. no. 2 /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513534/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-22",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3f05301",
+  "crop": [
+   55,
+   56,
+   285
+  ],
+  "title": "Eat fruit - be healthy",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Eat fruit - be healthy, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513528/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-23",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3f05232",
+  "crop": [
+   35,
+   242,
+   309
+  ],
+  "title": "Hiking WPA recreation project--Dist. no. 2 /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Hiking WPA recreation project--Dist. no. 2 /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513529/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-24"
+ },
+ {
+  "src": "loc",
+  "id": "3f05437",
+  "crop": [
+   35,
+   103,
+   305
+  ],
+  "title": "The fly is as deadly as a bomber!!",
+  "artist": "",
+  "date": "1941-01-01",
+  "credit": "Unknown. The fly is as deadly as a bomber!!, 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517381/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-25"
+ },
+ {
+  "src": "loc",
+  "id": "3b48997",
+  "crop": [
+   74,
+   52,
+   281
+  ],
+  "title": "Report dog bites",
+  "artist": "",
+  "date": "1941-01-01",
+  "credit": "Unknown. Report dog bites, 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/93511152/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-26",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "08070",
+  "crop": [
+   67,
+   152,
+   258
+  ],
+  "title": "Work with care",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Work with care, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/92517365/",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-27",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3f05369",
+  "crop": [
+   32,
+   138,
+   306
+  ],
+  "title": "Tuberculosis Don't kiss me! : Your kiss of affection - the germ of infection /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Tuberculosis Don't kiss me! : Your kiss of affection - the germ of infection /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516354/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-28"
+ },
+ {
+  "src": "loc",
+  "id": "3b48704",
+  "crop": [
+   53,
+   42,
+   300
+  ],
+  "title": "To-day is another day Make it safe!",
+  "artist": "",
+  "date": "1937-01-01",
+  "credit": "Unknown. To-day is another day Make it safe!, 1937-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/93509790/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-29",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3b49074",
+  "crop": [
+   18,
+   22,
+   338
+  ],
+  "title": "Save your eyes - use your goggles",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Save your eyes - use your goggles, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517852/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-30"
+ },
+ {
+  "src": "loc",
+  "id": "3b48856",
+  "crop": [
+   38,
+   144,
+   299
+  ],
+  "title": "Children's festival Saturday, May 25th, 1940, Community Square, Queensbridge Housing Project /",
+  "artist": "",
+  "date": "1940-01-01",
+  "credit": "Unknown. Children's festival Saturday, May 25th, 1940, Community Square, Queensbridge Housing Project /, 1940-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516112/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-31",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "38338",
+  "crop": [
+   21,
+   237,
+   310
+  ],
+  "title": "No creature in this world so ignorantly nurtured as the average baby Advice at your health bureau",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. No creature in this world so ignorantly nurtured as the average baby Advice at your health bureau., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516183/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-32"
+ },
+ {
+  "src": "loc",
+  "id": "3f05192",
+  "crop": [
+   28,
+   243,
+   311
+  ],
+  "title": "Athletics--W.P.A. recreation project, Dist. No. 2",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Athletics--W.P.A. recreation project, Dist. No. 2, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98510129/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-33"
+ },
+ {
+  "src": "loc",
+  "id": "3f05397",
+  "crop": [
+   32,
+   41,
+   356
+  ],
+  "title": "Cellar ceilings must be fire-retarded Keep cellars clean /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Cellar ceilings must be fire-retarded Keep cellars clean /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516765/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-34"
+ },
+ {
+  "src": "loc",
+  "id": "41975",
+  "crop": [
+   14,
+   236,
+   323
+  ],
+  "title": "Learn to swim campaign Classes for all ages forming in all pools /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Learn to swim campaign Classes for all ages forming in all pools /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516763/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-35"
+ },
+ {
+  "src": "loc",
+  "id": "3f05299",
+  "crop": [
+   35,
+   35,
+   301
+  ],
+  "title": "Help your neighborhood by keeping your premises clean Tenement House Dept. of the City of New York : F.H. La Guardia, Mayor : Langdon W. Post, Commissioner",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Help your neighborhood by keeping your premises clean Tenement House Dept. of the City of New York : F.H. La Guardia, Mayor : Langdon W. Post, Commissioner., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513680/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-36"
+ },
+ {
+  "src": "loc",
+  "id": "3b48706",
+  "crop": [
+   39,
+   259,
+   315
+  ],
+  "title": "\"Just a scratch\" But! Infection is avoided by immediate first aid on-the-job!",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. \"Just a scratch\" But! Infection is avoided by immediate first aid on-the-job!, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517931/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-37",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "3b49494",
+  "crop": [
+   18,
+   22,
+   375
+  ],
+  "title": "Your home is not complete without a sanitary unit, recommended by the State Department of Public Health",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Your home is not complete without a sanitary unit, recommended by the State Department of Public Health, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508956/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-38"
+ },
+ {
+  "src": "loc",
+  "id": "3f05331",
+  "crop": [
+   35,
+   38,
+   350
+  ],
+  "title": "Give to the needy Join the mayor's welfare milk fund : Monster vaudeville show at the Laurel Theatre",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Give to the needy Join the mayor's welfare milk fund : Monster vaudeville show at the Laurel Theatre., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/94502853/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-39"
+ },
+ {
+  "src": "loc",
+  "id": "3b48986",
+  "crop": [
+   21,
+   28,
+   334
+  ],
+  "title": "Milk - for health, good teeth, vitality, endurance, strong bones",
+  "artist": "",
+  "date": "1940-01-01",
+  "credit": "Unknown. Milk - for health, good teeth, vitality, endurance, strong bones, 1940-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518818/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-40"
+ },
+ {
+  "src": "loc",
+  "id": "38335",
+  "crop": [
+   24,
+   236,
+   310
+  ],
+  "title": "Be clean in everything that concerns your baby",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Be clean in everything that concerns your baby, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513381/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-41"
+ },
+ {
+  "src": "loc",
+  "id": "05007",
+  "crop": [
+   26,
+   236,
+   310
+  ],
+  "title": "Keep your fire escapes clear",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Keep your fire escapes clear, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516613/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-42"
+ },
+ {
+  "src": "loc",
+  "id": "3b49000",
+  "crop": [
+   134,
+   254,
+   350
+  ],
+  "title": "Don't jay walk Watch your step",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Don't jay walk Watch your step., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518433/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-43"
+ },
+ {
+  "src": "loc",
+  "id": "38342",
+  "crop": [
+   21,
+   133,
+   312
+  ],
+  "title": "Fight tuberculosis - obey the rules of health",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Fight tuberculosis - obey the rules of health, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513584/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-44"
+ },
+ {
+  "src": "loc",
+  "id": "3f05171",
+  "crop": [
+   30,
+   34,
+   315
+  ],
+  "title": "Diphtheria strikes unprotected children Protect your child with toxoid--Toxoid prevents diptheria : Chicago Department of Health",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Diphtheria strikes unprotected children Protect your child with toxoid--Toxoid prevents diptheria : Chicago Department of Health., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508392/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-45"
+ },
+ {
+  "src": "loc",
+  "id": "57441",
+  "crop": [
+   20,
+   135,
+   340
+  ],
+  "title": "Swim for health in safe and pure pools",
+  "artist": "",
+  "date": "1940-01-01",
+  "credit": "Unknown. Swim for health in safe and pure pools, 1940-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518824/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-46"
+ },
+ {
+  "src": "loc",
+  "id": "3f05207",
+  "crop": [
+   48,
+   147,
+   286
+  ],
+  "title": "March on to health Get your test now : City of Chicago Municipal Tuburculosis Sanitarium",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. March on to health Get your test now : City of Chicago Municipal Tuburculosis Sanitarium., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98508416/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-47",
+  "trimmed": true
+ },
+ {
+  "src": "loc",
+  "id": "38341",
+  "crop": [
+   24,
+   29,
+   365
+  ],
+  "title": "Protect her from tuberculosis Consultation of your doctor or clinic means prevention",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Protect her from tuberculosis Consultation of your doctor or clinic means prevention., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516181/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-48"
+ },
+ {
+  "src": "loc",
+  "id": "3f05234",
+  "crop": [
+   30,
+   30,
+   315
+  ],
+  "title": "Make your health points--get your test now",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Make your health points--get your test now, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98510127/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-49"
+ },
+ {
+  "src": "loc",
+  "id": "3b48999",
+  "crop": [
+   122,
+   125,
+   309
+  ],
+  "title": "Be careful near machinery",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Be careful near machinery, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518717/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": null,
+  "added": "2026-12-22",
+  "from": "40-50"
+ }
+]

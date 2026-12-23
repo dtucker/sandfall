@@ -4284,6 +4284,594 @@
     ],
     "jarW": 1.75
    }
+  },
+  {
+   "world": 36,
+   "name": "See America",
+   "theme": "wpa3",
+   "movement": "WPA travel posters",
+   "years": "1935–1943",
+   "dark": false,
+   "status": "#2a5d67",
+   "tokens": {
+    "bg": "#f4e4c1",
+    "surface": "#f8ecd2",
+    "fg": "#3b2a26",
+    "muted": "#8a6f5c",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#c8553d",
+    "on-accent": "#f4e4c1",
+    "a2": "#2a5d67",
+    "a3": "#e88d3a",
+    "display": "'Oswald','Arial Narrow',sans-serif",
+    "body": "'Libre Franklin',system-ui,sans-serif",
+    "label": "'Libre Franklin',system-ui,sans-serif",
+    "h-weight": "700",
+    "h-case": "uppercase",
+    "h-track": ".02em",
+    "l-track": ".2em",
+    "l-weight": "600",
+    "radius": "4px",
+    "btn-radius": "4px",
+    "disc-r": "50%",
+    "side-r": "4px",
+    "ring": "#3b2a26",
+    "ring-w": "3px",
+    "num-bg": "#2a5d67",
+    "num-fg": "#f4e4c1",
+    "num-r": "3px",
+    "star": "#c8553d",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2a5d67",
+    "road": "#3b2a26",
+    "road-w": "4",
+    "done": "#c8553d",
+    "wc": "#c8553d",
+    "statusbar": "#f4e4c1"
+   },
+   "cv": {
+    "well": "#5d5a5f",
+    "wellLine": "#545157",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#3b2a26",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#3b2a26",
+    "wall": [
+     59,
+     42,
+     38
+    ],
+    "empty": [
+     248,
+     236,
+     210
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 37,
+   "name": "Visit the Zoo",
+   "theme": "wpa4",
+   "movement": "WPA nature posters",
+   "years": "1935–1943",
+   "dark": false,
+   "status": "#2a5d67",
+   "tokens": {
+    "bg": "#f4e4c1",
+    "surface": "#f8ecd2",
+    "fg": "#3b2a26",
+    "muted": "#8a6f5c",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#c8553d",
+    "on-accent": "#f4e4c1",
+    "a2": "#2a5d67",
+    "a3": "#e88d3a",
+    "display": "'Oswald','Arial Narrow',sans-serif",
+    "body": "'Libre Franklin',system-ui,sans-serif",
+    "label": "'Libre Franklin',system-ui,sans-serif",
+    "h-weight": "700",
+    "h-case": "uppercase",
+    "h-track": ".02em",
+    "l-track": ".2em",
+    "l-weight": "600",
+    "radius": "4px",
+    "btn-radius": "4px",
+    "disc-r": "50%",
+    "side-r": "4px",
+    "ring": "#3b2a26",
+    "ring-w": "3px",
+    "num-bg": "#2a5d67",
+    "num-fg": "#f4e4c1",
+    "num-r": "3px",
+    "star": "#c8553d",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2a5d67",
+    "road": "#3b2a26",
+    "road-w": "4",
+    "done": "#c8553d",
+    "wc": "#c8553d",
+    "statusbar": "#f4e4c1"
+   },
+   "cv": {
+    "well": "#5d5a5f",
+    "wellLine": "#545157",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#3b2a26",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#3b2a26",
+    "wall": [
+     59,
+     42,
+     38
+    ],
+    "empty": [
+     248,
+     236,
+     210
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 38,
+   "name": "Music in the Park",
+   "theme": "wpa5",
+   "movement": "WPA music and dance posters",
+   "years": "1935–1943",
+   "dark": false,
+   "status": "#2a5d67",
+   "tokens": {
+    "bg": "#f4e4c1",
+    "surface": "#f8ecd2",
+    "fg": "#3b2a26",
+    "muted": "#8a6f5c",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#c8553d",
+    "on-accent": "#f4e4c1",
+    "a2": "#2a5d67",
+    "a3": "#e88d3a",
+    "display": "'Oswald','Arial Narrow',sans-serif",
+    "body": "'Libre Franklin',system-ui,sans-serif",
+    "label": "'Libre Franklin',system-ui,sans-serif",
+    "h-weight": "700",
+    "h-case": "uppercase",
+    "h-track": ".02em",
+    "l-track": ".2em",
+    "l-weight": "600",
+    "radius": "4px",
+    "btn-radius": "4px",
+    "disc-r": "50%",
+    "side-r": "4px",
+    "ring": "#3b2a26",
+    "ring-w": "3px",
+    "num-bg": "#2a5d67",
+    "num-fg": "#f4e4c1",
+    "num-r": "3px",
+    "star": "#c8553d",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2a5d67",
+    "road": "#3b2a26",
+    "road-w": "4",
+    "done": "#c8553d",
+    "wc": "#c8553d",
+    "statusbar": "#f4e4c1"
+   },
+   "cv": {
+    "well": "#5d5a5f",
+    "wellLine": "#545157",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#3b2a26",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#3b2a26",
+    "wall": [
+     59,
+     42,
+     38
+    ],
+    "empty": [
+     248,
+     236,
+     210
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 39,
+   "name": "Safety First",
+   "theme": "wpa6",
+   "movement": "WPA health and play posters",
+   "years": "1935–1943",
+   "dark": false,
+   "status": "#2a5d67",
+   "tokens": {
+    "bg": "#f4e4c1",
+    "surface": "#f8ecd2",
+    "fg": "#3b2a26",
+    "muted": "#8a6f5c",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#c8553d",
+    "on-accent": "#f4e4c1",
+    "a2": "#2a5d67",
+    "a3": "#e88d3a",
+    "display": "'Oswald','Arial Narrow',sans-serif",
+    "body": "'Libre Franklin',system-ui,sans-serif",
+    "label": "'Libre Franklin',system-ui,sans-serif",
+    "h-weight": "700",
+    "h-case": "uppercase",
+    "h-track": ".02em",
+    "l-track": ".2em",
+    "l-weight": "600",
+    "radius": "4px",
+    "btn-radius": "4px",
+    "disc-r": "50%",
+    "side-r": "4px",
+    "ring": "#3b2a26",
+    "ring-w": "3px",
+    "num-bg": "#2a5d67",
+    "num-fg": "#f4e4c1",
+    "num-r": "3px",
+    "star": "#c8553d",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#2a5d67",
+    "road": "#3b2a26",
+    "road-w": "4",
+    "done": "#c8553d",
+    "wc": "#c8553d",
+    "statusbar": "#f4e4c1"
+   },
+   "cv": {
+    "well": "#5d5a5f",
+    "wellLine": "#545157",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#3b2a26",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#3b2a26",
+    "wall": [
+     59,
+     42,
+     38
+    ],
+    "empty": [
+     248,
+     236,
+     210
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 40,
+   "name": "Under the Big Top",
+   "theme": "belle2",
+   "movement": "Circus posters",
+   "years": "1870–1920",
+   "dark": false,
+   "status": "#1d1a17",
+   "tokens": {
+    "bg": "#f3e4c0",
+    "surface": "#f8edd3",
+    "fg": "#1d1a17",
+    "muted": "#6e5f48",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#d0342c",
+    "on-accent": "#f3e4c0",
+    "a2": "#3e5f8a",
+    "a3": "#f1a12d",
+    "display": "'Abril Fatface','Didot',serif",
+    "body": "'Libre Franklin',system-ui,sans-serif",
+    "label": "'Libre Franklin',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": ".01em",
+    "l-track": ".16em",
+    "l-weight": "600",
+    "radius": "10px",
+    "btn-radius": "999px",
+    "disc-r": "50%",
+    "side-r": "10px",
+    "ring": "#1d1a17",
+    "ring-w": "2px",
+    "num-bg": "#d0342c",
+    "num-fg": "#f3e4c0",
+    "num-r": "50%",
+    "star": "#d0342c",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#3e5f8a",
+    "road": "#1d1a17",
+    "road-w": "2",
+    "done": "#d0342c",
+    "wc": "#d0342c",
+    "statusbar": "#f3e4c0"
+   },
+   "cv": {
+    "well": "#76685a",
+    "wellLine": "#6d5f51",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1d1a17",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#1d1a17",
+    "wall": [
+     29,
+     26,
+     23
+    ],
+    "empty": [
+     248,
+     237,
+     211
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
+  },
+  {
+   "world": 41,
+   "name": "The Wonder Show",
+   "theme": "belle3",
+   "movement": "Magic posters",
+   "years": "1870–1928",
+   "dark": false,
+   "status": "#1d1a17",
+   "tokens": {
+    "bg": "#f3e4c0",
+    "surface": "#f8edd3",
+    "fg": "#1d1a17",
+    "muted": "#6e5f48",
+    "rule": "rgba(0,0,0,.13)",
+    "scrim": "rgba(10,10,14,.42)",
+    "accent": "#d0342c",
+    "on-accent": "#f3e4c0",
+    "a2": "#3e5f8a",
+    "a3": "#f1a12d",
+    "display": "'Abril Fatface','Didot',serif",
+    "body": "'Libre Franklin',system-ui,sans-serif",
+    "label": "'Libre Franklin',system-ui,sans-serif",
+    "h-weight": "400",
+    "h-case": "none",
+    "h-track": ".01em",
+    "l-track": ".16em",
+    "l-weight": "600",
+    "radius": "10px",
+    "btn-radius": "999px",
+    "disc-r": "50%",
+    "side-r": "10px",
+    "ring": "#1d1a17",
+    "ring-w": "2px",
+    "num-bg": "#d0342c",
+    "num-fg": "#f3e4c0",
+    "num-r": "50%",
+    "star": "#d0342c",
+    "star-off": "rgba(0,0,0,.13)",
+    "gem": "#3e5f8a",
+    "road": "#1d1a17",
+    "road-w": "2",
+    "done": "#d0342c",
+    "wc": "#d0342c",
+    "statusbar": "#f3e4c0"
+   },
+   "cv": {
+    "well": "#76685a",
+    "wellLine": "#6d5f51",
+    "ink": "#1d1d1f",
+    "paper": "#f7f5f0",
+    "card": "#f7f5f0",
+    "tone": "#e4dfd4",
+    "red": "#e4572e",
+    "yellow": "#f2b544",
+    "blue": "#2f5fa8",
+    "frame": "#1d1a17",
+    "belt": "#7d7a74",
+    "tread": "#f4f1ea",
+    "roller": "#f7f5f0",
+    "stone": "#5d5a54",
+    "stoneMark": "#f4f1ea",
+    "jar": "#f7f5f0",
+    "text": "#1d1a17",
+    "wall": [
+     29,
+     26,
+     23
+    ],
+    "empty": [
+     248,
+     237,
+     211
+    ],
+    "dirt": [
+     [
+      226,
+      220,
+      208
+     ],
+     [
+      220,
+      214,
+      202
+     ],
+     [
+      226,
+      220,
+      208
+     ]
+    ],
+    "rock": [
+     29,
+     29,
+     31
+    ],
+    "jarW": 1.75
+   }
   }
  ]
 }

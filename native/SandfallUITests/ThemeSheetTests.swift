@@ -21,7 +21,7 @@ final class ThemeSheetTests: XCTestCase {
         guard size == CGSize(width: 393, height: 852) || ProcessInfo.processInfo.environment["SHEET_ALL"] == "1" else {
             throw XCTSkip("sheet runs on iPhone 16 (this is \(size))")
         }
-        for w in 0..<36 {
+        for w in 0..<WorldSizes.sizes.count {
             let first = WorldSizes.start(of: w)
             let order = w == 0 ? "0" : "0,\(w)"
             app.launchArguments = ["-fresh", "-order", order, "-done", "\(first)-\(first + 13)", "-revealAuto"]

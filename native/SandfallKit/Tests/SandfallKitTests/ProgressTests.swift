@@ -93,10 +93,14 @@ final class ProgressTests: XCTestCase {
         XCTAssertEqual(p.picksOwed, 1)
         var calls = 0
         let offer = p.currentOffer(random: { k in calls += 1; return k - 1 })
-        // drawn from the easier half of the 35 locked worlds (18 of them); this random takes the last of what's left
-        let easier = (1..<Game.worldCount).sorted { (Game.worldEase[$0], -$0) > (Game.worldEase[$1], -$1) }.prefix(18)
+        // posters early (Dan, 2026-12-22): drawn from the easier half of the locked poster worlds; this random takes
+        // the last of what's left
+        let posters = (1..<Game.worldCount).filter { Game.posterWorlds[$0] }
+        XCTAssertGreaterThanOrEqual(posters.count, 3)
+        let half = max(3, (posters.count + 1) / 2)
+        let easier = posters.sorted { (Game.worldEase[$0], -$0) > (Game.worldEase[$1], -$1) }.prefix(half)
         XCTAssertEqual(offer, Array(easier.suffix(3).reversed()))
-        XCTAssertTrue(offer.allSatisfy { w in (1..<Game.worldCount).filter { Game.worldEase[$0] > Game.worldEase[w] }.count < 18 })
+        XCTAssertTrue(offer.allSatisfy { Game.posterWorlds[$0] })
         XCTAssertEqual(p.currentOffer(random: { _ in XCTFail("the stored offer is reused"); return 0 }), offer)
         XCTAssertEqual(GameProgress(p.save).currentOfferStored, offer, "the offer survives a reload")
         p.choose(world: offer[1])
@@ -109,6 +113,13 @@ final class ProgressTests: XCTestCase {
         XCTAssertEqual(p.totals.pictures, Game.size(of: 0))
         XCTAssertEqual(p.totals.worlds, 1)
         XCTAssertEqual(calls, 3)
+    }
+
+    func testAfterThreePicksOffersComeFromEveryWorld() {
+        let locked = Array(4..<Game.worldCount)
+        XCTAssertEqual(GameProgress.offerPool(locked, picked: 4), GameProgress.easierHalf(locked))
+        let posters = locked.filter { Game.posterWorlds[$0] }
+        if posters.count >= 3 { XCTAssertEqual(GameProgress.offerPool(locked, picked: 3), GameProgress.easierHalf(posters)) }
     }
 
     func testSeenAndSwitches() {

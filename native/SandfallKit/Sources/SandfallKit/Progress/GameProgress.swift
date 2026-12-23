@@ -234,12 +234,21 @@ public struct GameProgress: Sendable {
         let locked = lockedWorlds
         offer = offer.filter(locked.contains)
         if offer.count < min(locked.count, 2) {
-            var pool = Self.easierHalf(locked)
+            var pool = Self.offerPool(locked, picked: order.count)
             offer = []
             for _ in 0..<min(3, pool.count) { offer.append(pool.remove(at: random(pool.count))) }
             write("offer", offer)
         }
         return offer
+    }
+
+    /// Posters early (Dan, 2026-12-22): while the player has picked at most two worlds after the first (the order
+    /// holds three or fewer), the offer comes from the poster worlds still locked, if three or more are; as the web's
+    /// `offerPool`.
+    static func offerPool(_ locked: [Int], picked: Int) -> [Int] {
+        let posters = Game.posterWorlds
+        let p = locked.filter { posters.indices.contains($0) && posters[$0] }
+        return picked <= 3 && p.count >= 3 ? easierHalf(p) : easierHalf(locked)
     }
 
     /// Offers lean easy (Dan, 2026-12-18): the three are drawn from the easier half of the locked worlds (at least

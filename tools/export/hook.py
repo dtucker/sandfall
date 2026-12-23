@@ -6,7 +6,7 @@ import os, re
 root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 s = open(os.path.join(root, 'lab', 'sandfall.html')).read()
 inj = '''window.__X={startLevel,hideOverlay,levelMode,difficultyFor,mapLabDef,artFor,worldOf,indexIn,seedId,levelName,
- WORLDS,THEMES,TYPES,VOL,FILL,LEVEL_COUNT,SIZES,WORLD_EASE,START,LEVEL_SALT,BLOCK_SALT,GW,GH,GC,G,AW,STEP,SC,RATE,GRAV,JC,SPEED,ENTRY,LOOP,GAP,
+ WORLDS,THEMES,TYPES,VOL,FILL,LEVEL_COUNT,SIZES,WORLD_EASE,isPoster,START,LEVEL_SALT,BLOCK_SALT,GW,GH,GC,G,AW,STEP,SC,RATE,GRAV,JC,SPEED,ENTRY,LOOP,GAP,
  REACH_UP,SLIP,SAND_STEPS,TOUCH,EPS,beltWidth,openings,jarBox,jarSpans,spanOf,floorFor,flowFor,settings,levelFeatures,
  tick,place,snapshot,restore,undo,stepSand,labPictureFor,applyTheme,themeIdOf,WORLD_THEME,CV_THEMES,get CV(){return CV},
  get L(){return L}, get mode(){return mode}, get art(){return art}, get cols(){return cols}, get queues(){return queues},

@@ -17,8 +17,8 @@
    "Petitjean",
    "Lemmen",
    "Velde",
-   "Delavall\u00e9e",
-   "Laug\u00e9",
+   "Delavallée",
+   "Laugé",
    "Toorop",
    "Hayet",
    "Gausson",
@@ -618,7 +618,7 @@
    "Vallotton",
    "Whistler",
    "Riviere",
-   "Rivi\u00e8re",
+   "Rivière",
    "Ripley",
    "Lilien",
    "Mahler",
@@ -705,7 +705,7 @@
    ],
    [
     "met",
-    "Henri Rivi\u00e8re",
+    "Henri Rivière",
     {
      "artistOrCulture": "true"
     }
@@ -1973,7 +1973,7 @@
   "queries": [
    [
     "met",
-    "Redout\u00e9",
+    "Redouté",
     {
      "artistOrCulture": "true"
     }
@@ -2177,7 +2177,7 @@
    1914
   ],
   "artists": [
-   "Ch\u00e9ret",
+   "Chéret",
    "Cheret",
    "Toulouse",
    "Steinlen",
@@ -2195,7 +2195,7 @@
    "Berthon",
    "Orazi",
    "Leandre",
-   "L\u00e9andre",
+   "Léandre",
    "Mucha"
   ],
   "must": "poster|affiche|lithograph|print",
@@ -2251,7 +2251,7 @@
    ],
    [
     "met",
-    "Jules Ch\u00e9ret",
+    "Jules Chéret",
     {
      "artistOrCulture": "true"
     }
@@ -2297,7 +2297,7 @@
    "Toulouse",
    "Anquetin",
    "Filiger",
-   "S\u00e9rusier",
+   "Sérusier",
    "Lacombe",
    "Roussel",
    "Maufra",
@@ -2392,7 +2392,7 @@
    ],
    [
     "met",
-    "C\u00e9zanne",
+    "Cézanne",
     {
      "artistOrCulture": "true"
     }
@@ -2498,7 +2498,7 @@
    ],
    [
     "met",
-    "Eug\u00e8ne Grasset",
+    "Eugène Grasset",
     {
      "artistOrCulture": "true"
     }
@@ -2537,7 +2537,7 @@
    "Engelhard",
    "Gerhard",
    "Wolfe",
-   "K\u00fchn"
+   "Kühn"
   ],
   "must": "",
   "skip_kinds": [
@@ -2785,17 +2785,17 @@
    ],
    [
     "aic",
-    "S\u00e9rusier",
+    "Sérusier",
     {}
    ],
    [
     "met",
-    "S\u00e9rusier",
+    "Sérusier",
     {}
    ],
    [
     "cma",
-    "S\u00e9rusier",
+    "Sérusier",
     {}
    ],
    [
@@ -2830,32 +2830,32 @@
    ],
    [
     "aic",
-    "Henri Rivi\u00e8re",
+    "Henri Rivière",
     {}
    ],
    [
     "met",
-    "Henri Rivi\u00e8re",
+    "Henri Rivière",
     {}
    ],
    [
     "cma",
-    "Henri Rivi\u00e8re",
+    "Henri Rivière",
     {}
    ],
    [
     "aic",
-    "\u00c9mile Bernard",
+    "Émile Bernard",
     {}
    ],
    [
     "met",
-    "\u00c9mile Bernard",
+    "Émile Bernard",
     {}
    ],
    [
     "cma",
-    "\u00c9mile Bernard",
+    "Émile Bernard",
     {}
    ],
    [
@@ -3123,17 +3123,17 @@
    ],
    [
     "aic",
-    "Art D\u00e9co textile",
+    "Art Déco textile",
     {}
    ],
    [
     "met",
-    "Art D\u00e9co textile",
+    "Art Déco textile",
     {}
    ],
    [
     "cma",
-    "Art D\u00e9co textile",
+    "Art Déco textile",
     {}
    ],
    [
@@ -3785,17 +3785,17 @@
   "queries": [
    [
     "aic",
-    "Andr\u00e9 Derain",
+    "André Derain",
     {}
    ],
    [
     "met",
-    "Andr\u00e9 Derain",
+    "André Derain",
     {}
    ],
    [
     "cma",
-    "Andr\u00e9 Derain",
+    "André Derain",
     {}
    ],
    [
@@ -4451,6 +4451,53 @@
     "cma",
     "Indian brocade",
     {}
+   ]
+  ]
+ },
+ "circus": {
+  "movement": "Circus posters",
+  "years": [
+   1850,
+   1928
+  ],
+  "artists": [],
+  "must": "",
+  "skip_kinds": [],
+  "per_query": 600,
+  "queries": [
+   [
+    "loc",
+    "circus",
+    {
+     "collection": "performing-arts-posters"
+    }
+   ]
+  ]
+ },
+ "magic": {
+  "movement": "Magic posters",
+  "years": [
+   1870,
+   1928
+  ],
+  "artists": [],
+  "must": "",
+  "skip_kinds": [],
+  "per_query": 600,
+  "queries": [
+   [
+    "loc",
+    "magic",
+    {
+     "collection": "performing-arts-posters"
+    }
+   ],
+   [
+    "loc",
+    "magician",
+    {
+     "collection": "performing-arts-posters"
+    }
    ]
   ]
  }
