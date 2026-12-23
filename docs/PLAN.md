@@ -237,3 +237,6 @@ Each session: goal, steps, done when, notes. "Done when" items are the checks; d
 - Goal: App Store listing (text from `ios-wrapper/README.md`, refreshed), privacy, price; submit; a press page;
   pitch emails drafted for Dan to send (3 sentences, a video, a promo code, how the art was made).
 - Done when: Dan has submitted and the pitch drafts are in his hands.
+
+### Added 2026-12-23 (Dan)
+| N23 | Hold to find | 4 Launch | Not started | Press and hold a jar, pot or piece: the rest of the picture dims and that colour glows in the sand (haptic on lighting, fades on release; tap and drag unchanged). Taught once in world 1 on a level with close shades on purpose ("Hold a jar to find its colour"). All modes, web lab + native. Screenshots to Dan before it ships | $10-20 |
