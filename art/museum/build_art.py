@@ -10,7 +10,7 @@ import sandify as Z, sources as S
 ROOT = os.path.dirname(os.path.abspath(__file__))
 src = open(os.path.join(ROOT, '..', '..', 'lab', 'museum_themes.js')).read()
 ORDER = re.findall(r"^\s+\['([a-z0-9-]+)', '[a-z0-9*]+', ", src, re.M)
-assert len(ORDER) == 36, ORDER
+assert len(ORDER) == 42, ORDER
 OUT = os.path.join(ROOT, 'build'); os.makedirs(os.path.join(OUT, 'reveal'), exist_ok=True)
 LET = 'abcdefghij'
 

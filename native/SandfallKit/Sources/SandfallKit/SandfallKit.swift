@@ -11,7 +11,7 @@ public enum Game {
     nonisolated(unsafe) private static var _starts: [Int] = []
     public static var sizes: [Int] {
         if let s = _sizes { return s }
-        configure(sizes: bundledSizes() ?? Array(repeating: 71, count: 36))
+        configure(sizes: bundledSizes() ?? Array(repeating: 71, count: 42))
         return _sizes!
     }
     public static func configure(sizes: [Int]) {
@@ -30,8 +30,18 @@ public enum Game {
         return _ease!
     }
     public static func configure(ease: [Int]) { _ease = ease }
+    /// Which worlds are poster worlds (WPA, Belle Époque, Art Nouveau, circus, magic), from engine.json (`posters`).
+    /// The first picks are offered from these (Dan, 2026-12-22). `configure(posters:)` sets it directly (tests).
+    nonisolated(unsafe) private static var _posters: [Bool]?
+    public static var posterWorlds: [Bool] {
+        if let p = _posters, p.count == worldCount { return p }
+        let p = bundledEngine()?.posters ?? []
+        _posters = p.count == worldCount ? p : Array(repeating: false, count: worldCount)
+        return _posters!
+    }
+    public static func configure(posters: [Bool]) { _posters = posters }
     private static func bundledSizes() -> [Int]? { bundledEngine()?.sizes }
-    private struct EngineFacts: Decodable { let sizes: [Int]?; let ease: [Int]? }
+    private struct EngineFacts: Decodable { let sizes: [Int]?; let ease: [Int]?; let posters: [Bool]? }
     private static func bundledEngine() -> EngineFacts? {
         typealias E = EngineFacts
         // the app's bundle; else (the engine's tests on Linux) the exported file in the repo

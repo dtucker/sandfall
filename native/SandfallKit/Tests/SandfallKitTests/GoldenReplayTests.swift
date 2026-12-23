@@ -67,14 +67,17 @@ final class GoldenReplayTests: XCTestCase {
     func testBeltWorlds10to18() throws { try check(.belt, 9..<18) }
     func testBeltWorlds19to27() throws { try check(.belt, 18..<27) }
     func testBeltWorlds28to36() throws { try check(.belt, 27..<36) }
+    func testBeltWorlds37to42() throws { try check(.belt, 36..<42) }   // N22: the poster worlds
     func testSlideWorlds01to09() throws { try check(.slide, 0..<9) }
     func testSlideWorlds10to18() throws { try check(.slide, 9..<18) }
     func testSlideWorlds19to27() throws { try check(.slide, 18..<27) }
     func testSlideWorlds28to36() throws { try check(.slide, 27..<36) }
+    func testSlideWorlds37to42() throws { try check(.slide, 36..<42) }   // N22: the poster worlds
     func testBlocksWorlds01to09() throws { try check(.blocks, 0..<9) }
     func testBlocksWorlds10to18() throws { try check(.blocks, 9..<18) }
     func testBlocksWorlds19to27() throws { try check(.blocks, 18..<27) }
     func testBlocksWorlds28to36() throws { try check(.blocks, 27..<36) }
+    func testBlocksWorlds37to42() throws { try check(.blocks, 36..<42) }   // N22: the poster worlds
 
     static func count(_ mode: Mode, _ worlds: Range<Int>) -> Int {
         let dir = LevelDataTests.resources.appendingPathComponent("Levels")
@@ -82,8 +85,8 @@ final class GoldenReplayTests: XCTestCase {
     }
 
     func testEveryPlayableLevelIsCovered() {
-        XCTAssertEqual(Self.count(.belt, 0..<36), 548)   // M9: 1,650 levels
-        XCTAssertEqual(Self.count(.slide, 0..<36), 593)
-        XCTAssertEqual(Self.count(.blocks, 0..<36), 387)
+        XCTAssertEqual(Self.count(.belt, 0..<42), 618)   // N22: 1,867 levels
+        XCTAssertEqual(Self.count(.slide, 0..<42), 675)
+        XCTAssertEqual(Self.count(.blocks, 0..<42), 437)
     }
 }

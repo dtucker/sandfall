@@ -32,12 +32,14 @@ final class LevelScreenTests: XCTestCase {
         XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] 'Level 2'")).firstMatch.waitForExistence(timeout: 15), "next level")
         app.terminate()
 
-        app.launchArguments = ["-board", "12", "-fresh", "-revealAuto"]   // a tilt level (12 since the museum worlds)
+        app.launchArguments = ["-board", "12", "-fresh", "-revealHold", "60"]   // a tilt level (12 since the museum worlds)
         app.launch()
-        XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 15))
+        let any = app.descendants(matching: .any)
+        XCTAssertTrue(any["reveal"].waitForExistence(timeout: 30), "the intro")
         Thread.sleep(forTimeInterval: 1.0)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "bonus-plaque", in: self)   // plaque where the pots go
-        Thread.sleep(forTimeInterval: 4.5)
+        any["reveal"].tap()
+        Thread.sleep(forTimeInterval: 3.5)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "bonus-level", in: self)
         app.terminate()
     }

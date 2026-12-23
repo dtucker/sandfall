@@ -39,7 +39,7 @@ final class AllLevelsTests: XCTestCase {
                 } }
             }
         }
-        XCTAssertEqual(drawn, 548 + 593 + 387, "main levels drawn")
+        XCTAssertEqual(drawn, 618 + 675 + 437, "main levels drawn")   // N22
     }
 
     func testEveryBonusLevelBuildsAndDraws() {
@@ -56,7 +56,7 @@ final class AllLevelsTests: XCTestCase {
                 if i == 0 { drawn += render(width: s.w, height: s.h) { g in BonusChrome(m: m, L: L).draw(&g) } }
             }
         }
-        XCTAssertEqual(drawn, 122, "bonus levels drawn")
+        XCTAssertEqual(drawn, 137, "bonus levels drawn")   // N22
     }
 
     /// Draws into a small offscreen image (scale 1 keeps it quick); 1 when it produced an image.

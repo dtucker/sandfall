@@ -7,7 +7,7 @@ enum WorldSizes {
         struct E: Decodable { let sizes: [Int]? }
         let url = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent()
             .appendingPathComponent("Sandfall/Resources/Levels/engine.json")
-        return (try? JSONDecoder().decode(E.self, from: Data(contentsOf: url)))?.sizes ?? Array(repeating: 71, count: 36)
+        return (try? JSONDecoder().decode(E.self, from: Data(contentsOf: url)))?.sizes ?? Array(repeating: 71, count: 42)
     }()
     static func start(of w: Int) -> Int { sizes.prefix(w).reduce(0, +) }
 }
