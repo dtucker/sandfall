@@ -2557,8 +2557,8 @@ const POT_SHAPES = [
 // the tray to the top edge under every column it fits. A level whose first layout failed that
 // check uses the salt here to get a different one.
 // Re-rolled belt and slide puzzles (Q3, quality/reroll.js): a salt picks a different jar plan for the same picture.
-const LEVEL_SALT = {63:7,185:7,542:7,692:3,694:7,697:5,733:7,739:3,807:5,810:2,927:1,1060:3,1193:2,1250:1,1374:4,1642:1};
-const BLOCK_SALT = {62:2,169:7,286:3,599:6,654:7,705:5,720:6,776:3,854:7,869:7,885:4,941:4,1047:1,1165:1,1191:3,1209:2,1239:1,1248:3,1467:2,1470:5,1488:1,1551:5};
+const LEVEL_SALT = {63:7,185:7,542:7,692:3,694:7,697:5,733:7,739:3,807:5,810:2,927:1,1060:3,1193:2,1250:1,1374:4,1642:1,1786:7};
+const BLOCK_SALT = {62:2,169:7,286:3,599:6,654:7,705:5,720:6,776:3,854:7,869:7,885:4,941:4,1047:1,1165:1,1191:3,1209:2,1239:1,1248:3,1467:2,1470:5,1488:1,1551:5,1692:8,1794:7,1812:10};
 function buildBlocks(n, rng, lvl) {
   GR = n < 6 ? 5 : 6;
   const total = GR * GC, fillTo = Math.round(total * (n < 4 ? 0.48 : n < 9 ? 0.52 : 0.56));
