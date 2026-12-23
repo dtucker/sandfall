@@ -18,7 +18,7 @@ final class KeepsakeTests: XCTestCase {
     }
 
     func testKeepsakeVideos() async throws {
-        for n in [0, 2, 1144] {   // belt, blocks, and a later world that has an autoplay script
+        for n in [0, 2, 1102] {   // belt, blocks, and a later world that has an autoplay script (one its bot wins in under 400 s)
             let m = play(n)
             XCTAssertTrue(m.status.won, "level \(n) won")
             XCTAssertGreaterThan(m.keepsake.frames.count, 10, "level \(n) snapshots")
