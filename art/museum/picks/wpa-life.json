@@ -53,6 +53,23 @@
  },
  {
   "src": "loc",
+  "id": "3g05158",
+  "crop": [
+   117,
+   117,
+   352
+  ],
+  "title": "Buckingham Fountain on Chicago's lake front, world's largest and most beautiful illuminated fountain ...",
+  "artist": "",
+  "date": "1939-01-01",
+  "credit": "Unknown. Buckingham Fountain on Chicago's lake front, world's largest and most beautiful illuminated fountain ..., 1939-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/97502889/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "11-4"
+ },
+ {
+  "src": "loc",
   "id": "3f05624",
   "crop": [
    105,
@@ -67,23 +84,6 @@
   "converter": "sandify_hi",
   "colours": 5,
   "trimmed": true,
-  "from": "11-4"
- },
- {
-  "src": "loc",
-  "id": "3b48820",
-  "crop": [
-   117,
-   0,
-   352
-  ],
-  "title": "Ride together - work together - save rubber for victory",
-  "artist": "",
-  "date": "1941-01-01",
-  "credit": "Unknown. Ride together - work together - save rubber for victory, 1941-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517373/",
-  "converter": "sandify_hi",
-  "colours": 5,
   "from": "11-5"
  },
  {
@@ -105,37 +105,20 @@
  },
  {
   "src": "loc",
-  "id": "3f05663",
+  "id": "3b48820",
   "crop": [
-   39,
-   140,
-   326
-  ],
-  "title": "Languages",
-  "artist": "",
-  "date": "1938-01-01",
-  "credit": "Unknown. Languages, 1938-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518831/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "trimmed": true,
-  "from": "11-7"
- },
- {
-  "src": "loc",
-  "id": "3b49077",
-  "crop": [
+   117,
    0,
-   143,
-   429
+   352
   ],
-  "q": 4.98,
-  "title": "Once upon a time",
+  "title": "Ride together - work together - save rubber for victory",
   "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Once upon a time, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518274/",
-  "from": "11-8"
+  "date": "1941-01-01",
+  "credit": "Unknown. Ride together - work together - save rubber for victory, 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517373/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "11-7"
  },
  {
   "src": "loc",
@@ -152,94 +135,7 @@
   "page": "https://www.loc.gov/item/98517353/",
   "converter": "sandify_hi",
   "colours": 4,
-  "from": "11-9"
- },
- {
-  "src": "loc",
-  "id": "3b48716",
-  "crop": [
-   31,
-   258,
-   332
-  ],
-  "title": "Funny side up",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Funny side up, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517851/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "trimmed": true,
-  "from": "11-10"
- },
- {
-  "src": "loc",
-  "id": "3g05158",
-  "crop": [
-   117,
-   117,
-   352
-  ],
-  "title": "Buckingham Fountain on Chicago's lake front, world's largest and most beautiful illuminated fountain ...",
-  "artist": "",
-  "date": "1939-01-01",
-  "credit": "Unknown. Buckingham Fountain on Chicago's lake front, world's largest and most beautiful illuminated fountain ..., 1939-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/97502889/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "11-11"
- },
- {
-  "src": "loc",
-  "id": "3f05703",
-  "crop": [
-   18,
-   211,
-   286
-  ],
-  "title": "Charles Dickens' \"The cricket on the hearth\"",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Charles Dickens' \"The cricket on the hearth\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98519087/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "11-12"
- },
- {
-  "src": "loc",
-  "id": "17271",
-  "crop": [
-   0,
-   0,
-   353
-  ],
-  "title": "Jobs for girls & women If you want a good job in household employment apply at - or write to Illinois State Employment Service.",
-  "artist": "",
-  "date": "1936",
-  "credit": "Unknown. Jobs for girls & women If you want a good job in household employment apply at - or write to Illinois State Employment Service., 1936. Library of Congress.",
-  "page": "https://www.loc.gov/item/96524664/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "11-13"
- },
- {
-  "src": "loc",
-  "id": "3b49051",
-  "crop": [
-   0,
-   118,
-   356
-  ],
-  "title": "\"Alison's house\" by Susan Glaspell a poetic romance.",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. \"Alison's house\" by Susan Glaspell a poetic romance., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98507340/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "11-14"
+  "from": "11-8"
  },
  {
   "src": "loc",
@@ -256,7 +152,7 @@
   "page": "https://www.loc.gov/item/94504459/",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "11-15"
+  "from": "11-9"
  },
  {
   "src": "loc",
@@ -274,58 +170,42 @@
   "converter": "sandify_hi",
   "colours": 3,
   "trimmed": true,
-  "from": "11-16"
+  "from": "11-10"
  },
  {
   "src": "loc",
-  "id": "3f05605",
-  "crop": [
-   54,
-   148,
-   310
-  ],
-  "title": "Don't waste water",
-  "artist": "",
-  "date": "1941-01-01",
-  "credit": "Unknown. Don't waste water, 1941-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518443/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "11-17"
- },
- {
-  "src": "loc",
-  "id": "3f05465",
+  "id": "3b49051",
   "crop": [
    0,
-   238,
-   357
+   118,
+   356
   ],
-  "q": 5.03,
-  "title": "\"A touch of brimstone Hilarious comedy : Back stage life.",
+  "title": "\"Alison's house\" by Susan Glaspell a poetic romance.",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. \"A touch of brimstone Hilarious comedy : Back stage life., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98516888/",
-  "from": "11-18"
+  "credit": "Unknown. \"Alison's house\" by Susan Glaspell a poetic romance., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98507340/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "11-11"
  },
  {
   "src": "loc",
-  "id": "3g08142",
+  "id": "3b48716",
   "crop": [
-   119,
-   0,
-   359
+   31,
+   258,
+   332
   ],
-  "title": "Handle with care",
+  "title": "Funny side up",
   "artist": "",
-  "date": "1943-01-01",
-  "credit": "Unknown. Handle with care, 1943-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/00652398/",
+  "date": "1936-01-01",
+  "credit": "Unknown. Funny side up, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517851/",
   "converter": "sandify_hi",
-  "colours": 6,
-  "from": "11-19"
+  "colours": 4,
+  "trimmed": true,
+  "from": "11-12"
  },
  {
   "src": "loc",
@@ -342,7 +222,7 @@
   "page": "https://www.loc.gov/item/98508970/",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "11-20"
+  "from": "11-13"
  },
  {
   "src": "loc",
@@ -360,7 +240,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "trimmed": true,
-  "from": "11-21"
+  "from": "11-14"
  },
  {
   "src": "loc",
@@ -376,7 +256,42 @@
   "date": "1936-01-01",
   "credit": "Unknown. Duquoin High School auditorium - \"Leaning on Letty\", the famous comedy success--A stage production, 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98510007/",
-  "from": "11-22"
+  "from": "11-15"
+ },
+ {
+  "src": "loc",
+  "id": "3f05663",
+  "crop": [
+   39,
+   140,
+   326
+  ],
+  "title": "Languages",
+  "artist": "",
+  "date": "1938-01-01",
+  "credit": "Unknown. Languages, 1938-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518831/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "trimmed": true,
+  "from": "11-16"
+ },
+ {
+  "src": "loc",
+  "id": "3b49005",
+  "crop": [
+   0,
+   0,
+   486
+  ],
+  "title": "Stop and get your free fag bag Careless matches aid the Axis.",
+  "artist": "",
+  "date": "1941-01-01",
+  "credit": "Unknown. Stop and get your free fag bag Careless matches aid the Axis., 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518714/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "11-17"
  },
  {
   "src": "loc",
@@ -394,24 +309,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "trimmed": true,
-  "from": "11-23"
- },
- {
-  "src": "loc",
-  "id": "3b49005",
-  "crop": [
-   0,
-   0,
-   486
-  ],
-  "title": "Stop and get your free fag bag Careless matches aid the Axis.",
-  "artist": "",
-  "date": "1941-01-01",
-  "credit": "Unknown. Stop and get your free fag bag Careless matches aid the Axis., 1941-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518714/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "11-24"
+  "from": "11-18"
  },
  {
   "src": "loc",
@@ -428,7 +326,7 @@
   "page": "https://www.loc.gov/item/98518597/",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "11-25"
+  "from": "11-19"
  },
  {
   "src": "loc",
@@ -445,24 +343,7 @@
   "page": "https://www.loc.gov/item/98518393/",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "11-26"
- },
- {
-  "src": "loc",
-  "id": "3f05676",
-  "crop": [
-   100,
-   100,
-   302
-  ],
-  "title": "Save scrap for victory! Save metals, save paper, save rubber, save rags.",
-  "artist": "",
-  "date": "1941-01-01",
-  "credit": "Unknown. Save scrap for victory! Save metals, save paper, save rubber, save rags., 1941-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518704/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "from": "11-27"
+  "from": "11-20"
  },
  {
   "src": "loc",
@@ -479,7 +360,58 @@
   "page": "https://www.loc.gov/item/98509005/",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "11-28"
+  "from": "11-21"
+ },
+ {
+  "src": "loc",
+  "id": "17271",
+  "crop": [
+   0,
+   0,
+   353
+  ],
+  "title": "Jobs for girls & women If you want a good job in household employment apply at - or write to Illinois State Employment Service.",
+  "artist": "",
+  "date": "1936",
+  "credit": "Unknown. Jobs for girls & women If you want a good job in household employment apply at - or write to Illinois State Employment Service., 1936. Library of Congress.",
+  "page": "https://www.loc.gov/item/96524664/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "11-22"
+ },
+ {
+  "src": "loc",
+  "id": "3f05676",
+  "crop": [
+   100,
+   100,
+   302
+  ],
+  "title": "Save scrap for victory! Save metals, save paper, save rubber, save rags.",
+  "artist": "",
+  "date": "1941-01-01",
+  "credit": "Unknown. Save scrap for victory! Save metals, save paper, save rubber, save rags., 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518704/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "11-23"
+ },
+ {
+  "src": "loc",
+  "id": "3g08142",
+  "crop": [
+   119,
+   0,
+   359
+  ],
+  "title": "Handle with care",
+  "artist": "",
+  "date": "1943-01-01",
+  "credit": "Unknown. Handle with care, 1943-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/00652398/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "11-24"
  },
  {
   "src": "loc",
@@ -496,61 +428,7 @@
   "credit": "Unknown. Is your child vaccinated Vaccination prevents smallpox - Chicago Department of Health., 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98507705/",
   "trimmed": true,
-  "from": "11-29"
- },
- {
-  "src": "loc",
-  "id": "3f05666",
-  "crop": [
-   29,
-   136,
-   338
-  ],
-  "title": "Pennsylvania",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Pennsylvania, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518742/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "11-30"
- },
- {
-  "src": "loc",
-  "id": "3f05309",
-  "crop": [
-   29,
-   28,
-   339
-  ],
-  "title": "Balanced diet for the expectant mother Inquire at the Health Bureau.",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Balanced diet for the expectant mother Inquire at the Health Bureau., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513398/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "11-31"
- },
- {
-  "src": "loc",
-  "id": "3f05585",
-  "crop": [
-   100,
-   212,
-   278
-  ],
-  "title": "Eat these every day",
-  "artist": "",
-  "date": "1941-01-01",
-  "credit": "Unknown. Eat these every day, 1941-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518333/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "11-32"
+  "from": "11-25"
  },
  {
   "src": "loc",
@@ -568,7 +446,23 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "11-33"
+  "from": "11-26"
+ },
+ {
+  "src": "loc",
+  "id": "3b49077",
+  "crop": [
+   0,
+   143,
+   429
+  ],
+  "q": 4.98,
+  "title": "Once upon a time",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Once upon a time, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518274/",
+  "from": "11-27"
  },
  {
   "src": "loc",
@@ -585,6 +479,109 @@
   "page": "https://www.loc.gov/item/98518830/",
   "converter": "sandify_hi",
   "colours": 5,
+  "from": "11-28"
+ },
+ {
+  "src": "loc",
+  "id": "3f05507",
+  "crop": [
+   222,
+   111,
+   333
+  ],
+  "q": 5.01,
+  "title": "\"The devil passes\"",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. \"The devil passes\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517012/",
+  "from": "11-29"
+ },
+ {
+  "src": "loc",
+  "id": "3f05605",
+  "crop": [
+   54,
+   148,
+   310
+  ],
+  "title": "Don't waste water",
+  "artist": "",
+  "date": "1941-01-01",
+  "credit": "Unknown. Don't waste water, 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518443/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "11-30"
+ },
+ {
+  "src": "loc",
+  "id": "3b48725",
+  "crop": [
+   306,
+   0,
+   307
+  ],
+  "title": "Keep mum chum",
+  "artist": "",
+  "date": "1941-01-01",
+  "credit": "Unknown. Keep mum chum, 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518047/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "11-31"
+ },
+ {
+  "src": "loc",
+  "id": "3f05395",
+  "crop": [
+   22,
+   166,
+   384
+  ],
+  "title": "Wanted! 10,000 guest homes, 1000 furnished houses for World's Fair visitors by March 15",
+  "artist": "",
+  "date": "1939-01-01",
+  "credit": "Unknown. Wanted! 10,000 guest homes, 1000 furnished houses for World's Fair visitors by March 15, 1939-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516768/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "11-32"
+ },
+ {
+  "src": "loc",
+  "id": "3b49002",
+  "crop": [
+   0,
+   242,
+   363
+  ],
+  "title": "Work with care",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Work with care, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517388/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "11-33"
+ },
+ {
+  "src": "loc",
+  "id": "3b49082",
+  "crop": [
+   120,
+   0,
+   360
+  ],
+  "title": "Visit Pennsylvania Where pre-revolutionary costumes still survive /",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Visit Pennsylvania Where pre-revolutionary costumes still survive /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518752/",
+  "converter": "sandify_hi",
+  "colours": 6,
   "from": "11-34"
  },
  {
@@ -606,108 +603,6 @@
  },
  {
   "src": "loc",
-  "id": "3f05507",
-  "crop": [
-   222,
-   111,
-   333
-  ],
-  "q": 5.01,
-  "title": "\"The devil passes\"",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. \"The devil passes\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517012/",
-  "from": "11-36"
- },
- {
-  "src": "loc",
-  "id": "3f05395",
-  "crop": [
-   22,
-   166,
-   384
-  ],
-  "title": "Wanted! 10,000 guest homes, 1000 furnished houses for World's Fair visitors by March 15",
-  "artist": "",
-  "date": "1939-01-01",
-  "credit": "Unknown. Wanted! 10,000 guest homes, 1000 furnished houses for World's Fair visitors by March 15, 1939-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98516768/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "11-37"
- },
- {
-  "src": "loc",
-  "id": "3b48725",
-  "crop": [
-   306,
-   0,
-   307
-  ],
-  "title": "Keep mum chum",
-  "artist": "",
-  "date": "1941-01-01",
-  "credit": "Unknown. Keep mum chum, 1941-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518047/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "11-38"
- },
- {
-  "src": "loc",
-  "id": "3b48723",
-  "crop": [
-   0,
-   0,
-   446
-  ],
-  "title": "Keep mum Loose talk costs lives.",
-  "artist": "",
-  "date": "1941-01-01",
-  "credit": "Unknown. Keep mum Loose talk costs lives., 1941-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518053/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "11-39"
- },
- {
-  "src": "loc",
-  "id": "3b49002",
-  "crop": [
-   0,
-   242,
-   363
-  ],
-  "title": "Work with care",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Work with care, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517388/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "11-40"
- },
- {
-  "src": "loc",
-  "id": "3b49082",
-  "crop": [
-   120,
-   0,
-   360
-  ],
-  "title": "Visit Pennsylvania Where pre-revolutionary costumes still survive /",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Visit Pennsylvania Where pre-revolutionary costumes still survive /, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518752/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "11-41"
- },
- {
-  "src": "loc",
   "id": "3b48748",
   "crop": [
    117,
@@ -721,24 +616,7 @@
   "page": "https://www.loc.gov/item/96508548/",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "11-42"
- },
- {
-  "src": "loc",
-  "id": "3f05156",
-  "crop": [
-   101,
-   303,
-   303
-  ],
-  "title": "\"Help yourself\"",
-  "artist": "",
-  "date": "1937-01-01",
-  "credit": "Unknown. \"Help yourself\", 1937-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98507387/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "11-43"
+  "from": "11-36"
  },
  {
   "src": "loc",
@@ -756,7 +634,24 @@
   "converter": "sandify_hi",
   "colours": 5,
   "trimmed": true,
-  "from": "11-44"
+  "from": "11-37"
+ },
+ {
+  "src": "loc",
+  "id": "3f05156",
+  "crop": [
+   101,
+   303,
+   303
+  ],
+  "title": "\"Help yourself\"",
+  "artist": "",
+  "date": "1937-01-01",
+  "credit": "Unknown. \"Help yourself\", 1937-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98507387/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "11-38"
  },
  {
   "src": "loc",
@@ -774,24 +669,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "11-45"
- },
- {
-  "src": "loc",
-  "id": "3f05250",
-  "crop": [
-   34,
-   320,
-   271
-  ],
-  "q": 5.03,
-  "title": "Attention boys and girls - $250.00 in prizes - miniature home building contest ...",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Attention boys and girls - $250.00 in prizes - miniature home building contest ..., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98510165/",
-  "trimmed": true,
-  "from": "11-46"
+  "from": "11-39"
  },
  {
   "src": "loc",
@@ -808,7 +686,7 @@
   "page": "https://www.loc.gov/item/96525136/",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "11-47"
+  "from": "11-40"
  },
  {
   "src": "loc",
@@ -825,7 +703,7 @@
   "page": "https://www.loc.gov/item/98516743/",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "11-48"
+  "from": "11-41"
  },
  {
   "src": "loc",
@@ -841,7 +719,7 @@
   "date": "1936-01-01",
   "credit": "Unknown. Drawings, 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98517349/",
-  "from": "11-49"
+  "from": "11-42"
  },
  {
   "src": "loc",
@@ -859,7 +737,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "trimmed": true,
-  "from": "11-50"
+  "from": "11-43"
  },
  {
   "src": "loc",
@@ -877,7 +755,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "trimmed": true,
-  "from": "11-51"
+  "from": "11-44"
  },
  {
   "src": "loc",
@@ -895,24 +773,24 @@
   "converter": "sandify_hi",
   "colours": 5,
   "trimmed": true,
-  "from": "11-52"
+  "from": "11-45"
  },
  {
   "src": "loc",
-  "id": "3f05233",
+  "id": "3b48723",
   "crop": [
    0,
    0,
-   441
+   446
   ],
-  "title": "Lincoln Douglas debate Du Page County Centennial, August 27th, West Chicago /",
+  "title": "Keep mum Loose talk costs lives.",
   "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Lincoln Douglas debate Du Page County Centennial, August 27th, West Chicago /, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98513276/",
+  "date": "1941-01-01",
+  "credit": "Unknown. Keep mum Loose talk costs lives., 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518053/",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "11-53"
+  "from": "11-46"
  },
  {
   "src": "loc",
@@ -929,7 +807,7 @@
   "page": "https://www.loc.gov/item/98518067/",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "11-54"
+  "from": "11-47"
  },
  {
   "src": "loc",
@@ -946,24 +824,24 @@
   "page": "https://www.loc.gov/item/89715174/",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "11-55"
+  "from": "11-48"
  },
  {
   "src": "loc",
-  "id": "3f05555",
+  "id": "3f05233",
   "crop": [
    0,
-   122,
-   367
+   0,
+   441
   ],
-  "title": "Public library week--November 12 - 18 Your public library invites you to make its acquaintance : Open house all week : Always at your service.",
+  "title": "Lincoln Douglas debate Du Page County Centennial, August 27th, West Chicago /",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. Public library week--November 12 - 18 Your public library invites you to make its acquaintance : Open house all week : Always at your service., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517823/",
+  "credit": "Unknown. Lincoln Douglas debate Du Page County Centennial, August 27th, West Chicago /, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513276/",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "11-56"
+  "from": "11-49"
  },
  {
   "src": "loc",
@@ -980,7 +858,24 @@
   "page": "https://www.loc.gov/item/94502738/",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "11-57"
+  "from": "11-50"
+ },
+ {
+  "src": "loc",
+  "id": "3f05555",
+  "crop": [
+   0,
+   122,
+   367
+  ],
+  "title": "Public library week--November 12 - 18 Your public library invites you to make its acquaintance : Open house all week : Always at your service.",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Public library week--November 12 - 18 Your public library invites you to make its acquaintance : Open house all week : Always at your service., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517823/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "11-51"
  },
  {
   "src": "loc",
@@ -998,7 +893,24 @@
   "converter": "sandify_hi",
   "colours": 4,
   "trimmed": true,
-  "from": "11-58"
+  "from": "11-52"
+ },
+ {
+  "src": "loc",
+  "id": "3b49056",
+  "crop": [
+   0,
+   143,
+   431
+  ],
+  "title": "\"The amazing Dr. Clitterhouse\" by Barre Lyndon",
+  "artist": "",
+  "date": "1938-01-01",
+  "credit": "Unknown. \"The amazing Dr. Clitterhouse\" by Barre Lyndon, 1938-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98507346/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "11-53"
  },
  {
   "src": "loc",
@@ -1016,41 +928,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "11-59"
- },
- {
-  "src": "loc",
-  "id": "3b49056",
-  "crop": [
-   0,
-   143,
-   431
-  ],
-  "title": "\"The amazing Dr. Clitterhouse\" by Barre Lyndon",
-  "artist": "",
-  "date": "1938-01-01",
-  "credit": "Unknown. \"The amazing Dr. Clitterhouse\" by Barre Lyndon, 1938-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98507346/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "from": "11-60"
- },
- {
-  "src": "loc",
-  "id": "3f05545",
-  "crop": [
-   20,
-   214,
-   287
-  ],
-  "q": 5.01,
-  "title": "\"Vaudeville frolic\"",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. \"Vaudeville frolic\", 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517784/",
-  "trimmed": true,
-  "from": "11-61"
+  "from": "11-54"
  },
  {
   "src": "loc",
@@ -1067,25 +945,23 @@
   "page": "https://www.loc.gov/item/98518763/",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "11-62"
+  "from": "11-55"
  },
  {
   "src": "loc",
-  "id": "3b48766",
+  "id": "3f05465",
   "crop": [
-   12,
-   25,
-   409
+   0,
+   238,
+   357
   ],
-  "title": "Civil liberties in war times by Max Lerner City wide forum.",
+  "q": 5.03,
+  "title": "\"A touch of brimstone Hilarious comedy : Back stage life.",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. Civil liberties in war times by Max Lerner City wide forum., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98510239/",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "trimmed": true,
-  "from": "11-63"
+  "credit": "Unknown. \"A touch of brimstone Hilarious comedy : Back stage life., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98516888/",
+  "from": "11-56"
  },
  {
   "src": "loc",
@@ -1103,7 +979,25 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "11-64"
+  "from": "11-57"
+ },
+ {
+  "src": "loc",
+  "id": "3b48766",
+  "crop": [
+   12,
+   25,
+   409
+  ],
+  "title": "Civil liberties in war times by Max Lerner City wide forum.",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Civil liberties in war times by Max Lerner City wide forum., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98510239/",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "trimmed": true,
+  "from": "11-58"
  },
  {
   "src": "loc",
@@ -1119,7 +1013,24 @@
   "date": "1936-01-01",
   "credit": "Unknown. Hoyt's \"A Texas steer\" a rip roaring comedy of political life., 1936-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98507388/",
-  "from": "11-65"
+  "from": "11-59"
+ },
+ {
+  "src": "loc",
+  "id": "3b48727",
+  "crop": [
+   0,
+   0,
+   365
+  ],
+  "title": "Index of American Design",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Index of American Design, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517902/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "11-60"
  },
  {
   "src": "loc",
@@ -1137,41 +1048,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "trimmed": true,
-  "from": "11-66"
- },
- {
-  "src": "loc",
-  "id": "3b48727",
-  "crop": [
-   0,
-   0,
-   365
-  ],
-  "title": "Index of American Design",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Index of American Design, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98517902/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "11-67"
- },
- {
-  "src": "loc",
-  "id": "3f05669",
-  "crop": [
-   0,
-   240,
-   360
-  ],
-  "title": "Pennsylvania Costumes and handicrafts, the Pennsylvania Germans.",
-  "artist": "",
-  "date": "1936-01-01",
-  "credit": "Unknown. Pennsylvania Costumes and handicrafts, the Pennsylvania Germans., 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518750/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "11-68"
+  "from": "11-61"
  },
  {
   "src": "loc",
@@ -1188,24 +1065,24 @@
   "credit": "Unknown. Punch & Judy, 1940-01-01. Library of Congress.",
   "page": "https://www.loc.gov/item/98512440/",
   "trimmed": true,
-  "from": "11-69"
+  "from": "11-62"
  },
  {
   "src": "loc",
-  "id": "3f05596",
+  "id": "3f05669",
   "crop": [
-   100,
-   100,
-   301
+   0,
+   240,
+   360
   ],
-  "title": "Toy sale",
+  "title": "Pennsylvania Costumes and handicrafts, the Pennsylvania Germans.",
   "artist": "",
   "date": "1936-01-01",
-  "credit": "Unknown. Toy sale, 1936-01-01. Library of Congress.",
-  "page": "https://www.loc.gov/item/98518387/",
+  "credit": "Unknown. Pennsylvania Costumes and handicrafts, the Pennsylvania Germans., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518750/",
   "converter": "sandify_hi",
-  "colours": 5,
-  "from": "11-70"
+  "colours": 6,
+  "from": "11-63"
  },
  {
   "src": "loc",
@@ -1222,6 +1099,129 @@
   "page": "https://www.loc.gov/item/98514124/",
   "converter": "sandify_hi",
   "colours": 5,
+  "from": "11-64"
+ },
+ {
+  "src": "loc",
+  "id": "3f05585",
+  "crop": [
+   100,
+   212,
+   278
+  ],
+  "title": "Eat these every day",
+  "artist": "",
+  "date": "1941-01-01",
+  "credit": "Unknown. Eat these every day, 1941-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518333/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "11-65"
+ },
+ {
+  "src": "loc",
+  "id": "3f05596",
+  "crop": [
+   100,
+   100,
+   301
+  ],
+  "title": "Toy sale",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Toy sale, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518387/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "11-66"
+ },
+ {
+  "src": "loc",
+  "id": "3f05250",
+  "crop": [
+   34,
+   320,
+   271
+  ],
+  "q": 5.03,
+  "title": "Attention boys and girls - $250.00 in prizes - miniature home building contest ...",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Attention boys and girls - $250.00 in prizes - miniature home building contest ..., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98510165/",
+  "trimmed": true,
+  "from": "11-67"
+ },
+ {
+  "src": "loc",
+  "id": "3f05309",
+  "crop": [
+   29,
+   28,
+   339
+  ],
+  "title": "Balanced diet for the expectant mother Inquire at the Health Bureau.",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Balanced diet for the expectant mother Inquire at the Health Bureau., 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98513398/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "11-68"
+ },
+ {
+  "src": "loc",
+  "id": "3f05666",
+  "crop": [
+   29,
+   136,
+   338
+  ],
+  "title": "Pennsylvania",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Pennsylvania, 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98518742/",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "11-69"
+ },
+ {
+  "src": "loc",
+  "id": "3f05545",
+  "crop": [
+   20,
+   214,
+   287
+  ],
+  "q": 5.01,
+  "title": "\"Vaudeville frolic\"",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. \"Vaudeville frolic\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98517784/",
+  "trimmed": true,
+  "from": "11-70"
+ },
+ {
+  "src": "loc",
+  "id": "3f05703",
+  "crop": [
+   18,
+   211,
+   286
+  ],
+  "title": "Charles Dickens' \"The cricket on the hearth\"",
+  "artist": "",
+  "date": "1936-01-01",
+  "credit": "Unknown. Charles Dickens' \"The cricket on the hearth\", 1936-01-01. Library of Congress.",
+  "page": "https://www.loc.gov/item/98519087/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
   "from": "11-71"
  }
 ]

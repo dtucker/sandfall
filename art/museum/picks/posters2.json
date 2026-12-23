@@ -57,44 +57,6 @@
   "from": "7-3"
  },
  {
-  "src": "met",
-  "id": "334094",
-  "title": "The Seated Clowness (Mademoiselle Cha-u-ka-o), from \"Elles\"",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1896",
-  "credit": "Henri de Toulouse-Lautrec. The Seated Clowness (Mademoiselle Cha-u-ka-o), from \"Elles\", 1896. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/334094",
-  "crop": [
-   452,
-   678,
-   678
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "7-4"
- },
- {
-  "src": "cma",
-  "id": "312102",
-  "crop": [
-   22,
-   25,
-   450
-  ],
-  "title": "Morphine Addict",
-  "artist": "Eugène Grasset, Auguste Clot, Ambroise Vollard",
-  "date": "1897",
-  "credit": "Eugène Grasset, Auguste Clot, Ambroise Vollard. Morphine Addict, 1897. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2018.31",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/2018.31/2018.31_web.jpg",
-  "trimmed": true,
-  "from": "7-5"
- },
- {
   "src": "cma",
   "id": "172131",
   "title": "Dans les Bois",
@@ -111,115 +73,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "7-6"
+  "from": "7-4"
  },
  {
-  "src": "loc",
-  "id": "3b49706",
-  "crop": [
-   224,
-   112,
-   337
-  ],
-  "title": "Ausstellung moderner Verkehrsmittel, Berlin, 1909",
-  "artist": "Julius Klinger",
-  "date": "1909.",
-  "credit": "Julius Klinger. Ausstellung moderner Verkehrsmittel, Berlin, 1909, 1909.. Library of Congress.",
-  "page": "https://www.loc.gov/pictures/item/2002721229/",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "7-7"
- },
- {
-  "src": "cma",
-  "id": "129201",
-  "title": "May Milton",
+  "src": "met",
+  "id": "334094",
+  "title": "The Seated Clowness (Mademoiselle Cha-u-ka-o), from \"Elles\"",
   "artist": "Henri de Toulouse-Lautrec",
-  "date": "1895",
-  "credit": "Henri de Toulouse-Lautrec. May Milton, 1895. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1952.10",
+  "date": "1896",
+  "credit": "Henri de Toulouse-Lautrec. The Seated Clowness (Mademoiselle Cha-u-ka-o), from \"Elles\", 1896. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/334094",
   "crop": [
-   0,
-   892,
-   669
+   452,
+   678,
+   678
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "7-8"
- },
- {
-  "src": "aic",
-  "id": "67181",
-  "crop": [
-   0,
-   0,
-   590
-  ],
-  "title": "Jane Avril",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1899",
-  "credit": "Henri de Toulouse-Lautrec. Jane Avril, 1899. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/67181",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "7-9"
- },
- {
-  "src": "cma",
-  "id": "127661",
-  "crop": [
-   0,
-   219,
-   658
-  ],
-  "title": "Bruant au Mirliton",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1894",
-  "credit": "Henri de Toulouse-Lautrec. Bruant au Mirliton, 1894. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1950.342",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "url": "https://openaccess-cdn.clevelandart.org/1950.342/1950.342_web.jpg",
-  "added": "2026-12-18",
-  "from": "7-10"
- },
- {
-  "src": "loc",
-  "id": "3b49720",
-  "crop": [
-   155,
-   0,
-   465
-  ],
-  "title": "Weltausstellung, Brüssel, April-Novemb. 1910",
-  "artist": "Ludwig Hohlwein",
-  "date": "1910.",
-  "credit": "Ludwig Hohlwein. Weltausstellung, Brüssel, April-Novemb. 1910, 1910.. Library of Congress.",
-  "page": "https://www.loc.gov/pictures/item/2002721240/",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "7-11"
- },
- {
-  "src": "aic",
-  "id": "13606",
-  "title": "La revue blanche",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1895",
-  "credit": "Henri de Toulouse-Lautrec. La revue blanche, 1895. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/13606",
-  "crop": [
-   285,
-   855,
-   857
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "7-12"
+  "from": "7-5"
  },
  {
   "src": "aic",
@@ -238,7 +111,7 @@
   "converter": "sandify_hi",
   "colours": 4,
   "detail": true,
-  "from": "7-13"
+  "from": "7-6"
  },
  {
   "src": "cma",
@@ -257,26 +130,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "7-14"
+  "from": "7-7"
  },
  {
-  "src": "aic",
-  "id": "97439",
-  "title": "The Seasons",
-  "artist": "Alphonse Marie Mucha",
-  "date": "1897",
-  "credit": "Alphonse Marie Mucha. The Seasons, 1897. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/97439",
+  "src": "cma",
+  "id": "127661",
   "crop": [
-   1590,
    0,
-   477
+   219,
+   658
   ],
-  "hires": true,
+  "title": "Bruant au Mirliton",
+  "artist": "Henri de Toulouse-Lautrec",
+  "date": "1894",
+  "credit": "Henri de Toulouse-Lautrec. Bruant au Mirliton, 1894. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1950.342",
   "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "7-15"
+  "colours": 3,
+  "url": "https://openaccess-cdn.clevelandart.org/1950.342/1950.342_web.jpg",
+  "added": "2026-12-18",
+  "from": "7-8"
  },
  {
   "src": "aic",
@@ -294,7 +167,26 @@
   "converter": "sandify_hi",
   "colours": 5,
   "url": "https://www.artic.edu/iiif/2/8cac5d00-b952-6d89-ccf9-7de3a01b6581/full/843,/0/default.jpg",
-  "from": "7-16"
+  "from": "7-9"
+ },
+ {
+  "src": "cma",
+  "id": "312102",
+  "crop": [
+   22,
+   25,
+   450
+  ],
+  "title": "Morphine Addict",
+  "artist": "Eugène Grasset, Auguste Clot, Ambroise Vollard",
+  "date": "1897",
+  "credit": "Eugène Grasset, Auguste Clot, Ambroise Vollard. Morphine Addict, 1897. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2018.31",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/2018.31/2018.31_web.jpg",
+  "trimmed": true,
+  "from": "7-10"
  },
  {
   "src": "aic",
@@ -311,26 +203,7 @@
   "page": "https://www.artic.edu/artworks/16876",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "7-17"
- },
- {
-  "src": "met",
-  "id": "333988",
-  "crop": [
-   0,
-   0,
-   330
-  ],
-  "title": "La Troupe de Mademoiselle Eglantine",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1895",
-  "credit": "Henri de Toulouse-Lautrec. La Troupe de Mademoiselle Eglantine, 1895. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/333988",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "url": "https://images.metmuseum.org/CRDImages/dp/web-large/15.2r1_80X.jpg",
-  "added": "2026-12-18",
-  "from": "7-18"
+  "from": "7-11"
  },
  {
   "src": "cma",
@@ -349,7 +222,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "7-19"
+  "from": "7-12"
  },
  {
   "src": "aic",
@@ -366,26 +239,26 @@
   "page": "https://www.artic.edu/artworks/67166",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "7-20"
+  "from": "7-13"
  },
  {
-  "src": "cma",
-  "id": "127660",
-  "title": "Au Concert",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1896",
-  "credit": "Henri de Toulouse-Lautrec. Au Concert, 1896. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1950.341",
+  "src": "met",
+  "id": "333988",
   "crop": [
-   214,
-   642,
-   644
+   0,
+   0,
+   330
   ],
-  "hires": true,
+  "title": "La Troupe de Mademoiselle Eglantine",
+  "artist": "Henri de Toulouse-Lautrec",
+  "date": "1895",
+  "credit": "Henri de Toulouse-Lautrec. La Troupe de Mademoiselle Eglantine, 1895. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/333988",
   "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "7-21"
+  "colours": 3,
+  "url": "https://images.metmuseum.org/CRDImages/dp/web-large/15.2r1_80X.jpg",
+  "added": "2026-12-18",
+  "from": "7-14"
  },
  {
   "src": "aic",
@@ -404,24 +277,26 @@
   "converter": "sandify_hi",
   "colours": 4,
   "detail": true,
-  "from": "7-22"
+  "from": "7-15"
  },
  {
-  "src": "loc",
-  "id": "3b49739",
+  "src": "aic",
+  "id": "97439",
+  "title": "The Seasons",
+  "artist": "Alphonse Marie Mucha",
+  "date": "1897",
+  "credit": "Alphonse Marie Mucha. The Seasons, 1897. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/97439",
   "crop": [
+   1590,
    0,
-   0,
-   331
+   477
   ],
-  "title": "Kunstgewerbehaus : Gebreuder Wollweber, Hoflieferanten",
-  "artist": "Ludwig Hohlwein. -- Weisbaden, Ecke Langgasse & Bärenstr. Munchen",
-  "date": "1908.",
-  "credit": "Ludwig Hohlwein. -- Weisbaden, Ecke Langgasse & Bärenstr. Munchen. Kunstgewerbehaus : Gebreuder Wollweber, Hoflieferanten, 1908.. Library of Congress.",
-  "page": "https://www.loc.gov/pictures/item/2002721252/",
+  "hires": true,
   "converter": "sandify_hi",
-  "colours": 5,
-  "from": "7-23"
+  "colours": 6,
+  "detail": true,
+  "from": "7-16"
  },
  {
   "src": "met",
@@ -440,26 +315,26 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "7-24"
+  "from": "7-17"
  },
  {
   "src": "cma",
-  "id": "144596",
+  "id": "127660",
+  "title": "Au Concert",
+  "artist": "Henri de Toulouse-Lautrec",
+  "date": "1896",
+  "credit": "Henri de Toulouse-Lautrec. Au Concert, 1896. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1950.341",
   "crop": [
-   175,
-   66,
-   385
+   214,
+   642,
+   644
   ],
-  "title": "Documents Decoratifs:  Plate 38",
-  "artist": "Alphonse Mucha",
-  "date": "1901–2",
-  "credit": "Alphonse Mucha. Documents Decoratifs:  Plate 38, 1901–2. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1969.237",
+  "hires": true,
   "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://openaccess-cdn.clevelandart.org/1969.237/1969.237_web.jpg",
-  "trimmed": true,
-  "from": "7-25"
+  "colours": 6,
+  "detail": true,
+  "from": "7-18"
  },
  {
   "src": "cma",
@@ -478,26 +353,26 @@
   "colours": 5,
   "url": "https://openaccess-cdn.clevelandart.org/1973.1018/1973.1018_web.jpg",
   "trimmed": true,
-  "from": "7-26"
+  "from": "7-19"
  },
  {
-  "src": "met",
-  "id": "334399",
-  "title": "Portrait Bust of Mademoiselle Marcelle Lender",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1895",
-  "credit": "Henri de Toulouse-Lautrec. Portrait Bust of Mademoiselle Marcelle Lender, 1895. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/334399",
+  "src": "cma",
+  "id": "144596",
   "crop": [
-   681,
-   454,
-   681
+   175,
+   66,
+   385
   ],
-  "hires": true,
+  "title": "Documents Decoratifs:  Plate 38",
+  "artist": "Alphonse Mucha",
+  "date": "1901–2",
+  "credit": "Alphonse Mucha. Documents Decoratifs:  Plate 38, 1901–2. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1969.237",
   "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "7-27"
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1969.237/1969.237_web.jpg",
+  "trimmed": true,
+  "from": "7-20"
  },
  {
   "src": "aic",
@@ -516,7 +391,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "7-28"
+  "from": "7-21"
  },
  {
   "src": "cma",
@@ -535,26 +410,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "7-29"
+  "from": "7-22"
  },
  {
-  "src": "cma",
-  "id": "148501",
-  "title": "Andalusia at the Time of the Moors (right side)",
-  "artist": "Eugène Grasset",
-  "date": "c. 1900",
-  "credit": "Eugène Grasset. Andalusia at the Time of the Moors (right side), c. 1900. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1976.1071.b",
+  "src": "met",
+  "id": "334399",
+  "title": "Portrait Bust of Mademoiselle Marcelle Lender",
+  "artist": "Henri de Toulouse-Lautrec",
+  "date": "1895",
+  "credit": "Henri de Toulouse-Lautrec. Portrait Bust of Mademoiselle Marcelle Lender, 1895. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/334399",
   "crop": [
-   414,
-   621,
-   622
+   681,
+   454,
+   681
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "7-30"
+  "from": "7-23"
  },
  {
   "src": "aic",
@@ -571,7 +446,44 @@
   "page": "https://www.artic.edu/artworks/67037",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "7-31"
+  "from": "7-24"
+ },
+ {
+  "src": "aic",
+  "id": "13606",
+  "title": "La revue blanche",
+  "artist": "Henri de Toulouse-Lautrec",
+  "date": "1895",
+  "credit": "Henri de Toulouse-Lautrec. La revue blanche, 1895. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/13606",
+  "crop": [
+   285,
+   855,
+   857
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "7-25"
+ },
+ {
+  "src": "aic",
+  "id": "227485",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "title": "Street Scene with Two Couples",
+  "artist": "Théophile-Alexandre Pierre Steinlen",
+  "date": "n.d.",
+  "credit": "Théophile-Alexandre Pierre Steinlen. Street Scene with Two Couples, n.d.. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/227485",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/331f315e-96e0-ab0c-1140-2e6246d2509c/full/843,/0/default.jpg",
+  "from": "7-26"
  },
  {
   "src": "cma",
@@ -590,25 +502,78 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "7-32"
+  "from": "7-27"
  },
  {
-  "src": "aic",
-  "id": "227485",
+  "src": "loc",
+  "id": "3b49739",
   "crop": [
    0,
    0,
-   843
+   331
   ],
-  "title": "Street Scene with Two Couples",
-  "artist": "Théophile-Alexandre Pierre Steinlen",
-  "date": "n.d.",
-  "credit": "Théophile-Alexandre Pierre Steinlen. Street Scene with Two Couples, n.d.. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/227485",
+  "title": "Kunstgewerbehaus : Gebreuder Wollweber, Hoflieferanten",
+  "artist": "Ludwig Hohlwein. -- Weisbaden, Ecke Langgasse & Bärenstr. Munchen",
+  "date": "1908.",
+  "credit": "Ludwig Hohlwein. -- Weisbaden, Ecke Langgasse & Bärenstr. Munchen. Kunstgewerbehaus : Gebreuder Wollweber, Hoflieferanten, 1908.. Library of Congress.",
+  "page": "https://www.loc.gov/pictures/item/2002721252/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "7-28"
+ },
+ {
+  "src": "cma",
+  "id": "148501",
+  "title": "Andalusia at the Time of the Moors (right side)",
+  "artist": "Eugène Grasset",
+  "date": "c. 1900",
+  "credit": "Eugène Grasset. Andalusia at the Time of the Moors (right side), c. 1900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1976.1071.b",
+  "crop": [
+   414,
+   621,
+   622
+  ],
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/331f315e-96e0-ab0c-1140-2e6246d2509c/full/843,/0/default.jpg",
-  "from": "7-33"
+  "detail": true,
+  "from": "7-29"
+ },
+ {
+  "src": "aic",
+  "id": "198859",
+  "crop": [
+   164,
+   0,
+   492
+  ],
+  "title": "The Arrival of the Muses of Art at Architecture",
+  "artist": "Jan Toorop",
+  "date": "1890",
+  "credit": "Jan Toorop. The Arrival of the Muses of Art at Architecture, 1890. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/198859",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://www.artic.edu/iiif/2/4e1f3924-354e-3b92-c2ab-952a67da8936/full/843,/0/default.jpg",
+  "from": "7-30"
+ },
+ {
+  "src": "loc",
+  "id": "3b49706",
+  "crop": [
+   224,
+   112,
+   337
+  ],
+  "title": "Ausstellung moderner Verkehrsmittel, Berlin, 1909",
+  "artist": "Julius Klinger",
+  "date": "1909.",
+  "credit": "Julius Klinger. Ausstellung moderner Verkehrsmittel, Berlin, 1909, 1909.. Library of Congress.",
+  "page": "https://www.loc.gov/pictures/item/2002721229/",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "7-31"
  },
  {
   "src": "cma",
@@ -627,26 +592,44 @@
   "colours": 6,
   "url": "https://openaccess-cdn.clevelandart.org/1969.239/1969.239_web.jpg",
   "trimmed": true,
-  "from": "7-34"
+  "from": "7-32"
  },
  {
-  "src": "met",
-  "id": "334383",
+  "src": "cma",
+  "id": "171586",
   "crop": [
-   115,
-   115,
-   345
+   172,
+   172,
+   518
   ],
-  "title": "For You! (from Les Vieilles Histoires)",
-  "artist": "Henri de Toulouse-Lautrec",
-  "date": "1893",
-  "credit": "Henri de Toulouse-Lautrec. For You! (from Les Vieilles Histoires), 1893. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/334383",
+  "title": "Gil Blas Illustré: Une Curiosité, par Alexandre Hepp",
+  "artist": "Théophile Alexandre Steinlen",
+  "date": "1897",
+  "credit": "Théophile Alexandre Steinlen. Gil Blas Illustré: Une Curiosité, par Alexandre Hepp, 1897. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2014.371",
   "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835467.jpg",
-  "added": "2026-12-18",
-  "from": "7-35"
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/2014.371/2014.371_web.jpg",
+  "from": "7-33"
+ },
+ {
+  "src": "cma",
+  "id": "129201",
+  "title": "May Milton",
+  "artist": "Henri de Toulouse-Lautrec",
+  "date": "1895",
+  "credit": "Henri de Toulouse-Lautrec. May Milton, 1895. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1952.10",
+  "crop": [
+   0,
+   892,
+   669
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "7-34"
  },
  {
   "src": "cma",
@@ -665,43 +648,7 @@
   "colours": 6,
   "url": "https://openaccess-cdn.clevelandart.org/1969.238/1969.238_web.jpg",
   "trimmed": true,
-  "from": "7-36"
- },
- {
-  "src": "aic",
-  "id": "198859",
-  "crop": [
-   164,
-   0,
-   492
-  ],
-  "title": "The Arrival of the Muses of Art at Architecture",
-  "artist": "Jan Toorop",
-  "date": "1890",
-  "credit": "Jan Toorop. The Arrival of the Muses of Art at Architecture, 1890. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/198859",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://www.artic.edu/iiif/2/4e1f3924-354e-3b92-c2ab-952a67da8936/full/843,/0/default.jpg",
-  "from": "7-37"
- },
- {
-  "src": "aic",
-  "id": "51730",
-  "crop": [
-   28,
-   56,
-   660
-  ],
-  "title": "French art Exhibition in Krefeld",
-  "artist": "Théophile-Alexandre Pierre Steinlen",
-  "date": "1907",
-  "credit": "Théophile-Alexandre Pierre Steinlen. French art Exhibition in Krefeld, 1907. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/51730",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "7-38"
+  "from": "7-35"
  },
  {
   "src": "cma",
@@ -720,24 +667,77 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
+  "from": "7-36"
+ },
+ {
+  "src": "met",
+  "id": "334383",
+  "crop": [
+   115,
+   115,
+   345
+  ],
+  "title": "For You! (from Les Vieilles Histoires)",
+  "artist": "Henri de Toulouse-Lautrec",
+  "date": "1893",
+  "credit": "Henri de Toulouse-Lautrec. For You! (from Les Vieilles Histoires), 1893. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/334383",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/dp/web-large/DP835467.jpg",
+  "added": "2026-12-18",
+  "from": "7-37"
+ },
+ {
+  "src": "aic",
+  "id": "67181",
+  "crop": [
+   0,
+   0,
+   590
+  ],
+  "title": "Jane Avril",
+  "artist": "Henri de Toulouse-Lautrec",
+  "date": "1899",
+  "credit": "Henri de Toulouse-Lautrec. Jane Avril, 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/67181",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "7-38"
+ },
+ {
+  "src": "aic",
+  "id": "51730",
+  "crop": [
+   28,
+   56,
+   660
+  ],
+  "title": "French art Exhibition in Krefeld",
+  "artist": "Théophile-Alexandre Pierre Steinlen",
+  "date": "1907",
+  "credit": "Théophile-Alexandre Pierre Steinlen. French art Exhibition in Krefeld, 1907. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/51730",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
   "from": "7-39"
  },
  {
-  "src": "cma",
-  "id": "171586",
+  "src": "loc",
+  "id": "3b49720",
   "crop": [
-   172,
-   172,
-   518
+   155,
+   0,
+   465
   ],
-  "title": "Gil Blas Illustré: Une Curiosité, par Alexandre Hepp",
-  "artist": "Théophile Alexandre Steinlen",
-  "date": "1897",
-  "credit": "Théophile Alexandre Steinlen. Gil Blas Illustré: Une Curiosité, par Alexandre Hepp, 1897. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2014.371",
+  "title": "Weltausstellung, Brüssel, April-Novemb. 1910",
+  "artist": "Ludwig Hohlwein",
+  "date": "1910.",
+  "credit": "Ludwig Hohlwein. Weltausstellung, Brüssel, April-Novemb. 1910, 1910.. Library of Congress.",
+  "page": "https://www.loc.gov/pictures/item/2002721240/",
   "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://openaccess-cdn.clevelandart.org/2014.371/2014.371_web.jpg",
+  "colours": 6,
   "from": "7-40"
  }
 ]

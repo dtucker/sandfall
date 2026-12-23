@@ -60,6 +60,25 @@
   "from": "12-3"
  },
  {
+  "src": "aic",
+  "id": "68784",
+  "crop": [
+   186,
+   0,
+   558
+  ],
+  "title": "Summer in the Catskills",
+  "artist": "George Inness",
+  "date": "1867",
+  "credit": "George Inness. Summer in the Catskills, 1867. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/68784",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://www.artic.edu/iiif/2/8c63372e-dfd6-ab25-cfc8-a6569f25f0c8/full/843,/0/default.jpg",
+  "added": "2026-12-18",
+  "from": "12-4"
+ },
+ {
   "src": "cma",
   "id": "139728",
   "title": "The Wood Chopper",
@@ -77,62 +96,43 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "12-4"
- },
- {
-  "src": "met",
-  "id": "11227",
-  "title": "Autumn Oaks",
-  "artist": "George Inness",
-  "date": "ca. 1878",
-  "credit": "George Inness. Autumn Oaks, ca. 1878. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/11227",
-  "crop": [
-   582,
-   388,
-   584
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
   "from": "12-5"
  },
  {
-  "src": "aic",
-  "id": "71971",
-  "title": "Mist Rising at Sunset in the Catskills",
-  "artist": "Sanford Robinson Gifford",
-  "date": "c. 1861",
-  "credit": "Sanford Robinson Gifford. Mist Rising at Sunset in the Catskills, c. 1861. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/71971",
+  "src": "met",
+  "id": "10589",
   "crop": [
-   384,
-   384,
-   577
+   122,
+   0,
+   368
   ],
-  "hires": true,
+  "title": "Wyoming Valley, Pennsylvania",
+  "artist": "Jasper Francis Cropsey",
+  "date": "1864",
+  "credit": "Jasper Francis Cropsey. Wyoming Valley, Pennsylvania, 1864. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/10589",
   "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/ap25.110.63.jpg",
+  "added": "2026-12-18",
   "from": "12-6"
  },
  {
-  "src": "aic",
-  "id": "68784",
+  "src": "cma",
+  "id": "93014",
   "crop": [
-   186,
+   438,
    0,
-   558
+   658
   ],
-  "title": "Summer in the Catskills",
-  "artist": "George Inness",
-  "date": "1867",
-  "credit": "George Inness. Summer in the Catskills, 1867. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/68784",
+  "title": "View of Schroon Mountain, Essex County, New York, After a Storm",
+  "artist": "Thomas Cole",
+  "date": "1838",
+  "credit": "Thomas Cole. View of Schroon Mountain, Essex County, New York, After a Storm, 1838. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1917.1335",
   "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/8c63372e-dfd6-ab25-cfc8-a6569f25f0c8/full/843,/0/default.jpg",
+  "colours": 5,
+  "url": "https://openaccess-cdn.clevelandart.org/1917.1335/1917.1335_web.jpg",
   "added": "2026-12-18",
   "from": "12-7"
  },
@@ -158,120 +158,6 @@
  },
  {
   "src": "met",
-  "id": "11230",
-  "crop": [
-   204,
-   0,
-   308
-  ],
-  "title": "Evening at Medfield, Massachusetts",
-  "artist": "George Inness",
-  "date": "1875",
-  "credit": "George Inness. Evening at Medfield, Massachusetts, 1875. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/11230",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT11918.jpg",
-  "added": "2026-12-18",
-  "from": "12-9"
- },
- {
-  "src": "met",
-  "id": "10155",
-  "title": "Sea Cove",
-  "artist": "Albert Bierstadt",
-  "date": "ca. 1880–90",
-  "credit": "Albert Bierstadt. Sea Cove, ca. 1880–90. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/10155",
-  "crop": [
-   394,
-   394,
-   1184
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "12-10"
- },
- {
-  "src": "cma",
-  "id": "93014",
-  "crop": [
-   438,
-   0,
-   658
-  ],
-  "title": "View of Schroon Mountain, Essex County, New York, After a Storm",
-  "artist": "Thomas Cole",
-  "date": "1838",
-  "credit": "Thomas Cole. View of Schroon Mountain, Essex County, New York, After a Storm, 1838. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1917.1335",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://openaccess-cdn.clevelandart.org/1917.1335/1917.1335_web.jpg",
-  "added": "2026-12-18",
-  "from": "12-11"
- },
- {
-  "src": "met",
-  "id": "10589",
-  "crop": [
-   122,
-   0,
-   368
-  ],
-  "title": "Wyoming Valley, Pennsylvania",
-  "artist": "Jasper Francis Cropsey",
-  "date": "1864",
-  "credit": "Jasper Francis Cropsey. Wyoming Valley, Pennsylvania, 1864. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/10589",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/ap25.110.63.jpg",
-  "added": "2026-12-18",
-  "from": "12-12"
- },
- {
-  "src": "met",
-  "id": "11226",
-  "title": "Autumn Meadows",
-  "artist": "George Inness",
-  "date": "1869",
-  "credit": "George Inness. Autumn Meadows, 1869. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/11226",
-  "crop": [
-   1590,
-   0,
-   795
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "12-13"
- },
- {
-  "src": "cma",
-  "id": "149422",
-  "title": "The Wheat Field",
-  "artist": "George Inness",
-  "date": "c. 1875–77",
-  "credit": "George Inness. The Wheat Field, c. 1875–77. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1978.74",
-  "crop": [
-   1315,
-   789,
-   789
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "12-14"
- },
- {
-  "src": "met",
   "id": "11225",
   "crop": [
    0,
@@ -287,26 +173,7 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/APS2410.jpg",
   "added": "2026-12-18",
-  "from": "12-15"
- },
- {
-  "src": "met",
-  "id": "10578",
-  "crop": [
-   224,
-   112,
-   336
-  ],
-  "title": "Autumn Landscape, Sugar Loaf Mountain, Orange County, New York",
-  "artist": "Jasper Francis Cropsey",
-  "date": "ca. 1870–75",
-  "credit": "Jasper Francis Cropsey. Autumn Landscape, Sugar Loaf Mountain, Orange County, New York, ca. 1870–75. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/10578",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/ap61.262.jpg",
-  "added": "2026-12-18",
-  "from": "12-16"
+  "from": "12-9"
  },
  {
   "src": "cma",
@@ -325,7 +192,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "12-17"
+  "from": "12-10"
  },
  {
   "src": "met",
@@ -344,7 +211,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "12-18"
+  "from": "12-11"
  },
  {
   "src": "cma",
@@ -363,7 +230,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "12-19"
+  "from": "12-12"
  },
  {
   "src": "met",
@@ -382,7 +249,26 @@
   "converter": "sandify_hi",
   "colours": 4,
   "detail": true,
-  "from": "12-20"
+  "from": "12-13"
+ },
+ {
+  "src": "met",
+  "id": "11230",
+  "crop": [
+   204,
+   0,
+   308
+  ],
+  "title": "Evening at Medfield, Massachusetts",
+  "artist": "George Inness",
+  "date": "1875",
+  "credit": "George Inness. Evening at Medfield, Massachusetts, 1875. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/11230",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT11918.jpg",
+  "added": "2026-12-18",
+  "from": "12-14"
  },
  {
   "src": "aic",
@@ -401,64 +287,45 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "12-21"
+  "from": "12-15"
+ },
+ {
+  "src": "met",
+  "id": "11227",
+  "title": "Autumn Oaks",
+  "artist": "George Inness",
+  "date": "ca. 1878",
+  "credit": "George Inness. Autumn Oaks, ca. 1878. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/11227",
+  "crop": [
+   582,
+   388,
+   584
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "12-16"
  },
  {
   "src": "aic",
-  "id": "90048",
-  "title": "Distant View of Niagara Falls",
-  "artist": "Thomas Cole",
-  "date": "1830",
-  "credit": "Thomas Cole. Distant View of Niagara Falls, 1830. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/90048",
+  "id": "71971",
+  "title": "Mist Rising at Sunset in the Catskills",
+  "artist": "Sanford Robinson Gifford",
+  "date": "c. 1861",
+  "credit": "Sanford Robinson Gifford. Mist Rising at Sunset in the Catskills, c. 1861. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/71971",
   "crop": [
-   228,
-   912,
-   684
+   384,
+   384,
+   577
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "12-22"
- },
- {
-  "src": "met",
-  "id": "10497",
-  "title": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow",
-  "artist": "Thomas Cole",
-  "date": "1836",
-  "credit": "Thomas Cole. View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow, 1836. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/10497",
-  "crop": [
-   1608,
-   1005,
-   603
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "12-23"
- },
- {
-  "src": "met",
-  "id": "11052",
-  "title": "Hummingbird and Passionflowers",
-  "artist": "Martin Johnson Heade",
-  "date": "ca. 1875–85",
-  "credit": "Martin Johnson Heade. Hummingbird and Passionflowers, ca. 1875–85. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/11052",
-  "crop": [
-   504,
-   1008,
-   757
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "12-24"
+  "from": "12-17"
  },
  {
   "src": "aic",
@@ -477,26 +344,45 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "12-25"
+  "from": "12-18"
  },
  {
-  "src": "aic",
-  "id": "100829",
-  "title": "Magnolias on Light Blue Velvet Cloth",
-  "artist": "Martin Johnson Heade",
-  "date": "1885–95",
-  "credit": "Martin Johnson Heade. Magnolias on Light Blue Velvet Cloth, 1885–95. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/100829",
+  "src": "met",
+  "id": "10497",
+  "title": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow",
+  "artist": "Thomas Cole",
+  "date": "1836",
+  "credit": "Thomas Cole. View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow, 1836. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/10497",
   "crop": [
-   362,
-   724,
-   543
+   1608,
+   1005,
+   603
   ],
   "hires": true,
   "converter": "sandify_hi",
-  "colours": 5,
+  "colours": 6,
   "detail": true,
-  "from": "12-26"
+  "from": "12-19"
+ },
+ {
+  "src": "aic",
+  "id": "90048",
+  "title": "Distant View of Niagara Falls",
+  "artist": "Thomas Cole",
+  "date": "1830",
+  "credit": "Thomas Cole. Distant View of Niagara Falls, 1830. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/90048",
+  "crop": [
+   228,
+   912,
+   684
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "12-20"
  },
  {
   "src": "met",
@@ -515,7 +401,212 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT82.jpg",
   "added": "2026-12-18",
+  "from": "12-21"
+ },
+ {
+  "src": "met",
+  "id": "10798",
+  "title": "Summer Afternoon",
+  "artist": "Asher Brown Durand",
+  "date": "1865",
+  "credit": "Asher Brown Durand. Summer Afternoon, 1865. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/10798",
+  "crop": [
+   959,
+   685,
+   411
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "12-22"
+ },
+ {
+  "src": "aic",
+  "id": "100829",
+  "title": "Magnolias on Light Blue Velvet Cloth",
+  "artist": "Martin Johnson Heade",
+  "date": "1885–95",
+  "credit": "Martin Johnson Heade. Magnolias on Light Blue Velvet Cloth, 1885–95. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/100829",
+  "crop": [
+   362,
+   724,
+   543
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "12-23"
+ },
+ {
+  "src": "met",
+  "id": "10155",
+  "title": "Sea Cove",
+  "artist": "Albert Bierstadt",
+  "date": "ca. 1880–90",
+  "credit": "Albert Bierstadt. Sea Cove, ca. 1880–90. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/10155",
+  "crop": [
+   394,
+   394,
+   1184
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "12-24"
+ },
+ {
+  "src": "aic",
+  "id": "24342",
+  "crop": [
+   0,
+   588,
+   590
+  ],
+  "title": "Summit of the Sierras",
+  "artist": "Thomas Moran",
+  "date": "1872/75",
+  "credit": "Thomas Moran. Summit of the Sierras, 1872/75. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/24342",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "12-25"
+ },
+ {
+  "src": "cma",
+  "id": "173665",
+  "title": "Orchid Blossoms",
+  "artist": "Martin Johnson Heade",
+  "date": "1873",
+  "credit": "Martin Johnson Heade. Orchid Blossoms, 1873. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1915.461",
+  "crop": [
+   1185,
+   711,
+   712
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "12-26"
+ },
+ {
+  "src": "met",
+  "id": "11229",
+  "title": "Delaware Water Gap",
+  "artist": "George Inness",
+  "date": "1861",
+  "credit": "George Inness. Delaware Water Gap, 1861. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/11229",
+  "crop": [
+   211,
+   844,
+   634
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
   "from": "12-27"
+ },
+ {
+  "src": "cma",
+  "id": "117908",
+  "crop": [
+   0,
+   0,
+   664
+  ],
+  "title": "Albano, Italy",
+  "artist": "George Inness",
+  "date": "c. 1872",
+  "credit": "George Inness. Albano, Italy, c. 1872. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1938.62",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "12-28"
+ },
+ {
+  "src": "cma",
+  "id": "173480",
+  "title": "Apple Blossoms",
+  "artist": "Martin Johnson Heade",
+  "date": "1873",
+  "credit": "Martin Johnson Heade. Apple Blossoms, 1873. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1915.687",
+  "crop": [
+   504,
+   504,
+   757
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "12-29"
+ },
+ {
+  "src": "met",
+  "id": "11052",
+  "title": "Hummingbird and Passionflowers",
+  "artist": "Martin Johnson Heade",
+  "date": "ca. 1875–85",
+  "credit": "Martin Johnson Heade. Hummingbird and Passionflowers, ca. 1875–85. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/11052",
+  "crop": [
+   504,
+   1008,
+   757
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "12-30"
+ },
+ {
+  "src": "met",
+  "id": "10586",
+  "title": "The Valley of Wyoming",
+  "artist": "Jasper Francis Cropsey",
+  "date": "1865",
+  "credit": "Jasper Francis Cropsey. The Valley of Wyoming, 1865. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/10586",
+  "crop": [
+   1610,
+   690,
+   690
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "12-31"
+ },
+ {
+  "src": "met",
+  "id": "10578",
+  "crop": [
+   224,
+   112,
+   336
+  ],
+  "title": "Autumn Landscape, Sugar Loaf Mountain, Orange County, New York",
+  "artist": "Jasper Francis Cropsey",
+  "date": "ca. 1870–75",
+  "credit": "Jasper Francis Cropsey. Autumn Landscape, Sugar Loaf Mountain, Orange County, New York, ca. 1870–75. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/10578",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/ap61.262.jpg",
+  "added": "2026-12-18",
+  "from": "12-32"
  },
  {
   "src": "met",
@@ -535,174 +626,7 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "12-28"
- },
- {
-  "src": "met",
-  "id": "10798",
-  "title": "Summer Afternoon",
-  "artist": "Asher Brown Durand",
-  "date": "1865",
-  "credit": "Asher Brown Durand. Summer Afternoon, 1865. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/10798",
-  "crop": [
-   959,
-   685,
-   411
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "12-29"
- },
- {
-  "src": "met",
-  "id": "11229",
-  "title": "Delaware Water Gap",
-  "artist": "George Inness",
-  "date": "1861",
-  "credit": "George Inness. Delaware Water Gap, 1861. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/11229",
-  "crop": [
-   211,
-   844,
-   634
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "12-30"
- },
- {
-  "src": "cma",
-  "id": "173665",
-  "title": "Orchid Blossoms",
-  "artist": "Martin Johnson Heade",
-  "date": "1873",
-  "credit": "Martin Johnson Heade. Orchid Blossoms, 1873. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1915.461",
-  "crop": [
-   1185,
-   711,
-   712
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "12-31"
- },
- {
-  "src": "aic",
-  "id": "24342",
-  "crop": [
-   0,
-   588,
-   590
-  ],
-  "title": "Summit of the Sierras",
-  "artist": "Thomas Moran",
-  "date": "1872/75",
-  "credit": "Thomas Moran. Summit of the Sierras, 1872/75. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/24342",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "12-32"
- },
- {
-  "src": "cma",
-  "id": "117908",
-  "crop": [
-   0,
-   0,
-   664
-  ],
-  "title": "Albano, Italy",
-  "artist": "George Inness",
-  "date": "c. 1872",
-  "credit": "George Inness. Albano, Italy, c. 1872. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1938.62",
-  "converter": "sandify_hi",
-  "colours": 6,
   "from": "12-33"
- },
- {
-  "src": "cma",
-  "id": "173480",
-  "title": "Apple Blossoms",
-  "artist": "Martin Johnson Heade",
-  "date": "1873",
-  "credit": "Martin Johnson Heade. Apple Blossoms, 1873. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1915.687",
-  "crop": [
-   504,
-   504,
-   757
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "12-34"
- },
- {
-  "src": "met",
-  "id": "10150",
-  "title": "Merced River, Yosemite Valley",
-  "artist": "Albert Bierstadt",
-  "date": "1866",
-  "credit": "Albert Bierstadt. Merced River, Yosemite Valley, 1866. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/10150",
-  "crop": [
-   1477,
-   1055,
-   635
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "12-35"
- },
- {
-  "src": "met",
-  "id": "10501",
-  "title": "View on the Catskill—Early Autumn",
-  "artist": "Thomas Cole",
-  "date": "1836–37",
-  "credit": "Thomas Cole. View on the Catskill—Early Autumn, 1836–37. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/10501",
-  "crop": [
-   2013,
-   366,
-   551
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "12-36"
- },
- {
-  "src": "met",
-  "id": "10586",
-  "title": "The Valley of Wyoming",
-  "artist": "Jasper Francis Cropsey",
-  "date": "1865",
-  "credit": "Jasper Francis Cropsey. The Valley of Wyoming, 1865. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/10586",
-  "crop": [
-   1610,
-   690,
-   690
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "12-37"
  },
  {
   "src": "met",
@@ -721,27 +645,83 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "12-38"
+  "from": "12-34"
  },
  {
   "src": "met",
-  "id": "10482",
-  "title": "The Parthenon",
-  "artist": "Frederic Edwin Church",
-  "date": "1871",
-  "credit": "Frederic Edwin Church. The Parthenon, 1871. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/10482",
+  "id": "11226",
+  "title": "Autumn Meadows",
+  "artist": "George Inness",
+  "date": "1869",
+  "credit": "George Inness. Autumn Meadows, 1869. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/11226",
   "crop": [
-   817,
-   404,
-   581
+   1590,
+   0,
+   795
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "12-35"
+ },
+ {
+  "src": "met",
+  "id": "10150",
+  "title": "Merced River, Yosemite Valley",
+  "artist": "Albert Bierstadt",
+  "date": "1866",
+  "credit": "Albert Bierstadt. Merced River, Yosemite Valley, 1866. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/10150",
+  "crop": [
+   1477,
+   1055,
+   635
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "12-36"
+ },
+ {
+  "src": "met",
+  "id": "10501",
+  "title": "View on the Catskill—Early Autumn",
+  "artist": "Thomas Cole",
+  "date": "1836–37",
+  "credit": "Thomas Cole. View on the Catskill—Early Autumn, 1836–37. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/10501",
+  "crop": [
+   2013,
+   366,
+   551
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true,
-  "from": "12-39"
+  "from": "12-37"
+ },
+ {
+  "src": "cma",
+  "id": "149422",
+  "title": "The Wheat Field",
+  "artist": "George Inness",
+  "date": "c. 1875–77",
+  "credit": "George Inness. The Wheat Field, c. 1875–77. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1978.74",
+  "crop": [
+   1315,
+   789,
+   789
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "12-38"
  },
  {
   "src": "aic",
@@ -759,6 +739,26 @@
   "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
+  "detail": true,
+  "trimmed": true,
+  "from": "12-39"
+ },
+ {
+  "src": "met",
+  "id": "10482",
+  "title": "The Parthenon",
+  "artist": "Frederic Edwin Church",
+  "date": "1871",
+  "credit": "Frederic Edwin Church. The Parthenon, 1871. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/10482",
+  "crop": [
+   817,
+   404,
+   581
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
   "detail": true,
   "trimmed": true,
   "from": "12-40"

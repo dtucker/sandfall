@@ -57,61 +57,6 @@
   "from": "5-3"
  },
  {
-  "src": "aic",
-  "id": "116238",
-  "crop": [
-   0,
-   0,
-   590
-  ],
-  "title": "France-Champagne",
-  "artist": "Pierre Bonnard",
-  "date": "1889–91",
-  "credit": "Pierre Bonnard. France-Champagne, 1889–91. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/116238",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "from": "5-4"
- },
- {
-  "src": "cma",
-  "id": "169677",
-  "title": "You shall conjugate...",
-  "artist": "Félix Vallotton",
-  "date": "1901, published 1902",
-  "credit": "Félix Vallotton. You shall conjugate..., 1901, published 1902. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2011.483",
-  "crop": [
-   843,
-   1124,
-   843
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 3,
-  "detail": true,
-  "from": "5-5"
- },
- {
-  "src": "cma",
-  "id": "169675",
-  "title": "Salute first...",
-  "artist": "Félix Vallotton",
-  "date": "1901, published 1902",
-  "credit": "Félix Vallotton. Salute first..., 1901, published 1902. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2011.481",
-  "crop": [
-   0,
-   0,
-   1195
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "5-6"
- },
- {
   "src": "cma",
   "id": "162947",
   "crop": [
@@ -128,85 +73,8 @@
   "colours": 5,
   "url": "https://openaccess-cdn.clevelandart.org/2003.396.h/2003.396.h_web.jpg",
   "added": "2026-12-18",
-  "from": "5-7",
+  "from": "5-4",
   "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "169672",
-  "crop": [
-   42,
-   160,
-   573
-  ],
-  "title": "You'll learn...",
-  "artist": "Félix Vallotton",
-  "date": "1901, published 1902",
-  "credit": "Félix Vallotton. You'll learn..., 1901, published 1902. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2011.479",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "url": "https://openaccess-cdn.clevelandart.org/2011.479/2011.479_web.jpg",
-  "added": "2026-12-18",
-  "from": "5-8",
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "169678",
-  "crop": [
-   48,
-   160,
-   555
-  ],
-  "title": "You give me your money...",
-  "artist": "Félix Vallotton",
-  "date": "1901, published 1902",
-  "credit": "Félix Vallotton. You give me your money..., 1901, published 1902. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2011.484",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://openaccess-cdn.clevelandart.org/2011.484/2011.484_web.jpg",
-  "added": "2026-12-18",
-  "from": "5-9",
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "214315",
-  "crop": [
-   240,
-   0,
-   360
-  ],
-  "title": "Untitled Drawing for Frame Cartouche (Salamander)",
-  "artist": "Theodore Roussel",
-  "date": "1899/1908",
-  "credit": "Theodore Roussel. Untitled Drawing for Frame Cartouche (Salamander), 1899/1908. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/214315",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "5-10"
- },
- {
-  "src": "cma",
-  "id": "83462",
-  "title": "Corn Fields",
-  "artist": "Félix Vallotton",
-  "date": "1900",
-  "credit": "Félix Vallotton. Corn Fields, 1900. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2020.115",
-  "crop": [
-   1150,
-   265,
-   639
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "trimmed": true,
-  "from": "5-11"
  },
  {
   "src": "aic",
@@ -226,7 +94,7 @@
   "colours": 5,
   "detail": true,
   "trimmed": true,
-  "from": "5-12"
+  "from": "5-5"
  },
  {
   "src": "aic",
@@ -245,7 +113,27 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "5-13"
+  "from": "5-6"
+ },
+ {
+  "src": "cma",
+  "id": "83462",
+  "title": "Corn Fields",
+  "artist": "Félix Vallotton",
+  "date": "1900",
+  "credit": "Félix Vallotton. Corn Fields, 1900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2020.115",
+  "crop": [
+   1150,
+   265,
+   639
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "trimmed": true,
+  "from": "5-7"
  },
  {
   "src": "aic",
@@ -264,26 +152,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "5-14"
+  "from": "5-8"
  },
  {
-  "src": "aic",
-  "id": "52821",
+  "src": "cma",
+  "id": "169675",
+  "title": "Salute first...",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. Salute first..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.481",
   "crop": [
-   304,
-   137,
-   354
+   0,
+   0,
+   1195
   ],
-  "title": "The Accident",
-  "artist": "Félix Edouard Vallotton",
-  "date": "1893",
-  "credit": "Félix Edouard Vallotton. The Accident, 1893. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/52821",
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 4,
-  "url": "https://www.artic.edu/iiif/2/ef41394c-83ea-3f16-2bb0-474745b9725f/full/843,/0/default.jpg",
-  "trimmed": true,
-  "from": "5-15"
+  "detail": true,
+  "from": "5-9"
  },
  {
   "src": "cma",
@@ -302,45 +190,24 @@
   "converter": "sandify_hi",
   "colours": 4,
   "detail": true,
-  "from": "5-16"
+  "from": "5-10"
  },
  {
-  "src": "cma",
-  "id": "169670",
+  "src": "aic",
+  "id": "116238",
   "crop": [
    0,
-   218,
-   655
-  ],
-  "title": "Help! My cutlet's being stolen!",
-  "artist": "Félix Vallotton",
-  "date": "1901, published 1902",
-  "credit": "Félix Vallotton. Help! My cutlet's being stolen!, 1901, published 1902. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2011.477",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "url": "https://openaccess-cdn.clevelandart.org/2011.477/2011.477_web.jpg",
-  "added": "2026-12-18",
-  "from": "5-17"
- },
- {
-  "src": "cma",
-  "id": "169674",
-  "title": "All right, so he's dead!...",
-  "artist": "Félix Vallotton",
-  "date": "1901, published 1902",
-  "credit": "Félix Vallotton. All right, so he's dead!..., 1901, published 1902. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2011.480",
-  "crop": [
    0,
-   770,
-   1156
+   590
   ],
-  "hires": true,
+  "title": "France-Champagne",
+  "artist": "Pierre Bonnard",
+  "date": "1889–91",
+  "credit": "Pierre Bonnard. France-Champagne, 1889–91. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/116238",
   "converter": "sandify_hi",
   "colours": 3,
-  "detail": true,
-  "from": "5-18"
+  "from": "5-11"
  },
  {
   "src": "cma",
@@ -359,7 +226,7 @@
   "colours": 6,
   "url": "https://openaccess-cdn.clevelandart.org/2020.114/2020.114_web.jpg",
   "added": "2026-12-18",
-  "from": "5-19"
+  "from": "5-12"
  },
  {
   "src": "cma",
@@ -378,7 +245,7 @@
   "converter": "sandify_hi",
   "colours": 4,
   "detail": true,
-  "from": "5-20"
+  "from": "5-13"
  },
  {
   "src": "cma",
@@ -397,7 +264,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "5-21"
+  "from": "5-14"
  },
  {
   "src": "cma",
@@ -417,7 +284,7 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "5-22"
+  "from": "5-15"
  },
  {
   "src": "aic",
@@ -436,7 +303,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "5-23"
+  "from": "5-16"
  },
  {
   "src": "cma",
@@ -453,25 +320,27 @@
   "page": "https://clevelandart.org/art/2021.170.4",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "5-24"
+  "from": "5-17"
  },
  {
-  "src": "aic",
-  "id": "52817",
+  "src": "cma",
+  "id": "169678",
   "crop": [
-   169,
-   0,
-   509
+   48,
+   160,
+   555
   ],
-  "title": "The Singers",
-  "artist": "Félix Edouard Vallotton",
-  "date": "1893",
-  "credit": "Félix Edouard Vallotton. The Singers, 1893. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/52817",
+  "title": "You give me your money...",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. You give me your money..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.484",
   "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://www.artic.edu/iiif/2/7e4d36c2-38e3-3ae7-3d62-0a80a47cd32e/full/843,/0/default.jpg",
-  "from": "5-25"
+  "colours": 4,
+  "url": "https://openaccess-cdn.clevelandart.org/2011.484/2011.484_web.jpg",
+  "added": "2026-12-18",
+  "from": "5-18",
+  "trimmed": true
  },
  {
   "src": "aic",
@@ -489,7 +358,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "url": "https://www.artic.edu/iiif/2/944a4f77-5e9f-0646-4924-85bc420408ed/full/843,/0/default.jpg",
-  "from": "5-26"
+  "from": "5-19"
  },
  {
   "src": "cma",
@@ -508,7 +377,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "5-27"
+  "from": "5-20"
  },
  {
   "src": "aic",
@@ -527,7 +396,7 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "5-28"
+  "from": "5-21"
  },
  {
   "src": "aic",
@@ -546,7 +415,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "5-29"
+  "from": "5-22"
  },
  {
   "src": "cma",
@@ -563,7 +432,7 @@
   "page": "https://clevelandart.org/art/2020.109",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "5-30"
+  "from": "5-23"
  },
  {
   "src": "cma",
@@ -583,7 +452,7 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "5-31"
+  "from": "5-24"
  },
  {
   "src": "aic",
@@ -601,26 +470,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "5-32"
+  "from": "5-25"
  },
  {
-  "src": "aic",
-  "id": "211047",
-  "title": "Anemonies",
-  "artist": "Theodore Roussel",
-  "date": "1897",
-  "credit": "Theodore Roussel. Anemonies, 1897. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/211047",
+  "src": "cma",
+  "id": "169677",
+  "title": "You shall conjugate...",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. You shall conjugate..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.483",
   "crop": [
-   392,
-   588,
-   590
+   843,
+   1124,
+   843
   ],
   "hires": true,
   "converter": "sandify_hi",
-  "colours": 6,
+  "colours": 3,
   "detail": true,
-  "from": "5-33"
+  "from": "5-26"
  },
  {
   "src": "aic",
@@ -640,7 +509,7 @@
   "colours": 4,
   "detail": true,
   "trimmed": true,
-  "from": "5-34"
+  "from": "5-27"
  },
  {
   "src": "aic",
@@ -658,26 +527,24 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "5-35"
+  "from": "5-28"
  },
  {
   "src": "aic",
-  "id": "22744",
-  "title": "The Cook, plate eleven from Landscapes and Interiors",
-  "artist": "Édouard Jean Vuillard",
-  "date": "1899",
-  "credit": "Édouard Jean Vuillard. The Cook, plate eleven from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/22744",
+  "id": "214315",
   "crop": [
-   470,
-   705,
-   707
+   240,
+   0,
+   360
   ],
-  "hires": true,
+  "title": "Untitled Drawing for Frame Cartouche (Salamander)",
+  "artist": "Theodore Roussel",
+  "date": "1899/1908",
+  "credit": "Theodore Roussel. Untitled Drawing for Frame Cartouche (Salamander), 1899/1908. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/214315",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "from": "5-36"
+  "from": "5-29"
  },
  {
   "src": "cma",
@@ -696,7 +563,26 @@
   "converter": "sandify_hi",
   "colours": 4,
   "detail": true,
-  "from": "5-37"
+  "from": "5-30"
+ },
+ {
+  "src": "aic",
+  "id": "211047",
+  "title": "Anemonies",
+  "artist": "Theodore Roussel",
+  "date": "1897",
+  "credit": "Theodore Roussel. Anemonies, 1897. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/211047",
+  "crop": [
+   392,
+   588,
+   590
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "5-31"
  },
  {
   "src": "cma",
@@ -715,26 +601,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "5-38"
- },
- {
-  "src": "cma",
-  "id": "162905",
-  "title": "The Woods, Winter",
-  "artist": "Henri Rivière, Eugene Verneau",
-  "date": "1898",
-  "credit": "Henri Rivière, Eugene Verneau. The Woods, Winter, 1898. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2003.383",
-  "crop": [
-   582,
-   388,
-   584
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "5-39"
+  "from": "5-32"
  },
  {
   "src": "cma",
@@ -753,6 +620,139 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
+  "from": "5-33"
+ },
+ {
+  "src": "aic",
+  "id": "22744",
+  "title": "The Cook, plate eleven from Landscapes and Interiors",
+  "artist": "Édouard Jean Vuillard",
+  "date": "1899",
+  "credit": "Édouard Jean Vuillard. The Cook, plate eleven from Landscapes and Interiors, 1899. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/22744",
+  "crop": [
+   470,
+   705,
+   707
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "5-34"
+ },
+ {
+  "src": "cma",
+  "id": "169672",
+  "crop": [
+   42,
+   160,
+   573
+  ],
+  "title": "You'll learn...",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. You'll learn..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.479",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://openaccess-cdn.clevelandart.org/2011.479/2011.479_web.jpg",
+  "added": "2026-12-18",
+  "from": "5-35",
+  "trimmed": true
+ },
+ {
+  "src": "cma",
+  "id": "162905",
+  "title": "The Woods, Winter",
+  "artist": "Henri Rivière, Eugene Verneau",
+  "date": "1898",
+  "credit": "Henri Rivière, Eugene Verneau. The Woods, Winter, 1898. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2003.383",
+  "crop": [
+   582,
+   388,
+   584
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "5-36"
+ },
+ {
+  "src": "cma",
+  "id": "169670",
+  "crop": [
+   0,
+   218,
+   655
+  ],
+  "title": "Help! My cutlet's being stolen!",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. Help! My cutlet's being stolen!, 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.477",
+  "converter": "sandify_hi",
+  "colours": 3,
+  "url": "https://openaccess-cdn.clevelandart.org/2011.477/2011.477_web.jpg",
+  "added": "2026-12-18",
+  "from": "5-37"
+ },
+ {
+  "src": "cma",
+  "id": "169674",
+  "title": "All right, so he's dead!...",
+  "artist": "Félix Vallotton",
+  "date": "1901, published 1902",
+  "credit": "Félix Vallotton. All right, so he's dead!..., 1901, published 1902. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2011.480",
+  "crop": [
+   0,
+   770,
+   1156
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true,
+  "from": "5-38"
+ },
+ {
+  "src": "aic",
+  "id": "52817",
+  "crop": [
+   169,
+   0,
+   509
+  ],
+  "title": "The Singers",
+  "artist": "Félix Edouard Vallotton",
+  "date": "1893",
+  "credit": "Félix Edouard Vallotton. The Singers, 1893. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/52817",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://www.artic.edu/iiif/2/7e4d36c2-38e3-3ae7-3d62-0a80a47cd32e/full/843,/0/default.jpg",
+  "from": "5-39"
+ },
+ {
+  "src": "aic",
+  "id": "52821",
+  "crop": [
+   304,
+   137,
+   354
+  ],
+  "title": "The Accident",
+  "artist": "Félix Edouard Vallotton",
+  "date": "1893",
+  "credit": "Félix Edouard Vallotton. The Accident, 1893. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/52821",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://www.artic.edu/iiif/2/ef41394c-83ea-3f16-2bb0-474745b9725f/full/843,/0/default.jpg",
+  "trimmed": true,
   "from": "5-40"
  }
 ]

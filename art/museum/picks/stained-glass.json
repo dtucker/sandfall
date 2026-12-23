@@ -58,40 +58,22 @@
  },
  {
   "src": "met",
-  "id": "467310",
+  "id": "467211",
   "crop": [
-   210,
-   105,
-   315
+   0,
+   126,
+   378
   ],
   "title": "Glass Fragment",
-  "artist": "South Netherlandish (?)",
-  "date": "16th century",
-  "credit": "South Netherlandish (?). Glass Fragment, 16th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/467310",
+  "artist": "French or British",
+  "date": "ca. 1300",
+  "credit": "French or British. Glass Fragment, ca. 1300. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467211",
   "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-54.jpg",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-214.jpg",
   "added": "2026-12-18",
   "from": "33-4"
- },
- {
-  "src": "cma",
-  "id": "125891",
-  "crop": [
-   210,
-   210,
-   630
-  ],
-  "title": "Heraldic Roundel",
-  "artist": "England, 16th century",
-  "date": "1500s",
-  "credit": "England, 16th century. Heraldic Roundel, 1500s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1948.133",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1948.133/1948.133_web.jpg",
-  "from": "33-5"
  },
  {
   "src": "cma",
@@ -110,7 +92,64 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
+  "from": "33-5"
+ },
+ {
+  "src": "cma",
+  "id": "128378",
+  "title": "Elijah and the Widow of Zarephath",
+  "artist": "North Netherlands, 16th century",
+  "date": "c. 1525",
+  "credit": "North Netherlands, 16th century. Elijah and the Widow of Zarephath, c. 1525. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1951.337",
+  "crop": [
+   1030,
+   1854,
+   618
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
   "from": "33-6"
+ },
+ {
+  "src": "met",
+  "id": "467310",
+  "crop": [
+   210,
+   105,
+   315
+  ],
+  "title": "Glass Fragment",
+  "artist": "South Netherlandish (?)",
+  "date": "16th century",
+  "credit": "South Netherlandish (?). Glass Fragment, 16th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467310",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-54.jpg",
+  "added": "2026-12-18",
+  "from": "33-7"
+ },
+ {
+  "src": "cma",
+  "id": "130548",
+  "title": "Arms of Ueberlingen",
+  "artist": "Switzerland",
+  "date": "1559",
+  "credit": "Switzerland. Arms of Ueberlingen, 1559. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1953.283",
+  "crop": [
+   681,
+   908,
+   682
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "33-8"
  },
  {
   "src": "met",
@@ -129,63 +168,25 @@
   "colours": 4,
   "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-227.jpg",
   "added": "2026-12-18",
-  "from": "33-7"
- },
- {
-  "src": "met",
-  "id": "467211",
-  "crop": [
-   0,
-   126,
-   378
-  ],
-  "title": "Glass Fragment",
-  "artist": "French or British",
-  "date": "ca. 1300",
-  "credit": "French or British. Glass Fragment, ca. 1300. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/467211",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-214.jpg",
-  "added": "2026-12-18",
-  "from": "33-8"
- },
- {
-  "src": "met",
-  "id": "467301",
-  "crop": [
-   138,
-   138,
-   415
-  ],
-  "title": "Glass Fragment",
-  "artist": "European",
-  "date": "15th century (?)",
-  "credit": "European. Glass Fragment, 15th century (?). The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/467301",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-46.jpg",
-  "added": "2026-12-18",
   "from": "33-9"
  },
  {
-  "src": "met",
-  "id": "467095",
+  "src": "cma",
+  "id": "102417",
+  "title": "Saint Catherine with a Kneeling Male Donor",
+  "artist": "France, Poitou, Melle, 15th century",
+  "date": "1400s",
+  "credit": "France, Poitou, Melle, 15th century. Saint Catherine with a Kneeling Male Donor, 1400s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1921.106",
   "crop": [
-   0,
-   127,
-   382
+   387,
+   2064,
+   387
   ],
-  "title": "Glass Fragment",
-  "artist": "European",
-  "date": "17th–19th century",
-  "credit": "European. Glass Fragment, 17th–19th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/467095",
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-11ab.jpg",
-  "added": "2026-12-18",
+  "detail": true,
   "from": "33-10"
  },
  {
@@ -209,40 +210,38 @@
   "from": "33-11"
  },
  {
-  "src": "cma",
-  "id": "128378",
-  "title": "Elijah and the Widow of Zarephath",
-  "artist": "North Netherlands, 16th century",
-  "date": "c. 1525",
-  "credit": "North Netherlands, 16th century. Elijah and the Widow of Zarephath, c. 1525. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1951.337",
+  "src": "met",
+  "id": "469988",
   "crop": [
-   1030,
-   1854,
-   618
+   117,
+   117,
+   352
   ],
-  "hires": true,
+  "title": "Armorial Roundel",
+  "artist": "German",
+  "date": "ca. 1500",
+  "credit": "German. Armorial Roundel, ca. 1500. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/469988",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
   "from": "33-12"
  },
  {
-  "src": "cma",
-  "id": "131810",
-  "title": "Arms of the Cistercian Order",
-  "artist": "Switzerland, Fribourg, 16th century",
-  "date": "1547",
-  "credit": "Switzerland, Fribourg, 16th century. Arms of the Cistercian Order, 1547. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1954.384",
+  "src": "met",
+  "id": "467263",
+  "title": "Glass Fragment of a Devil",
+  "artist": "French",
+  "date": "1200–1215",
+  "credit": "French. Glass Fragment of a Devil, 1200–1215. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467263",
   "crop": [
-   426,
-   213,
-   639
+   256,
+   896,
+   386
   ],
   "hires": true,
   "converter": "sandify_hi",
-  "colours": 6,
+  "colours": 5,
   "detail": true,
   "from": "33-13"
  },
@@ -267,60 +266,40 @@
  },
  {
   "src": "cma",
-  "id": "130548",
-  "title": "Arms of Ueberlingen",
-  "artist": "Switzerland",
-  "date": "1559",
-  "credit": "Switzerland. Arms of Ueberlingen, 1559. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1953.283",
+  "id": "125892",
   "crop": [
-   681,
-   908,
-   682
+   129,
+   129,
+   389
   ],
-  "hires": true,
+  "title": "Heart-Shaped Panel: Figure of a Woman with a Banderole (Sibyl ?)",
+  "artist": "Germany, Rhenish (?), late 15th - early 16th centuries",
+  "date": "c. 1480–1520",
+  "credit": "Germany, Rhenish (?), late 15th - early 16th centuries. Heart-Shaped Panel: Figure of a Woman with a Banderole (Sibyl ?), c. 1480–1520. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1948.134",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
+  "url": "https://openaccess-cdn.clevelandart.org/1948.134/1948.134_web.jpg",
+  "added": "2026-12-18",
   "from": "33-15"
  },
  {
   "src": "cma",
-  "id": "102417",
-  "title": "Saint Catherine with a Kneeling Male Donor",
-  "artist": "France, Poitou, Melle, 15th century",
-  "date": "1400s",
-  "credit": "France, Poitou, Melle, 15th century. Saint Catherine with a Kneeling Male Donor, 1400s. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1921.106",
+  "id": "125893",
   "crop": [
-   387,
-   2064,
-   387
+   0,
+   196,
+   590
   ],
-  "hires": true,
+  "title": "Saint George",
+  "artist": "England, 15th century",
+  "date": "c. 1440–1450",
+  "credit": "England, 15th century. Saint George, c. 1440–1450. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1948.135",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
+  "url": "https://openaccess-cdn.clevelandart.org/1948.135/1948.135_web.jpg",
   "from": "33-16"
- },
- {
-  "src": "met",
-  "id": "467263",
-  "title": "Glass Fragment of a Devil",
-  "artist": "French",
-  "date": "1200–1215",
-  "credit": "French. Glass Fragment of a Devil, 1200–1215. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/467263",
-  "crop": [
-   256,
-   896,
-   386
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "33-17"
  },
  {
   "src": "met",
@@ -339,98 +318,7 @@
   "colours": 5,
   "url": "https://images.metmuseum.org/CRDImages/md/web-large/sf30-73-263ats1.jpg",
   "added": "2026-12-18",
-  "from": "33-18"
- },
- {
-  "src": "met",
-  "id": "469988",
-  "crop": [
-   117,
-   117,
-   352
-  ],
-  "title": "Armorial Roundel",
-  "artist": "German",
-  "date": "ca. 1500",
-  "credit": "German. Armorial Roundel, ca. 1500. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/469988",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "33-19"
- },
- {
-  "src": "cma",
-  "id": "125894",
-  "crop": [
-   201,
-   201,
-   603
-  ],
-  "title": "Jeremiah",
-  "artist": "England, 15th century",
-  "date": "c. 1440–1450",
-  "credit": "England, 15th century. Jeremiah, c. 1440–1450. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1948.136",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1948.136/1948.136_web.jpg",
-  "from": "33-20"
- },
- {
-  "src": "cma",
-  "id": "100054",
-  "title": "Panel",
-  "artist": "France",
-  "date": "c.1200–1225",
-  "credit": "France. Panel, c.1200–1225. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1919.592.1",
-  "crop": [
-   156,
-   1560,
-   469
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "33-21"
- },
- {
-  "src": "cma",
-  "id": "125892",
-  "crop": [
-   129,
-   129,
-   389
-  ],
-  "title": "Heart-Shaped Panel: Figure of a Woman with a Banderole (Sibyl ?)",
-  "artist": "Germany, Rhenish (?), late 15th - early 16th centuries",
-  "date": "c. 1480–1520",
-  "credit": "Germany, Rhenish (?), late 15th - early 16th centuries. Heart-Shaped Panel: Figure of a Woman with a Banderole (Sibyl ?), c. 1480–1520. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1948.134",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1948.134/1948.134_web.jpg",
-  "added": "2026-12-18",
-  "from": "33-22"
- },
- {
-  "src": "cma",
-  "id": "125893",
-  "crop": [
-   0,
-   196,
-   590
-  ],
-  "title": "Saint George",
-  "artist": "England, 15th century",
-  "date": "c. 1440–1450",
-  "credit": "England, 15th century. Saint George, c. 1440–1450. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1948.135",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://openaccess-cdn.clevelandart.org/1948.135/1948.135_web.jpg",
-  "from": "33-23"
+  "from": "33-17"
  },
  {
   "src": "met",
@@ -449,7 +337,7 @@
   "colours": 5,
   "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-103.jpg",
   "added": "2026-12-18",
-  "from": "33-24"
+  "from": "33-18"
  },
  {
   "src": "cma",
@@ -468,7 +356,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "33-25"
+  "from": "33-19"
+ },
+ {
+  "src": "met",
+  "id": "467095",
+  "crop": [
+   0,
+   127,
+   382
+  ],
+  "title": "Glass Fragment",
+  "artist": "European",
+  "date": "17th–19th century",
+  "credit": "European. Glass Fragment, 17th–19th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467095",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-11ab.jpg",
+  "added": "2026-12-18",
+  "from": "33-20"
  },
  {
   "src": "met",
@@ -487,7 +394,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "33-26"
+  "from": "33-21"
  },
  {
   "src": "cma",
@@ -506,26 +413,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "33-27"
- },
- {
-  "src": "cma",
-  "id": "682089",
-  "title": "The Annunciation from the Parish Church of Maria am Waasen in Leoben",
-  "artist": "Austria, Styria, 15th century",
-  "date": "c. 1410–20",
-  "credit": "Austria, Styria, 15th century. The Annunciation from the Parish Church of Maria am Waasen in Leoben, c. 1410–20. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/2024.171.1",
-  "crop": [
-   1005,
-   1407,
-   604
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "33-28"
+  "from": "33-22"
  },
  {
   "src": "cma",
@@ -545,7 +433,7 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "33-29"
+  "from": "33-23"
  },
  {
   "src": "cma",
@@ -564,45 +452,45 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "33-30"
+  "from": "33-24"
  },
  {
   "src": "cma",
-  "id": "128376",
-  "title": "The Story of Lucretia",
-  "artist": "Master of the \"Kanis Triptych\"",
-  "date": "c. 1530",
-  "credit": "Master of the \"Kanis Triptych\". The Story of Lucretia, c. 1530. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1951.335",
+  "id": "682089",
+  "title": "The Annunciation from the Parish Church of Maria am Waasen in Leoben",
+  "artist": "Austria, Styria, 15th century",
+  "date": "c. 1410–20",
+  "credit": "Austria, Styria, 15th century. The Annunciation from the Parish Church of Maria am Waasen in Leoben, c. 1410–20. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/2024.171.1",
   "crop": [
-   408,
-   1020,
-   612
+   1005,
+   1407,
+   604
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "33-31"
+  "from": "33-25"
  },
  {
-  "src": "aic",
-  "id": "117259",
-  "title": "A Nun Kneeling before Saint John the Evangelist",
-  "artist": "",
-  "date": "c. 1500",
-  "credit": "Unknown. A Nun Kneeling before Saint John the Evangelist, c. 1500. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/117259",
+  "src": "cma",
+  "id": "131810",
+  "title": "Arms of the Cistercian Order",
+  "artist": "Switzerland, Fribourg, 16th century",
+  "date": "1547",
+  "credit": "Switzerland, Fribourg, 16th century. Arms of the Cistercian Order, 1547. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1954.384",
   "crop": [
-   1275,
-   255,
-   765
+   426,
+   213,
+   639
   ],
   "hires": true,
   "converter": "sandify_hi",
-  "colours": 5,
+  "colours": 6,
   "detail": true,
-  "from": "33-32"
+  "from": "33-26"
  },
  {
   "src": "cma",
@@ -619,7 +507,7 @@
   "page": "https://clevelandart.org/art/1921.105",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "33-33"
+  "from": "33-27"
  },
  {
   "src": "cma",
@@ -638,7 +526,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "33-34"
+  "from": "33-28"
  },
  {
   "src": "met",
@@ -657,7 +545,26 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "33-35"
+  "from": "33-29"
+ },
+ {
+  "src": "cma",
+  "id": "128376",
+  "title": "The Story of Lucretia",
+  "artist": "Master of the \"Kanis Triptych\"",
+  "date": "c. 1530",
+  "credit": "Master of the \"Kanis Triptych\". The Story of Lucretia, c. 1530. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1951.335",
+  "crop": [
+   408,
+   1020,
+   612
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "33-30"
  },
  {
   "src": "cma",
@@ -671,6 +578,99 @@
    210,
    630,
    632
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "33-31"
+ },
+ {
+  "src": "cma",
+  "id": "125891",
+  "crop": [
+   210,
+   210,
+   630
+  ],
+  "title": "Heraldic Roundel",
+  "artist": "England, 16th century",
+  "date": "1500s",
+  "credit": "England, 16th century. Heraldic Roundel, 1500s. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1948.133",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1948.133/1948.133_web.jpg",
+  "from": "33-32"
+ },
+ {
+  "src": "met",
+  "id": "467301",
+  "crop": [
+   138,
+   138,
+   415
+  ],
+  "title": "Glass Fragment",
+  "artist": "European",
+  "date": "15th century (?)",
+  "credit": "European. Glass Fragment, 15th century (?). The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/467301",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/md/web-large/cdi30-73-46.jpg",
+  "added": "2026-12-18",
+  "from": "33-33"
+ },
+ {
+  "src": "aic",
+  "id": "117259",
+  "title": "A Nun Kneeling before Saint John the Evangelist",
+  "artist": "",
+  "date": "c. 1500",
+  "credit": "Unknown. A Nun Kneeling before Saint John the Evangelist, c. 1500. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/117259",
+  "crop": [
+   1275,
+   255,
+   765
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "33-34"
+ },
+ {
+  "src": "cma",
+  "id": "125894",
+  "crop": [
+   201,
+   201,
+   603
+  ],
+  "title": "Jeremiah",
+  "artist": "England, 15th century",
+  "date": "c. 1440–1450",
+  "credit": "England, 15th century. Jeremiah, c. 1440–1450. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1948.136",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://openaccess-cdn.clevelandart.org/1948.136/1948.136_web.jpg",
+  "from": "33-35"
+ },
+ {
+  "src": "cma",
+  "id": "100054",
+  "title": "Panel",
+  "artist": "France",
+  "date": "c.1200–1225",
+  "credit": "France. Panel, c.1200–1225. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1919.592.1",
+  "crop": [
+   156,
+   1560,
+   469
   ],
   "hires": true,
   "converter": "sandify_hi",

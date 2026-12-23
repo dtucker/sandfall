@@ -57,60 +57,59 @@
  },
  {
   "src": "aic",
-  "id": "91009",
-  "title": "Cup with Stepped-Fret Motif",
+  "id": "91122",
+  "title": "Bowl Depicting Row of Figures Holding Staffs",
   "artist": "Nasca",
   "date": "180 BCE–500 CE",
-  "credit": "Nasca. Cup with Stepped-Fret Motif, 180 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/91009",
+  "credit": "Nasca. Bowl Depicting Row of Figures Holding Staffs, 180 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/91122",
   "crop": [
-   468,
-   232,
-   825
+   374,
+   374,
+   561
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true,
   "from": "36-4"
  },
  {
   "src": "met",
-  "id": "309717",
+  "id": "313299",
   "crop": [
+   133,
    0,
-   138,
-   415
+   401
   ],
-  "title": "Head jar",
-  "artist": "Nasca artist(s)",
-  "date": "100–500 CE",
-  "credit": "Nasca artist(s). Head jar, 100–500 CE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/309717",
+  "title": "Bowl",
+  "artist": "Nasca",
+  "date": "1st century BCE–4th century CE",
+  "credit": "Nasca. Bowl, 1st century BCE–4th century CE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/313299",
   "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-24358-001.jpg",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/1979.206.1106_a.jpg",
+  "added": "2026-12-18",
   "from": "36-5"
  },
  {
   "src": "aic",
-  "id": "4736",
-  "title": "Bowl Depicting Abstract Plants, Probably Cactus",
+  "id": "90980",
+  "title": "Cup with Repeated Spotted, Curved Line Motif",
   "artist": "Nasca",
   "date": "180 BCE–500 CE",
-  "credit": "Nasca. Bowl Depicting Abstract Plants, Probably Cactus, 180 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/4736",
+  "credit": "Nasca. Cup with Repeated Spotted, Curved Line Motif, 180 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/90980",
   "crop": [
-   922,
-   317,
-   831
+   612,
+   816,
+   614
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "trimmed": true,
   "from": "36-6"
  },
  {
@@ -152,101 +151,6 @@
   "from": "36-8"
  },
  {
-  "src": "met",
-  "id": "316720",
-  "crop": [
-   111,
-   111,
-   333
-  ],
-  "title": "Stirrup Spout Bottle: Frog",
-  "artist": "Moche",
-  "date": "2nd–5th century",
-  "credit": "Moche. Stirrup Spout Bottle: Frog, 2nd–5th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/316720",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-23894-001.jpg",
-  "added": "2026-12-18",
-  "from": "36-9"
- },
- {
-  "src": "aic",
-  "id": "91122",
-  "title": "Bowl Depicting Row of Figures Holding Staffs",
-  "artist": "Nasca",
-  "date": "180 BCE–500 CE",
-  "credit": "Nasca. Bowl Depicting Row of Figures Holding Staffs, 180 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/91122",
-  "crop": [
-   374,
-   374,
-   561
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "36-10"
- },
- {
-  "src": "aic",
-  "id": "2831",
-  "title": "Ritual Vessel Depicting a Masked Deity with Serpents",
-  "artist": "Moche",
-  "date": "100 BCE–500 CE",
-  "credit": "Moche. Ritual Vessel Depicting a Masked Deity with Serpents, 100 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/2831",
-  "crop": [
-   265,
-   795,
-   797
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "36-11"
- },
- {
-  "src": "met",
-  "id": "313299",
-  "crop": [
-   133,
-   0,
-   401
-  ],
-  "title": "Bowl",
-  "artist": "Nasca",
-  "date": "1st century BCE–4th century CE",
-  "credit": "Nasca. Bowl, 1st century BCE–4th century CE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/313299",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/1979.206.1106_a.jpg",
-  "added": "2026-12-18",
-  "from": "36-12"
- },
- {
-  "src": "aic",
-  "id": "90980",
-  "title": "Cup with Repeated Spotted, Curved Line Motif",
-  "artist": "Nasca",
-  "date": "180 BCE–500 CE",
-  "credit": "Nasca. Cup with Repeated Spotted, Curved Line Motif, 180 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/90980",
-  "crop": [
-   612,
-   816,
-   614
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "36-13"
- },
- {
   "src": "aic",
   "id": "90932",
   "title": "Bowl with Band of Abstract Spiders around Rim",
@@ -263,25 +167,24 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "36-14"
+  "from": "36-9"
  },
  {
   "src": "aic",
-  "id": "91374",
+  "id": "6992",
   "crop": [
-   196,
+   0,
    196,
    590
   ],
-  "title": "Vessel with Lizards",
+  "title": "Beaker Depicting Rows of Figures with Weapons and Band of Human Faces",
   "artist": "Nasca",
   "date": "180 BCE–500 CE",
-  "credit": "Nasca. Vessel with Lizards, 180 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/91374",
+  "credit": "Nasca. Beaker Depicting Rows of Figures with Weapons and Band of Human Faces, 180 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/6992",
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://www.artic.edu/iiif/2/52f5908f-33a8-4af3-93cf-c1899266550b/full/843,/0/default.jpg",
-  "from": "36-15"
+  "from": "36-10"
  },
  {
   "src": "met",
@@ -300,43 +203,7 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/1978.412.64_a.jpg",
   "added": "2026-12-18",
-  "from": "36-16"
- },
- {
-  "src": "aic",
-  "id": "6992",
-  "crop": [
-   0,
-   196,
-   590
-  ],
-  "title": "Beaker Depicting Rows of Figures with Weapons and Band of Human Faces",
-  "artist": "Nasca",
-  "date": "180 BCE–500 CE",
-  "credit": "Nasca. Beaker Depicting Rows of Figures with Weapons and Band of Human Faces, 180 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/6992",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "36-17"
- },
- {
-  "src": "met",
-  "id": "309726",
-  "title": "Painted Bowl",
-  "artist": "Nasca",
-  "date": "1st–6th century",
-  "credit": "Nasca. Painted Bowl, 1st–6th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/309726",
-  "crop": [
-   124,
-   124,
-   374
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "36-18"
+  "from": "36-11"
  },
  {
   "src": "met",
@@ -355,65 +222,64 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/64.228.40.JPG",
   "added": "2026-12-18",
-  "from": "36-19"
- },
- {
-  "src": "met",
-  "id": "316271",
-  "crop": [
-   134,
-   134,
-   403
-  ],
-  "title": "Bowl: Crab",
-  "artist": "Nasca",
-  "date": "2nd–4th century",
-  "credit": "Nasca. Bowl: Crab, 2nd–4th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/316271",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-24253-001.jpg",
-  "added": "2026-12-18",
-  "from": "36-20"
+  "from": "36-12"
  },
  {
   "src": "aic",
-  "id": "91028",
-  "title": "Bowl Depicting Costumed Ritual Performer with Serpent Attributes",
+  "id": "91009",
+  "title": "Cup with Stepped-Fret Motif",
   "artist": "Nasca",
   "date": "180 BCE–500 CE",
-  "credit": "Nasca. Bowl Depicting Costumed Ritual Performer with Serpent Attributes, 180 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/91028",
+  "credit": "Nasca. Cup with Stepped-Fret Motif, 180 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/91009",
   "crop": [
-   561,
-   336,
-   713
+   468,
+   232,
+   825
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "36-21"
+  "from": "36-13"
  },
  {
   "src": "aic",
-  "id": "91316",
-  "title": "Bowl with a Horizontal Band of Repeated Abstract Motifs",
+  "id": "91374",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Vessel with Lizards",
   "artist": "Nasca",
   "date": "180 BCE–500 CE",
-  "credit": "Nasca. Bowl with a Horizontal Band of Repeated Abstract Motifs, 180 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/91316",
-  "crop": [
-   534,
-   534,
-   803
-  ],
-  "hires": true,
+  "credit": "Nasca. Vessel with Lizards, 180 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/91374",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
-  "from": "36-22"
+  "url": "https://www.artic.edu/iiif/2/52f5908f-33a8-4af3-93cf-c1899266550b/full/843,/0/default.jpg",
+  "from": "36-14"
+ },
+ {
+  "src": "met",
+  "id": "316720",
+  "crop": [
+   111,
+   111,
+   333
+  ],
+  "title": "Stirrup Spout Bottle: Frog",
+  "artist": "Moche",
+  "date": "2nd–5th century",
+  "credit": "Moche. Stirrup Spout Bottle: Frog, 2nd–5th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/316720",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-23894-001.jpg",
+  "added": "2026-12-18",
+  "from": "36-15"
  },
  {
   "src": "aic",
@@ -430,7 +296,7 @@
   "page": "https://www.artic.edu/artworks/91418",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "36-23"
+  "from": "36-16"
  },
  {
   "src": "met",
@@ -450,27 +316,44 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "36-24"
+  "from": "36-17"
  },
  {
   "src": "met",
-  "id": "308415",
-  "title": "Architectural Vessel",
-  "artist": "Moche",
-  "date": "400–600 CE",
-  "credit": "Moche. Architectural Vessel, 400–600 CE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/308415",
+  "id": "309717",
   "crop": [
-   396,
-   843,
-   636
+   0,
+   138,
+   415
+  ],
+  "title": "Head jar",
+  "artist": "Nasca artist(s)",
+  "date": "100–500 CE",
+  "credit": "Nasca artist(s). Head jar, 100–500 CE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/309717",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-24358-001.jpg",
+  "from": "36-18"
+ },
+ {
+  "src": "met",
+  "id": "309726",
+  "title": "Painted Bowl",
+  "artist": "Nasca",
+  "date": "1st–6th century",
+  "credit": "Nasca. Painted Bowl, 1st–6th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/309726",
+  "crop": [
+   124,
+   124,
+   374
   ],
   "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "trimmed": true,
-  "from": "36-25"
+  "from": "36-19"
  },
  {
   "src": "aic",
@@ -490,25 +373,43 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "36-26"
+  "from": "36-20"
+ },
+ {
+  "src": "aic",
+  "id": "91316",
+  "title": "Bowl with a Horizontal Band of Repeated Abstract Motifs",
+  "artist": "Nasca",
+  "date": "180 BCE–500 CE",
+  "credit": "Nasca. Bowl with a Horizontal Band of Repeated Abstract Motifs, 180 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/91316",
+  "crop": [
+   534,
+   534,
+   803
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "36-21"
  },
  {
   "src": "met",
-  "id": "309402",
+  "id": "309739",
   "crop": [
-   138,
-   53,
-   283
+   109,
+   218,
+   329
   ],
-  "title": "Painted Bowl with Beans",
+  "title": "Tall Painted Bowl",
   "artist": "Nasca",
   "date": "1st–6th century",
-  "credit": "Nasca. Painted Bowl with Beans, 1st–6th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/309402",
+  "credit": "Nasca. Tall Painted Bowl, 1st–6th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/309739",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true,
-  "from": "36-27"
+  "from": "36-22"
  },
  {
   "src": "met",
@@ -527,21 +428,115 @@
   "colours": 6,
   "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-23619-001.jpg",
   "trimmed": true,
-  "from": "36-28"
+  "from": "36-23"
+ },
+ {
+  "src": "aic",
+  "id": "4718",
+  "title": "Cup Depicting Costumed Ritual Performer",
+  "artist": "Nasca",
+  "date": "180 BCE–500 CE",
+  "credit": "Nasca. Cup Depicting Costumed Ritual Performer, 180 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/4718",
+  "crop": [
+   1029,
+   686,
+   1031
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "36-24"
  },
  {
   "src": "met",
-  "id": "309739",
+  "id": "310356",
+  "title": "Bowl",
+  "artist": "Nasca artist(s)",
+  "date": "1–400 CE",
+  "credit": "Nasca artist(s). Bowl, 1–400 CE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/310356",
   "crop": [
-   109,
-   218,
-   329
+   443,
+   443,
+   1330
   ],
-  "title": "Tall Painted Bowl",
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "36-25"
+ },
+ {
+  "src": "aic",
+  "id": "91028",
+  "title": "Bowl Depicting Costumed Ritual Performer with Serpent Attributes",
+  "artist": "Nasca",
+  "date": "180 BCE–500 CE",
+  "credit": "Nasca. Bowl Depicting Costumed Ritual Performer with Serpent Attributes, 180 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/91028",
+  "crop": [
+   561,
+   336,
+   713
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "trimmed": true,
+  "from": "36-26"
+ },
+ {
+  "src": "met",
+  "id": "308573",
+  "crop": [
+   226,
+   134,
+   297
+  ],
+  "title": "Cup with Spotted Face Deity",
+  "artist": "Nasca",
+  "date": "4th–6th century",
+  "credit": "Nasca. Cup with Spotted Face Deity, 4th–6th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/308573",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "36-27"
+ },
+ {
+  "src": "met",
+  "id": "309402",
+  "crop": [
+   138,
+   53,
+   283
+  ],
+  "title": "Painted Bowl with Beans",
   "artist": "Nasca",
   "date": "1st–6th century",
-  "credit": "Nasca. Tall Painted Bowl, 1st–6th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/309739",
+  "credit": "Nasca. Painted Bowl with Beans, 1st–6th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/309402",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "36-28"
+ },
+ {
+  "src": "aic",
+  "id": "91352",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Jar with Intricate Spout Depicting a Ritual Performer",
+  "artist": "Nasca",
+  "date": "180 BCE–500 CE",
+  "credit": "Nasca. Jar with Intricate Spout Depicting a Ritual Performer, 180 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/91352",
   "converter": "sandify_hi",
   "colours": 6,
   "from": "36-29"
@@ -568,41 +563,76 @@
  },
  {
   "src": "aic",
-  "id": "4718",
-  "title": "Cup Depicting Costumed Ritual Performer",
+  "id": "91284",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Beaker Depicting a Male Figure with Body Stretched and Abstract Motifs",
   "artist": "Nasca",
   "date": "180 BCE–500 CE",
-  "credit": "Nasca. Cup Depicting Costumed Ritual Performer, 180 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/4718",
-  "crop": [
-   1029,
-   686,
-   1031
-  ],
-  "hires": true,
+  "credit": "Nasca. Beaker Depicting a Male Figure with Body Stretched and Abstract Motifs, 180 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/91284",
   "converter": "sandify_hi",
   "colours": 6,
-  "detail": true,
   "from": "36-31"
  },
  {
   "src": "met",
-  "id": "310356",
-  "title": "Bowl",
-  "artist": "Nasca artist(s)",
-  "date": "1–400 CE",
-  "credit": "Nasca artist(s). Bowl, 1–400 CE. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/310356",
+  "id": "316271",
   "crop": [
-   443,
-   443,
-   1330
+   134,
+   134,
+   403
+  ],
+  "title": "Bowl: Crab",
+  "artist": "Nasca",
+  "date": "2nd–4th century",
+  "credit": "Nasca. Bowl: Crab, 2nd–4th century. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/316271",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP-24253-001.jpg",
+  "added": "2026-12-18",
+  "from": "36-32"
+ },
+ {
+  "src": "aic",
+  "id": "91084",
+  "crop": [
+   0,
+   196,
+   590
+  ],
+  "title": "Cup Depicting a Masked Performer Holding Staffs",
+  "artist": "Nasca",
+  "date": "180 BCE–500 CE",
+  "credit": "Nasca. Cup Depicting a Masked Performer Holding Staffs, 180 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/91084",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "36-33"
+ },
+ {
+  "src": "aic",
+  "id": "4736",
+  "title": "Bowl Depicting Abstract Plants, Probably Cactus",
+  "artist": "Nasca",
+  "date": "180 BCE–500 CE",
+  "credit": "Nasca. Bowl Depicting Abstract Plants, Probably Cactus, 180 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/4736",
+  "crop": [
+   922,
+   317,
+   831
   ],
   "hires": true,
   "converter": "sandify_hi",
-  "colours": 6,
+  "colours": 5,
   "detail": true,
-  "from": "36-32"
+  "trimmed": true,
+  "from": "36-34"
  },
  {
   "src": "aic",
@@ -619,25 +649,63 @@
   "page": "https://www.artic.edu/artworks/91355",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "36-33"
+  "from": "36-35"
  },
  {
   "src": "met",
-  "id": "308573",
+  "id": "308415",
+  "title": "Architectural Vessel",
+  "artist": "Moche",
+  "date": "400–600 CE",
+  "credit": "Moche. Architectural Vessel, 400–600 CE. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/308415",
   "crop": [
-   226,
-   134,
-   297
+   396,
+   843,
+   636
   ],
-  "title": "Cup with Spotted Face Deity",
-  "artist": "Nasca",
-  "date": "4th–6th century",
-  "credit": "Nasca. Cup with Spotted Face Deity, 4th–6th century. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/308573",
+  "hires": true,
   "converter": "sandify_hi",
-  "colours": 5,
+  "colours": 6,
+  "detail": true,
   "trimmed": true,
-  "from": "36-34"
+  "from": "36-36"
+ },
+ {
+  "src": "aic",
+  "id": "91331",
+  "crop": [
+   156,
+   156,
+   470
+  ],
+  "title": "Small Jar Depicting Figures with Outstretched Arms, Standing against Red-Striped Background",
+  "artist": "Nasca",
+  "date": "180 BCE–500 CE",
+  "credit": "Nasca. Small Jar Depicting Figures with Outstretched Arms, Standing against Red-Striped Background, 180 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/91331",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "36-37"
+ },
+ {
+  "src": "aic",
+  "id": "2831",
+  "title": "Ritual Vessel Depicting a Masked Deity with Serpents",
+  "artist": "Moche",
+  "date": "100 BCE–500 CE",
+  "credit": "Moche. Ritual Vessel Depicting a Masked Deity with Serpents, 100 BCE–500 CE. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/2831",
+  "crop": [
+   265,
+   795,
+   797
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "36-38"
  },
  {
   "src": "aic",
@@ -655,74 +723,6 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "36-35"
- },
- {
-  "src": "aic",
-  "id": "91352",
-  "crop": [
-   196,
-   196,
-   590
-  ],
-  "title": "Jar with Intricate Spout Depicting a Ritual Performer",
-  "artist": "Nasca",
-  "date": "180 BCE–500 CE",
-  "credit": "Nasca. Jar with Intricate Spout Depicting a Ritual Performer, 180 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/91352",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "36-36"
- },
- {
-  "src": "aic",
-  "id": "91284",
-  "crop": [
-   196,
-   196,
-   590
-  ],
-  "title": "Beaker Depicting a Male Figure with Body Stretched and Abstract Motifs",
-  "artist": "Nasca",
-  "date": "180 BCE–500 CE",
-  "credit": "Nasca. Beaker Depicting a Male Figure with Body Stretched and Abstract Motifs, 180 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/91284",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "36-37"
- },
- {
-  "src": "aic",
-  "id": "91331",
-  "crop": [
-   156,
-   156,
-   470
-  ],
-  "title": "Small Jar Depicting Figures with Outstretched Arms, Standing against Red-Striped Background",
-  "artist": "Nasca",
-  "date": "180 BCE–500 CE",
-  "credit": "Nasca. Small Jar Depicting Figures with Outstretched Arms, Standing against Red-Striped Background, 180 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/91331",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "36-38"
- },
- {
-  "src": "aic",
-  "id": "91084",
-  "crop": [
-   0,
-   196,
-   590
-  ],
-  "title": "Cup Depicting a Masked Performer Holding Staffs",
-  "artist": "Nasca",
-  "date": "180 BCE–500 CE",
-  "credit": "Nasca. Cup Depicting a Masked Performer Holding Staffs, 180 BCE–500 CE. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/91084",
-  "converter": "sandify_hi",
-  "colours": 6,
   "from": "36-39"
  }
 ]

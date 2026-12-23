@@ -53,24 +53,6 @@
   "from": "3-3"
  },
  {
-  "src": "aic",
-  "id": "13534",
-  "crop": [
-   60,
-   268,
-   656
-  ],
-  "title": "In the Omnibus",
-  "artist": "Mary Cassatt",
-  "date": "1890–91",
-  "credit": "Mary Cassatt. In the Omnibus, 1890–91. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/13534",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "3-4"
- },
- {
   "src": "met",
   "id": "435750",
   "crop": [
@@ -85,40 +67,7 @@
   "page": "https://www.metmuseum.org/art/collection/search/435750",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-5"
- },
- {
-  "src": "met",
-  "id": "459970",
-  "crop": [
-   110,
-   220,
-   331
-  ],
-  "title": "Young Girl in a Blue Dress",
-  "artist": "Auguste Renoir",
-  "date": "ca. 1890",
-  "credit": "Auguste Renoir. Young Girl in a Blue Dress, ca. 1890. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/459970",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-6"
- },
- {
-  "src": "met",
-  "id": "437438",
-  "crop": [
-   0,
-   141,
-   425
-  ],
-  "q": 4.46,
-  "title": "Young Girl in a Pink-and-Black Hat",
-  "artist": "Auguste Renoir",
-  "date": "ca. 1891",
-  "credit": "Auguste Renoir. Young Girl in a Pink-and-Black Hat, ca. 1891. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437438",
-  "from": "3-7"
+  "from": "3-4"
  },
  {
   "src": "aic",
@@ -136,40 +85,58 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "3-8"
+  "from": "3-5"
+ },
+ {
+  "src": "aic",
+  "id": "25845",
+  "crop": [
+   192,
+   192,
+   578
+  ],
+  "title": "Woman at Her Toilette",
+  "artist": "Hilaire Germain Edgar Degas",
+  "date": "1900/05",
+  "credit": "Hilaire Germain Edgar Degas. Woman at Her Toilette, 1900/05. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/25845",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-6"
  },
  {
   "src": "met",
-  "id": "437313",
+  "id": "459970",
   "crop": [
-   0,
-   0,
-   480
+   110,
+   220,
+   331
   ],
-  "q": 4.49,
-  "title": "The Garden of the Tuileries on a Spring Morning",
-  "artist": "Camille Pissarro",
-  "date": "1899",
-  "credit": "Camille Pissarro. The Garden of the Tuileries on a Spring Morning, 1899. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437313",
-  "from": "3-9"
- },
- {
-  "src": "cma",
-  "id": "128364",
-  "crop": [
-   0,
-   211,
-   635
-  ],
-  "title": "Young Woman Arranging Her Earring",
-  "artist": "Pierre-Auguste Renoir",
-  "date": "1905",
-  "credit": "Pierre-Auguste Renoir. Young Woman Arranging Her Earring, 1905. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1951.324",
+  "title": "Young Girl in a Blue Dress",
+  "artist": "Auguste Renoir",
+  "date": "ca. 1890",
+  "credit": "Auguste Renoir. Young Girl in a Blue Dress, ca. 1890. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459970",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-10"
+  "from": "3-7"
+ },
+ {
+  "src": "met",
+  "id": "459109",
+  "crop": [
+   0,
+   0,
+   502
+  ],
+  "title": "Figures on the Beach",
+  "artist": "Auguste Renoir",
+  "date": "1890",
+  "credit": "Auguste Renoir. Figures on the Beach, 1890. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459109",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "3-8"
  },
  {
   "src": "aic",
@@ -187,75 +154,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "3-11"
- },
- {
-  "src": "aic",
-  "id": "186398",
-  "crop": [
-   196,
-   588,
-   590
-  ],
-  "title": "At the Window, rue des Trois Frères",
-  "artist": "Camille Pissarro",
-  "date": "1878–79",
-  "credit": "Camille Pissarro. At the Window, rue des Trois Frères, 1878–79. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/186398",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-12"
- },
- {
-  "src": "aic",
-  "id": "25845",
-  "crop": [
-   192,
-   192,
-   578
-  ],
-  "title": "Woman at Her Toilette",
-  "artist": "Hilaire Germain Edgar Degas",
-  "date": "1900/05",
-  "credit": "Hilaire Germain Edgar Degas. Woman at Her Toilette, 1900/05. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/25845",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-13"
- },
- {
-  "src": "met",
-  "id": "459109",
-  "crop": [
-   0,
-   0,
-   502
-  ],
-  "title": "Figures on the Beach",
-  "artist": "Auguste Renoir",
-  "date": "1890",
-  "credit": "Auguste Renoir. Figures on the Beach, 1890. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/459109",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "3-14"
- },
- {
-  "src": "aic",
-  "id": "16622",
-  "crop": [
-   196,
-   392,
-   590
-  ],
-  "title": "Madame Léon Clapisson",
-  "artist": "Pierre-Auguste Renoir",
-  "date": "1883",
-  "credit": "Pierre-Auguste Renoir. Madame Léon Clapisson, 1883. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/16622",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-15"
+  "from": "3-9"
  },
  {
   "src": "aic",
@@ -271,7 +170,40 @@
   "date": "c. 1882",
   "credit": "Gustave Caillebotte. Calf's Head and Ox Tongue, c. 1882. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/154121",
-  "from": "3-16"
+  "from": "3-10"
+ },
+ {
+  "src": "met",
+  "id": "437313",
+  "crop": [
+   0,
+   0,
+   480
+  ],
+  "q": 4.49,
+  "title": "The Garden of the Tuileries on a Spring Morning",
+  "artist": "Camille Pissarro",
+  "date": "1899",
+  "credit": "Camille Pissarro. The Garden of the Tuileries on a Spring Morning, 1899. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437313",
+  "from": "3-11"
+ },
+ {
+  "src": "cma",
+  "id": "128364",
+  "crop": [
+   0,
+   211,
+   635
+  ],
+  "title": "Young Woman Arranging Her Earring",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "1905",
+  "credit": "Pierre-Auguste Renoir. Young Woman Arranging Her Earring, 1905. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1951.324",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-12"
  },
  {
   "src": "met",
@@ -288,7 +220,92 @@
   "page": "https://www.metmuseum.org/art/collection/search/437683",
   "converter": "sandify_hi",
   "colours": 6,
+  "from": "3-13"
+ },
+ {
+  "src": "aic",
+  "id": "151507",
+  "crop": [
+   286,
+   0,
+   429
+  ],
+  "q": 4.46,
+  "title": "Landscape with Smokestacks",
+  "artist": "Hilaire Germain Edgar Degas",
+  "date": "c. 1890",
+  "credit": "Hilaire Germain Edgar Degas. Landscape with Smokestacks, c. 1890. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/151507",
+  "from": "3-14"
+ },
+ {
+  "src": "aic",
+  "id": "13534",
+  "crop": [
+   60,
+   268,
+   656
+  ],
+  "title": "In the Omnibus",
+  "artist": "Mary Cassatt",
+  "date": "1890–91",
+  "credit": "Mary Cassatt. In the Omnibus, 1890–91. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/13534",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "3-15"
+ },
+ {
+  "src": "aic",
+  "id": "104324",
+  "crop": [
+   90,
+   437,
+   500
+  ],
+  "q": 4.5,
+  "title": "The Lamp",
+  "artist": "Mary Cassatt",
+  "date": "1890–91",
+  "credit": "Mary Cassatt. The Lamp, 1890–91. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/104324",
+  "trimmed": true,
+  "from": "3-16"
+ },
+ {
+  "src": "met",
+  "id": "437438",
+  "crop": [
+   0,
+   141,
+   425
+  ],
+  "q": 4.46,
+  "title": "Young Girl in a Pink-and-Black Hat",
+  "artist": "Auguste Renoir",
+  "date": "ca. 1891",
+  "credit": "Auguste Renoir. Young Girl in a Pink-and-Black Hat, ca. 1891. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437438",
   "from": "3-17"
+ },
+ {
+  "src": "aic",
+  "id": "4783",
+  "crop": [
+   208,
+   52,
+   495
+  ],
+  "title": "Poppy Field (Giverny)",
+  "artist": "Claude Monet",
+  "date": "1890–91",
+  "credit": "Claude Monet. Poppy Field (Giverny), 1890–91. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/4783",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "3-18"
  },
  {
   "src": "aic",
@@ -306,40 +323,23 @@
   "converter": "sandify_hi",
   "colours": 5,
   "trimmed": true,
-  "from": "3-18"
- },
- {
-  "src": "aic",
-  "id": "151507",
-  "crop": [
-   286,
-   0,
-   429
-  ],
-  "q": 4.46,
-  "title": "Landscape with Smokestacks",
-  "artist": "Hilaire Germain Edgar Degas",
-  "date": "c. 1890",
-  "credit": "Hilaire Germain Edgar Degas. Landscape with Smokestacks, c. 1890. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/151507",
   "from": "3-19"
  },
  {
-  "src": "aic",
-  "id": "16629",
+  "src": "met",
+  "id": "438012",
   "crop": [
-   163,
-   151,
-   430
+   123,
+   123,
+   369
   ],
-  "title": "Fruits of the Midi",
-  "artist": "Pierre-Auguste Renoir",
+  "title": "Bouquet of Chrysanthemums",
+  "artist": "Auguste Renoir",
   "date": "1881",
-  "credit": "Pierre-Auguste Renoir. Fruits of the Midi, 1881. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/16629",
+  "credit": "Auguste Renoir. Bouquet of Chrysanthemums, 1881. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/438012",
   "converter": "sandify_hi",
   "colours": 6,
-  "trimmed": true,
   "from": "3-20"
  },
  {
@@ -361,109 +361,6 @@
  },
  {
   "src": "aic",
-  "id": "99749",
-  "crop": [
-   0,
-   196,
-   590
-  ],
-  "title": "Grove of Trees",
-  "artist": "Pierre-Auguste Renoir",
-  "date": "1888/90",
-  "credit": "Pierre-Auguste Renoir. Grove of Trees, 1888/90. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/99749",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-22"
- },
- {
-  "src": "aic",
-  "id": "104324",
-  "crop": [
-   90,
-   437,
-   500
-  ],
-  "q": 4.5,
-  "title": "The Lamp",
-  "artist": "Mary Cassatt",
-  "date": "1890–91",
-  "credit": "Mary Cassatt. The Lamp, 1890–91. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/104324",
-  "trimmed": true,
-  "from": "3-23"
- },
- {
-  "src": "met",
-  "id": "438012",
-  "crop": [
-   123,
-   123,
-   369
-  ],
-  "title": "Bouquet of Chrysanthemums",
-  "artist": "Auguste Renoir",
-  "date": "1881",
-  "credit": "Auguste Renoir. Bouquet of Chrysanthemums, 1881. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/438012",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-24"
- },
- {
-  "src": "aic",
-  "id": "4783",
-  "crop": [
-   208,
-   52,
-   495
-  ],
-  "title": "Poppy Field (Giverny)",
-  "artist": "Claude Monet",
-  "date": "1890–91",
-  "credit": "Claude Monet. Poppy Field (Giverny), 1890–91. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/4783",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "trimmed": true,
-  "from": "3-25"
- },
- {
-  "src": "met",
-  "id": "437426",
-  "crop": [
-   114,
-   114,
-   343
-  ],
-  "title": "View of the Seacoast near Wargemont in Normandy",
-  "artist": "Auguste Renoir",
-  "date": "1880",
-  "credit": "Auguste Renoir. View of the Seacoast near Wargemont in Normandy, 1880. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437426",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-26"
- },
- {
-  "src": "met",
-  "id": "438014",
-  "crop": [
-   0,
-   0,
-   353
-  ],
-  "title": "The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955)",
-  "artist": "Auguste Renoir",
-  "date": "1888",
-  "credit": "Auguste Renoir. The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955), 1888. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/438014",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-27"
- },
- {
-  "src": "aic",
   "id": "186319",
   "crop": [
    0,
@@ -477,7 +374,7 @@
   "page": "https://www.artic.edu/artworks/186319",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-28"
+  "from": "3-22"
  },
  {
   "src": "met",
@@ -494,24 +391,41 @@
   "page": "https://www.metmuseum.org/art/collection/search/437682",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-29"
+  "from": "3-23"
  },
  {
-  "src": "cma",
-  "id": "135262",
+  "src": "met",
+  "id": "438014",
   "crop": [
-   208,
    0,
-   625
+   0,
+   353
   ],
-  "title": "Before the Race",
-  "artist": "Edgar Degas",
-  "date": "c. 1887–89",
-  "credit": "Edgar Degas. Before the Race, c. 1887–89. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1958.27",
+  "title": "The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955)",
+  "artist": "Auguste Renoir",
+  "date": "1888",
+  "credit": "Auguste Renoir. The Daughters of Catulle Mendès, Huguette (1871–1964), Claudine (1876–1937), and Helyonne (1879–1955), 1888. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/438014",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-30"
+  "from": "3-24"
+ },
+ {
+  "src": "aic",
+  "id": "186398",
+  "crop": [
+   196,
+   588,
+   590
+  ],
+  "title": "At the Window, rue des Trois Frères",
+  "artist": "Camille Pissarro",
+  "date": "1878–79",
+  "credit": "Camille Pissarro. At the Window, rue des Trois Frères, 1878–79. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/186398",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-25"
  },
  {
   "src": "met",
@@ -528,24 +442,7 @@
   "page": "https://www.metmuseum.org/art/collection/search/437430",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-31"
- },
- {
-  "src": "aic",
-  "id": "25825",
-  "crop": [
-   0,
-   0,
-   716
-  ],
-  "title": "Woman at the Piano",
-  "artist": "Pierre-Auguste Renoir",
-  "date": "1875–76",
-  "credit": "Pierre-Auguste Renoir. Woman at the Piano, 1875–76. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/25825",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-32"
+  "from": "3-26"
  },
  {
   "src": "met",
@@ -561,24 +458,7 @@
   "date": "1885",
   "credit": "Camille Pissarro. Seated Peasant Woman with Goats, 1885. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/897321",
-  "from": "3-33"
- },
- {
-  "src": "aic",
-  "id": "81539",
-  "crop": [
-   316,
-   0,
-   476
-  ],
-  "title": "On the Bank of the Seine, Bennecourt",
-  "artist": "Claude Monet",
-  "date": "1868",
-  "credit": "Claude Monet. On the Bank of the Seine, Bennecourt, 1868. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/81539",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "3-34"
+  "from": "3-27"
  },
  {
   "src": "aic",
@@ -595,7 +475,7 @@
   "page": "https://www.artic.edu/artworks/14647",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-35"
+  "from": "3-28"
  },
  {
   "src": "aic",
@@ -612,24 +492,24 @@
   "page": "https://www.artic.edu/artworks/60656",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-36"
+  "from": "3-29"
  },
  {
   "src": "aic",
-  "id": "14572",
+  "id": "25825",
   "crop": [
    0,
    0,
-   765
+   716
   ],
-  "title": "The Millinery Shop",
-  "artist": "Hilaire Germain Edgar Degas",
-  "date": "1879-86",
-  "credit": "Hilaire Germain Edgar Degas. The Millinery Shop, 1879-86. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/14572",
+  "title": "Woman at the Piano",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "1875–76",
+  "credit": "Pierre-Auguste Renoir. Woman at the Piano, 1875–76. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/25825",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-37"
+  "from": "3-30"
  },
  {
   "src": "met",
@@ -646,23 +526,24 @@
   "page": "https://www.metmuseum.org/art/collection/search/901617",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-38"
+  "from": "3-31"
  },
  {
-  "src": "met",
-  "id": "671456",
+  "src": "aic",
+  "id": "99749",
   "crop": [
    0,
-   109,
-   328
+   196,
+   590
   ],
-  "q": 4.49,
-  "title": "Chrysanthemums in the Garden at Petit-Gennevilliers",
-  "artist": "Gustave Caillebotte",
-  "date": "1893",
-  "credit": "Gustave Caillebotte. Chrysanthemums in the Garden at Petit-Gennevilliers, 1893. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/671456",
-  "from": "3-39"
+  "title": "Grove of Trees",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "1888/90",
+  "credit": "Pierre-Auguste Renoir. Grove of Trees, 1888/90. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/99749",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-32"
  },
  {
   "src": "aic",
@@ -679,7 +560,41 @@
   "page": "https://www.artic.edu/artworks/16568",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-40"
+  "from": "3-33"
+ },
+ {
+  "src": "aic",
+  "id": "14572",
+  "crop": [
+   0,
+   0,
+   765
+  ],
+  "title": "The Millinery Shop",
+  "artist": "Hilaire Germain Edgar Degas",
+  "date": "1879-86",
+  "credit": "Hilaire Germain Edgar Degas. The Millinery Shop, 1879-86. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/14572",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-34"
+ },
+ {
+  "src": "aic",
+  "id": "81539",
+  "crop": [
+   316,
+   0,
+   476
+  ],
+  "title": "On the Bank of the Seine, Bennecourt",
+  "artist": "Claude Monet",
+  "date": "1868",
+  "credit": "Claude Monet. On the Bank of the Seine, Bennecourt, 1868. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/81539",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "3-35"
  },
  {
   "src": "cma",
@@ -696,7 +611,40 @@
   "page": "https://clevelandart.org/art/1949.551",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "3-41"
+  "from": "3-36"
+ },
+ {
+  "src": "aic",
+  "id": "59944",
+  "crop": [
+   0,
+   0,
+   843
+  ],
+  "q": 4.45,
+  "title": "The Laundress",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "1877–79",
+  "credit": "Pierre-Auguste Renoir. The Laundress, 1877–79. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/59944",
+  "from": "3-37"
+ },
+ {
+  "src": "cma",
+  "id": "135262",
+  "crop": [
+   208,
+   0,
+   625
+  ],
+  "title": "Before the Race",
+  "artist": "Edgar Degas",
+  "date": "c. 1887–89",
+  "credit": "Edgar Degas. Before the Race, c. 1887–89. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1958.27",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-38"
  },
  {
   "src": "met",
@@ -713,23 +661,41 @@
   "page": "https://www.metmuseum.org/art/collection/search/437305",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-42"
+  "from": "3-39"
+ },
+ {
+  "src": "met",
+  "id": "459111",
+  "crop": [
+   0,
+   119,
+   357
+  ],
+  "title": "Sea and Cliffs",
+  "artist": "Auguste Renoir",
+  "date": "ca. 1885",
+  "credit": "Auguste Renoir. Sea and Cliffs, ca. 1885. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/459111",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-40"
  },
  {
   "src": "aic",
-  "id": "59944",
+  "id": "16622",
   "crop": [
-   0,
-   0,
-   843
+   196,
+   392,
+   590
   ],
-  "q": 4.45,
-  "title": "The Laundress",
+  "title": "Madame Léon Clapisson",
   "artist": "Pierre-Auguste Renoir",
-  "date": "1877–79",
-  "credit": "Pierre-Auguste Renoir. The Laundress, 1877–79. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/59944",
-  "from": "3-43"
+  "date": "1883",
+  "credit": "Pierre-Auguste Renoir. Madame Léon Clapisson, 1883. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16622",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-41"
  },
  {
   "src": "aic",
@@ -744,6 +710,40 @@
   "date": "c. 1898",
   "credit": "Jean Baptiste Armand Guillaumin. Landscape in Crozant, c. 1898. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/146645",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-42"
+ },
+ {
+  "src": "aic",
+  "id": "16617",
+  "crop": [
+   163,
+   0,
+   491
+  ],
+  "title": "Chrysanthemums",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "1881–82",
+  "credit": "Pierre-Auguste Renoir. Chrysanthemums, 1881–82. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16617",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-43"
+ },
+ {
+  "src": "met",
+  "id": "437426",
+  "crop": [
+   114,
+   114,
+   343
+  ],
+  "title": "View of the Seacoast near Wargemont in Normandy",
+  "artist": "Auguste Renoir",
+  "date": "1880",
+  "credit": "Auguste Renoir. View of the Seacoast near Wargemont in Normandy, 1880. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437426",
   "converter": "sandify_hi",
   "colours": 6,
   "from": "3-44"
@@ -766,123 +766,6 @@
   "from": "3-45"
  },
  {
-  "src": "cma",
-  "id": "120286",
-  "crop": [
-   152,
-   0,
-   457
-  ],
-  "q": 4.47,
-  "title": "Roses in a Vase",
-  "artist": "Pierre-Auguste Renoir",
-  "date": "c. 1890",
-  "credit": "Pierre-Auguste Renoir. Roses in a Vase, c. 1890. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1941.14",
-  "from": "3-46"
- },
- {
-  "src": "met",
-  "id": "459111",
-  "crop": [
-   0,
-   119,
-   357
-  ],
-  "title": "Sea and Cliffs",
-  "artist": "Auguste Renoir",
-  "date": "ca. 1885",
-  "credit": "Auguste Renoir. Sea and Cliffs, ca. 1885. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/459111",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-47"
- },
- {
-  "src": "met",
-  "id": "437159",
-  "crop": [
-   0,
-   0,
-   425
-  ],
-  "title": "Young Woman Knitting",
-  "artist": "Berthe Morisot",
-  "date": "ca. 1883",
-  "credit": "Berthe Morisot. Young Woman Knitting, ca. 1883. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437159",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-48"
- },
- {
-  "src": "aic",
-  "id": "16617",
-  "crop": [
-   163,
-   0,
-   491
-  ],
-  "title": "Chrysanthemums",
-  "artist": "Pierre-Auguste Renoir",
-  "date": "1881–82",
-  "credit": "Pierre-Auguste Renoir. Chrysanthemums, 1881–82. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/16617",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-49"
- },
- {
-  "src": "met",
-  "id": "437994",
-  "crop": [
-   218,
-   0,
-   329
-  ],
-  "q": 4.44,
-  "title": "Race Horses",
-  "artist": "Edgar Degas",
-  "date": "ca. 1885–88",
-  "credit": "Edgar Degas. Race Horses, ca. 1885–88. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/437994",
-  "from": "3-50"
- },
- {
-  "src": "cma",
-  "id": "140331",
-  "crop": [
-   600,
-   200,
-   602
-  ],
-  "title": "Valley of the Sédelle at Pont Charraud:  White Frost",
-  "artist": "Armand Guillaumin",
-  "date": "c.1903–1911",
-  "credit": "Armand Guillaumin. Valley of the Sédelle at Pont Charraud:  White Frost, c.1903–1911. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1964.282",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-51"
- },
- {
-  "src": "met",
-  "id": "438010",
-  "crop": [
-   120,
-   0,
-   360
-  ],
-  "title": "Nini in the Garden (Nini Lopez)",
-  "artist": "Auguste Renoir",
-  "date": "1876",
-  "credit": "Auguste Renoir. Nini in the Garden (Nini Lopez), 1876. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/438010",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-52"
- },
- {
   "src": "met",
   "id": "459968",
   "crop": [
@@ -898,7 +781,7 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "3-53"
+  "from": "3-46"
  },
  {
   "src": "met",
@@ -916,23 +799,24 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
-  "from": "3-54"
+  "from": "3-47"
  },
  {
-  "src": "met",
-  "id": "438738",
+  "src": "cma",
+  "id": "140331",
   "crop": [
-   111,
-   111,
-   335
+   600,
+   200,
+   602
   ],
-  "q": 4.48,
-  "title": "Haystacks, Morning, Eragny",
-  "artist": "Camille Pissarro",
-  "date": "1899",
-  "credit": "Camille Pissarro. Haystacks, Morning, Eragny, 1899. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/438738",
-  "from": "3-55"
+  "title": "Valley of the Sédelle at Pont Charraud:  White Frost",
+  "artist": "Armand Guillaumin",
+  "date": "c.1903–1911",
+  "credit": "Armand Guillaumin. Valley of the Sédelle at Pont Charraud:  White Frost, c.1903–1911. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1964.282",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-48"
  },
  {
   "src": "met",
@@ -949,7 +833,7 @@
   "page": "https://www.metmuseum.org/art/collection/search/437431",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-56"
+  "from": "3-49"
  },
  {
   "src": "met",
@@ -966,24 +850,23 @@
   "page": "https://www.metmuseum.org/art/collection/search/437429",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-57"
+  "from": "3-50"
  },
  {
   "src": "met",
-  "id": "436136",
+  "id": "438738",
   "crop": [
-   128,
-   128,
-   385
+   111,
+   111,
+   335
   ],
-  "title": "Dancer with a Fan",
-  "artist": "Edgar Degas",
-  "date": "ca. 1890–95",
-  "credit": "Edgar Degas. Dancer with a Fan, ca. 1890–95. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/436136",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "3-58"
+  "q": 4.48,
+  "title": "Haystacks, Morning, Eragny",
+  "artist": "Camille Pissarro",
+  "date": "1899",
+  "credit": "Camille Pissarro. Haystacks, Morning, Eragny, 1899. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/438738",
+  "from": "3-51"
  },
  {
   "src": "aic",
@@ -1000,40 +883,40 @@
   "page": "https://www.artic.edu/artworks/81555",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-59"
+  "from": "3-52"
  },
  {
   "src": "met",
-  "id": "441104",
+  "id": "437994",
   "crop": [
-   118,
-   118,
-   355
+   218,
+   0,
+   329
   ],
-  "q": 4.5,
-  "title": "Still Life with Flowers and Prickly Pears",
-  "artist": "Auguste Renoir",
-  "date": "ca. 1885",
-  "credit": "Auguste Renoir. Still Life with Flowers and Prickly Pears, ca. 1885. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/441104",
-  "from": "3-60"
+  "q": 4.44,
+  "title": "Race Horses",
+  "artist": "Edgar Degas",
+  "date": "ca. 1885–88",
+  "credit": "Edgar Degas. Race Horses, ca. 1885–88. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437994",
+  "from": "3-53"
  },
  {
-  "src": "cma",
-  "id": "139814",
+  "src": "met",
+  "id": "438010",
   "crop": [
+   120,
    0,
-   168,
-   506
+   360
   ],
-  "title": "The Banks of the Marne at Charenton",
-  "artist": "Armand Guillaumin",
-  "date": "c. 1895",
-  "credit": "Armand Guillaumin. The Banks of the Marne at Charenton, c. 1895. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1963.573",
+  "title": "Nini in the Garden (Nini Lopez)",
+  "artist": "Auguste Renoir",
+  "date": "1876",
+  "credit": "Auguste Renoir. Nini in the Garden (Nini Lopez), 1876. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/438010",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-61"
+  "from": "3-54"
  },
  {
   "src": "aic",
@@ -1050,7 +933,7 @@
   "page": "https://www.artic.edu/artworks/95654",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-62"
+  "from": "3-55"
  },
  {
   "src": "met",
@@ -1066,7 +949,42 @@
   "date": "1888",
   "credit": "Camille Pissarro. Two Women in a Garden, 1888. The Metropolitan Museum of Art.",
   "page": "https://www.metmuseum.org/art/collection/search/339649",
-  "from": "3-63"
+  "from": "3-56"
+ },
+ {
+  "src": "aic",
+  "id": "16629",
+  "crop": [
+   163,
+   151,
+   430
+  ],
+  "title": "Fruits of the Midi",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "1881",
+  "credit": "Pierre-Auguste Renoir. Fruits of the Midi, 1881. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/16629",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "trimmed": true,
+  "from": "3-57"
+ },
+ {
+  "src": "cma",
+  "id": "139814",
+  "crop": [
+   0,
+   168,
+   506
+  ],
+  "title": "The Banks of the Marne at Charenton",
+  "artist": "Armand Guillaumin",
+  "date": "c. 1895",
+  "credit": "Armand Guillaumin. The Banks of the Marne at Charenton, c. 1895. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1963.573",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-58"
  },
  {
   "src": "cma",
@@ -1083,7 +1001,7 @@
   "page": "https://clevelandart.org/art/1958.47",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-64"
+  "from": "3-59"
  },
  {
   "src": "aic",
@@ -1099,24 +1017,24 @@
   "date": "1885",
   "credit": "Claude Monet. Étretat: The Beach and the Falaise d'Amont, 1885. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/20535",
-  "from": "3-65"
+  "from": "3-60"
  },
  {
-  "src": "aic",
-  "id": "14655",
+  "src": "met",
+  "id": "437159",
   "crop": [
-   196,
-   196,
-   590
+   0,
+   0,
+   425
   ],
-  "title": "Two Sisters (On the Terrace)",
-  "artist": "Pierre-Auguste Renoir",
-  "date": "1881",
-  "credit": "Pierre-Auguste Renoir. Two Sisters (On the Terrace), 1881. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/14655",
+  "title": "Young Woman Knitting",
+  "artist": "Berthe Morisot",
+  "date": "ca. 1883",
+  "credit": "Berthe Morisot. Young Woman Knitting, ca. 1883. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/437159",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-66"
+  "from": "3-61"
  },
  {
   "src": "aic",
@@ -1133,7 +1051,73 @@
   "page": "https://www.artic.edu/artworks/81537",
   "converter": "sandify_hi",
   "colours": 6,
-  "from": "3-67"
+  "from": "3-62"
+ },
+ {
+  "src": "met",
+  "id": "671456",
+  "crop": [
+   0,
+   109,
+   328
+  ],
+  "q": 4.49,
+  "title": "Chrysanthemums in the Garden at Petit-Gennevilliers",
+  "artist": "Gustave Caillebotte",
+  "date": "1893",
+  "credit": "Gustave Caillebotte. Chrysanthemums in the Garden at Petit-Gennevilliers, 1893. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/671456",
+  "from": "3-63"
+ },
+ {
+  "src": "aic",
+  "id": "88370",
+  "crop": [
+   196,
+   0,
+   590
+  ],
+  "title": "Harlequin",
+  "artist": "Hilaire Germain Edgar Degas",
+  "date": "1885",
+  "credit": "Hilaire Germain Edgar Degas. Harlequin, 1885. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/88370",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-64"
+ },
+ {
+  "src": "aic",
+  "id": "14655",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "Two Sisters (On the Terrace)",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "1881",
+  "credit": "Pierre-Auguste Renoir. Two Sisters (On the Terrace), 1881. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/14655",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "3-65"
+ },
+ {
+  "src": "met",
+  "id": "441104",
+  "crop": [
+   118,
+   118,
+   355
+  ],
+  "q": 4.5,
+  "title": "Still Life with Flowers and Prickly Pears",
+  "artist": "Auguste Renoir",
+  "date": "ca. 1885",
+  "credit": "Auguste Renoir. Still Life with Flowers and Prickly Pears, ca. 1885. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/441104",
+  "from": "3-66"
  },
  {
   "src": "aic",
@@ -1149,7 +1133,7 @@
   "date": "1882",
   "credit": "Camille Pissarro. Woman and Child at the Well, 1882. The Art Institute of Chicago.",
   "page": "https://www.artic.edu/artworks/81552",
-  "from": "3-68"
+  "from": "3-67"
  },
  {
   "src": "cma",
@@ -1167,23 +1151,39 @@
   "converter": "sandify_hi",
   "colours": 6,
   "trimmed": true,
+  "from": "3-68"
+ },
+ {
+  "src": "met",
+  "id": "436136",
+  "crop": [
+   128,
+   128,
+   385
+  ],
+  "title": "Dancer with a Fan",
+  "artist": "Edgar Degas",
+  "date": "ca. 1890–95",
+  "credit": "Edgar Degas. Dancer with a Fan, ca. 1890–95. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/436136",
+  "converter": "sandify_hi",
+  "colours": 6,
   "from": "3-69"
  },
  {
-  "src": "aic",
-  "id": "88370",
+  "src": "cma",
+  "id": "120286",
   "crop": [
-   196,
+   152,
    0,
-   590
+   457
   ],
-  "title": "Harlequin",
-  "artist": "Hilaire Germain Edgar Degas",
-  "date": "1885",
-  "credit": "Hilaire Germain Edgar Degas. Harlequin, 1885. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/88370",
-  "converter": "sandify_hi",
-  "colours": 6,
+  "q": 4.47,
+  "title": "Roses in a Vase",
+  "artist": "Pierre-Auguste Renoir",
+  "date": "c. 1890",
+  "credit": "Pierre-Auguste Renoir. Roses in a Vase, c. 1890. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1941.14",
   "from": "3-70"
  },
  {

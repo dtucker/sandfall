@@ -55,61 +55,6 @@
   "from": "15-3"
  },
  {
-  "src": "aic",
-  "id": "153685",
-  "crop": [
-   196,
-   784,
-   590
-  ],
-  "title": "Blanket or Rug",
-  "artist": "Navajo (Diné)",
-  "date": "c. 1900",
-  "credit": "Navajo (Diné). Blanket or Rug, c. 1900. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/153685",
-  "converter": "sandify_hi",
-  "colours": 3,
-  "from": "15-4"
- },
- {
-  "src": "aic",
-  "id": "122875",
-  "title": "Men's Wearing Blanket (Third Phase Chief Style)",
-  "artist": "Navajo (Diné)",
-  "date": "c. 1870–1880",
-  "credit": "Navajo (Diné). Men's Wearing Blanket (Third Phase Chief Style), c. 1870–1880. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/122875",
-  "crop": [
-   798,
-   1330,
-   800
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "15-5"
- },
- {
-  "src": "cma",
-  "id": "97991",
-  "title": "Hubbell Revival-Style Rug with Moki (Moqui) Stripes",
-  "artist": "America, Native North American, Southwest, Navajo (Dine), female artist",
-  "date": "c. 1890–1910",
-  "credit": "America, Native North American, Southwest, Navajo (Dine), female artist. Hubbell Revival-Style Rug with Moki (Moqui) Stripes, c. 1890–1910. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1917.62",
-  "crop": [
-   1485,
-   297,
-   891
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 3,
-  "detail": true,
-  "from": "15-6"
- },
- {
   "src": "cma",
   "id": "117345",
   "title": "Banded Rug",
@@ -127,6 +72,64 @@
   "colours": 4,
   "detail": true,
   "trimmed": true,
+  "from": "15-4"
+ },
+ {
+  "src": "cma",
+  "id": "103613",
+  "title": "Wearing Blanket",
+  "artist": "Native North American, Southwest, Navajo (Diné), woman artist",
+  "date": "c. 1875–80",
+  "credit": "Native North American, Southwest, Navajo (Diné), woman artist. Wearing Blanket, c. 1875–80. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1921.560",
+  "crop": [
+   1452,
+   136,
+   903
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "trimmed": true,
+  "from": "15-5"
+ },
+ {
+  "src": "met",
+  "id": "823658",
+  "title": "Serape",
+  "artist": "Unidentified",
+  "date": "ca. 1865",
+  "credit": "Unidentified. Serape, ca. 1865. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/823658",
+  "crop": [
+   1351,
+   965,
+   580
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true,
+  "from": "15-6"
+ },
+ {
+  "src": "met",
+  "id": "307827",
+  "crop": [
+   115,
+   0,
+   345
+  ],
+  "title": "Wearing Blanket",
+  "artist": "Navajo",
+  "date": "1865–75",
+  "credit": "Navajo. Wearing Blanket, 1865–75. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/307827",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP258275.jpg",
+  "added": "2026-12-18",
   "from": "15-7"
  },
  {
@@ -148,26 +151,6 @@
   "from": "15-8"
  },
  {
-  "src": "cma",
-  "id": "103613",
-  "title": "Wearing Blanket",
-  "artist": "Native North American, Southwest, Navajo (Diné), woman artist",
-  "date": "c. 1875–80",
-  "credit": "Native North American, Southwest, Navajo (Diné), woman artist. Wearing Blanket, c. 1875–80. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1921.560",
-  "crop": [
-   1452,
-   136,
-   903
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "trimmed": true,
-  "from": "15-9"
- },
- {
   "src": "met",
   "id": "855674",
   "crop": [
@@ -184,122 +167,7 @@
   "colours": 5,
   "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-42427-001.jpg",
   "added": "2026-12-18",
-  "from": "15-10",
-  "trimmed": true
- },
- {
-  "src": "cma",
-  "id": "103618",
-  "title": "Rug (Third-phase Chief Blanket Style, Germantown Weaving)",
-  "artist": "Native North American, Southwest, Navajo (Diné)",
-  "date": "c. 1890–1910",
-  "credit": "Native North American, Southwest, Navajo (Diné). Rug (Third-phase Chief Blanket Style, Germantown Weaving), c. 1890–1910. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1921.565",
-  "crop": [
-   1188,
-   0,
-   1189
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 5,
-  "detail": true,
-  "from": "15-11"
- },
- {
-  "src": "cma",
-  "id": "117347",
-  "title": "Fourth-Phase Chief Blanket Style Rug",
-  "artist": "Native North American, Southwest, Navajo (Diné)",
-  "date": "c. 1900",
-  "credit": "Native North American, Southwest, Navajo (Diné). Fourth-Phase Chief Blanket Style Rug, c. 1900. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1937.903",
-  "crop": [
-   1023,
-   1023,
-   1023
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 3,
-  "detail": true,
-  "from": "15-12"
- },
- {
-  "src": "met",
-  "id": "823658",
-  "title": "Serape",
-  "artist": "Unidentified",
-  "date": "ca. 1865",
-  "credit": "Unidentified. Serape, ca. 1865. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/823658",
-  "crop": [
-   1351,
-   965,
-   580
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 3,
-  "detail": true,
-  "from": "15-13"
- },
- {
-  "src": "met",
-  "id": "307827",
-  "crop": [
-   115,
-   0,
-   345
-  ],
-  "title": "Wearing Blanket",
-  "artist": "Navajo",
-  "date": "1865–75",
-  "credit": "Navajo. Wearing Blanket, 1865–75. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/307827",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/DP258275.jpg",
-  "added": "2026-12-18",
-  "from": "15-14"
- },
- {
-  "src": "met",
-  "id": "823662",
-  "title": "Chief's blanket",
-  "artist": "Unidentified",
-  "date": "1865–70",
-  "credit": "Unidentified. Chief's blanket, 1865–70. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/823662",
-  "crop": [
-   912,
-   228,
-   684
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "15-15"
- },
- {
-  "src": "met",
-  "id": "823661",
-  "crop": [
-   83,
-   46,
-   432
-  ],
-  "title": "Chief's blanket",
-  "artist": "Unidentified",
-  "date": "ca. 1865",
-  "credit": "Unidentified. Chief's blanket, ca. 1865. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/823661",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-17954-001.jpg",
-  "added": "2026-12-18",
-  "from": "15-16",
+  "from": "15-9",
   "trimmed": true
  },
  {
@@ -320,7 +188,7 @@
   "colours": 5,
   "detail": true,
   "trimmed": true,
-  "from": "15-17"
+  "from": "15-10"
  },
  {
   "src": "cma",
@@ -339,8 +207,27 @@
   "colours": 4,
   "url": "https://openaccess-cdn.clevelandart.org/1921.948/1921.948_web.jpg",
   "added": "2026-12-18",
-  "from": "15-18",
+  "from": "15-11",
   "trimmed": true
+ },
+ {
+  "src": "cma",
+  "id": "97991",
+  "title": "Hubbell Revival-Style Rug with Moki (Moqui) Stripes",
+  "artist": "America, Native North American, Southwest, Navajo (Dine), female artist",
+  "date": "c. 1890–1910",
+  "credit": "America, Native North American, Southwest, Navajo (Dine), female artist. Hubbell Revival-Style Rug with Moki (Moqui) Stripes, c. 1890–1910. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1917.62",
+  "crop": [
+   1485,
+   297,
+   891
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true,
+  "from": "15-12"
  },
  {
   "src": "aic",
@@ -359,7 +246,45 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "15-19"
+  "from": "15-13"
+ },
+ {
+  "src": "cma",
+  "id": "117347",
+  "title": "Fourth-Phase Chief Blanket Style Rug",
+  "artist": "Native North American, Southwest, Navajo (Diné)",
+  "date": "c. 1900",
+  "credit": "Native North American, Southwest, Navajo (Diné). Fourth-Phase Chief Blanket Style Rug, c. 1900. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1937.903",
+  "crop": [
+   1023,
+   1023,
+   1023
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 3,
+  "detail": true,
+  "from": "15-14"
+ },
+ {
+  "src": "aic",
+  "id": "239776",
+  "title": "Parlor Throw",
+  "artist": "",
+  "date": "c. 1890",
+  "credit": "Unknown. Parlor Throw, c. 1890. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/239776",
+  "crop": [
+   1566,
+   261,
+   785
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "15-15"
  },
  {
   "src": "cma",
@@ -378,8 +303,67 @@
   "colours": 4,
   "url": "https://openaccess-cdn.clevelandart.org/1921.557/1921.557_web.jpg",
   "added": "2026-12-18",
-  "from": "15-20",
+  "from": "15-16",
   "trimmed": true
+ },
+ {
+  "src": "cma",
+  "id": "103618",
+  "title": "Rug (Third-phase Chief Blanket Style, Germantown Weaving)",
+  "artist": "Native North American, Southwest, Navajo (Diné)",
+  "date": "c. 1890–1910",
+  "credit": "Native North American, Southwest, Navajo (Diné). Rug (Third-phase Chief Blanket Style, Germantown Weaving), c. 1890–1910. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1921.565",
+  "crop": [
+   1188,
+   0,
+   1189
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "15-17"
+ },
+ {
+  "src": "met",
+  "id": "13891",
+  "crop": [
+   60,
+   80,
+   460
+  ],
+  "title": "Quilt, Center Square and Bars pattern",
+  "artist": "Amish maker",
+  "date": "1892",
+  "credit": "Amish maker. Quilt, Center Square and Bars pattern, 1892. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/13891",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT10663.jpg",
+  "added": "2026-12-18",
+  "from": "15-18",
+  "trimmed": true
+ },
+ {
+  "src": "aic",
+  "id": "183317",
+  "title": "Aunt Hannah's quilting party",
+  "artist": "",
+  "date": "1896",
+  "credit": "Unknown. Aunt Hannah's quilting party, 1896. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/183317",
+  "crop": [
+   1662,
+   819,
+   773
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "trimmed": true,
+  "from": "15-19"
  },
  {
   "src": "aic",
@@ -398,20 +382,37 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
+  "from": "15-20"
+ },
+ {
+  "src": "aic",
+  "id": "153685",
+  "crop": [
+   196,
+   784,
+   590
+  ],
+  "title": "Blanket or Rug",
+  "artist": "Navajo (Diné)",
+  "date": "c. 1900",
+  "credit": "Navajo (Diné). Blanket or Rug, c. 1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/153685",
+  "converter": "sandify_hi",
+  "colours": 3,
   "from": "15-21"
  },
  {
   "src": "aic",
-  "id": "239776",
-  "title": "Parlor Throw",
+  "id": "11790",
+  "title": "Square from a 'Crazy Quilt'",
   "artist": "",
-  "date": "c. 1890",
-  "credit": "Unknown. Parlor Throw, c. 1890. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/239776",
+  "date": "c. 1884",
+  "credit": "Unknown. Square from a 'Crazy Quilt', c. 1884. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/11790",
   "crop": [
-   1566,
-   261,
-   785
+   1012,
+   506,
+   759
   ],
   "hires": true,
   "converter": "sandify_hi",
@@ -440,84 +441,6 @@
   "trimmed": true
  },
  {
-  "src": "aic",
-  "id": "210030",
-  "crop": [
-   322,
-   0,
-   485
-  ],
-  "title": "Chief Blanket (Third Phase)",
-  "artist": "Navajo (Diné)",
-  "date": "c. 1880",
-  "credit": "Navajo (Diné). Chief Blanket (Third Phase), c. 1880. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/210030",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://www.artic.edu/iiif/2/68eb1f3b-1694-1698-9b49-f3baa494bbd6/full/843,/0/default.jpg",
-  "added": "2026-12-18",
-  "from": "15-24"
- },
- {
-  "src": "met",
-  "id": "13891",
-  "crop": [
-   60,
-   80,
-   460
-  ],
-  "title": "Quilt, Center Square and Bars pattern",
-  "artist": "Amish maker",
-  "date": "1892",
-  "credit": "Amish maker. Quilt, Center Square and Bars pattern, 1892. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/13891",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT10663.jpg",
-  "added": "2026-12-18",
-  "from": "15-25",
-  "trimmed": true
- },
- {
-  "src": "aic",
-  "id": "183317",
-  "title": "Aunt Hannah's quilting party",
-  "artist": "",
-  "date": "1896",
-  "credit": "Unknown. Aunt Hannah's quilting party, 1896. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/183317",
-  "crop": [
-   1662,
-   819,
-   773
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "trimmed": true,
-  "from": "15-26"
- },
- {
-  "src": "cma",
-  "id": "103614",
-  "crop": [
-   416,
-   0,
-   625
-  ],
-  "title": "Rug (banded pound blanket style)",
-  "artist": "Native North American, Southwest, Navajo (Diné)",
-  "date": "c. 1895–1910",
-  "credit": "Native North American, Southwest, Navajo (Diné). Rug (banded pound blanket style), c. 1895–1910. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1921.561",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "url": "https://openaccess-cdn.clevelandart.org/1921.561/1921.561_web.jpg",
-  "added": "2026-12-18",
-  "from": "15-27"
- },
- {
   "src": "cma",
   "id": "117205",
   "title": "Rug Banded with \"Diamond Stripes\"",
@@ -534,62 +457,7 @@
   "converter": "sandify_hi",
   "colours": 3,
   "detail": true,
-  "from": "15-28"
- },
- {
-  "src": "aic",
-  "id": "11790",
-  "title": "Square from a 'Crazy Quilt'",
-  "artist": "",
-  "date": "c. 1884",
-  "credit": "Unknown. Square from a 'Crazy Quilt', c. 1884. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/11790",
-  "crop": [
-   1012,
-   506,
-   759
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "15-29"
- },
- {
-  "src": "aic",
-  "id": "22379",
-  "crop": [
-   196,
-   392,
-   590
-  ],
-  "title": "\"Eye-Dazzler\" Weaving",
-  "artist": "Navajo (Diné)",
-  "date": "1880/1900",
-  "credit": "Navajo (Diné). \"Eye-Dazzler\" Weaving, 1880/1900. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/22379",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "15-30"
- },
- {
-  "src": "met",
-  "id": "313232",
-  "crop": [
-   104,
-   0,
-   313
-  ],
-  "title": "Wearing Blanket",
-  "artist": "Navajo",
-  "date": "1860–70",
-  "credit": "Navajo. Wearing Blanket, 1860–70. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/313232",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/AOA54_1979.206.1039.jpg",
-  "added": "2026-12-18",
-  "from": "15-31"
+  "from": "15-24"
  },
  {
   "src": "aic",
@@ -608,7 +476,26 @@
   "converter": "sandify_hi",
   "colours": 5,
   "detail": true,
-  "from": "15-32"
+  "from": "15-25"
+ },
+ {
+  "src": "cma",
+  "id": "103614",
+  "crop": [
+   416,
+   0,
+   625
+  ],
+  "title": "Rug (banded pound blanket style)",
+  "artist": "Native North American, Southwest, Navajo (Diné)",
+  "date": "c. 1895–1910",
+  "credit": "Native North American, Southwest, Navajo (Diné). Rug (banded pound blanket style), c. 1895–1910. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1921.561",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://openaccess-cdn.clevelandart.org/1921.561/1921.561_web.jpg",
+  "added": "2026-12-18",
+  "from": "15-26"
  },
  {
   "src": "aic",
@@ -627,24 +514,134 @@
   "converter": "sandify_hi",
   "colours": 6,
   "detail": true,
-  "from": "15-33"
+  "from": "15-27"
+ },
+ {
+  "src": "aic",
+  "id": "22379",
+  "crop": [
+   196,
+   392,
+   590
+  ],
+  "title": "\"Eye-Dazzler\" Weaving",
+  "artist": "Navajo (Diné)",
+  "date": "1880/1900",
+  "credit": "Navajo (Diné). \"Eye-Dazzler\" Weaving, 1880/1900. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/22379",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "15-28"
  },
  {
   "src": "met",
-  "id": "13899",
+  "id": "13889",
+  "title": "Star of Bethlehem Quilt",
+  "artist": "American",
+  "date": "ca. 1845",
+  "credit": "American. Star of Bethlehem Quilt, ca. 1845. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/13889",
+  "crop": [
+   735,
+   735,
+   737
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "15-29"
+ },
+ {
+  "src": "aic",
+  "id": "90972",
   "crop": [
    0,
-   0,
-   600
+   157,
+   473
   ],
-  "title": "Quilt, Eagle pattern",
-  "artist": "American",
-  "date": "ca. 1837–50",
-  "credit": "American. Quilt, Eagle pattern, ca. 1837–50. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/13899",
+  "title": "Bedcover",
+  "artist": "Sarah J. Harden",
+  "date": "1855",
+  "credit": "Sarah J. Harden. Bedcover, 1855. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/90972",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "from": "15-30"
+ },
+ {
+  "src": "met",
+  "id": "823661",
+  "crop": [
+   83,
+   46,
+   432
+  ],
+  "title": "Chief's blanket",
+  "artist": "Unidentified",
+  "date": "ca. 1865",
+  "credit": "Unidentified. Chief's blanket, ca. 1865. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/823661",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-17954-001.jpg",
+  "added": "2026-12-18",
+  "from": "15-31",
+  "trimmed": true
+ },
+ {
+  "src": "cma",
+  "id": "109787",
+  "title": "Fragment of a Quilted Skirt",
+  "artist": "England, late 18th century",
+  "date": "c. 1785",
+  "credit": "England, late 18th century. Fragment of a Quilted Skirt, c. 1785. The Cleveland Museum of Art.",
+  "page": "https://clevelandart.org/art/1928.4.2",
+  "crop": [
+   1290,
+   258,
+   774
+  ],
+  "hires": true,
   "converter": "sandify_hi",
   "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT1824.jpg",
+  "detail": true,
+  "from": "15-32"
+ },
+ {
+  "src": "met",
+  "id": "13904",
+  "crop": [
+   0,
+   131,
+   394
+  ],
+  "title": "Quilt, Hexagon or Honeycomb pattern",
+  "artist": "Rebecca Davis",
+  "date": "1846",
+  "credit": "Rebecca Davis. Quilt, Hexagon or Honeycomb pattern, 1846. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/13904",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT1817.jpg",
+  "added": "2026-12-18",
+  "from": "15-33"
+ },
+ {
+  "src": "aic",
+  "id": "90973",
+  "crop": [
+   300,
+   0,
+   450
+  ],
+  "title": "\"Log Cabin\" Quilt",
+  "artist": "",
+  "date": "Late 1880s",
+  "credit": "Unknown. \"Log Cabin\" Quilt, Late 1880s. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/90973",
+  "converter": "sandify_hi",
+  "colours": 6,
   "from": "15-34"
  },
  {
@@ -666,97 +663,6 @@
   "from": "15-35"
  },
  {
-  "src": "met",
-  "id": "13889",
-  "title": "Star of Bethlehem Quilt",
-  "artist": "American",
-  "date": "ca. 1845",
-  "credit": "American. Star of Bethlehem Quilt, ca. 1845. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/13889",
-  "crop": [
-   735,
-   735,
-   737
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 4,
-  "detail": true,
-  "from": "15-36"
- },
- {
-  "src": "aic",
-  "id": "90972",
-  "crop": [
-   0,
-   157,
-   473
-  ],
-  "title": "Bedcover",
-  "artist": "Sarah J. Harden",
-  "date": "1855",
-  "credit": "Sarah J. Harden. Bedcover, 1855. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/90972",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "from": "15-37"
- },
- {
-  "src": "met",
-  "id": "13904",
-  "crop": [
-   0,
-   131,
-   394
-  ],
-  "title": "Quilt, Hexagon or Honeycomb pattern",
-  "artist": "Rebecca Davis",
-  "date": "1846",
-  "credit": "Rebecca Davis. Quilt, Hexagon or Honeycomb pattern, 1846. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/13904",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT1817.jpg",
-  "added": "2026-12-18",
-  "from": "15-38"
- },
- {
-  "src": "cma",
-  "id": "109787",
-  "title": "Fragment of a Quilted Skirt",
-  "artist": "England, late 18th century",
-  "date": "c. 1785",
-  "credit": "England, late 18th century. Fragment of a Quilted Skirt, c. 1785. The Cleveland Museum of Art.",
-  "page": "https://clevelandart.org/art/1928.4.2",
-  "crop": [
-   1290,
-   258,
-   774
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "15-39"
- },
- {
-  "src": "aic",
-  "id": "90973",
-  "crop": [
-   300,
-   0,
-   450
-  ],
-  "title": "\"Log Cabin\" Quilt",
-  "artist": "",
-  "date": "Late 1880s",
-  "credit": "Unknown. \"Log Cabin\" Quilt, Late 1880s. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/90973",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "15-40"
- },
- {
   "src": "aic",
   "id": "76706",
   "crop": [
@@ -771,7 +677,42 @@
   "page": "https://www.artic.edu/artworks/76706",
   "converter": "sandify_hi",
   "colours": 5,
-  "from": "15-41"
+  "from": "15-36"
+ },
+ {
+  "src": "aic",
+  "id": "92817",
+  "crop": [
+   196,
+   392,
+   590
+  ],
+  "title": "Children at Play (Furnishing Fabric)",
+  "artist": "Merrimack Manufacturing Company",
+  "date": "1886/90",
+  "credit": "Merrimack Manufacturing Company. Children at Play (Furnishing Fabric), 1886/90. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/92817",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "15-37"
+ },
+ {
+  "src": "aic",
+  "id": "210028",
+  "crop": [
+   43,
+   200,
+   495
+  ],
+  "title": "Chief Blanket (Third Phase)",
+  "artist": "Navajo (Diné)",
+  "date": "c. 1880",
+  "credit": "Navajo (Diné). Chief Blanket (Third Phase), c. 1880. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/210028",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "trimmed": true,
+  "from": "15-38"
  },
  {
   "src": "aic",
@@ -791,59 +732,7 @@
   "colours": 5,
   "detail": true,
   "trimmed": true,
-  "from": "15-42"
- },
- {
-  "src": "aic",
-  "id": "210028",
-  "crop": [
-   43,
-   200,
-   495
-  ],
-  "title": "Chief Blanket (Third Phase)",
-  "artist": "Navajo (Diné)",
-  "date": "c. 1880",
-  "credit": "Navajo (Diné). Chief Blanket (Third Phase), c. 1880. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/210028",
-  "converter": "sandify_hi",
-  "colours": 5,
-  "trimmed": true,
-  "from": "15-43"
- },
- {
-  "src": "aic",
-  "id": "92817",
-  "crop": [
-   196,
-   392,
-   590
-  ],
-  "title": "Children at Play (Furnishing Fabric)",
-  "artist": "Merrimack Manufacturing Company",
-  "date": "1886/90",
-  "credit": "Merrimack Manufacturing Company. Children at Play (Furnishing Fabric), 1886/90. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/92817",
-  "converter": "sandify_hi",
-  "colours": 6,
-  "from": "15-44"
- },
- {
-  "src": "met",
-  "id": "13859",
-  "crop": [
-   0,
-   0,
-   543
-  ],
-  "title": "Wholecloth quilt",
-  "artist": "British, probably",
-  "date": "ca. 1790",
-  "credit": "British, probably. Wholecloth quilt, ca. 1790. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/13859",
-  "converter": "sandify_hi",
-  "colours": 4,
-  "from": "15-45"
+  "from": "15-39"
  },
  {
   "src": "aic",
@@ -860,7 +749,154 @@
   "page": "https://www.artic.edu/artworks/23516",
   "converter": "sandify_hi",
   "colours": 4,
+  "from": "15-40"
+ },
+ {
+  "src": "met",
+  "id": "13899",
+  "crop": [
+   0,
+   0,
+   600
+  ],
+  "title": "Quilt, Eagle pattern",
+  "artist": "American",
+  "date": "ca. 1837–50",
+  "credit": "American. Quilt, Eagle pattern, ca. 1837–50. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/13899",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "url": "https://images.metmuseum.org/CRDImages/ad/web-large/DT1824.jpg",
+  "from": "15-41"
+ },
+ {
+  "src": "met",
+  "id": "13859",
+  "crop": [
+   0,
+   0,
+   543
+  ],
+  "title": "Wholecloth quilt",
+  "artist": "British, probably",
+  "date": "ca. 1790",
+  "credit": "British, probably. Wholecloth quilt, ca. 1790. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/13859",
+  "converter": "sandify_hi",
+  "colours": 4,
+  "from": "15-42"
+ },
+ {
+  "src": "met",
+  "id": "823662",
+  "title": "Chief's blanket",
+  "artist": "Unidentified",
+  "date": "1865–70",
+  "credit": "Unidentified. Chief's blanket, 1865–70. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/823662",
+  "crop": [
+   912,
+   228,
+   684
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 4,
+  "detail": true,
+  "from": "15-43"
+ },
+ {
+  "src": "met",
+  "id": "313232",
+  "crop": [
+   104,
+   0,
+   313
+  ],
+  "title": "Wearing Blanket",
+  "artist": "Navajo",
+  "date": "1860–70",
+  "credit": "Navajo. Wearing Blanket, 1860–70. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/313232",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://images.metmuseum.org/CRDImages/ao/web-large/AOA54_1979.206.1039.jpg",
+  "added": "2026-12-18",
+  "from": "15-44"
+ },
+ {
+  "src": "aic",
+  "id": "181719",
+  "crop": [
+   196,
+   196,
+   590
+  ],
+  "title": "John L. Sullivan Quilt",
+  "artist": "",
+  "date": "c. 1890",
+  "credit": "Unknown. John L. Sullivan Quilt, c. 1890. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/181719",
+  "converter": "sandify_hi",
+  "colours": 6,
+  "from": "15-45"
+ },
+ {
+  "src": "aic",
+  "id": "210030",
+  "crop": [
+   322,
+   0,
+   485
+  ],
+  "title": "Chief Blanket (Third Phase)",
+  "artist": "Navajo (Diné)",
+  "date": "c. 1880",
+  "credit": "Navajo (Diné). Chief Blanket (Third Phase), c. 1880. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/210030",
+  "converter": "sandify_hi",
+  "colours": 5,
+  "url": "https://www.artic.edu/iiif/2/68eb1f3b-1694-1698-9b49-f3baa494bbd6/full/843,/0/default.jpg",
+  "added": "2026-12-18",
   "from": "15-46"
+ },
+ {
+  "src": "met",
+  "id": "13647",
+  "title": "Quilt Top, Crazy pattern",
+  "artist": "American",
+  "date": "ca. 1885",
+  "credit": "American. Quilt Top, Crazy pattern, ca. 1885. The Metropolitan Museum of Art.",
+  "page": "https://www.metmuseum.org/art/collection/search/13647",
+  "crop": [
+   1020,
+   1530,
+   766
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 6,
+  "detail": true,
+  "from": "15-47"
+ },
+ {
+  "src": "aic",
+  "id": "122875",
+  "title": "Men's Wearing Blanket (Third Phase Chief Style)",
+  "artist": "Navajo (Diné)",
+  "date": "c. 1870–1880",
+  "credit": "Navajo (Diné). Men's Wearing Blanket (Third Phase Chief Style), c. 1870–1880. The Art Institute of Chicago.",
+  "page": "https://www.artic.edu/artworks/122875",
+  "crop": [
+   798,
+   1330,
+   800
+  ],
+  "hires": true,
+  "converter": "sandify_hi",
+  "colours": 5,
+  "detail": true,
+  "from": "15-48"
  },
  {
   "src": "aic",
@@ -880,42 +916,6 @@
   "colours": 6,
   "detail": true,
   "trimmed": true,
-  "from": "15-47"
- },
- {
-  "src": "met",
-  "id": "13647",
-  "title": "Quilt Top, Crazy pattern",
-  "artist": "American",
-  "date": "ca. 1885",
-  "credit": "American. Quilt Top, Crazy pattern, ca. 1885. The Metropolitan Museum of Art.",
-  "page": "https://www.metmuseum.org/art/collection/search/13647",
-  "crop": [
-   1020,
-   1530,
-   766
-  ],
-  "hires": true,
-  "converter": "sandify_hi",
-  "colours": 6,
-  "detail": true,
-  "from": "15-48"
- },
- {
-  "src": "aic",
-  "id": "181719",
-  "crop": [
-   196,
-   196,
-   590
-  ],
-  "title": "John L. Sullivan Quilt",
-  "artist": "",
-  "date": "c. 1890",
-  "credit": "Unknown. John L. Sullivan Quilt, c. 1890. The Art Institute of Chicago.",
-  "page": "https://www.artic.edu/artworks/181719",
-  "converter": "sandify_hi",
-  "colours": 6,
   "from": "15-49"
  }
 ]
