@@ -36,6 +36,8 @@ final class LevelScreenTests: XCTestCase {
         app.launch()
         XCTAssertTrue(app.descendants(matching: .any)["board"].waitForExistence(timeout: 15))
         Thread.sleep(forTimeInterval: 1.0)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "bonus-plaque", in: self)   // plaque where the pots go
+        Thread.sleep(forTimeInterval: 4.5)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "bonus-level", in: self)
         app.terminate()
     }

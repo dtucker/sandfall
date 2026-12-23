@@ -186,7 +186,8 @@ struct BonusLevelScreen: View {
                 if let tip, !intro.active, !motion.status.moved, !motion.status.won { TipCard(text: tip) { self.tip = nil } }
             }
             VStack { Spacer(); BonusTools(motion: motion, theme: theme, restart: restart).padding(.bottom, 12) }
-                IntroTapCatcher(intro: intro)
+                .opacity(intro.active ? 0 : 1).animation(.easeOut(duration: 0.4), value: intro.active)
+            IntroTapCatcher(intro: intro)
             #if DEBUG
             if overlay { FrameOverlay(stats: motion.stats).padding(.top, LevelHeader.height) }
             #endif
@@ -195,6 +196,8 @@ struct BonusLevelScreen: View {
         .sheet(isPresented: $pause) {
             PauseSheet(app: app, theme: theme, mode: level.mode, restart: { pause = false; restart() }, gallery: { pause = false; app.toGallery() })
         }
+        // the sand waits for the player (Dan, 2026-12-22): no tilting it before the plaque and painting are gone
+        .onChange(of: intro.active, initial: true) { _, on in motion.paused = on || pause }
         .onChange(of: app.keyTick) { _, _ in
             switch app.key {
             case .undo: break
@@ -206,8 +209,8 @@ struct BonusLevelScreen: View {
         }
         .preferredColorScheme(theme.colorScheme)
         // frozen while paused, and whenever the app isn't in front (Control Center, a call, the app switcher)
-        .onChange(of: pause) { _, p in motion.paused = p || phase != .active }
-        .onChange(of: phase) { _, p in motion.paused = pause || p != .active }
+        .onChange(of: pause) { _, p in motion.paused = p || intro.active || phase != .active }
+        .onChange(of: phase) { _, p in motion.paused = pause || intro.active || p != .active }
         .onChange(of: motion.status.won) { _, w in if w, let s = bonusStars { app.won(motion.n, stars: s) } }
         .onAppear { if !still && !LevelScreen.noTips, let t = LevelScreen.tip(for: level.mode), LevelScreen.firstTime(t.key) { tip = t.text } }
     }

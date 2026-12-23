@@ -420,9 +420,11 @@ struct BonusBoardView: View {
                 .allowsHitTesting(false)
                 if let r = intro?.reveal, intro?.active == true {
                     TimelineView(.animation(paused: still)) { tl in
-                        // no jars here: the plaque hangs over the painting's lower part
+                        // as on the other levels (N20d): the painting over the sand, the plaque where the rail and
+                        // the waiting pots will be
                         Canvas { g, _ in r.draw(&g, pic: CGRect(x: 0, y: 0, width: L.P, height: L.P),
-                                                below: CGRect(x: 0, y: L.P * 0.5, width: L.P, height: L.P * 0.5), theme: motion.theme, now: tl.date) }
+                                                below: CGRect(x: 0, y: L.P + 4, width: L.W, height: max(60, L.H - L.P - 4)),
+                                                theme: motion.theme, now: tl.date) }
                     }
                     .allowsHitTesting(false)
                 }
