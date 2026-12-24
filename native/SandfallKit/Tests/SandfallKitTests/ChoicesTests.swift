@@ -22,7 +22,8 @@ final class ChoicesTests: XCTestCase {
         XCTAssertFalse(c.contains { Game.place(of: $0).world == 0 }, "not the room just played (others are left)")
         XCTAssertEqual(c, c.sorted { GameProgress.hardness($0) < GameProgress.hardness($1) }, "gentlest first")
         XCTAssertTrue(c.allSatisfy(p.canPlay))
-        XCTAssertEqual(GameProgress(p.save).picks(), c, "the same choice after a relaunch")
+        var again = GameProgress(p.save)
+        XCTAssertEqual(again.picks(), c, "the same choice after a relaunch")
     }
 
     func testANewChoiceAfterEveryPainting() {
