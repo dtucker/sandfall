@@ -18,10 +18,8 @@ final class FirstRunTests: XCTestCase {
         app.launch()
         XCTAssertTrue(any["title"].waitForExistence(timeout: 30), "title")
         note("FIRSTRUN title after \(Date().timeIntervalSince(t0))s")
-        any["play"].tap()
-        XCTAssertTrue(any["frame-0"].waitForExistence(timeout: 30), "gallery")
-        any["frame-0"].tap()
         let t1 = Date()
+        any["play"].tap()   // a new player goes straight into the guided start (N24)
         XCTAssertTrue(any["reveal"].waitForExistence(timeout: 60), "plaque")
         note("FIRSTRUN plaque \(Date().timeIntervalSince(t1))s after Play")
         Thread.sleep(forTimeInterval: 2)
@@ -32,7 +30,7 @@ final class FirstRunTests: XCTestCase {
         // the first real win (played by -autoplay): keepsake video, menus leave the Bauhaus look; then Next
         app.launchArguments = ["-board", "0", "-autoplay", "-revealAuto", "-stallLog"]
         app.launch()
-        let next = app.buttons["Next level"]
+        let next = app.buttons["Next painting"]
         XCTAssertTrue(next.waitForExistence(timeout: 150), "win card")
         Thread.sleep(forTimeInterval: 1.0)
         next.tap()

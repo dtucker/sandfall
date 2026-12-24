@@ -45,8 +45,8 @@ struct SandfallApp: App {
             guard p == .active else { return }
             // signs in once; then tells Game Center what's done (pictures finished in the web or wrapper app count too)
             GameCenter.shared.signIn()
-            let t = SaveStore.shared.progress.totals
-            GameCenter.shared.report(pictures: t.pictures, worlds: t.worlds)
+            let t = SaveStore.shared.progress.collected
+            GameCenter.shared.report(pictures: t.pictures, worlds: t.rooms)
         }
     }
     @Environment(\.scenePhase) private var phase

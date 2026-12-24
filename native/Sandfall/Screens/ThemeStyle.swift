@@ -113,38 +113,34 @@ struct PressStyle: ButtonStyle {
     }
 }
 
-/// Overall progress: one slim jar per world. Found worlds come first, in the order they were found, each filled
-/// with its own colour as its pictures are finished; worlds still to find are dashed outlines (`progressShelf`).
+/// Overall progress: one slim jar per room, in room order, each filled with its own colour as its paintings are
+/// finished (outlined in its colour once it's full).
 struct ProgressShelf: View {
     let progress: GameProgress, theme: WorldTheme
     var body: some View {
         let themes = GameData.shared.themes
-        let order = progress.order + (0..<Game.worldCount).filter { !progress.order.contains($0) }
+        let got = progress.collected
         Canvas { ctx, size in
-            let n = Double(order.count), gap = 3.0
+            let n = Double(Game.worldCount), gap = 3.0
             let w = (size.width - gap * (n - 1)) / n, h = size.height
-            for (k, wd) in order.enumerated() {
-                let x = Double(k) * (w + gap)
+            for wd in 0..<Game.worldCount {
+                let x = Double(wd) * (w + gap)
                 let jar = Path(roundedRect: CGRect(x: x, y: 0, width: w, height: h), cornerRadius: min(w / 2, 4))
-                if progress.order.contains(wd) {
-                    let done = Double(progress.doneCount(inWorld: wd)) / Double(Game.size(of: wd))
-                    let col = themes[wd].signature
-                    ctx.fill(jar, with: .color(theme.fg.opacity(0.06)))
-                    if done > 0 {
-                        let fh = max(2, h * done)
-                        var c = ctx
-                        c.clip(to: jar)
-                        c.fill(Path(CGRect(x: x, y: h - fh, width: w, height: fh)), with: .color(col))
-                    }
-                    ctx.stroke(jar, with: .color(progress.isWorldDone(wd) ? col : theme.fg.opacity(0.35)), lineWidth: 1)
-                } else {
-                    ctx.stroke(jar, with: .color(theme.fg.opacity(0.22)), style: StrokeStyle(lineWidth: 1, dash: [2, 2]))
+                let done = Double(progress.doneCount(inWorld: wd)) / Double(Game.size(of: wd))
+                let col = themes[wd].signature
+                ctx.fill(jar, with: .color(theme.fg.opacity(0.06)))
+                if done > 0 {
+                    let fh = max(2, h * done)
+                    var c = ctx
+                    c.clip(to: jar)
+                    c.fill(Path(CGRect(x: x, y: h - fh, width: w, height: fh)), with: .color(col))
                 }
+                ctx.stroke(jar, with: .color(done >= 1 ? col : theme.fg.opacity(0.3)), lineWidth: 1)
             }
         }
         .frame(height: 34)
         .accessibilityElement()
-        .accessibilityLabel("\(progress.totals.pictures) of \(Game.levelCount) pictures, \(progress.totals.worlds) of \(Game.worldCount) worlds finished")
+        .accessibilityLabel("\(got.pictures) of \(Game.levelCount) paintings, \(got.rooms) of \(Game.worldCount) rooms finished")
     }
 }
 

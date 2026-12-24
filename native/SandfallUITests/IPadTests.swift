@@ -19,11 +19,10 @@ final class IPadTests: XCTestCase {
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "land-title", in: self)
 
         any["play"].tap()
-        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "the gallery")
-        Thread.sleep(forTimeInterval: 1.0)
-        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "land-gallery", in: self)
-
-        any["frame-14"].tap()
+        XCTAssertTrue(app.pickCards.firstMatch.waitForExistence(timeout: 15), "the choice of what's next")
+        Thread.sleep(forTimeInterval: 1.4)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "land-choose", in: self)
+        let n = app.pickFirst()
         XCTAssertTrue(any["board"].waitForExistence(timeout: 15), "the level opens")
         Thread.sleep(forTimeInterval: 1.2)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "land-level", in: self)
@@ -44,13 +43,19 @@ final class IPadTests: XCTestCase {
 
         // ⌘G: back to the gallery
         app.typeKey("g", modifierFlags: .command)
-        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "⌘G goes back to the gallery")
+        XCTAssertTrue(any["frame-\(n)"].waitForExistence(timeout: 10), "⌘G goes back to the room's wall")
+        Thread.sleep(forTimeInterval: 1.0)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "land-gallery", in: self)
+        app.buttons["Gallery"].firstMatch.tap()
+        XCTAssertTrue(any["world-0"].waitForExistence(timeout: 10), "the Gallery of rooms")
+        Thread.sleep(forTimeInterval: 1.0)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "land-rooms", in: self)
         app.terminate()
 
         // the win card, centred, not stretched
         app.launchArguments = ["-board", "0", "-win", "-fresh", "-done", "0", "-revealAuto"]
         app.launch()
-        XCTAssertTrue(app.buttons["Next level"].waitForExistence(timeout: 20), "win card")
+        XCTAssertTrue(app.buttons["Next painting"].waitForExistence(timeout: 20), "win card")
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "land-win", in: self)
         app.terminate()

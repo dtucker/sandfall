@@ -13,8 +13,7 @@ final class LifecycleTests: XCTestCase {
         let any = app.descendants(matching: .any)
         XCTAssertTrue(any["play"].waitForExistence(timeout: 15))
         any["play"].tap()
-        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "gallery")
-        any["frame-14"].tap()
+        let n = app.pickFirst()   // the choice of what's next (N24)
         XCTAssertTrue(any["board"].waitForExistence(timeout: 15), "the level opens")
         Thread.sleep(forTimeInterval: 1)
 
@@ -29,8 +28,8 @@ final class LifecycleTests: XCTestCase {
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "reopened-level", in: self)
 
         // and it closes into its gallery, as if it had never gone away
-        app.buttons["Gallery"].tap()
-        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "back in the world's gallery")
+        app.buttons["Gallery"].firstMatch.tap()
+        XCTAssertTrue(any["frame-\(n)"].waitForExistence(timeout: 10), "back in its room's wall")
     }
 
     @MainActor
@@ -40,11 +39,11 @@ final class LifecycleTests: XCTestCase {
         app.launch()
         let any = app.descendants(matching: .any)
         XCTAssertTrue(any["play"].waitForExistence(timeout: 15))
-        any["play"].tap()
-        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "gallery")
+        app.openRoom(0)
+        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "a room's wall")
         Thread.sleep(forTimeInterval: 1)
 
-        // gallery → worlds list (a synthesized edge drag sometimes doesn't register on a busy simulator: two tries)
+        // a room's wall → the Gallery of rooms (a synthesized edge drag sometimes doesn't register on a busy simulator: two tries)
         XCTAssertTrue(swipeBack(app, until: any["world-0"]), "edge swipe goes back to the worlds list")
         Thread.sleep(forTimeInterval: 1)
         // worlds list → title

@@ -36,7 +36,7 @@ final class GameData {
         // the first frame; the other ~100 files load on a background thread a moment later
         let saved = SaveStore.shared.progress
         let w = Game.place(of: saved.level).world
-        let first = saved.totals.pictures > 0 ? file.worlds[w] : menuFile.theme
+        let first = saved.collected.pictures > 0 ? file.worlds[w] : menuFile.theme
         Fonts.register(file.fonts, in: res.appendingPathComponent("Fonts"),
                        first: Fonts.families(in: [String(describing: first.tokens), String(describing: first.cv),
                                                   WorldStyles.familiesText(world: first.world)], of: file.fonts))

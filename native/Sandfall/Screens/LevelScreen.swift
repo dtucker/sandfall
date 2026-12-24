@@ -35,6 +35,8 @@ struct LevelScreen: View {
     static let showWin = SandfallApp.args.contains("-win")
     /// Debug `-notips`: no first-time tips or hints (App Store screenshots).
     static let noTips = SandfallApp.args.contains("-notips")
+    /// The win card's main button: on through the guided start, then the choice (N24).
+    static func nextTitle(_ app: AppModel) -> String { app.progress.inGuidedStart ? "Next painting" : "What's next?" }
 
     /// The tip shown once per kind of level (`INTROS`), keyed as the web's `sandfall-seen`.
     static func tip(for mode: Mode) -> (key: String, text: String)? {
@@ -97,7 +99,7 @@ struct MainLevelScreen: View {
             if motion.status.won || LevelScreen.showWin {
                 WinCard(theme: theme, title: winTitle, message: winMessage, picture: motion.scene.pictureImage,
                         video: video, pictureName: level.name,
-                        next: { app.next(after: level.n) },
+                        nextTitle: LevelScreen.nextTitle(app), next: { app.next(after: level.n) },
                         gallery: { app.toGallery() }, replay: { restart() })
             }
         }
@@ -239,7 +241,7 @@ struct BonusLevelScreen: View {
                     picture: nil, nextTitle: "Start over", finish: false, next: restart, gallery: { app.toGallery() }, replay: nil)
         } else {
             WinCard(theme: theme, title: "Done", message: "Every pot filled.", picture: nil,
-                    next: { app.next(after: n) }, gallery: { app.toGallery() }, replay: restart)
+                    nextTitle: LevelScreen.nextTitle(app), next: { app.next(after: n) }, gallery: { app.toGallery() }, replay: restart)
         }
     }
 
@@ -278,7 +280,8 @@ struct LevelHeader: View {
                 .buttonStyle(.glass).buttonBorderShape(.circle).controlSize(.large)
             VStack(alignment: .leading, spacing: 1) {
                 // one line each at any width: the name shrinks before it would wrap or clip (QUALITY 4)
-                StyledText(text: "World \(Game.place(of: level.n).world + 1) · Level \(Game.place(of: level.n).index + 1)",
+                // the room and the painting's place in it (N24: rooms, not numbered worlds)
+                StyledText(text: "\(GameData.shared.themes[Game.place(of: level.n).world].name) · \(Game.place(of: level.n).index + 1) of \(Game.size(of: Game.place(of: level.n).world))",
                            part: "levelKicker", theme: theme, size: 11, relativeTo: .caption)
                     .lineLimit(1).minimumScaleFactor(0.7)
                 StyledText(text: level.name, part: "levelName", theme: theme, size: 24).lineLimit(1).minimumScaleFactor(0.5)
@@ -453,7 +456,7 @@ struct SettingsSheet: View {
     }
 }
 
-/// The card after a win: Next level first, then the gallery and replay, and sharing the picture.
+/// The card after a win: Next (the choice of what's next) first, then the gallery and replay, and sharing the picture.
 struct WinCard: View {
     let theme: WorldTheme
     let title: String, message: String
@@ -462,7 +465,8 @@ struct WinCard: View {
     /// Video puts it in Photos.
     var video: URL? = nil
     var pictureName = ""
-    var nextTitle = "Next level"
+    /// "Next painting" through the guided start, then "What's next?" (the choice, N24): `LevelScreen.nextTitle`.
+    var nextTitle = "What's next?"
     /// False on cards that aren't a finish (a broken tilt pot): no rating ask there.
     var finish = true
     let next: () -> Void, gallery: () -> Void

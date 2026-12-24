@@ -32,6 +32,28 @@ final class ScreenshotTests: XCTestCase {
 }
 
 extension XCUIApplication {
+    /// Title → the Gallery → a room's wall (N24: Play now opens the choice of what's next).
+    func openRoom(_ w: Int) {
+        let any = descendants(matching: .any)
+        XCTAssertTrue(any["worlds"].waitForExistence(timeout: 15), "the Gallery button")
+        any["worlds"].tap()
+        let room = any["world-\(w)"]
+        XCTAssertTrue(room.waitForExistence(timeout: 10), "the Gallery of rooms")
+        for _ in 0..<12 where !room.isHittable { swipeUp() }
+        room.tap()
+    }
+    /// The paintings on offer in the choice of what's next (N24), top (gentlest) first.
+    var pickCards: XCUIElementQuery {
+        descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'pick-' AND identifier != 'pick-gallery'"))
+    }
+    /// From the choice: plays its first (gentlest) painting; returns its level number, or -1.
+    @discardableResult func pickFirst() -> Int {
+        let c = pickCards.firstMatch
+        guard c.waitForExistence(timeout: 15) else { XCTFail("no choice of what's next"); return -1 }
+        let n = Int(c.identifier.dropFirst("pick-".count)) ?? -1
+        c.tap()
+        return n
+    }
     /// Swipes the intro's plaque off its nail the way a player would (N23): from its middle, quickly to the right.
     func swipePlaqueOff() {
         let plaque = descendants(matching: .any)["plaque"]

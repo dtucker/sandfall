@@ -1,12 +1,12 @@
 import XCTest
 
-/// N11: the screens around the levels. The title, a world's gallery, tapping a picture (it zooms into the level)
-/// and back, the worlds list, and picking the next world at a world's end.
+/// N11, N24: the screens around the levels. The title, the choice of what's next, a level (its plaque), a room's
+/// wall, the Gallery of rooms, and hearting a room.
 final class ScreensTests: XCTestCase {
     override func setUp() { continueAfterFailure = true }
 
     @MainActor
-    func testTitleGalleryAndWorlds() {
+    func testTitleChoiceAndGallery() {
         let app = XCUIApplication()
         app.launchArguments = ["-fresh", "-done", "0-13"]
         app.launch()
@@ -16,11 +16,14 @@ final class ScreensTests: XCTestCase {
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "title", in: self)
 
         any["play"].tap()
-        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "gallery")
-        Thread.sleep(forTimeInterval: 1.2)
-        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "gallery", in: self)
-
-        any["frame-14"].tap()
+        let card = app.pickCards.firstMatch
+        XCTAssertTrue(card.waitForExistence(timeout: 15), "the choice of what's next")
+        XCTAssertEqual(app.pickCards.count, 3)
+        XCTAssertTrue(any["fav-note"].waitForExistence(timeout: 3), "what a favourite room does, the first time")
+        Thread.sleep(forTimeInterval: 1.4)   // dealt in
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "choose", in: self)
+        let n = Int(card.identifier.dropFirst("pick-".count)) ?? -1
+        card.tap()
         XCTAssertTrue(any["board"].waitForExistence(timeout: 15), "the level opens")
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "gallery-level", in: self)   // the plaque (N20)
@@ -35,46 +38,53 @@ final class ScreensTests: XCTestCase {
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "reveal-art", in: self)       // mid-way (N20d)
         Thread.sleep(forTimeInterval: 2.0)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "reveal-sand", in: self)
-        app.buttons["Gallery"].tap()
-        XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10), "back in the gallery")
+        app.buttons["Gallery"].firstMatch.tap()
+        XCTAssertTrue(any["frame-\(n)"].waitForExistence(timeout: 10), "its room's wall")
         Thread.sleep(forTimeInterval: 1.0)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "gallery", in: self)
 
-        app.buttons["Worlds"].tap()
-        XCTAssertTrue(any["world-0"].waitForExistence(timeout: 10), "worlds list")
+        app.buttons["Gallery"].firstMatch.tap()
+        XCTAssertTrue(any["world-0"].waitForExistence(timeout: 10), "the Gallery of rooms")
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "worlds", in: self)
         app.terminate()
     }
 
+    /// Hearting a room puts its next painting in the choice.
     @MainActor
-    func testPickTheNextWorld() {
+    func testFavouriteRoom() {
         let app = XCUIApplication()
-        app.launchArguments = ["-fresh", "-done", "0-51", "-revealAuto"]   // world 1 is 52 pictures (2026-12-19)
+        app.launchArguments = ["-fresh", "-done", "0-13", "-revealAuto"]
+        app.launch()
+        let any = app.descendants(matching: .any)
+        XCTAssertTrue(any["worlds"].waitForExistence(timeout: 15))
+        any["worlds"].tap()
+        let w = WorldSizes.sizes.count - 2   // Under the Big Top
+        let heart = any["heart-\(w)"]
+        for _ in 0..<12 where !heart.isHittable { app.swipeUp() }
+        heart.tap()
+        Thread.sleep(forTimeInterval: 0.6)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "rooms-heart", in: self)
+        for _ in 0..<12 where !any["whats-next"].isHittable { app.swipeDown() }
+        any["whats-next"].tap()
+        XCTAssertTrue(any["pick-\(WorldSizes.start(of: w))"].waitForExistence(timeout: 15), "the favourite room's next painting is on offer")
+        XCTAssertFalse(any["fav-note"].exists, "no need to explain it now")
+        Thread.sleep(forTimeInterval: 1.4)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "choose-fav", in: self)
+        app.terminate()
+    }
+
+    /// A new player goes straight into the guided start.
+    @MainActor
+    func testGuidedStart() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-fresh", "-revealAuto", "-notips"]
         app.launch()
         let any = app.descendants(matching: .any)
         XCTAssertTrue(any["play"].waitForExistence(timeout: 15))
         any["play"].tap()
-        let pick = any["pick-world"]
-        // the gate is at the end of the wall; a lazy grid may not have made it yet
-        XCTAssertTrue(any["frame-1"].waitForExistence(timeout: 10) || any["frame-50"].waitForExistence(timeout: 2), "gallery")
-        for _ in 0..<8 where !pick.waitForExistence(timeout: 2) { app.swipeUp() }
-        XCTAssertTrue(pick.waitForExistence(timeout: 10), "the gate offers the next world")
-        // the gate is at the end of the wall
-        for _ in 0..<6 where !pick.isHittable { app.swipeUp() }
-        Thread.sleep(forTimeInterval: 0.8)
-        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "gallery-end", in: self)
-        pick.tap()
-        let offer = any.matching(NSPredicate(format: "identifier BEGINSWITH 'offer-'"))
-        XCTAssertTrue(offer.firstMatch.waitForExistence(timeout: 10), "the picker")
-        XCTAssertGreaterThanOrEqual(offer.count, 2)
-        Thread.sleep(forTimeInterval: 1.6)   // the postcards are dealt in (N21)
-        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "choose", in: self)
-        let id = offer.firstMatch.identifier
-        let w = Int(id.dropFirst("offer-".count)) ?? -1
-        offer.firstMatch.tap()
-        XCTAssertTrue(any["frame-\(WorldSizes.start(of: w))"].waitForExistence(timeout: 10), "the picked world opens on its gallery")
-        Thread.sleep(forTimeInterval: 1.0)
-        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "new-world", in: self)
+        XCTAssertTrue(any["board"].waitForExistence(timeout: 15), "the first painting, no choice yet")
+        XCTAssertFalse(app.pickCards.firstMatch.exists)
         app.terminate()
     }
 }

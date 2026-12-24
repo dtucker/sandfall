@@ -13,7 +13,7 @@ final class FeedbackTests: XCTestCase {
         // 7 finished: a win card, and no ask
         app.launchArguments = ["-fresh", "-ratingTest", "-done", "0-6", "-board", "14", "-still", "-win"]
         app.launch()
-        XCTAssertTrue(app.buttons["Next level"].waitForExistence(timeout: 20), "win card")
+        XCTAssertTrue(app.buttons["Next painting"].waitForExistence(timeout: 20), "win card")
         Thread.sleep(forTimeInterval: 4)
         XCTAssertTrue(any["rating-asks-0"].exists, "no ask before 8 pictures")
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "rating-not-yet", in: self)
@@ -22,7 +22,7 @@ final class FeedbackTests: XCTestCase {
         // 8 finished: the app hands over to Apple's prompt a moment after the card
         app.launchArguments = ["-fresh", "-ratingTest", "-done", "0-7", "-board", "14", "-still", "-win"]
         app.launch()
-        XCTAssertTrue(app.buttons["Next level"].waitForExistence(timeout: 20), "win card")
+        XCTAssertTrue(app.buttons["Next painting"].waitForExistence(timeout: 20), "win card")
         XCTAssertTrue(any["rating-asks-1"].waitForExistence(timeout: 10), "asked at 8 pictures")
         // iOS draws the prompt itself, sometimes several seconds later on a busy simulator
         let button = notNow(app)
@@ -33,7 +33,7 @@ final class FeedbackTests: XCTestCase {
 
         // the same version again (Replay brings the card back): no second ask
         app.buttons["Replay"].tap()
-        XCTAssertTrue(app.buttons["Next level"].waitForExistence(timeout: 20), "win card again")
+        XCTAssertTrue(app.buttons["Next painting"].waitForExistence(timeout: 20), "win card again")
         Thread.sleep(forTimeInterval: 4)
         XCTAssertTrue(any["rating-asks-1"].exists, "asked once per version")
         XCTAssertFalse(any["rating-asks-2"].exists, "asked once per version")
@@ -48,7 +48,7 @@ final class FeedbackTests: XCTestCase {
         app.launch()
         let any = app.descendants(matching: .any)
         XCTAssertTrue(any["title"].waitForExistence(timeout: 15))
-        any["play"].tap()
+        app.openRoom(0)
         XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10))
         app.buttons["Settings"].tap()
         XCTAssertTrue(any["setting-sound"].waitForExistence(timeout: 10), "settings form")
@@ -58,7 +58,7 @@ final class FeedbackTests: XCTestCase {
         app.launchArguments = ["-fresh", "-done", "0-13", "-supportEmail", "hello@example.com", "-appStoreID", "1234567890", "-revealAuto"]
         app.launch()
         XCTAssertTrue(any["title"].waitForExistence(timeout: 15))
-        any["play"].tap()
+        app.openRoom(0)
         XCTAssertTrue(any["frame-14"].waitForExistence(timeout: 10))
         app.buttons["Settings"].tap()
         let feedback = any["setting-feedback"]

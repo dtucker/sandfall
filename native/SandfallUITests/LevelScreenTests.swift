@@ -24,12 +24,12 @@ final class LevelScreenTests: XCTestCase {
         // for it here meant polling the UI while the sand ran, which timed out on the bigger simulators.
         app.launchArguments = ["-board", "0", "-win", "-fresh", "-done", "0", "-revealAuto"]   // level 0 counted, so Next opens level 1
         app.launch()
-        let next = app.buttons["Next level"]
+        let next = app.buttons["Next painting"]   // the guided start (N24)
         XCTAssertTrue(next.waitForExistence(timeout: 20), "win card")
         Thread.sleep(forTimeInterval: 0.8)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "win", in: self)
         next.tap()
-        XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] 'Level 2'")).firstMatch.waitForExistence(timeout: 15), "next level")
+        XCTAssertTrue(app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] '2 of'")).firstMatch.waitForExistence(timeout: 15), "next level")
         app.terminate()
 
         app.launchArguments = ["-board", "12", "-fresh", "-revealHold", "60"]   // a tilt level (12 since the museum worlds)

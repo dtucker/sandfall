@@ -27,7 +27,7 @@ final class AppStoreTests: XCTestCase {
         Thread.sleep(forTimeInterval: 1.2)
         shot("1-title")
         // 2. the gallery: finished pictures hanging on the wall
-        any["play"].tap()
+        app.openRoom(0)
         XCTAssertTrue(any["frame-3"].waitForExistence(timeout: 10) || any["frame-30"].waitForExistence(timeout: 3))
         Thread.sleep(forTimeInterval: 1.5)
         shot("2-gallery")
@@ -48,13 +48,13 @@ final class AppStoreTests: XCTestCase {
         // 6. a finished picture and its card
         app.launchArguments = ["-board", "14", "-win", "-fresh", "-notips", "-done", "0-14"]
         app.launch()
-        XCTAssertTrue(app.buttons["Next level"].waitForExistence(timeout: 20))
+        XCTAssertTrue(app.buttons["What's next?"].waitForExistence(timeout: 20))
         Thread.sleep(forTimeInterval: 1.0)
         shot("6-win")
         app.terminate()
 
         // 7. the worlds found so far, each in its own art movement
-        app.launchArguments = ["-fresh", "-notips", "-done", "0-51,397-467,235-270", "-order", "0,9,5"]
+        app.launchArguments = ["-fresh", "-notips", "-done", "0-51,397-467,235-270"]
         app.launch()
         XCTAssertTrue(any["worlds"].waitForExistence(timeout: 15))
         any["worlds"].tap()
