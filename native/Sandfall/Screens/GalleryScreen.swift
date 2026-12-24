@@ -183,7 +183,7 @@ struct GalleryScreen: View {
 
 /// A picture in its frame, as the web gallery hangs it (`#mapBoard.gal .node .disc`): a pale mat (the surface mixed
 /// with white) inside a 3-point ink frame with a soft shadow, the picture inset by a tenth. Finished pictures in
-/// colour, open ones as faint grey studies, locked frames empty with a lock. Bonus levels hang in round frames. The
+/// colour, ones in the choice as faint grey studies, the rest empty dashed frames. Bonus levels hang in round frames. The
 /// next one has an accent frame and a ring that pulses outwards.
 struct FrameArt: View {
     let n: Int, theme: WorldTheme
@@ -203,9 +203,9 @@ struct FrameArt: View {
                         .clipShape(shape)
                         .padding(side * 0.1)
                 } else {
-                    shape.fill(theme.fg.opacity(0.05))
-                    shape.stroke(theme.fg.opacity(0.18), lineWidth: 2).padding(1)
-                    Image(systemName: "lock").font(.footnote).foregroundStyle(theme.fg.opacity(0.3))
+                    // still to come (N24): an empty frame, dashed, no lock
+                    shape.fill(theme.fg.opacity(0.04))
+                    shape.stroke(theme.fg.opacity(0.22), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4])).padding(1)
                 }
             }
             .overlay {
@@ -250,8 +250,8 @@ struct Legend: View {
     }
     @ViewBuilder private func items(_ modes: Set<Mode>) -> some View {
         Label { Text("Finished") } icon: { Circle().fill(theme.fg).frame(width: 6, height: 6) }
-        Label { Text("Play next") } icon: { RoundedRectangle(cornerRadius: 2).strokeBorder(theme.accent, lineWidth: 2).frame(width: 12, height: 12) }
-        Label("Locked", systemImage: "lock")
+        Label { Text("In your choice now") } icon: { RoundedRectangle(cornerRadius: 2).strokeBorder(theme.accent, lineWidth: 2).frame(width: 12, height: 12) }
+        Label { Text("Still to come") } icon: { RoundedRectangle(cornerRadius: 2).strokeBorder(theme.fg.opacity(0.4), style: StrokeStyle(lineWidth: 1.2, dash: [3, 2])).frame(width: 12, height: 12) }
         if modes.contains(.tilt) { Label("Tilt", systemImage: "angle") }
     }
 }
