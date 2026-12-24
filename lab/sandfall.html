@@ -2647,9 +2647,7 @@ function cellBottoms(cs, k) {
 }
 function buildSlide(n, rng) {
   GR = n < 6 ? 3 : 4;
-  // two empty spaces in every tray (N24, Dan 2026-12-24: the longest levels were a chore; with one hole in a 4-row
-  // tray the biggest slide puzzles took 300+ moves)
-  let holes = 2;
+  let holes = n < 6 ? 2 : 1;
   const J = GC * GR - holes;
   const jars = planJarSet(J - 1, SLIDE_TYPES, rng, J);
   holes = GC * GR - jars.length;

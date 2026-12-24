@@ -1478,6 +1478,8 @@ Done:
   with a lot of shuffling. Work-heavy levels re-rolled for less work (`quality/pickease.py`): any the greedy bot
   can't finish, or the top 5% by moves (blocks by pot steps). 181 levels x 8 salts, then 35 x 15: 140 easier
   layouts (1044: 59 -> 32 moves). The 34 left were all slide levels with 300+ moves; no salt helped.
-- Slide trays now always have two empty spaces (was one in 4-row trays): the long slide puzzles were the chore.
+- Tried two empty spaces in every slide tray: the bots' moves didn't change (median 203 -> 202; a slide level's moves
+  are mostly pours, one per jar), so it was put back. Long slides (p95 ~290 moves) need fewer, bigger jars instead:
+  asked Dan.
 Next:
 - Bots on all levels again (slides changed), rerolls, golden, fixtures; app CI with screenshots; merge.
