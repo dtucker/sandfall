@@ -1459,7 +1459,7 @@ Open:
 - Hold to find glows only the sand, not the matching jars in the tray; worth a look on device.
 - Swipe feel (how far / how hard) is tuned blind: offAngle 0.72 rad, offStretch 44 pt, offFling 850 pt/s.
 
-## 2026-12-23  N24  Rooms, and you choose what's next  (In progress, branch n24)
+## 2026-12-23  N24  Rooms, and you choose what's next  (Done)
 Done:
 - Dan: worlds feel samey; "every level you can pick what's next. Don't label difficulty at all, just show easiest at
   the top and hardest at the bottom. I like favoriting a room. Keep the guided start and explain favoriting."
@@ -1481,5 +1481,8 @@ Done:
 - Tried two empty spaces in every slide tray: the bots' moves didn't change (median 203 -> 202; a slide level's moves
   are mostly pours, one per jar), so it was put back. Long slides (p95 ~290 moves) need fewer, bigger jars instead:
   asked Dan.
-Next:
-- Bots on all levels again (slides changed), rerolls, golden, fixtures; app CI with screenshots; merge.
+- Final bots: search and greedy now finish every level (before: 44 and 94 couldn't); golden replays won 1,729 of
+  1,730 (was 1,704). Engine CI green; app CI: all UI tests passed on iPhone 16 (the SE leg ran out of time on the
+  Intel runner after its unit tests). Merged to main.
+Open:
+- Long slide levels (p95 ~290 moves, mostly one pour per jar): fewer, bigger jars would shorten them. Asked Dan.
