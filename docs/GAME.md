@@ -38,6 +38,24 @@ by the bots in `lab/bots/`, to be unified in session Q1):
 
 ## Progression
 
+**Since N24 (Dan, 2026-12-23): rooms, and you choose what's next.** Worlds were too samey to play through one after
+another, so they're now rooms of one gallery, all visible from the start.
+- A guided start in the first room (levels 1, 2, 3, 4, 9, 13: belt, tray, shaped pots, tray, the hold-to-find
+  lesson, tilt), then after every painting a choice of three: each the next painting of a different room (not the
+  room just played while others are left), easiest at the top, hardest at the bottom, with no difficulty words.
+  Kept until one is played (`sandfall-picks`).
+- Favourite room: a heart on a room (in the Gallery, on its wall, or on a card in the choice). One at a time; its next
+  painting is always one of the three (`sandfall-favRoom`). Explained once on the choice ("Have a favourite room?")
+  and on a still-to-come frame's sheet.
+- Rooms ramp on their own: `difficultyFor` no longer grows with the world number (room 1 as before; other rooms
+  2 + 0.6 a painting up to 40, then 0.25; every fourth a breather). Choices sort by that, then the room's ease.
+- A room's wall: finished paintings in colour (play again), ones in the choice as grey studies, the rest empty frames
+  ("Still to come"). No locks, gates or world picking. Title: Play/Continue (the choice, or the guided start) and
+  Gallery. Game Center: paintings, and rooms finished.
+- Saves from before N24 keep their stars; 20 or more paintings done skips the guided start.
+
+Before N24:
+
 - World 1 is always Bauhaus (Dan loves that art). After that the order is the player's choice.
 - Dec 14 (Dan): the level pictures move to real public-domain museum art, one art period or movement per world (no
   single-artist worlds). Bauhaus stays as the look of the menus only, not a world of pictures, so world 1 needs a

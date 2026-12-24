@@ -1458,3 +1458,17 @@ Done:
 Open:
 - Hold to find glows only the sand, not the matching jars in the tray; worth a look on device.
 - Swipe feel (how far / how hard) is tuned blind: offAngle 0.72 rad, offStretch 44 pt, offFling 850 pt/s.
+
+## 2026-12-23  N24  Rooms, and you choose what's next  (In progress, branch n24)
+Done:
+- Dan: worlds feel samey; "every level you can pick what's next. Don't label difficulty at all, just show easiest at
+  the top and hardest at the bottom. I like favoriting a room. Keep the guided start and explain favoriting."
+- Mockups sent (choice page, Gallery of rooms); Dan: "just build it out".
+- Progress: `Choices.swift` (guided start, picks, favourite, canPlay, collected). Old world-order code kept for the
+  web-save parity tests. Difficulty per room (lab `difficultyFor`), exported per level (`engine.json` difficulty).
+- Screens: PickScreen (What's next?, three postcards dealt in, hearts, the one-time favourite note), the Gallery of
+  rooms (WorldsScreen: six frames per room, %, heart, What's next?), a room's wall (heart, still-to-come sheet),
+  level header "Room · n of N", win button "Next painting" (guided) / "What's next?".
+- UI tests moved to the new flow (`pickCards`, `pickFirst`, `openRoom`).
+Next:
+- Bots on all levels (difficulty changed for rooms 2-42), rerolls, golden, fixtures; app CI with screenshots.
