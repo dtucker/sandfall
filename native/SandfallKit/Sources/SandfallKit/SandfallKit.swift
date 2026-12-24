@@ -40,8 +40,16 @@ public enum Game {
         return _posters!
     }
     public static func configure(posters: [Bool]) { _posters = posters }
+    /// Each level's difficulty (the web's `difficultyFor`), from engine.json (`difficulty`): sorts a choice (N24).
+    nonisolated(unsafe) private static var _difficulty: [Int]?
+    public static var difficulty: [Int] {
+        if let d = _difficulty, d.count == levelCount { return d }
+        let d = bundledEngine()?.difficulty ?? []
+        _difficulty = d.count == levelCount ? d : Array(repeating: 0, count: levelCount)
+        return _difficulty!
+    }
     private static func bundledSizes() -> [Int]? { bundledEngine()?.sizes }
-    private struct EngineFacts: Decodable { let sizes: [Int]?; let ease: [Int]?; let posters: [Bool]? }
+    private struct EngineFacts: Decodable { let sizes: [Int]?; let ease: [Int]?; let posters: [Bool]?; let difficulty: [Int]? }
     private static func bundledEngine() -> EngineFacts? {
         typealias E = EngineFacts
         // the app's bundle; else (the engine's tests on Linux) the exported file in the repo

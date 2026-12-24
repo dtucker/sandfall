@@ -1,111 +1,106 @@
 import SandfallKit
 import SwiftUI
 
-/// Every world found so far, in the order found (the web's "Your worlds"), with the progress shelf on top and, at
-/// the end, the next world to find.
+/// The Gallery (N24): every room from the start, each with the paintings finished in it so far (empty dashed frames
+/// for the rest, never "?"), how much is done, and a heart; the favourite room always has a painting in the choice of
+/// what's next. Up top, the way to that choice. Tapping a room opens its wall.
 struct WorldsScreen: View {
     let app: AppModel
+    @State private var favorite: Int?
+    @Environment(\.dynamicTypeSize) private var dynamicType
 
     var body: some View {
-        let p = app.progress, theme = app.menuTheme
-        let left = p.lockedWorlds.count, owed = p.picksOwed > 0
-        ScrollView {
-            VStack(alignment: .leading, spacing: 12) {
-                ScreenTitle(theme: theme, kicker: "Jar Nouveau", title: "Your worlds",
-                            sub: "\(p.order.count) of \(Game.worldCount) worlds found", back: { app.path = [] })
-                ProgressShelf(progress: p, theme: theme).padding(.bottom, 8)
-                ForEach(Array(p.order.enumerated()), id: \.element) { k, w in
-                    Button { app.openGallery(w) } label: {
-                        WorldCard(world: w, number: String(format: "%02d", k + 1), progress: p, page: theme)
+        let p = app.progress, theme = app.menuTheme, got = p.collected
+        GeometryReader { geo in
+            let cols = dynamicType.isAccessibilitySize ? 1 : geo.size.width > 900 ? 4 : geo.size.width > 600 ? 3 : 2
+            ScrollView {
+                VStack(alignment: .leading, spacing: 12) {
+                    ScreenTitle(theme: theme, kicker: "The Gallery",
+                                title: "\(got.pictures.formatted()) of \(Game.levelCount.formatted()) paintings",
+                                sub: "\(Game.worldCount) rooms. Heart one to see more of it in your choices.", back: { app.path = [] })
+                    ProgressShelf(progress: p, theme: theme).padding(.bottom, 4)
+                    ThemeButton(title: p.inGuidedStart ? "Play" : "What's next?", theme: theme, primary: true) { app.continueGame() }
+                        .accessibilityIdentifier("whats-next")
+                        .padding(.bottom, 6)
+                    LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12, alignment: .top), count: cols), spacing: 12) {
+                        ForEach(0..<Game.worldCount, id: \.self) { w in
+                            RoomCard(world: w, progress: p, page: theme, favorite: favorite == w,
+                                     open: { app.openGallery(w) }, heart: { toggle(w) })
+                        }
                     }
-                    .buttonStyle(PressStyle())
-                    .accessibilityIdentifier("world-\(w)")
                 }
-                if left > 0 {
-                    let card = NextWorldCard(theme: theme, ready: owed, peeks: Array(p.lockedWorlds.prefix(3)),
-                                             title: owed ? "Pick your next world" : "More worlds to find",
-                                             sub: owed ? "Choose from \(min(3, left)) worlds you haven't seen"
-                                                 : "Finish a world to pick the next one · \(left) left to find")
-                    if owed { Button { app.openChoose() } label: { card }.buttonStyle(PressStyle()) } else { card }
-                }
+                .frame(maxWidth: 900)
+                .padding(.horizontal, 18).padding(.bottom, 30)
+                .frame(maxWidth: .infinity)
             }
-            .frame(maxWidth: 640)
-            .padding(.horizontal, 18).padding(.bottom, 30)
-            .frame(maxWidth: .infinity)
         }
         .background(theme.page.color.ignoresSafeArea())
         .toolbar(.hidden, for: .navigationBar)
         .preferredColorScheme(theme.colorScheme)
+        .onAppear { favorite = app.progress.favorite }
+    }
+
+    private func toggle(_ w: Int) {
+        let on = favorite != w
+        Haptics.shared.play(on ? .light : .tick)
+        withAnimation(.snappy) { favorite = on ? w : nil }
+        SaveStore.shared.update { $0.setFavorite(on ? w : nil); $0.markSeen("favNote") }
     }
 }
 
-/// Picking the next world (N21, Dan 2026-12-22: "this page sucks... no ? marks, add whimsy"): the offered worlds are
-/// dealt in as gallery postcards, each with a real painting from that world, tilted and gently swaying. Picking one
-/// lifts it with a wiggle while the others fly off, then the world opens.
-struct ChooseScreen: View {
-    let app: AppModel
-    @State private var offer: [Int] = []
-    @State private var dealt = 0
-    @State private var picked: Int?
+/// A room in the Gallery: six frames (its finished paintings in sand, in order; dashed frames for the rest), its name
+/// in its own display type, how much is done, and its heart.
+struct RoomCard: View {
+    let world: Int, progress: GameProgress, page: WorldTheme
+    let favorite: Bool
+    let open: () -> Void, heart: () -> Void
 
     var body: some View {
-        let p = app.progress, theme = app.menuTheme
-        ScrollView {
-            VStack(alignment: .leading, spacing: 12) {
-                ScreenTitle(theme: theme, kicker: "World \(p.order.count + 1)", title: "Where to next?",
-                            sub: offer.isEmpty ? "Finish a world to pick the next one."
-                                : "\(offer.count == 3 ? "Three" : "Two") galleries just opened. Pick one; the others wait for later.",
-                            back: { app.path.removeLast() })
-                VStack(spacing: 26) {
-                    ForEach(Array(offer.enumerated()), id: \.element) { k, w in
-                        let gone = picked != nil && picked != w, chosen = picked == w
-                        Button { pick(w) } label: {
-                            TimelineView(.animation(minimumInterval: 1.0 / 30, paused: picked != nil)) { tl in
-                                let t = tl.date.timeIntervalSinceReferenceDate
-                                // each card leans its own way and sways a little, out of step with the others
-                                let lean = [-2.2, 1.6, -1.1][k % 3] + 0.9 * sin(t * 1.1 + Double(k) * 2.1)
-                                Postcard(world: w).rotationEffect(.degrees(chosen ? 0 : lean))
+        let t = GameData.shared.themes[world], size = Game.size(of: world)
+        let done = Game.levels(inWorld: world).filter(progress.isDone)
+        let shown = Array(done.prefix(6))
+        ZStack(alignment: .bottomTrailing) {
+            Button(action: open) {
+                VStack(alignment: .leading, spacing: 7) {
+                    LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 3), count: 3), spacing: 3) {
+                        ForEach(0..<6, id: \.self) { k in
+                            if k < shown.count {
+                                Color.clear.aspectRatio(1, contentMode: .fit)
+                                    .overlay(Thumbs.image(shown[k]).resizable().interpolation(.none).scaledToFill())
+                                    .clipShape(RoundedRectangle(cornerRadius: 3))
+                            } else {
+                                RoundedRectangle(cornerRadius: 3)
+                                    .strokeBorder(page.fg.opacity(0.22), style: StrokeStyle(lineWidth: 1, dash: [3, 2]))
+                                    .aspectRatio(1, contentMode: .fit)
                             }
                         }
-                        .buttonStyle(PressStyle())
-                        .disabled(picked != nil)
-                        // dealt in from above, one after another; then the pick lifts and the rest fly off
-                        .offset(x: gone ? (k % 2 == 0 ? -700 : 700) : 0, y: k < dealt ? 0 : -900)
-                        .rotationEffect(.degrees(gone ? (k % 2 == 0 ? -25 : 25) : (k < dealt ? 0 : -14)))
-                        .scaleEffect(chosen ? 1.06 : 1)
-                        .opacity(gone ? 0 : 1)
-                        .zIndex(chosen ? 1 : 0)
-                        .accessibilityLabel("Pick \(GameData.shared.themes[w].name), \(GameData.shared.themes[w].movement)")
-                        .accessibilityIdentifier("offer-\(w)")
                     }
+                    Text(t.headingUppercase ? t.name.uppercased() : t.name)
+                        .font(t.font("display", weight: t.headingWeight, size: 16, relativeTo: .headline))
+                        .foregroundStyle(page.fg)
+                        .lineLimit(2).minimumScaleFactor(0.7)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                    Text(done.count == size ? "Finished · \(size)" : "\(done.count) of \(size) · \(100 * done.count / size)%")
+                        .font(page.label(size: 11, relativeTo: .caption2)).monospacedDigit()
+                        .foregroundStyle(page.muted)
+                        .padding(.trailing, 28)
                 }
-                .padding(.top, 6)
+                .padding(9)
+                .background(RoundedRectangle(cornerRadius: 12).fill(page.surface))
+                .shadow(color: .black.opacity(0.1), radius: 6, y: 3)
             }
-            .frame(maxWidth: 560)
-            .padding(.horizontal, 22).padding(.bottom, 40)
-            .frame(maxWidth: .infinity)
-        }
-        .background(theme.page.color.ignoresSafeArea())
-        .toolbar(.hidden, for: .navigationBar)
-        .preferredColorScheme(theme.colorScheme)
-        .onAppear {
-            var o: [Int] = []
-            SaveStore.shared.update { o = $0.currentOffer() }
-            offer = o
-            for k in o.indices {
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.15 + Double(k) * 0.16) {
-                    withAnimation(.spring(response: 0.55, dampingFraction: 0.62)) { dealt = k + 1 }
-                    Haptics.shared.play(.tick)
-                }
+            .buttonStyle(PressStyle())
+            .accessibilityLabel("\(t.name), \(t.movement). \(done.count) of \(size) done\(favorite ? ", your favourite room" : "")")
+            .accessibilityIdentifier("world-\(world)")
+            Button(action: heart) {
+                Image(systemName: favorite ? "heart.fill" : "heart")
+                    .font(.system(size: 15, weight: .semibold))
+                    .foregroundStyle(favorite ? Color(red: 0.76, green: 0.27, blue: 0.25) : page.muted.opacity(0.6))
+                    .frame(width: 40, height: 40).contentShape(Rectangle())
             }
+            .accessibilityLabel(favorite ? "\(t.name) is your favourite room" : "Make \(t.name) your favourite room")
+            .accessibilityIdentifier("heart-\(world)")
         }
-    }
-
-    private func pick(_ w: Int) {
-        Haptics.shared.play(.success)
-        Sound.shared.star(2)
-        withAnimation(.spring(response: 0.45, dampingFraction: 0.55)) { picked = w }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) { app.choose(world: w) }
     }
 }
 
@@ -254,45 +249,5 @@ struct WorldCard: View {
         .background(RoundedRectangle(cornerRadius: min(t.radius("radius"), 20)).fill(t.page.color))
         .overlay(RoundedRectangle(cornerRadius: min(t.radius("radius"), 20)).stroke(page.fg.opacity(0.12), lineWidth: 1))
         .accessibilityElement(children: .combine)
-    }
-}
-
-struct NextWorldCard: View {
-    let theme: WorldTheme, ready: Bool
-    /// Worlds still to find, peeked at blurred (up to three).
-    var peeks: [Int] = []
-    let title: String, sub: String
-    var body: some View {
-        HStack(spacing: 14) {
-            // a little fan of face-down postcards: blurred peeks at worlds still to find (N21: no "?")
-            ZStack {
-                ForEach(Array(peeks.enumerated()), id: \.offset) { k, w in
-                    Group {
-                        if let img = WorldArt.picture(w) { Image(uiImage: img).resizable().scaledToFill() } else { theme.fg.opacity(0.2) }
-                    }
-                    .frame(width: 40, height: 50).clipped()
-                    .blur(radius: 3.5)
-                    .padding(2).background(Color.white.opacity(0.92))
-                    .rotationEffect(.degrees(Double(k - 1) * 13), anchor: .bottom)
-                    .shadow(color: .black.opacity(0.15), radius: 2, y: 1)
-                }
-                Image(systemName: "sparkles").font(.callout.weight(.bold))
-                    .foregroundStyle(ready ? theme.onAccent : theme.accent)
-                    .offset(x: 18, y: -20)
-            }
-            .frame(width: 62, height: 60)
-            VStack(alignment: .leading, spacing: 3) {
-                Text(theme.headingUppercase ? title.uppercased() : title)
-                    .font(theme.font("display", weight: theme.headingWeight, size: 20, relativeTo: .headline))
-                Text(sub).font(theme.bodyFont(size: 13, relativeTo: .footnote)).opacity(0.85)
-            }
-            Spacer(minLength: 0)
-        }
-        .foregroundStyle(ready ? theme.onAccent : theme.fg)
-        .padding(14)
-        .background(RoundedRectangle(cornerRadius: min(theme.radius("radius"), 20))
-            .fill(ready ? theme.accent : theme.fg.opacity(0.05)))
-        .accessibilityElement(children: .combine)
-        .accessibilityIdentifier(ready ? "pick-world" : "new-world")
     }
 }

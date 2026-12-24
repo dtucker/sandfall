@@ -7,10 +7,10 @@ enum WidgetPublisher {
     static func snapshot(for scene: BoardScene, progress p: GameProgress = SaveStore.shared.progress) -> WidgetSnapshot {
         let n = scene.n, place = Game.place(of: n), t = scene.theme
         return WidgetSnapshot(
-            level: n, world: t.name, place: "World \(place.world + 1) · Level \(place.index + 1)",
+            level: n, world: t.name, place: "\(place.index + 1) of \(Game.size(of: place.world))",
             name: scene.board.level.name,
             worldDone: p.doneCount(inWorld: place.world), worldTotal: Game.size(of: place.world),
-            pictures: p.totals.pictures, total: Game.levelCount,
+            pictures: p.collected.pictures, total: Game.levelCount,
             page: t.page.argb, ink: t.token("fg").argb, muted: t.token("muted").argb, accent: t.token("accent").argb,
             dark: t.dark)
     }

@@ -22,6 +22,7 @@
 		411144EC8BCFFBB4AEB80642 /* Sand.metal in Sources */ = {isa = PBXBuildFile; fileRef = BB50C649FBF28AC81531671B /* Sand.metal */; };
 		421BBBEDEE6459B7756937AA /* SandView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD2E444B7287953135D5FE07 /* SandView.swift */; };
 		47CD8FA22D8557B9E7D5CD0A /* A11y.swift in Sources */ = {isa = PBXBuildFile; fileRef = D112C79965027E11E1849B79 /* A11y.swift */; };
+		53229938FC5911453957997C /* PickScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF55A093977DA90638B3D064 /* PickScreen.swift */; };
 		541AB3BC94F3B8A63BAD6994 /* KeyCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CEFE35AFBEA7EF92E6840B1 /* KeyCommands.swift */; };
 		54CCB0615DF292E758D18218 /* Motion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55C6EF2CD0423C0A954F717D /* Motion.swift */; };
 		5A9EA4C5352366773627D714 /* Keepsake.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE44E8BEBECA5748A5FAF11C /* Keepsake.swift */; };
@@ -185,6 +186,7 @@
 		F23AB09AC180864097B53DC9 /* ScreensTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreensTests.swift; sourceTree = "<group>"; };
 		FD5F6DD11714965AB6C3628F /* ThemeStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeStyle.swift; sourceTree = "<group>"; };
 		FE0DF7863AE6C6B265D32279 /* KeepsakeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepsakeTests.swift; sourceTree = "<group>"; };
+		FF55A093977DA90638B3D064 /* PickScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PickScreen.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -355,6 +357,7 @@
 				C3A7F4986E3740B674611D98 /* GalleryScreen.swift */,
 				9CEFE35AFBEA7EF92E6840B1 /* KeyCommands.swift */,
 				88C0AFEE0CF9D86C99A387B2 /* LevelScreen.swift */,
+				FF55A093977DA90638B3D064 /* PickScreen.swift */,
 				FD5F6DD11714965AB6C3628F /* ThemeStyle.swift */,
 				654976CE029E33D733CA5C58 /* Thumbs.swift */,
 				E1DB2F64A10290BEBAAF0E53 /* TitleScreen.swift */,
@@ -583,6 +586,7 @@
 				541AB3BC94F3B8A63BAD6994 /* KeyCommands.swift in Sources */,
 				2306A5F1442BD7D1A1160EAE /* LevelScreen.swift in Sources */,
 				54CCB0615DF292E758D18218 /* Motion.swift in Sources */,
+				53229938FC5911453957997C /* PickScreen.swift in Sources */,
 				411144EC8BCFFBB4AEB80642 /* Sand.metal in Sources */,
 				421BBBEDEE6459B7756937AA /* SandView.swift in Sources */,
 				CFAEEE55DC86FF06B87F062E /* SandfallApp.swift in Sources */,

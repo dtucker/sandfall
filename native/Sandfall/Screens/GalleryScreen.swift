@@ -1,9 +1,9 @@
 import SandfallKit
 import SwiftUI
 
-/// One world: a gallery wall of framed pictures in order (the web's `renderMap`, world view). Finished pictures hang
-/// in full colour, ones you can play are faint grey studies, locked frames are empty; bonus levels hang in round
-/// frames. The next picture to play glows. At the end, the way to the next world. Tapping a picture zooms into it.
+/// One room (a world): a gallery wall of framed pictures in order. Finished pictures hang in full colour (tap to play
+/// again), ones on offer in the choice are faint grey studies, the rest are empty frames (they come up in the choice
+/// in their turn, N24); bonus levels hang in round frames. The room's heart is in the header.
 struct GalleryScreen: View {
     let app: AppModel
     let world: Int
@@ -11,6 +11,7 @@ struct GalleryScreen: View {
     @State private var key = false
     @State private var settings = false
     @State private var locked: Int?
+    @State private var favorite: Int?
     @Environment(\.dynamicTypeSize) private var dynamicType
 
     /// The first picture of the row above `n`'s row (or the first row): where the wall scrolls to.
@@ -21,7 +22,7 @@ struct GalleryScreen: View {
     var body: some View {
         let theme = GameData.shared.themes[world], p = app.progress
         let levels = Array(Game.levels(inWorld: world)), first = Game.start(of: world)
-        let nextUp = levels.first { p.isOpen($0) && !p.isDone($0) && !GameProgress.isSide($0) }
+        let nextUp = p.roomNext(world).flatMap { p.canPlay($0) ? $0 : nil }
         let here = Game.place(of: app.lastPlayed).world == world ? app.lastPlayed : (nextUp ?? first)
         GeometryReader { geo in
             let cols = geo.size.width > 1200 ? 8 : geo.size.width > 900 ? 6 : geo.size.width > 600 ? 5 : dynamicType.isAccessibilitySize ? 2 : 3
@@ -35,8 +36,7 @@ struct GalleryScreen: View {
                     }
                     .padding(.horizontal, 18)
                     .padding(.top, 4)
-                    gate(theme: theme, progress: p)
-                        .padding(.horizontal, 18).padding(.top, 26).padding(.bottom, 24)
+                    Color.clear.frame(height: 24)
                 }
                 .scrollIndicators(.hidden)
                 .contentMargins(.top, 10, for: .scrollContent)
@@ -59,8 +59,10 @@ struct GalleryScreen: View {
         .preferredColorScheme(theme.colorScheme)
         .sheet(isPresented: $settings) { SettingsSheet(app: app) }
         .sheet(item: Binding(get: { locked.map(LockedLevel.init) }, set: { locked = $0?.n })) { l in
-            LockedSheet(n: l.n, progress: p, theme: theme).presentationDetents([.height(250)])
+            LockedSheet(n: l.n, theme: theme, favorite: favorite == world, heart: { toggleHeart() })
+                .presentationDetents([.height(300)])
         }
+        .onAppear { favorite = app.progress.favorite }
     }
 
     // MARK: - header
@@ -70,11 +72,11 @@ struct GalleryScreen: View {
         return VStack(alignment: .leading, spacing: 8) {
             HStack(alignment: .center, spacing: 12) {
                 Button { app.openWorlds() } label: { Image(systemName: "chevron.left").font(.title3.weight(.semibold)) }
-                    .accessibilityLabel("Worlds")
+                    .accessibilityLabel("Gallery")
                     .buttonStyle(.glass).buttonBorderShape(.circle).controlSize(.large)
                     .tint(theme.fg)
                 VStack(alignment: .leading, spacing: 2) {
-                    StyledText(text: "World \(worldNumber(p))", part: "kicker", theme: theme, width: width, relativeTo: .caption)
+                    StyledText(text: "Room \(world + 1)", part: "kicker", theme: theme, width: width, relativeTo: .caption)
                     StyledText(text: theme.name, part: "galleryName", theme: theme, width: width)
                         .lineLimit(2).minimumScaleFactor(0.6)
                         .accessibilityAddTraits(.isHeader)
@@ -82,6 +84,15 @@ struct GalleryScreen: View {
                         .lineLimit(1).minimumScaleFactor(0.7)
                 }
                 Spacer(minLength: 6)
+                Button { toggleHeart() } label: {
+                    Image(systemName: favorite == world ? "heart.fill" : "heart")
+                        .font(.title3.weight(.semibold))
+                        .foregroundStyle(favorite == world ? Color(red: 0.76, green: 0.27, blue: 0.25) : theme.fg)
+                }
+                .accessibilityLabel(favorite == world ? "Your favourite room" : "Make this your favourite room")
+                .accessibilityIdentifier("room-heart")
+                .buttonStyle(.glass).buttonBorderShape(.circle)
+                .tint(theme.fg)
                 Text("\(done) / \(Game.size(of: world))")
                     .font(theme.label(size: 15, relativeTo: .subheadline)).monospacedDigit()
                     .foregroundStyle(theme.fg)
@@ -102,15 +113,19 @@ struct GalleryScreen: View {
         .background(theme.page.color.ignoresSafeArea(edges: .top))
     }
 
-    /// Worlds are numbered in the order this player found them.
-    private func worldNumber(_ p: GameProgress) -> Int { (p.order.firstIndex(of: world) ?? world) + 1 }
+    private func toggleHeart() {
+        let on = favorite != world
+        Haptics.shared.play(on ? .light : .tick)
+        withAnimation(.snappy) { favorite = on ? world : nil }
+        SaveStore.shared.update { $0.setFavorite(on ? world : nil); $0.markSeen("favNote") }
+    }
 
     // MARK: - frames
 
     @ViewBuilder
     private func frame(_ n: Int, theme: WorldTheme, progress p: GameProgress, next: Bool) -> some View {
         let level = GameData.shared.level(n)
-        let open = p.isOpen(n), done = p.isDone(n)
+        let open = p.canPlay(n), done = p.isDone(n)
         let bonus = level.mode == .tilt
         let i = Game.place(of: n).index
         Button {
@@ -143,44 +158,9 @@ struct GalleryScreen: View {
     private func frameLabel(_ n: Int, level: Level, open: Bool, done: Bool) -> String {
         let i = Game.place(of: n).index + 1
         let kind = level.mode == .tilt ? ", bonus tilt level" : ""
-        let name = open || done ? level.name : "locked"
-        let state = done ? "done" : open ? "not played yet" : ""
+        let name = open || done ? level.name : "still to come"
+        let state = done ? "done" : open ? "in your choice now" : ""
         return "Picture \(i)\(kind), \(name)\(state.isEmpty ? "" : ", " + state)"
-    }
-
-    // MARK: - the end of the road
-
-    @ViewBuilder
-    private func gate(theme: WorldTheme, progress p: GameProgress) -> some View {
-        let finished = p.isWorldDone(world), owed = p.picksOwed > 0, left = p.lockedWorlds.count
-        let ready = finished && owed
-        let (icon, title, sub): (String, String, String) =
-            left == 0 ? ("star.fill", "Every world found", "\(p.totals.pictures.formatted()) of \(Game.levelCount.formatted()) pictures done")
-            : ready ? ("chevron.right", "Pick your next world", "Choose from \(min(3, left)) you haven't seen")
-            : finished ? ("checkmark", "World finished", "Finish another world to pick the next one")
-            : ("lock.fill", "A new world waits", "Finish the last picture to pick it")
-        let card = HStack(spacing: 14) {
-            Image(systemName: icon).font(.headline)
-                .frame(width: 40, height: 40)
-                .background(Circle().fill(ready ? theme.onAccent.opacity(0.18) : theme.fg.opacity(0.08)))
-            VStack(alignment: .leading, spacing: 2) {
-                Text(theme.headingUppercase ? title.uppercased() : title)
-                    .font(theme.font("display", weight: theme.headingWeight, size: 19, relativeTo: .headline))
-                Text(sub).font(theme.bodyFont(size: 14, relativeTo: .subheadline)).opacity(0.85)
-            }
-            Spacer(minLength: 0)
-        }
-        .foregroundStyle(ready ? theme.onAccent : theme.fg)
-        .padding(18)
-        .frame(maxWidth: 560)
-        .background(RoundedRectangle(cornerRadius: min(theme.radius("radius"), 22)).fill(ready ? theme.accent : theme.surface))
-        .frame(maxWidth: .infinity)
-        if ready {
-            Button { app.openChoose() } label: { card }.buttonStyle(PressStyle())
-                .accessibilityIdentifier("pick-world")
-        } else {
-            card.accessibilityElement(children: .combine)
-        }
     }
 
     // MARK: - footer
@@ -203,7 +183,7 @@ struct GalleryScreen: View {
 
 /// A picture in its frame, as the web gallery hangs it (`#mapBoard.gal .node .disc`): a pale mat (the surface mixed
 /// with white) inside a 3-point ink frame with a soft shadow, the picture inset by a tenth. Finished pictures in
-/// colour, open ones as faint grey studies, locked frames empty with a lock. Bonus levels hang in round frames. The
+/// colour, ones in the choice as faint grey studies, the rest empty dashed frames. Bonus levels hang in round frames. The
 /// next one has an accent frame and a ring that pulses outwards.
 struct FrameArt: View {
     let n: Int, theme: WorldTheme
@@ -223,9 +203,9 @@ struct FrameArt: View {
                         .clipShape(shape)
                         .padding(side * 0.1)
                 } else {
-                    shape.fill(theme.fg.opacity(0.05))
-                    shape.stroke(theme.fg.opacity(0.18), lineWidth: 2).padding(1)
-                    Image(systemName: "lock").font(.footnote).foregroundStyle(theme.fg.opacity(0.3))
+                    // still to come (N24): an empty frame, dashed, no lock
+                    shape.fill(theme.fg.opacity(0.04))
+                    shape.stroke(theme.fg.opacity(0.22), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4])).padding(1)
                 }
             }
             .overlay {
@@ -270,37 +250,43 @@ struct Legend: View {
     }
     @ViewBuilder private func items(_ modes: Set<Mode>) -> some View {
         Label { Text("Finished") } icon: { Circle().fill(theme.fg).frame(width: 6, height: 6) }
-        Label { Text("Play next") } icon: { RoundedRectangle(cornerRadius: 2).strokeBorder(theme.accent, lineWidth: 2).frame(width: 12, height: 12) }
-        Label("Locked", systemImage: "lock")
+        Label { Text("In your choice now") } icon: { RoundedRectangle(cornerRadius: 2).strokeBorder(theme.accent, lineWidth: 2).frame(width: 12, height: 12) }
+        Label { Text("Still to come") } icon: { RoundedRectangle(cornerRadius: 2).strokeBorder(theme.fg.opacity(0.4), style: StrokeStyle(lineWidth: 1.2, dash: [3, 2])).frame(width: 12, height: 12) }
         if modes.contains(.tilt) { Label("Tilt", systemImage: "angle") }
     }
 }
 
 struct LockedLevel: Identifiable { let n: Int; var id: Int { n } }
 
-/// Why a locked frame is locked (the web's level sheet, for locked levels).
+/// A frame still to come (N24): its painting comes up in the choice in its turn; hearting the room brings it sooner.
 struct LockedSheet: View {
-    let n: Int, progress: GameProgress, theme: WorldTheme
+    let n: Int, theme: WorldTheme
+    let favorite: Bool
+    let heart: () -> Void
     @Environment(\.dismiss) private var dismiss
     var body: some View {
         let (w, i) = Game.place(of: n)
-        let parent = GameProgress.parent(of: n)
-        let why = !progress.isWorldOpen(w) ? "Finish a world to pick this one."
-            : parent >= 0 ? "Finish picture \(Game.place(of: parent).index + 1) to open this one." : ""
         VStack(alignment: .leading, spacing: 12) {
-            ThemeKicker(text: "World \((progress.order.firstIndex(of: w) ?? w) + 1) · Picture \(i + 1)", theme: theme)
-            ThemeHeading(text: "Locked", theme: theme, size: 28)
-            Text(why).font(theme.bodyFont(size: 16)).foregroundStyle(theme.fg)
+            ThemeKicker(text: "\(GameData.shared.themes[w].name) · Painting \(i + 1)", theme: theme)
+            ThemeHeading(text: "Still to come", theme: theme, size: 28)
+            Text(favorite ? "This is your favourite room, so one of its paintings is always in your choice of what's next. This one comes up in its turn."
+                 : "This painting comes up in your choice of what's next, in its turn. Heart the room and one of its paintings will always be there.")
+                .font(theme.bodyFont(size: 16)).foregroundStyle(theme.fg)
+                .fixedSize(horizontal: false, vertical: true)
             Spacer(minLength: 0)
-            ThemeButton(title: "OK", theme: theme) { dismiss() }
+            HStack(spacing: 10) {
+                if !favorite {
+                    ThemeButton(title: "Heart this room", theme: theme, primary: true) { heart(); dismiss() }
+                        .accessibilityIdentifier("sheet-heart")
+                }
+                ThemeButton(title: "OK", theme: theme) { dismiss() }
+            }
         }
         .padding(24)
         .presentationBackground(theme.page.color)
     }
 }
 
-/// Where a level zooms out of. Square frames clip the zoom to their edge. Round (bonus) frames keep the default:
-/// a 999-pt radius meant to make a circle made those frames draw nothing at all, so the zoom starts square there.
 private struct ZoomSource: ViewModifier {
     let n: Int, zoom: Namespace.ID, round: Bool
     func body(content: Content) -> some View {

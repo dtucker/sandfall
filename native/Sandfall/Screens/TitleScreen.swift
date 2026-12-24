@@ -10,11 +10,11 @@ struct TitleScreen: View {
     @State private var wordsH: Double = 360
     @Environment(\.dynamicTypeSize) private var dynamicType
 
-    static var subtitle: String { "\(Game.levelCount.formatted()) pictures in sand, \(Game.worldCount) worlds" }
+    static var subtitle: String { "\(Game.levelCount.formatted()) pictures in sand, \(Game.worldCount) rooms" }
 
     var body: some View {
         let theme = app.menuTheme, p = app.progress
-        let started = p.totals.pictures > 0
+        let started = p.collected.pictures > 0
         GeometryReader { geo in
             if geo.size.width > 900 && geo.size.width > geo.size.height * 1.15 {
                 landscape(geo: geo, theme: theme, progress: p, started: started)
@@ -111,7 +111,7 @@ struct TitleScreen: View {
             StyledText(text: "\(here.name) · \(here.movement)", part: "movement", theme: theme, width: width, relativeTo: .body)
                 .padding(.top, 14)
             ProgressShelf(progress: p, theme: theme).padding(.top, 22)
-            Text("\(p.totals.pictures.formatted()) of \(Game.levelCount.formatted()) pictures · \(p.totals.worlds) of \(Game.worldCount) worlds finished")
+            Text("\(p.collected.pictures.formatted()) of \(Game.levelCount.formatted()) paintings · \(p.collected.rooms) of \(Game.worldCount) rooms finished")
                 .font(theme.bodyFont(size: 13, relativeTo: .footnote))
                 .foregroundStyle(theme.muted)
                 .padding(.top, 8)
@@ -119,7 +119,7 @@ struct TitleScreen: View {
             layout {
                 ThemeButton(title: started ? "Continue" : "Play", theme: theme, primary: true) { app.continueGame() }
                     .accessibilityIdentifier("play")
-                ThemeButton(title: "Worlds", theme: theme) { app.openWorlds() }
+                ThemeButton(title: "Gallery", theme: theme) { app.openWorlds() }
                     .frame(maxWidth: dynamicType.isAccessibilitySize ? .infinity : 150)
                     .accessibilityIdentifier("worlds")
             }

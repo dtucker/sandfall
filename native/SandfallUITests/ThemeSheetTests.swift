@@ -23,14 +23,13 @@ final class ThemeSheetTests: XCTestCase {
         }
         for w in 0..<WorldSizes.sizes.count {
             let first = WorldSizes.start(of: w)
-            let order = w == 0 ? "0" : "0,\(w)"
-            app.launchArguments = ["-fresh", "-order", order, "-done", "\(first)-\(first + 13)", "-revealAuto"]
+            app.launchArguments = ["-fresh", "-done", "\(first)-\(first + 13)", "-revealAuto"]
             app.launch()
             let any = app.descendants(matching: .any)
             XCTAssertTrue(any["title"].waitForExistence(timeout: 15), "world \(w) title")
             Thread.sleep(forTimeInterval: 0.8)
             ScreenshotTests.save(XCUIScreen.main.screenshot(), name: String(format: "w%02d-title", w), in: self)
-            any["play"].tap()
+            app.openRoom(w)
             XCTAssertTrue(any["frame-\(first + 14)"].waitForExistence(timeout: 10), "world \(w) gallery")
             Thread.sleep(forTimeInterval: 1.0)
             ScreenshotTests.save(XCUIScreen.main.screenshot(), name: String(format: "w%02d-gallery", w), in: self)

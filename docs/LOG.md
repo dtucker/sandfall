@@ -1458,3 +1458,31 @@ Done:
 Open:
 - Hold to find glows only the sand, not the matching jars in the tray; worth a look on device.
 - Swipe feel (how far / how hard) is tuned blind: offAngle 0.72 rad, offStretch 44 pt, offFling 850 pt/s.
+
+## 2026-12-23  N24  Rooms, and you choose what's next  (Done)
+Done:
+- Dan: worlds feel samey; "every level you can pick what's next. Don't label difficulty at all, just show easiest at
+  the top and hardest at the bottom. I like favoriting a room. Keep the guided start and explain favoriting."
+- Mockups sent (choice page, Gallery of rooms); Dan: "just build it out".
+- Progress: `Choices.swift` (guided start, picks, favourite, canPlay, collected). Old world-order code kept for the
+  web-save parity tests. Difficulty per room (lab `difficultyFor`), exported per level (`engine.json` difficulty).
+- Screens: PickScreen (What's next?, three postcards dealt in, hearts, the one-time favourite note), the Gallery of
+  rooms (WorldsScreen: six frames per room, %, heart, What's next?), a room's wall (heart, still-to-come sheet),
+  level header "Room · n of N", win button "Next painting" (guided) / "What's next?".
+- UI tests moved to the new flow (`pickCards`, `pickFirst`, `openRoom`).
+- Screens reviewed (iPhone 16): title, What's next? with the favourite note, hearted room in the choice, the Gallery
+  of rooms, a room's wall (locks replaced by dashed "still to come" frames).
+- Found: `difficultyFor` barely matters now (it only picks the tray size: belt/blocks/slide grow at 4, 6, 9), so the
+  per-room ramp changes little; how hard a level is comes from its layout (salt) and picture.
+- Dan: world 23 level 23 (n 1044, Sultan Ibrahim, shaped pots) "seems unbeatable". All three bots finish it, but
+  with a lot of shuffling. Work-heavy levels re-rolled for less work (`quality/pickease.py`): any the greedy bot
+  can't finish, or the top 5% by moves (blocks by pot steps). 181 levels x 8 salts, then 35 x 15: 140 easier
+  layouts (1044: 59 -> 32 moves). The 34 left were all slide levels with 300+ moves; no salt helped.
+- Tried two empty spaces in every slide tray: the bots' moves didn't change (median 203 -> 202; a slide level's moves
+  are mostly pours, one per jar), so it was put back. Long slides (p95 ~290 moves) need fewer, bigger jars instead:
+  asked Dan.
+- Final bots: search and greedy now finish every level (before: 44 and 94 couldn't); golden replays won 1,729 of
+  1,730 (was 1,704). Engine CI green; app CI: all UI tests passed on iPhone 16 (the SE leg ran out of time on the
+  Intel runner after its unit tests). Merged to main.
+Open:
+- Long slide levels (p95 ~290 moves, mostly one pour per jar): fewer, bigger jars would shorten them. Asked Dan.

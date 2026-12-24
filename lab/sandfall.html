@@ -1806,10 +1806,13 @@ function artFor(g) {
   const st = WORLDS[w].stand;
   return artByName(st[i % st.length]);
 }
-// Difficulty climbs through each world and from world to world; every fourth level is a breather.
+// Difficulty climbs through each room (world) on its own (N24, Dan 2026-12-23: the player picks the next painting
+// from any room, so a room's first paintings are always gentle); the first room, where the guided start is, stays as it
+// was. Every fourth level is a breather.
 function difficultyFor(g) {
   const w = worldOf(g), i = indexIn(g);
-  const d = w + Math.floor(Math.min(i, 30) * 0.4) + Math.floor(Math.max(0, i - 30) * 0.12);
+  const d = w === 0 ? Math.floor(Math.min(i, 30) * 0.4) + Math.floor(Math.max(0, i - 30) * 0.12)
+                    : 2 + Math.floor(Math.min(i, 40) * 0.6) + Math.floor(Math.max(0, i - 40) * 0.25);
   return i % 4 === 3 ? Math.max(0, d - 3) : d;
 }
 // Picture editor palette: one letter per color, plus R for rock.
@@ -2557,8 +2560,8 @@ const POT_SHAPES = [
 // the tray to the top edge under every column it fits. A level whose first layout failed that
 // check uses the salt here to get a different one.
 // Re-rolled belt and slide puzzles (Q3, quality/reroll.js): a salt picks a different jar plan for the same picture.
-const LEVEL_SALT = {91:5,454:9,735:3,831:1,849:10,1088:1,1225:3,1645:7,1786:7};
-const BLOCK_SALT = {169:2,286:3,375:1,441:3,478:8,627:8,654:3,714:2,776:5,854:1,860:5,882:10,900:5,903:6,1014:10,1053:6,1065:10,1138:7,1183:2,1191:3,1197:7,1203:1,1239:5,1248:6,1307:8,1327:1,1473:5,1531:3,1570:6,1591:10,1603:2,1692:8,1794:7,1812:10};
+const LEVEL_SALT = {39:6,57:2,66:7,72:5,75:2,78:6,91:2,109:7,112:1,130:6,139:5,142:4,173:2,191:4,227:6,262:1,266:7,319:3,334:4,355:2,379:2,391:6,454:2,473:2,542:7,543:3,570:4,576:5,615:2,631:3,658:5,676:5,713:5,718:4,723:6,739:3,762:1,816:4,825:6,831:1,834:5,849:9,853:5,861:1,867:3,913:6,916:7,948:4,976:5,977:5,1030:1,1051:2,1070:7,1072:2,1100:6,1115:1,1120:3,1127:4,1133:6,1144:2,1207:6,1217:3,1232:7,1250:2,1283:1,1305:2,1377:1,1390:2,1414:5,1444:7,1498:1,1504:1,1552:5,1557:4,1598:1,1610:1,1645:7,1648:3,1718:1,1730:4,1789:1,1795:7,1825:1,1840:1,1852:6,1864:7};
+const BLOCK_SALT = {169:2,286:1,330:5,348:5,375:6,426:4,441:4,478:7,487:4,545:3,593:2,618:7,654:3,666:1,690:5,714:1,738:1,776:1,854:1,860:4,882:5,900:1,903:4,967:2,1014:3,1044:7,1053:3,1065:4,1087:7,1093:4,1117:6,1138:2,1156:1,1183:5,1200:4,1203:6,1248:6,1289:7,1307:7,1360:5,1473:2,1500:1,1531:6,1551:7,1579:3,1591:7,1603:3,1620:7,1652:4,1677:4,1692:1,1736:1,1794:1,1812:5};
 function buildBlocks(n, rng, lvl) {
   GR = n < 6 ? 5 : 6;
   const total = GR * GC, fillTo = Math.round(total * (n < 4 ? 0.48 : n < 9 ? 0.52 : 0.56));

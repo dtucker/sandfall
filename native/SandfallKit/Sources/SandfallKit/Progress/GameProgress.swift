@@ -65,7 +65,8 @@ public struct GameProgress: Sendable {
     /// its progress. A save without the key is from set 1.
     public static let contentVersion = 3   // 3: one level per artwork, sized worlds, Post-Impressionism first (2026-12-19)
     static let progressKeys = ["sandfall-stars", "sandfall-order", "sandfall-offer", "sandfall-gates", "sandfall-keptOpen",
-                               "sandfall-level", "sandfall-gemsGot", "sandfall-layout", "sandfall-unlockAll"]
+                               "sandfall-level", "sandfall-gemsGot", "sandfall-layout", "sandfall-unlockAll",
+                               "sandfall-picks", "sandfall-favRoom"]
     public static func forCurrentContent(_ save: Save) -> Save {
         let v = Int(save["sandfall-content"] ?? "1") ?? 1
         if v == contentVersion { return save }
@@ -297,6 +298,8 @@ public struct GameProgress: Sendable {
     public mutating func setFlag(_ name: String, _ on: Bool) { save["sandfall-\(name)"] = on ? "1" : "0" }
     /// A plain string setting under `sandfall-<name>` (the app's own keys, such as `hapticLevel`).
     public mutating func setValue(_ name: String, _ value: String) { save["sandfall-\(name)"] = value }
+    /// Removes a plain setting (`sandfall-<name>`).
+    public mutating func removeValue(_ name: String) { save["sandfall-\(name)"] = nil }
     /// Stamps the save with the time of this change (ms since 1970, as the wrapper's `sandfall-savedAt`).
     public mutating func stamp(_ date: Date = Date()) {
         save["sandfall-savedAt"] = String(Int64(date.timeIntervalSince1970 * 1000))
