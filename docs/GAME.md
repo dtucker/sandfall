@@ -43,10 +43,13 @@ another, so they're now rooms of one gallery, all visible from the start.
 - A guided start in the first room (levels 1, 2, 3, 4, 9, 13: belt, tray, shaped pots, tray, the hold-to-find
   lesson, tilt), then after every painting a choice of three: each the next painting of a different room (not the
   room just played while others are left), easiest at the top, hardest at the bottom, with no difficulty words.
+  How the three are dealt (Dan, 2026-12-25): every room's next painting lined up gentlest to trickiest, cut into
+  thirds, one at random from each third, so there's always a gentle one, a middle one and a tricky one.
   Kept until one is played (`sandfall-picks`).
 - Favourite room: a heart on a room (in the Gallery, on its wall, or on a card in the choice). One at a time; its next
-  painting is always one of the three (`sandfall-favRoom`). Explained once on the choice ("Have a favourite room?")
-  and on a still-to-come frame's sheet.
+  painting is always one of the three, in place of its third's pick (`sandfall-favRoom`). Explained on the choice
+  ("Have a favourite room?", a light outlined note) the first three times only, and on a still-to-come frame's sheet.
+  The "Gentlest at the top" line also shows only the first three times (`sandfall-pickViews`, Dan 2026-12-25).
 - Rooms ramp on their own: `difficultyFor` no longer grows with the world number (room 1 as before; other rooms
   2 + 0.6 a painting up to 40, then 0.25; every fourth a breather). Choices sort by that, then the room's ease.
 - A room's wall: finished paintings in colour (play again), ones in the choice as grey studies, the rest empty frames
@@ -157,3 +160,7 @@ Revised (Dan, 2026-12-21 afternoon): the painting shows in the picture's place a
 where the jars go (centred, centred text, no grey or blur, no small label on the painting). One tap: the plaque
 swings off its nail and drops away, the painting crumbles top-down into grains that fall into the sand, and the
 belt/trays rise in while each jar hops in, one after another (about 2 s). "Tap to continue" after 20 s.
+
+Revised (Dan, 2026-12-25): the plaque is swiped off (N23). After 5 s with no try, "Swipe the sign away" fades in
+under it and the sign gives a small swing on its own (again every 6 s; none with Reduce Motion); right after a try
+that didn't knock it off, the words show at once.

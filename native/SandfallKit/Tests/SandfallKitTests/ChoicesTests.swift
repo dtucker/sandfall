@@ -36,6 +36,20 @@ final class ChoicesTests: XCTestCase {
         XCTAssertFalse(d.contains { Game.place(of: $0).world == Game.place(of: c[1]).world }, "not the same room twice running")
     }
 
+    /// One from each third of every room's next painting, lined up gentlest to trickiest (Dan, 2026-12-25).
+    func testOneFromEachThird() {
+        var p = Self.pastGuided()
+        let rooms = p.openRooms.filter { $0 != 0 }
+        let line = rooms.compactMap(p.roomNext).sorted { GameProgress.hardness($0) < GameProgress.hardness($1) }
+        for r in [0, 5, 13] {
+            let c = p.deal(after: GameProgress.guided.last!, random: { min(r, $0 - 1) })
+            for (t, n) in c.enumerated() {
+                let i = line.firstIndex(of: n)!
+                XCTAssertTrue((t * line.count / 3..<(t + 1) * line.count / 3).contains(i), "pick \(t) from third \(t)")
+            }
+        }
+    }
+
     func testTheFavouriteRoomIsAlwaysOnOffer() {
         var p = Self.pastGuided()
         let fav = Game.worldCount - 1

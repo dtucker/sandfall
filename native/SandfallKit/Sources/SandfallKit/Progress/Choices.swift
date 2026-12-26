@@ -60,19 +60,31 @@ extension GameProgress {
         return storedPicks.filter { !isDone($0) }
     }
 
-    /// Deals a new choice after level `last`: the favourite room's next painting (if it has one), then rooms at
-    /// random, never the room just played while others are left, each room once; sorted easiest first (the level's
-    /// difficulty, then how simple its picture is). Stored. `random(k)` returns a number in 0..<k.
+    /// Deals a new choice after level `last` (Dan, 2026-12-25): every room's next painting (not the room just played,
+    /// while enough others are left), lined up gentlest to trickiest and cut into thirds; one painting at random from
+    /// each third, so the three span the range. The favourite room's next painting takes the place of its third's.
+    /// Stored, gentlest first. `random(k)` returns a number in 0..<k.
     @discardableResult
     public mutating func deal(after last: Int?, random: (Int) -> Int = { Int.random(in: 0..<$0) }) -> [Int] {
-        var rooms = openRooms
         let lastRoom = last.flatMap { (0..<Game.levelCount).contains($0) ? Game.place(of: $0).world : nil }
+        var rooms = openRooms
+        if let lr = lastRoom, rooms.count > Self.choices { rooms.removeAll { $0 == lr } }
+        let line = rooms.compactMap(roomNext).sorted { Self.hardness($0) < Self.hardness($1) }
+        let fav = favorite.flatMap(roomNext)
         var out: [Int] = []
-        if let f = favorite, let n = roomNext(f) { out.append(n); rooms.removeAll { $0 == f } }
-        if let lr = lastRoom, rooms.count > Self.choices - out.count { rooms.removeAll { $0 == lr } }
-        while out.count < Self.choices, !rooms.isEmpty {
-            let w = rooms.remove(at: random(rooms.count))
-            if let n = roomNext(w) { out.append(n) }
+        if line.count <= Self.choices {
+            out = line
+            if let f = fav, !out.contains(f) { if out.count == Self.choices { out.removeLast() }; out.append(f) }
+        } else {
+            let k = Self.choices
+            let favThird = fav.flatMap { f in line.firstIndex(of: f).map { $0 * k / line.count } }
+            for t in 0..<k {
+                if t == favThird, let f = fav { out.append(f); continue }
+                let lo = t * line.count / k, hi = (t + 1) * line.count / k
+                let pool = line[lo..<hi].filter { $0 != fav }
+                if !pool.isEmpty { out.append(pool[pool.startIndex + random(pool.count)]) }
+            }
+            if let f = fav, !out.contains(f) { out[out.count - 1] = f }   // the favourite was the room just played
         }
         out.sort { Self.hardness($0) < Self.hardness($1) }
         writePicks(out)

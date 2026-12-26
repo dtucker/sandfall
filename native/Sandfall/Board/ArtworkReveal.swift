@@ -57,8 +57,9 @@ final class ArtworkReveal {
     /// After the plaque comes off: the painting's crumble, the jars' arrival; done at `outro`.
     static let crumble = 1.25, crumbleFrom = 0.12, jarsFrom = 0.75, jarsStep = 0.055, jarsHop = 0.55
     static let outro = 2.1
-    /// After this long waiting, a quiet "Swipe the sign away" shows; sooner once a swipe or tap didn't knock it off.
-    static let nudge = 20.0, nudgeAfterPoke = 1.2
+    /// After this long waiting, "Swipe the sign away" shows and the sign gives a little swing by itself, again every
+    /// `wobbleEvery` s (Dan, 2026-12-25: it must become clear what to do); sooner once a swipe or tap didn't knock it off.
+    static let nudge = 5.0, nudgeAfterPoke = 1.2, wobbleEvery = 6.0
     /// UI tests: `-revealAuto` (or `-revealHold <s>`) taps by itself after that many seconds.
     static let autoHold: Double? = SandfallApp.arg("-revealHold").flatMap(Double.init) ?? (SandfallApp.args.contains("-revealAuto") ? 3.0 : nil)
 
@@ -79,11 +80,20 @@ final class ArtworkReveal {
         return true
     }
     func since(_ now: Date) -> Double? { tapped.map { now.timeIntervalSince($0) } }
-    /// "Swipe the sign away": after 20 s of waiting (or just after a try that didn't knock it off), fading in.
+    /// "Swipe the sign away": after 5 s of waiting (or just after a try that didn't knock it off), fading in.
     func nudgeAmount(at now: Date) -> Double {
         guard let st = start, tapped == nil else { return 0 }
         let wait = swing.pokedAt.map { now.timeIntervalSince($0) - Self.nudgeAfterPoke } ?? -1e9
         return min(1, max(0, max(now.timeIntervalSince(st) - Self.nudge, wait) / 0.8))
+    }
+
+    /// The sign's own little swing while the hint shows (drawn only; the finger takes over at once).
+    func wobble(at now: Date) -> Double {
+        guard let st = start, tapped == nil, swing.grab == nil, !Settings.reduceMotion else { return 0 }
+        let t = now.timeIntervalSince(st) - Self.nudge
+        guard t > 0 else { return 0 }
+        let k = t.truncatingRemainder(dividingBy: Self.wobbleEvery)
+        return 0.22 * sin(2 * .pi * k / 1.15) * exp(-k / 0.8)
     }
 
     // MARK: - the swipe
@@ -255,7 +265,7 @@ final class ArtworkReveal {
             c.translateBy(x: -card.midX, y: -card.midY)
         } else {
             c.translateBy(x: nail.x, y: nail.y)
-            c.rotate(by: .radians(swing.angle))
+            c.rotate(by: .radians(swing.angle + wobble(at: now)))
             c.translateBy(x: -nail.x, y: -nail.y)
             c.translateBy(x: 0, y: swing.stretch)
             // its two strings to the nail (longer as they give)
