@@ -60,5 +60,9 @@ extension XCUIApplication {
         guard plaque.waitForExistence(timeout: 10) else { XCTFail("no plaque to swipe"); return }
         let from = plaque.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
         from.press(forDuration: 0.05, thenDragTo: from.withOffset(CGVector(dx: 280, dy: 30)), withVelocity: .fast, thenHoldForDuration: 0)
+        // a slow simulator can drop the drag's middle; one more try
+        if plaque.waitForExistence(timeout: 1.5), plaque.isHittable {
+            from.press(forDuration: 0.05, thenDragTo: from.withOffset(CGVector(dx: 300, dy: 40)), withVelocity: .fast, thenHoldForDuration: 0)
+        }
     }
 }
