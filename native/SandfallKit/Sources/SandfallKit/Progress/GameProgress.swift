@@ -66,7 +66,7 @@ public struct GameProgress: Sendable {
     public static let contentVersion = 3   // 3: one level per artwork, sized worlds, Post-Impressionism first (2026-12-19)
     static let progressKeys = ["sandfall-stars", "sandfall-order", "sandfall-offer", "sandfall-gates", "sandfall-keptOpen",
                                "sandfall-level", "sandfall-gemsGot", "sandfall-layout", "sandfall-unlockAll",
-                               "sandfall-picks", "sandfall-favRoom"]
+                               "sandfall-picks", "sandfall-favRoom", "sandfall-pickViews"]
     public static func forCurrentContent(_ save: Save) -> Save {
         let v = Int(save["sandfall-content"] ?? "1") ?? 1
         if v == contentVersion { return save }

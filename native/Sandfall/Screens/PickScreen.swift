@@ -15,6 +15,10 @@ struct PickScreen: View {
     @State private var picked: Int?
     @State private var favorite: Int?
     @State private var tip = false
+    /// How many times the choice has been shown before this one (N24b, Dan 2026-12-25: the explanations only for the
+    /// first few times, then a simpler page).
+    @State private var views = 0
+    static let explainFor = 3
 
     var body: some View {
         let theme = app.menuTheme
@@ -34,10 +38,12 @@ struct PickScreen: View {
                 ThemeKicker(text: after.map { "You finished · \(GameData.shared.level($0).name)" } ?? "Jar Nouveau", theme: theme)
                     .lineLimit(1)
                 ThemeHeading(text: "What's next?", theme: theme, size: 34).accessibilityAddTraits(.isHeader)
-                Text(justGuided ? "From here on, you choose. Gentlest at the top, trickiest at the bottom."
-                     : picks.count > 1 ? "Gentlest at the top, trickiest at the bottom." : "One painting left to find.")
-                    .font(theme.bodyFont(size: 15)).foregroundStyle(theme.muted)
-                    .padding(.bottom, 4)
+                if justGuided || views < Self.explainFor || picks.count == 1 {
+                    Text(justGuided ? "From here on, you choose. Gentlest at the top, trickiest at the bottom."
+                         : picks.count > 1 ? "Gentlest at the top, trickiest at the bottom." : "One painting left to find.")
+                        .font(theme.bodyFont(size: 15)).foregroundStyle(theme.muted)
+                        .padding(.bottom, 4)
+                }
                 VStack(spacing: 16) {
                     ForEach(Array(picks.enumerated()), id: \.element) { k, n in
                         let w = Game.place(of: n).world
@@ -71,7 +77,10 @@ struct PickScreen: View {
             SaveStore.shared.update { o = $0.picks() }
             picks = o
             favorite = app.progress.favorite
+            views = Int(app.progress.save["sandfall-pickViews"] ?? "") ?? 0
+            SaveStore.shared.update { $0.setValue("pickViews", String(views + 1)) }
             tip = app.progress.favorite == nil && !app.progress.hasSeen("favNote") && !app.progress.inGuidedStart
+                && views < Self.explainFor
             for k in o.indices {
                 DispatchQueue.main.asyncAfter(deadline: .now() + 0.12 + Double(k) * 0.14) {
                     withAnimation(.spring(response: 0.5, dampingFraction: 0.66)) { dealt = k + 1 }
@@ -197,13 +206,13 @@ struct PaintingThumb: View {
     }
 }
 
-/// The first time the choice shows with no favourite room: what hearting a room does.
+/// The first few times the choice shows with no favourite room: what hearting a room does (a light outlined note).
 struct FavoriteNote: View {
     let theme: WorldTheme
     let done: () -> Void
     var body: some View {
         HStack(alignment: .top, spacing: 12) {
-            Image(systemName: "heart.fill").foregroundStyle(Color(red: 0.95, green: 0.6, blue: 0.57)).padding(.top, 2)
+            Image(systemName: "heart.fill").foregroundStyle(Color(red: 0.76, green: 0.27, blue: 0.25)).padding(.top, 2)
             VStack(alignment: .leading, spacing: 8) {
                 (Text("Have a favourite room? ").bold() + Text("Tap the heart on a painting, or on a room in the Gallery, and one of that room's paintings will always be among your choices."))
                     .font(.callout)
@@ -213,9 +222,9 @@ struct FavoriteNote: View {
             }
             Spacer(minLength: 0)
         }
-        .foregroundStyle(Color(red: 0.97, green: 0.95, blue: 0.89))
+        .foregroundStyle(theme.fg)
         .padding(14)
-        .background(RoundedRectangle(cornerRadius: 14).fill(Color(red: 0.11, green: 0.17, blue: 0.37)))
+        .background(RoundedRectangle(cornerRadius: 14).strokeBorder(theme.fg.opacity(0.18), lineWidth: 1))
         .accessibilityElement(children: .combine)
         .accessibilityIdentifier("fav-note")
     }

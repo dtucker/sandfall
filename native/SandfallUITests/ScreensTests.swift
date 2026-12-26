@@ -19,7 +19,7 @@ final class ScreensTests: XCTestCase {
         let card = app.pickCards.firstMatch
         XCTAssertTrue(card.waitForExistence(timeout: 15), "the choice of what's next")
         XCTAssertEqual(app.pickCards.count, 3)
-        XCTAssertTrue(any["fav-note"].waitForExistence(timeout: 3), "what a favourite room does, the first time")
+        XCTAssertTrue(any["fav-note"].waitForExistence(timeout: 3), "what a favourite room does, the first few times")
         Thread.sleep(forTimeInterval: 1.4)   // dealt in
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "choose", in: self)
         let n = Int(card.identifier.dropFirst("pick-".count)) ?? -1
@@ -71,6 +71,30 @@ final class ScreensTests: XCTestCase {
         XCTAssertFalse(any["fav-note"].exists, "no need to explain it now")
         Thread.sleep(forTimeInterval: 1.4)
         ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "choose-fav", in: self)
+        app.terminate()
+    }
+
+    /// The hints on the choice (gentlest at the top; what a heart does) show only the first few times (N24b).
+    @MainActor
+    func testChoiceHintsFadeOut() {
+        let app = XCUIApplication()
+        app.launchArguments = ["-fresh", "-done", "0-13"]
+        app.launch()
+        let any = app.descendants(matching: .any)
+        XCTAssertTrue(any["play"].waitForExistence(timeout: 15))
+        any["play"].tap()
+        for k in 0..<4 {
+            XCTAssertTrue(app.pickCards.firstMatch.waitForExistence(timeout: 15))
+            XCTAssertEqual(any["fav-note"].exists, k < 3, "view \(k + 1)")
+            any["pick-gallery"].tap()
+            XCTAssertTrue(any["whats-next"].waitForExistence(timeout: 10))
+            if k < 3 { any["whats-next"].tap() }
+        }
+        any["whats-next"].tap()
+        XCTAssertTrue(app.pickCards.firstMatch.waitForExistence(timeout: 15))
+        XCTAssertFalse(any["fav-note"].exists)
+        Thread.sleep(forTimeInterval: 1.4)
+        ScreenshotTests.save(XCUIScreen.main.screenshot(), name: "choose-plain", in: self)
         app.terminate()
     }
 
