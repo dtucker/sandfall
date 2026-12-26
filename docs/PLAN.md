@@ -241,4 +241,4 @@ Each session: goal, steps, done when, notes. "Done when" items are the checks; d
 ### Added 2026-12-23 (Dan)
 | N23 | Hold to find | 4 Launch | Done 2026-12-23 (also: palette order in every world, swipe the plaque) | Press and hold a jar, pot or piece: the rest of the picture dims and that colour glows in the sand (haptic on lighting, fades on release; tap and drag unchanged). Taught once in world 1 on a level with close shades on purpose ("Hold a jar to find its colour"). All modes, web lab + native. Screenshots to Dan before it ships | $10-20 |
 
-| N24 | Rooms and choose what's next | 4 Launch | Done 2026-12-24 (also: easier layouts for 140 work-heavy levels) | Choice of three after every painting, Gallery of rooms, favourite room, guided start | — |
+| N24 | Rooms and choose what's next | 4 Launch | Done 2026-12-24 (also: easier layouts for 140 work-heavy levels; N24b 12-25: one choice per third, hints fade after 3 views, sign hint at 5 s) | Choice of three after every painting, Gallery of rooms, favourite room, guided start | — |

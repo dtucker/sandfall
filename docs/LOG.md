@@ -1486,3 +1486,20 @@ Done:
   Intel runner after its unit tests). Merged to main.
 Open:
 - Long slide levels (p95 ~290 moves, mostly one pour per jar): fewer, bigger jars would shorten them. Asked Dan.
+
+## 2026-12-25  N24b  Choice polish and the sign hint  (Done)
+Done:
+- The choice's "Gentlest at the top" line and the favourite-room note show only the first three times
+  (`sandfall-pickViews`); the note is now a light outlined box, not the navy one. UI test testChoiceHintsFadeOut.
+- The three choices are dealt one from each third of every room's next painting, lined up gentlest to trickiest
+  (was: three random rooms, then sorted). The favourite takes its third's slot. Test testOneFromEachThird.
+- The sign: "Swipe the sign away" after 5 s (was 20 s), and the sign gives a small swing on its own then and every
+  6 s (not with Reduce Motion).
+Decisions:
+- Three views is "the first few times"; the last-painting line ("One painting left to find.") always shows.
+Open / next:
+- Zoom-from-the-whole-painting intro for detail levels (Dan's idea): sketch made; ~1,000 of the source pictures
+  aren't in this workspace and the museum image sites are blocked here, so it needs those sites allowed.
+Needs from Dan:
+- Yes or no on the zoom intro (sketch sent), and allowing the museum image sites so the whole paintings can be fetched.
+
